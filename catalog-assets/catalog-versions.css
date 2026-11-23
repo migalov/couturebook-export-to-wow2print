@@ -1,0 +1,19 @@
+.catalog-versions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 12px;
+  margin-bottom: 16px;
+  font: 14px/1.5 var(--font-text, sans-serif);
+}
+
+.catalog-versions a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.catalog-versions a[aria-current="page"] {
+  font-weight: 600;
+  text-decoration: none;
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "width": 1440,
+    "height": 925,
+    "differentPixels": 10497,
+    "significantPixels": 0,
+    "maxDelta": 3
+  },
+  {
+    "width": 390,
+    "height": 1191,
+    "differentPixels": 0,
+    "significantPixels": 0,
+    "maxDelta": 0
+  },
+  {
+    "width": 768,
+    "height": 1369,
+    "differentPixels": 0,
+    "significantPixels": 0,
+    "maxDelta": 0
+  },
+  {
+    "width": 320,
+    "height": 1230,
+    "differentPixels": 0,
+    "significantPixels": 0,
+    "maxDelta": 0
+  }
+]

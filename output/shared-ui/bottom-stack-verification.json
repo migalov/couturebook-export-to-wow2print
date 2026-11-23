@@ -1,0 +1,26 @@
+[
+  {
+    "label": "hero: actions hidden",
+    "contiguous": true
+  },
+  {
+    "label": "content: all four blocks",
+    "contiguous": true
+  },
+  {
+    "label": "standalone export",
+    "contiguous": true
+  },
+  {
+    "label": "cookie dismissed",
+    "contiguous": true
+  },
+  {
+    "label": "navigation hidden",
+    "contiguous": true
+  },
+  {
+    "label": "subscription: actions leave viewport",
+    "contiguous": true
+  }
+]

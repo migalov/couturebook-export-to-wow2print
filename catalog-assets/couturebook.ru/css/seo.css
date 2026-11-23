@@ -1,0 +1,105 @@
+.cb-seo {
+    display: grid;
+    grid-template-rows: 0fr;
+    overflow: hidden;
+    transition: grid-template-rows 1s;
+  }
+  .cb-seo-wrap {
+    position: relative;
+    display: grid;
+    overflow: hidden;
+    min-height: 6rem;
+    transition: visibility 1s;
+    visibility: visible;
+  }
+  @media (min-width: 768px) {
+    .cb-seo-wrap {
+      gap: var(--gap-column);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .cb-seo-wrap:before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(180deg, #fff0, #fff);
+    height: 4rem;
+    transition: var(--transition-default);
+  }
+  .cb-seo-column :is(h2, p, li) {
+    color: rgba(0,0,0,.5);
+  }
+  .cb-seo-column h2 {
+    font-family: FontMedium !important;
+    font-weight: 500;
+    font-size: 0.875rem;
+    margin: 0 0 0.5em;
+  }
+  .cb-seo-column :is(p, li) {
+    font-family: var(--font-text);
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .cb-seo-column ul {
+      padding: .5em 0 .5em 1em;
+  }
+
+  .cb-seo-column ol {
+      padding: .5em 0 .5em .8em;
+  }
+
+  .cb-seo-column a {
+    font-family: inherit;
+    font-size: inherit;
+    color: var(--color-crown-blue);
+    font-weight: 600;
+  }
+  .cb-seo-buttton-spoiler {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    font-size: 0.75rem;
+    padding: 1em 0;
+    transition: var(--transition-default);
+    gap: .75rem;
+  }
+  .cb-seo-buttton-spoiler:hover {
+     opacity: .5;
+  }
+  .cb-seo-buttton-spoiler .cb-icon {
+    appearance: none;
+    transform: rotate(180deg);
+    display: inline-block;
+    pointer-events: none;
+    position: relative;
+    font-size: .8em;
+    bottom: .3em;
+  }
+  .cb-seo-buttton-spoiler span:nth-child(2) {
+    display: none;
+  }
+  .cb-seo.cb-seo---show {
+    grid-template-rows: 1fr;
+  }
+  .cb-seo.cb-seo---show .cb-seo-wrap {
+    visibility: visible;
+  }
+  .cb-seo---show .cb-icon {
+    transform: rotate(0deg);
+    bottom: 0;
+  }
+  .cb-seo---show .cb-seo-buttton-spoiler span:nth-child(1) {
+    display: none;
+  }
+  .cb-seo---show .cb-seo-buttton-spoiler span:nth-child(2) {
+    display: block;
+  }
+  .cb-seo---show .cb-seo-wrap:before {
+    background: transparent;
+    height: 0;
+  }

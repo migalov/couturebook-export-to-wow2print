@@ -1,0 +1,66 @@
+{
+  "sizes": [
+    {
+      "width": 1920,
+      "docWidth": 1920,
+      "rootWidth": 1920,
+      "missingImages": [],
+      "duplicateIds": [],
+      "h1": 1,
+      "brokenAnchors": []
+    },
+    {
+      "width": 390,
+      "docWidth": 390,
+      "rootWidth": 390,
+      "missingImages": [],
+      "duplicateIds": [],
+      "h1": 1,
+      "brokenAnchors": []
+    },
+    {
+      "width": 768,
+      "docWidth": 768,
+      "rootWidth": 768,
+      "missingImages": [],
+      "duplicateIds": [],
+      "h1": 1,
+      "brokenAnchors": []
+    },
+    {
+      "width": 320,
+      "docWidth": 320,
+      "rootWidth": 320,
+      "missingImages": [],
+      "duplicateIds": [],
+      "h1": 1,
+      "brokenAnchors": []
+    }
+  ],
+  "prices": [
+    "1 490 ₽",
+    "2 690 ₽",
+    "2 990 ₽",
+    "3 990 ₽",
+    "4 990 ₽",
+    "2 790 ₽",
+    "3 990 ₽",
+    "5 990 ₽",
+    "7 990 ₽"
+  ],
+  "plan": "pages:3",
+  "crmFields": 9,
+  "gallery": "2 / 2",
+  "confirmed": {
+    "deadline": true,
+    "gift": "#zayavka",
+    "stamping": true,
+    "supplied": [
+      "fotokniga-za-vas-assets/supplied-7.jpg",
+      "fotokniga-za-vas-assets/supplied-6.jpg",
+      "fotokniga-za-vas-assets/supplied-1.jpg",
+      "fotokniga-za-vas-assets/supplied-4.jpg"
+    ]
+  },
+  "errors": []
+}

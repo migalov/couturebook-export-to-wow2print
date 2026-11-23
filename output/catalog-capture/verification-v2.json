@@ -1,0 +1,25 @@
+{
+  "visible": true,
+  "filtersVisible": true,
+  "orderVisible": true,
+  "replacements": 0,
+  "counts": [
+    48,
+    13,
+    7,
+    48
+  ],
+  "showAll": true,
+  "broken": [],
+  "errors": [],
+  "failures": [],
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390
+  },
+  "withoutJS": {
+    "cards": 48,
+    "firstCardVisible": true,
+    "filtersVisible": true
+  }
+}

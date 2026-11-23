@@ -1,0 +1,154 @@
+<div class="content-html-source">
+      <style>
+.cb-comfort {
+  --comfort-gap: clamp(18px, 2.1vw, 30px);
+  --comfort-ink: #000;
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  padding: 24px 18px 40px;
+  box-sizing: border-box;
+  color: var(--comfort-ink);
+  background: #fff;
+  font-family: FontRegular, Arial, sans-serif;
+}
+.cb-comfort *, .cb-comfort *::before, .cb-comfort *::after { box-sizing: border-box; }
+/* The site's global heading families use !important. Keep this override scoped. */
+.cb-comfort :is(.cb-comfort__title, .cb-comfort__title em, .cb-comfort__heading, .cb-comfort__description) {
+  font-family: FontRegular !important;
+  
+}
+.cb-comfort .cb-comfort__title {
+  margin: 0 0 34px;
+  color: inherit;
+  text-align: center;
+  font-family: FontRegular;
+  font-size: clamp(24px, 2.5vw, 36px);
+  
+  line-height: 1.25;
+}
+.cb-comfort .cb-comfort__title em { font-family: FontRegular;  }
+.cb-comfort .cb-comfort__list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--comfort-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cb-comfort .cb-comfort__card {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+}
+.cb-comfort .cb-comfort__card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -16px;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease;
+}
+.cb-comfort .cb-comfort__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: 0;
+}
+.cb-comfort .cb-comfort__heading {
+  margin: 0;
+  color: inherit;
+  font-family: FontRegular;
+  font-size: 15px;
+  
+  line-height: 1.4;
+}
+.cb-comfort .cb-comfort__card:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 8px;
+}
+.cb-comfort .cb-comfort__description {
+  margin: 0;
+  color: inherit;
+  font-family: FontRegular;
+  font-size: 12px;
+  
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 992px) {
+  @container (min-width: 961px) {
+    /* Opacity keeps descriptions accessible to screen readers and reserves space. */
+    .cb-comfort .cb-comfort__description { opacity: 0; }
+    .cb-comfort .cb-comfort__card:is(:hover, :focus-within) { color: #fff; }
+    .cb-comfort .cb-comfort__card:is(:hover, :focus-within)::before { opacity: 1; }
+    .cb-comfort .cb-comfort__card:is(:hover, :focus-within) .cb-comfort__description { opacity: 1; }
+  }
+}
+@container (max-width: 960px) {
+  .cb-comfort .cb-comfort__list {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(210px, 38%);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: #848381 #f2f3f3;
+    margin: -16px;
+    padding: 16px 16px 24px;
+    scroll-padding-inline: 16px;
+  }
+  .cb-comfort .cb-comfort__card { scroll-snap-align: start; }
+}
+@container (max-width: 480px) {
+  .cb-comfort .cb-comfort__list { grid-auto-columns: 82%; }
+  .cb-comfort .cb-comfort__heading { font-size: 15px; }
+  .cb-comfort .cb-comfort__description { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cb-comfort .cb-comfort__card::before { transition: none; }
+}
+</style>
+<section class="cb-comfort" aria-labelledby="cb-comfort-title">
+  <h2 class="cb-comfort__title" id="cb-comfort-title">С нами <em>комфортно</em></h2>
+  <ul class="cb-comfort__list" aria-label="Преимущества Couture Book">
+    <li class="cb-comfort__card" tabindex="0" aria-labelledby="cb-comfort-heading-1" aria-describedby="cb-comfort-description-1">
+      <img class="cb-comfort__image" src="s-nami-komfortno-assets/materials.webp" alt="Образцы тканей и материалов для обложек фотокниг" width="500" height="620" loading="lazy" decoding="async">
+      <h3 class="cb-comfort__heading" id="cb-comfort-heading-1">Премиальность</h3>
+      <p class="cb-comfort__description" id="cb-comfort-description-1">Используем лучшие материалы и передовые технологии для создания фотокниг</p>
+    </li>
+    <li class="cb-comfort__card" tabindex="0" aria-labelledby="cb-comfort-heading-2" aria-describedby="cb-comfort-description-2">
+      <img class="cb-comfort__image" src="s-nami-komfortno-assets/personal-service.webp" alt="Обсуждение свадебной фотокниги с персональным менеджером" width="500" height="620" loading="lazy" decoding="async">
+      <h3 class="cb-comfort__heading" id="cb-comfort-heading-2">Персональный подход</h3>
+      <p class="cb-comfort__description" id="cb-comfort-description-2">Индивидуальное сопровождение на каждом этапе, менеджеры учитывают все пожелания</p>
+    </li>
+    <li class="cb-comfort__card" tabindex="0" aria-labelledby="cb-comfort-heading-3" aria-describedby="cb-comfort-description-3">
+      <img class="cb-comfort__image" src="s-nami-komfortno-assets/colour-proof.webp" alt="Печатный портрет рядом с цветовыми шкалами" width="500" height="620" loading="lazy" decoding="async">
+      <h3 class="cb-comfort__heading" id="cb-comfort-heading-3">Цветопередача</h3>
+      <p class="cb-comfort__description" id="cb-comfort-description-3">Точная цветопередача – профессиональная калибровка оборудования для печати</p>
+    </li>
+    <li class="cb-comfort__card" tabindex="0" aria-labelledby="cb-comfort-heading-4" aria-describedby="cb-comfort-description-4">
+      <img class="cb-comfort__image" src="s-nami-komfortno-assets/privacy.webp" alt="Чёрный фирменный пакет Couture Book" width="500" height="620" loading="lazy" decoding="async">
+      <h3 class="cb-comfort__heading" id="cb-comfort-heading-4">Конфиденциальность</h3>
+      <p class="cb-comfort__description" id="cb-comfort-description-4">Гарантируем полную защиту ваших фотографий и персональных данных</p>
+    </li>
+    <li class="cb-comfort__card" tabindex="0" aria-labelledby="cb-comfort-heading-5" aria-describedby="cb-comfort-description-5">
+      <img class="cb-comfort__image" src="s-nami-komfortno-assets/online-editor.webp" alt="Макет фотокниги в онлайн‑редакторе на мониторе" width="500" height="620" loading="lazy" decoding="async">
+      <h3 class="cb-comfort__heading" id="cb-comfort-heading-5">Онлайн‑редактор</h3>
+      <p class="cb-comfort__description" id="cb-comfort-description-5">Создавайте персонализированные фотокниги с помощью готовых модулей</p>
+    </li>
+  </ul>
+</section>
+
+    </div>

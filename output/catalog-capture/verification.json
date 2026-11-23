@@ -1,0 +1,15 @@
+{
+  "initial": 48,
+  "lightCount": 13,
+  "intersection": 7,
+  "travelCount": 16,
+  "restored": 48,
+  "brokenImages": [],
+  "errors": [],
+  "failures": [],
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "cards": 48
+  }
+}

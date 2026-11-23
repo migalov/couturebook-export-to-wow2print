@@ -1,0 +1,12 @@
+.production-time-grid .production-time-header.selected, .production-time-grid .production-time-price.bg-selected {
+    background-color: var(--color-oxford-white);
+}
+.product-add-info {
+    background-color: var(--color-gray-3);
+}
+
+@media (min-width: 1440px) {
+    .production-time-variants .row.selected {
+        background-color: var(--color-oxford-white);
+    }
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "buttons": [
+      {
+        "height": 48,
+        "width": 272
+      },
+      {
+        "height": 48,
+        "width": 272
+      }
+    ],
+    "columns": "320px",
+    "imageLoaded": true,
+    "overflow": [],
+    "scrollWidth": 320,
+    "width": 320
+  },
+  {
+    "buttons": [
+      {
+        "height": 48,
+        "width": 342
+      },
+      {
+        "height": 48,
+        "width": 342
+      }
+    ],
+    "columns": "390px",
+    "imageLoaded": true,
+    "overflow": [],
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "buttons": [
+      {
+        "height": 48,
+        "width": 157.875
+      },
+      {
+        "height": 48,
+        "width": 171.921875
+      }
+    ],
+    "columns": "760px",
+    "imageLoaded": true,
+    "overflow": [],
+    "scrollWidth": 760,
+    "width": 760
+  },
+  {
+    "buttons": [
+      {
+        "height": 48,
+        "width": 157.875
+      },
+      {
+        "height": 48,
+        "width": 171.921875
+      }
+    ],
+    "columns": "753px",
+    "imageLoaded": true,
+    "overflow": [],
+    "scrollWidth": 753,
+    "width": 768
+  },
+  {
+    "buttons": [
+      {
+        "height": 48,
+        "width": 157.875
+      },
+      {
+        "height": 48,
+        "width": 171.921875
+      }
+    ],
+    "columns": "512px 512px",
+    "imageLoaded": true,
+    "overflow": [],
+    "scrollWidth": 1024,
+    "width": 1024
+  },
+  {
+    "buttons": [
+      {
+        "height": 48,
+        "width": 157.875
+      },
+      {
+        "height": 48,
+        "width": 171.921875
+      }
+    ],
+    "columns": "720px 720px",
+    "imageLoaded": true,
+    "overflow": [],
+    "scrollWidth": 1440,
+    "width": 1440
+  }
+]

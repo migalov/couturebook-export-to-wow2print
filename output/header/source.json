@@ -1,0 +1,417 @@
+{
+  "logo": "<svg fill=\"none\" height=\"73\" width=\"126\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 0h126v73H0z\" fill=\"#fff\"></path><mask height=\"65\" id=\"a\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#a)\"><path d=\"M33.889 50.894c-.255-1.164-.837-2.282-1.737-3.319a11.102 11.102 0 00-2.955-2.373c1.336-.882 2.264-2.291 2.746-4.192l.045-.182h-.473c.037-.1.064-.218.11-.363.063-.246.1-.519.1-.846 0-.837-.146-1.664-.437-2.455a7.107 7.107 0 00-1.264-2.146c-.545-.637-1.236-1.146-2.055-1.537-.81-.382-1.755-.573-2.81-.573H14.157v11.185h-.755v8.21h.71v7.502h12.693c1.146 0 2.155-.209 2.992-.609a6.317 6.317 0 002.119-1.627 7.109 7.109 0 001.263-2.301 8.183 8.183 0 00.419-2.619 4.13 4.13 0 00-.091-.873c-.055-.254-.1-.482-.146-.709h.573l-.045-.173zm-4.483-9.957a5.014 5.014 0 01-.546 1.237 3.723 3.723 0 01-.773.864c-.3.245-.682.445-1.127.6-.464.164-1.01.318-1.582.455h-9.912v-9.884h9.384c1 0 1.855.154 2.555.463.691.3 1.255.7 1.7 1.2a4.52 4.52 0 01.946 1.71 7.27 7.27 0 01.291 2.046c0 .491-.072.891-.209 1.21h-.69l-.037.1zM15.42 52.286h.79v-5.72h9.285a9.637 9.637 0 013.628 1.637c1.073.79 1.782 1.718 2.119 2.755l.027.1h.636c.155.627.228 1.155.228 1.582 0 .737-.11 1.473-.319 2.182-.2.682-.536 1.3-1.009 1.837-.445.528-1.037.955-1.746 1.273-.709.319-1.555.473-2.61.473H15.42v-6.12z\" fill=\"#000\"></path></g><mask height=\"65\" id=\"b\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#b)\"><path d=\"M59.104 36.618a13.107 13.107 0 00-4.047-2.964 11.618 11.618 0 00-4.946-1.082h-.082v-.719h-.146c-1.873.028-3.637.428-5.246 1.183a13.424 13.424 0 00-4.247 3.11c-1.191 1.309-2.146 2.855-2.846 4.6-.691 1.746-1.046 3.638-1.046 5.629v.145h.828a14.06 14.06 0 00.355 3.065 13.78 13.78 0 001.009 2.855l.036.082h1.255l-.09-.21c-.41-.854-.747-1.8-1.001-2.8a12.368 12.368 0 01-.382-2.992h.827v-.145c0-1.6.282-3.137.837-4.547.555-1.409 1.31-2.664 2.264-3.728a10.816 10.816 0 013.337-2.518 9.767 9.767 0 014.092-.964h.136v-.864h.082c1.573 0 3.083.327 4.465.982a11.822 11.822 0 013.655 2.673c1.028 1.11 1.855 2.455 2.447 3.992.59 1.528.89 3.174.89 4.901 0 1.482-.218 2.901-.654 4.22a12.717 12.717 0 01-1.828 3.564h-.936l-.046.055a11.017 11.017 0 01-3.5 2.755 9.584 9.584 0 01-4.347 1.018h-.364v.9c-.373 0-.727-.027-1.055-.072-.4-.046-.79-.11-1.182-.182l-.163-.037v1.191l.118.019c.727.145 1.5.218 2.291.227v.718h.364c2.373 0 4.556-.582 6.492-1.727a13.786 13.786 0 004.738-4.647l.136-.218h-1.082a14.207 14.207 0 001.673-3.492c.428-1.337.646-2.782.646-4.292 0-1.882-.337-3.673-1.01-5.32a14.227 14.227 0 00-2.727-4.364z\" fill=\"#000\"></path></g><mask height=\"65\" id=\"c\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#c)\"><path d=\"M88.301 36.61a13.002 13.002 0 00-4.055-2.965 11.589 11.589 0 00-4.947-1.082h-.082v-.719h-.145c-1.873.028-3.637.428-5.247 1.182a13.424 13.424 0 00-4.246 3.11c-1.2 1.319-2.155 2.865-2.846 4.601-.691 1.737-1.046 3.628-1.046 5.629v.145h.818c.01 1.037.137 2.064.364 3.065.237 1.01.573 1.973 1.01 2.864l.036.082h1.264l-.1-.21a16.09 16.09 0 01-1-2.8 12.475 12.475 0 01-.382-2.992h.827v-.145c0-1.6.282-3.128.837-4.547.554-1.418 1.318-2.673 2.264-3.728a10.678 10.678 0 013.337-2.518 9.768 9.768 0 014.092-.964h.136v-.864h.073c1.573 0 3.082.327 4.465.982a11.823 11.823 0 013.655 2.673c1.037 1.119 1.855 2.455 2.446 3.983.591 1.528.891 3.173.891 4.901 0 1.491-.218 2.91-.655 4.22a12.37 12.37 0 01-1.827 3.564H87.3l-.045.054a11.308 11.308 0 01-3.501 2.765 9.583 9.583 0 01-4.347 1.018h-.363v.9a9.93 9.93 0 01-1.064-.072c-.41-.055-.8-.119-1.173-.182l-.173-.037v1.191l.118.019c.737.145 1.5.218 2.292.227v.718h.363c2.365 0 4.547-.582 6.493-1.727a13.813 13.813 0 004.746-4.647l.137-.218h-1.082a14.165 14.165 0 001.664-3.492c.427-1.327.645-2.773.645-4.292 0-1.882-.336-3.673-1-5.328a13.85 13.85 0 00-2.71-4.365z\" fill=\"#000\"></path></g><mask height=\"65\" id=\"d\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#d)\"><path d=\"M25.632 26.107c-.109.19-.3.373-.555.563a3.345 3.345 0 01-.363.228v-.582l-.4.182c-.846.382-1.564.645-2.146.782-.728.163-1.073.2-1.237.2h-.109a5.135 5.135 0 01-2.291-.519 6.342 6.342 0 01-1.91-1.418 6.848 6.848 0 01-1.328-2.082 6.807 6.807 0 01-.518-2.51v-.3l-.41.027c.028-.864.201-1.71.52-2.491a7.148 7.148 0 011.4-2.255 6.713 6.713 0 012.073-1.519 5.8 5.8 0 012.518-.564c.973 0 1.828.164 2.547.482.7.318 1.364.837 1.946 1.546l.081.1 1.373.036-.327-.472c-.71-1.01-1.537-1.746-2.455-2.165-.91-.418-2-.627-3.228-.627a7.114 7.114 0 00-2.964.636 7.816 7.816 0 00-2.42 1.737 8.304 8.304 0 00-1.645 2.592c-.373.91-.573 1.891-.61 2.955h-.381l.009.291a8.993 8.993 0 002.4 6.038 8.08 8.08 0 002.528 1.818 7.346 7.346 0 003.856.619c.264-.028.527-.073.8-.128.264-.054.527-.109.773-.172.255-.064.482-.119.691-.182l.882-.328v-.381c.127-.037.264-.1.418-.191.228-.137.455-.291.673-.464.21-.173.4-.364.6-.582.191-.21.337-.428.437-.628l.209-.409h-1.355l-.082.137z\" fill=\"#000\"></path></g><mask height=\"65\" id=\"e\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#e)\"><path d=\"M40.508 15.277a7.673 7.673 0 00-2.427-1.773 6.95 6.95 0 00-2.82-.646v-.427h-.29a7.584 7.584 0 00-3.137.709 7.875 7.875 0 00-2.537 1.864 8.834 8.834 0 00-1.7 2.746 9.168 9.168 0 00-.628 3.355v.291h.49c.02.564.092 1.11.21 1.628.145.618.355 1.2.6 1.719l.082.163h1.182l-.2-.409a9.214 9.214 0 01-.573-1.6 7.192 7.192 0 01-.209-1.491h.473v-.291c0-.919.154-1.783.473-2.583.318-.8.745-1.518 1.282-2.119a6.18 6.18 0 011.882-1.427 5.375 5.375 0 012.3-.537l.282-.009v-.49a5.736 5.736 0 012.356.554 6.725 6.725 0 012.073 1.51 7.03 7.03 0 011.391 2.264c.337.873.51 1.81.51 2.791 0 .846-.128 1.655-.373 2.4a6.944 6.944 0 01-.983 1.938h-.527l-.09.1a6.35 6.35 0 01-1.983 1.563 5.322 5.322 0 01-2.446.573h-.419v.519a5.19 5.19 0 01-.39-.037 9.393 9.393 0 01-.673-.109l-.337-.063v1.109l.228.045c.381.073.763.119 1.172.137v.418h.419c1.418 0 2.728-.345 3.892-1.037a8.357 8.357 0 002.837-2.773l.272-.436h-.627a8.64 8.64 0 00.8-1.774 8.44 8.44 0 00.391-2.564c0-1.136-.2-2.21-.609-3.182a8.034 8.034 0 00-1.619-2.62z\" fill=\"#000\"></path></g><mask height=\"65\" id=\"f\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#f)\"><path d=\"M50.329 27.77h-.391c-.682 0-1.291-.127-1.81-.372a3.941 3.941 0 01-1.29-1c-.346-.41-.62-.9-.82-1.464a5.82 5.82 0 01-.308-1.783l.018-9.856H44.6v9.865c.018.955.182 1.8.482 2.51.31.71.71 1.31 1.2 1.782a4.892 4.892 0 001.683 1.064 5.422 5.422 0 001.936.364c.255 0 .546-.027.855-.073l.246-.036v-1.11l-.346.073c-.109.018-.218.037-.327.037z\" fill=\"#000\"></path></g><mask height=\"65\" id=\"g\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#g)\"><path d=\"M78.09 27.77h-.391c-.682 0-1.291-.127-1.81-.372a3.859 3.859 0 01-1.3-1c-.346-.41-.618-.9-.818-1.464a5.81 5.81 0 01-.31-1.774l.019-9.856H55.667v9.466h.454c0 .336 0 .554-.009.654-.01.137-.01.237-.01.255-.072.71-.235 1.31-.49 1.8a4.3 4.3 0 01-1.01 1.273l-.1.091v1.337l.455-.318a5.149 5.149 0 001.482-1.655c.391-.682.637-1.51.755-2.51.01-.036.018-.09.027-.227.01-.091.01-.218.01-.382v-.328h.636v-7.274h6.12v4.574h.545v9.093h1.21V20.06h.527v-4.638h6.101v7.73c.019.954.173 1.79.482 2.51a5.41 5.41 0 001.21 1.781 4.892 4.892 0 001.682 1.064 5.422 5.422 0 001.937.364c.254 0 .536-.027.854-.073l.246-.036v-1.11l-.346.073a1.72 1.72 0 01-.345.046z\" fill=\"#000\"></path></g><mask height=\"65\" id=\"h\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#h)\"><path d=\"M83.427 22.76h.455c0 .337-.009.555-.009.655-.009.137-.009.227-.009.255-.073.709-.237 1.31-.491 1.8-.264.491-.6.919-1.01 1.273l-.1.091v1.337l.455-.319c.582-.409 1.082-.972 1.473-1.654.391-.682.646-1.51.755-2.51.01-.037.018-.091.027-.227.01-.091.01-.219.01-.373v-.328h.636v-9.465h-2.192v9.465z\" fill=\"#000\"></path></g><mask height=\"65\" id=\"i\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:luminance\" width=\"118\" x=\"4\" y=\"4\"><path d=\"M121.5 4.72H4.5v63.56h117V4.72z\" fill=\"#fff\"></path></mask><g mask=\"url(#i)\"><path d=\"M98.276 21.133c.491-.31.9-.682 1.228-1.1.318-.419.564-.873.718-1.383.155-.5.237-1 .237-1.49 0-.52-.091-1.028-.255-1.51a4.07 4.07 0 00-.755-1.328 3.748 3.748 0 00-1.254-.946c-.51-.245-1.1-.372-1.755-.372h-3.41v-.346h-5.065v11.485h.436v5.01h1.164v-5.01h.437v-2.365h4.928l3.983 7.384h1.473l-4.137-7.384h.282c.672-.118 1.254-.336 1.745-.645zm-8.265-6.438h3.019v-.455h3.41c.809 0 1.409.2 1.855.619.445.418.736.954.873 1.618.054.173.081.418.081.71 0 .363-.063.736-.2 1.109-.127.364-.309.69-.554 1-.246.3-.546.564-.9.782a3.803 3.803 0 01-1.2.473h-6.393v-5.856h.009z\" fill=\"#000\"></path></g><path d=\"M95.14 4.72v2.146h25.351v59.26H95.139v2.154H121.5V4.72H95.14zm-90.64 0v63.56h26.37v-2.155H5.51V6.865h25.36V4.72H4.5z\" fill=\"#000\"></path><path d=\"M103.014 42.983l10.848-9.73h-2.046L97.558 46.13V33.254H96.03v18.768h-.89v7.793h3.136v-7.793h-.718V48.02l4.419-4.056 5.02 6.875h1.664l-5.647-7.857zm9.238 11.157l-.045-.054h-1.055l-.564-.791h-1.664l.564.79h-1.155l3.992 5.73h3.956l-4.029-5.674zm1.392-40.89h-5.411v1.1h5.411v-1.1zm-9.575 13.666v-4.374h4.737v-.445h4.137v-1.228h-4.137v-.527h-4.737v-2.71h-.5v-3.283h1.909v-1.127h-3.119v4.41h-.564v11.52h12.131v-2.236h-9.857z\" fill=\"#000\"></path></svg>",
+  "icons": [
+    "\n<svg fill=\"none\" height=\"19\" viewBox=\"0 0 36 39\" width=\"18\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.0298 16.96C22.1609 16.96 25.5098 13.6111 25.5098 9.48C25.5098 5.34891 22.1609 2 18.0298 2C13.8987 2 10.5498 5.34891 10.5498 9.48C10.5498 13.6111 13.8987 16.96 18.0298 16.96Z\" stroke=\"black\" stroke-miterlimit=\"10\" stroke-width=\"2.126\"></path>\n<path d=\"M33.98 38.4708C33.98 28.7108 26.82 20.8008 17.99 20.8008C9.16 20.8008 2 28.7108 2 38.4708\" stroke=\"black\" stroke-miterlimit=\"10\" stroke-width=\"2.126\"></path>\n</svg>\n",
+    "\n<svg fill=\"none\" height=\"19\" viewBox=\"0 0 36 39\" width=\"18\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M26.9101 11.85C26.9101 6.41 23.0901 2 18.3701 2C13.6501 2 9.83008 6.41 9.83008 11.85\" stroke=\"black\" stroke-miterlimit=\"10\" stroke-width=\"2.126\"></path>\n<path d=\"M34.73 37.48H2L4 9.54004H32.73L34.73 37.48Z\" stroke=\"black\" stroke-miterlimit=\"10\" stroke-width=\"2.126\"></path>\n</svg>\n"
+  ],
+  "top": [
+    {
+      "text": "О бренде",
+      "href": "https://couturebook.ru/about_project",
+      "links": [
+        {
+          "text": "Договор оферты",
+          "href": "https://couturebook.ru/about_project/offer"
+        },
+        {
+          "text": "Согласие на обработку персональных данных",
+          "href": "https://couturebook.ru/about_project/personal-data-consent"
+        },
+        {
+          "text": "Положение на обработку персональных данных",
+          "href": "https://couturebook.ru/about_project/privacy-policy"
+        }
+      ]
+    },
+    {
+      "text": "Привилегии",
+      "links": [
+        {
+          "text": "Привилегии для ценителей",
+          "href": "https://couturebook.ru/connoisseurs"
+        },
+        {
+          "text": "Привилегии для фотографов",
+          "href": "https://couturebook.ru/about_project/pro-photographer"
+        }
+      ]
+    },
+    {
+      "text": "Блог",
+      "href": "https://couturebook.ru/blog",
+      "links": []
+    },
+    {
+      "text": "Помощь",
+      "href": "https://couturebook.ru/common-faq",
+      "links": [
+        {
+          "text": "Как заказать",
+          "href": "https://couturebook.ru/kak-zakazat-fotoknigu"
+        },
+        {
+          "text": "Оплата и доставка",
+          "href": "https://couturebook.ru/pay-faq"
+        },
+        {
+          "text": "FAQ",
+          "href": "https://couturebook.ru/common-faq"
+        },
+        {
+          "text": "Если вы столкнулись с браком",
+          "href": "https://couturebook.ru/report-defect"
+        },
+        {
+          "text": "Поможем собрать фотокнигу",
+          "href": "https://couturebook.ru/fotokniga-za-vas"
+        },
+        {
+          "text": "Материалы для обложек книг",
+          "href": "https://couturebook.ru/prepletnie/cover_material"
+        },
+        {
+          "text": "Как устроены книги",
+          "href": "https://couturebook.ru/book-construction"
+        },
+        {
+          "text": "Как загрузить фото на Яндекс.Диск",
+          "href": "https://couturebook.ru/kak-zagruzit-foto-v-oblachnyy-servis-yandeks-disk"
+        }
+      ]
+    },
+    {
+      "text": "Контакты",
+      "href": "https://couturebook.ru/contacts",
+      "links": []
+    }
+  ],
+  "main": [
+    {
+      "text": "Новый год",
+      "href": "https://couturebook.ru/happy-new-year",
+      "mobile": false,
+      "groups": []
+    },
+    {
+      "text": "Фотокниги",
+      "href": "https://couturebook.ru/fotoknigi",
+      "mobile": false,
+      "groups": [
+        {
+          "title": "Идеи фотокниг",
+          "links": [
+            {
+              "text": "Новый год",
+              "href": "https://couturebook.ru/happy-new-year",
+              "marker": ""
+            },
+            {
+              "text": "Путешествия",
+              "href": "https://couturebook.ru/boot-of-travel",
+              "marker": ""
+            },
+            {
+              "text": "Семья",
+              "href": "https://couturebook.ru/family-book",
+              "marker": ""
+            },
+            {
+              "text": "Для неё",
+              "href": "https://couturebook.ru/forher",
+              "marker": ""
+            },
+            {
+              "text": "Про любовь",
+              "href": "https://couturebook.ru/lovestorybook",
+              "marker": ""
+            },
+            {
+              "text": "Свадьба",
+              "href": "https://couturebook.ru/svadba",
+              "marker": ""
+            },
+            {
+              "text": "Беременность",
+              "href": "https://couturebook.ru/pregnancy",
+              "marker": ""
+            },
+            {
+              "text": "Детство",
+              "href": "https://couturebook.ru/kids",
+              "marker": ""
+            },
+            {
+              "text": "Архив",
+              "href": "https://couturebook.ru/arhiv",
+              "marker": ""
+            }
+          ]
+        },
+        {
+          "title": "Коллекции",
+          "links": [
+            {
+              "text": "Коллекция Heritage",
+              "href": "https://couturebook.ru/heritage-collection",
+              "marker": "Exsclusive"
+            },
+            {
+              "text": "Коллекция Classic",
+              "href": "https://couturebook.ru/kollekciya-klassika",
+              "marker": "New"
+            },
+            {
+              "text": "Коллекция Light",
+              "href": "https://couturebook.ru/kollekciya-light",
+              "marker": "Top seller"
+            },
+            {
+              "text": "Коллекция Premium",
+              "href": "https://couturebook.ru/premium-collection",
+              "marker": "Top seller"
+            },
+            {
+              "text": "Коллекция Minimalism",
+              "href": "https://couturebook.ru/kollekciya-minimalizm",
+              "marker": "New"
+            },
+            {
+              "text": "Все коллекции",
+              "href": "https://couturebook.ru/kollekcii",
+              "marker": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Фотокарточки",
+      "href": "https://couturebook.ru/photocards",
+      "mobile": false,
+      "groups": []
+    },
+    {
+      "text": "Услуги",
+      "href": "https://couturebook.ru/lyubitelyam",
+      "mobile": false,
+      "groups": [
+        {
+          "title": "",
+          "links": [
+            {
+              "text": "Соберeм за вас",
+              "href": "https://couturebook.ru/fotokniga-za-vas",
+              "marker": ""
+            },
+            {
+              "text": "Цветопроба",
+              "href": "https://couturebook.ru/produkciya/cvetoproba-couture-book",
+              "marker": ""
+            },
+            {
+              "text": "Индивидуальное тиснение",
+              "href": "https://couturebook.ru/individual-noe-ulishe",
+              "marker": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Сертификаты",
+      "href": "https://couturebook.ru/sertificat",
+      "mobile": false,
+      "groups": []
+    },
+    {
+      "text": "Фотографам",
+      "href": "https://couturebook.ru/profi-all",
+      "mobile": false,
+      "groups": [
+        {
+          "title": "Виды фотокниг",
+          "links": [
+            {
+              "text": "Фотокниги Flexbind",
+              "href": "https://couturebook.ru/photobook-flexbind",
+              "marker": ""
+            },
+            {
+              "text": "Фотокниги в шитом переплёте",
+              "href": "https://couturebook.ru/fotoknigi-kshs",
+              "marker": ""
+            },
+            {
+              "text": "Фотокниги в мягком переплёте",
+              "href": "https://couturebook.ru/produkciya/katalog-kshs",
+              "marker": ""
+            },
+            {
+              "text": "Фотокниги с фотохимией",
+              "href": "https://couturebook.ru/unpas_photobook",
+              "marker": ""
+            },
+            {
+              "text": "Все фотокниги",
+              "href": "https://couturebook.ru/professionalam",
+              "marker": ""
+            }
+          ]
+        },
+        {
+          "title": "Подарочная упаковка",
+          "links": [
+            {
+              "text": "Сливер",
+              "href": "https://couturebook.ru/produkciya/cbk-sliver",
+              "marker": ""
+            },
+            {
+              "text": "Бюро",
+              "href": "https://couturebook.ru/produkciya/cbk-bureau",
+              "marker": ""
+            },
+            {
+              "text": "Бомбе",
+              "href": "https://couturebook.ru/produkciya/cbk-bombe",
+              "marker": ""
+            },
+            {
+              "text": "Кофр",
+              "href": "https://couturebook.ru/produkciya/kofr",
+              "marker": ""
+            }
+          ]
+        },
+        {
+          "title": "Предложения",
+          "links": [
+            {
+              "text": "Привилегии",
+              "href": "https://couturebook.ru/about_project/pro-photographer",
+              "marker": ""
+            },
+            {
+              "text": "Амбассадорство",
+              "href": "https://couturebook.ru/ambassador-cbk",
+              "marker": ""
+            },
+            {
+              "text": "Каталог материалов",
+              "href": "https://couturebook.ru/materialcatalog",
+              "marker": ""
+            },
+            {
+              "text": "Цветопроба",
+              "href": "https://couturebook.ru/produkciya/cvetoproba-couture-book",
+              "marker": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Компаниям",
+      "href": "https://couturebook.ru/korporativnie-knigi",
+      "mobile": false,
+      "groups": [
+        {
+          "title": "",
+          "links": [
+            {
+              "text": "Дизайн и концепция",
+              "href": "https://couturebook.ru/creating-a-concept",
+              "marker": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Помощь",
+      "href": "https://couturebook.ru/common-faq",
+      "mobile": true,
+      "groups": [
+        {
+          "title": "",
+          "links": [
+            {
+              "text": "Как заказать",
+              "href": "https://couturebook.ru/kak-zakazat-fotoknigu",
+              "marker": ""
+            },
+            {
+              "text": "Оплата и доставка",
+              "href": "https://couturebook.ru/pay-faq",
+              "marker": ""
+            },
+            {
+              "text": "FAQ",
+              "href": "https://couturebook.ru/common-faq",
+              "marker": ""
+            },
+            {
+              "text": "Если вы столкнулись с браком",
+              "href": "https://couturebook.ru/report-defect",
+              "marker": ""
+            },
+            {
+              "text": "Поможем собрать фотокнигу",
+              "href": "https://couturebook.ru/fotokniga-za-vas",
+              "marker": ""
+            },
+            {
+              "text": "Материалы для обложек книг",
+              "href": "https://couturebook.ru/prepletnie/cover_material",
+              "marker": ""
+            },
+            {
+              "text": "Как устроены книги",
+              "href": "https://couturebook.ru/book-construction",
+              "marker": ""
+            },
+            {
+              "text": "Как загрузить фото на Яндекс.Диск",
+              "href": "https://couturebook.ru/kak-zagruzit-foto-v-oblachnyy-servis-yandeks-disk",
+              "marker": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "О бренде",
+      "href": "https://couturebook.ru/about_project",
+      "mobile": true,
+      "groups": [
+        {
+          "title": "",
+          "links": [
+            {
+              "text": "Договор оферты",
+              "href": "https://couturebook.ru/about_project/offer",
+              "marker": ""
+            },
+            {
+              "text": "Согласие на обработку персональных данных",
+              "href": "https://couturebook.ru/about_project/personal-data-consent",
+              "marker": ""
+            },
+            {
+              "text": "Положение на обработку персональных данных",
+              "href": "https://couturebook.ru/about_project/privacy-policy",
+              "marker": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Контакты",
+      "href": "https://couturebook.ru/contacts",
+      "mobile": true,
+      "groups": []
+    }
+  ],
+  "colors": "#5c283a"
+}

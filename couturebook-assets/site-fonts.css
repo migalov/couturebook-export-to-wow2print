@@ -1,0 +1,17 @@
+/* Site font aliases: choose the face through font-family, without a numeric font-weight.
+   Sources match couturebook.ru, including its SemiBold/Bold file mappings. */
+@font-face { font-family: FontRegular; src: url("Inter-Regular_69f1f0e3c461f3.29104704.ttf") format("truetype"); font-style: normal; font-display: swap; }
+@font-face { font-family: FontMedium; src: url("Inter-Medium_69f1f0e3c4a881.31283442.ttf") format("truetype"); font-style: normal; font-display: swap; }
+@font-face { font-family: FontSemiBold; src: url("Inter-Regular_69f1f0e3c461f3.29104704.ttf") format("truetype"); font-style: normal; font-display: swap; }
+@font-face { font-family: FontBold; src: url("Inter-Regular_69f1f0e3c461f3.29104704.ttf") format("truetype"); font-style: normal; font-display: swap; }
+@font-face { font-family: Font2Regular; src: url("TT-Livret-Display-Regular_69f1fec867b3a2.71178416.ttf") format("truetype"); font-style: normal; font-display: swap; }
+@font-face { font-family: Font2Medium; src: url("TT-Livret-Display-Medium_69f1fec867f924.40865583.ttf") format("truetype"); font-style: normal; font-display: swap; }
+@font-face { font-family: Font2SemiBold; src: url("TT-LIVRET-DISPLAY-MEDIUM_0_69f1fadde500c6.61045879.ttf") format("truetype"); font-style: normal; font-display: swap; }
+@font-face { font-family: Font2Bold; src: url("TT-LIVRET-DISPLAY-MEDIUM_0_69f1fadde500c6.61045879.ttf") format("truetype"); font-style: normal; font-display: swap; }
+
+/* Neutralize browser bold defaults; named families carry the intended face. */
+:where(body, h1, h2, h3, h4, h5, h6, b, strong, th) { font-weight: normal; }
+:where(b, strong) { font-family: FontBold, Arial, sans-serif; }
+
+/* An inherited weight must not synthesize a second bold on top of a named face. */
+body { font-synthesis-weight: none; }

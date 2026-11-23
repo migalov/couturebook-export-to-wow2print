@@ -1,0 +1,45 @@
+{
+  "empty": [
+    {
+      "message": "Напишите, как к вам обращаться",
+      "invalid": "true",
+      "background": "rgb(252, 245, 245)",
+      "border": "rgb(255, 32, 32)"
+    },
+    {
+      "message": "Проверьте номер: нужно 10 цифр после +7",
+      "invalid": "true",
+      "background": "rgb(252, 245, 245)",
+      "border": "rgb(255, 32, 32)"
+    }
+  ],
+  "partial": [
+    {
+      "message": "",
+      "invalid": "false",
+      "background": "rgb(255, 255, 255)",
+      "border": "rgba(255, 32, 32, 0.016)"
+    },
+    {
+      "message": "Проверьте номер: нужно 10 цифр после +7",
+      "invalid": "true",
+      "background": "rgb(252, 245, 245)",
+      "border": "rgb(255, 32, 32)"
+    }
+  ],
+  "corrected": [
+    {
+      "message": "",
+      "invalid": "false",
+      "background": "rgb(255, 255, 255)",
+      "border": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "message": "",
+      "invalid": "false",
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(174, 142, 110)"
+    }
+  ],
+  "errors": []
+}

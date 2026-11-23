@@ -1,0 +1,189 @@
+{
+  "staticChecks": {
+    "scriptSyntax": true,
+    "templatePreserved": true,
+    "duplicateIds": [],
+    "missingAssets": [],
+    "assetCount": 14
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "h1": [
+        "Соберем за вас"
+      ],
+      "images": [
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_love_grey.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_lovestory.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_hands.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_team.jpg"
+      ],
+      "hero": {
+        "x": 0,
+        "y": 373.078125,
+        "width": 1425,
+        "height": 620,
+        "top": 373.078125,
+        "right": 1425,
+        "bottom": 993.078125,
+        "left": 0
+      },
+      "titleFont": "\"CB SZV Livret\", \"Cormorant Garamond\", Georgia, \"Times New Roman\", serif",
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 375,
+      "h1": [
+        "Соберем за вас"
+      ],
+      "images": [
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_love_grey.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_lovestory.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_hands.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_team.jpg"
+      ],
+      "hero": {
+        "x": 0,
+        "y": 200.59375,
+        "width": 375,
+        "height": 914.625,
+        "top": 200.59375,
+        "right": 375,
+        "bottom": 1115.21875,
+        "left": 0
+      },
+      "titleFont": "\"CB SZV Livret\", \"Cormorant Garamond\", Georgia, \"Times New Roman\", serif",
+      "overflow": [
+        "FIGURE.rv",
+        "DIV.rv-st",
+        "BLOCKQUOTE.",
+        "FIGCAPTION.",
+        "B.",
+        "FIGURE.rv",
+        "DIV.rv-st",
+        "BLOCKQUOTE.",
+        "FIGCAPTION.",
+        "B."
+      ]
+    },
+    {
+      "width": 320,
+      "scrollWidth": 306,
+      "h1": [
+        "Соберем за вас"
+      ],
+      "images": [
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_love_grey.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_lovestory.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_hands.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_team.jpg"
+      ],
+      "hero": {
+        "x": 0,
+        "y": 200.59375,
+        "width": 305,
+        "height": 961.71875,
+        "top": 200.59375,
+        "right": 305,
+        "bottom": 1162.3125,
+        "left": 0
+      },
+      "titleFont": "\"CB SZV Livret\", \"Cormorant Garamond\", Georgia, \"Times New Roman\", serif",
+      "overflow": [
+        "FIGURE.rv",
+        "DIV.rv-st",
+        "BLOCKQUOTE.",
+        "FIGCAPTION.",
+        "B.",
+        "FIGURE.rv",
+        "DIV.rv-st",
+        "BLOCKQUOTE.",
+        "FIGCAPTION.",
+        "B."
+      ]
+    },
+    {
+      "width": 768,
+      "scrollWidth": 753,
+      "h1": [
+        "Соберем за вас"
+      ],
+      "images": [
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_love_grey.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_lovestory.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_book_hands.jpg",
+        "http://127.0.0.1:18765/soberem-za-vas-assets/cb_team.jpg"
+      ],
+      "hero": {
+        "x": 0,
+        "y": 198.046875,
+        "width": 753,
+        "height": 1146.75,
+        "top": 198.046875,
+        "right": 753,
+        "bottom": 1344.796875,
+        "left": 0
+      },
+      "titleFont": "\"CB SZV Livret\", \"Cormorant Garamond\", Georgia, \"Times New Roman\", serif",
+      "overflow": [
+        "FIGURE.rv",
+        "DIV.rv-st",
+        "BLOCKQUOTE.",
+        "FIGCAPTION.",
+        "B."
+      ]
+    }
+  ],
+  "behavior": {
+    "price": "7 990 ₽",
+    "selection": "pages:3",
+    "invalid": "true",
+    "feedback": "Не удалось отправить заявку. Свяжитесь с нами по телефону +7 495 215-04-18 или напишите на support@couturebook.ru.",
+    "formVisible": true,
+    "tabs": 4,
+    "images": 5
+  },
+  "loadedImages": [
+    {
+      "src": "soberem-za-vas-assets/cb_hero.jpg",
+      "loaded": true
+    },
+    {
+      "src": "soberem-za-vas-assets/cb_family_book.jpg",
+      "loaded": true
+    },
+    {
+      "src": "soberem-za-vas-assets/cb_col_classic.jpg",
+      "loaded": true
+    },
+    {
+      "src": "soberem-za-vas-assets/cb_family_book.jpg",
+      "loaded": true
+    },
+    {
+      "src": "soberem-za-vas-assets/cb_hero.jpg",
+      "loaded": true
+    },
+    {
+      "src": "soberem-za-vas-assets/cb_des_portrait.jpg",
+      "loaded": true
+    },
+    {
+      "src": "soberem-za-vas-assets/cb_des_passepartout.jpg",
+      "loaded": true
+    },
+    {
+      "src": "soberem-za-vas-assets/cb_team.jpg",
+      "loaded": true
+    }
+  ],
+  "dock": {
+    "visible": true,
+    "dockBottom": 717,
+    "navigationTop": 716.59375,
+    "overlap": false
+  },
+  "errors": []
+}

@@ -1,0 +1,164 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "accent": "rgb(134, 8, 8)",
+      "count": 5,
+      "overflow": false,
+      "fields": [
+        {
+          "text": "Имя: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Телефон: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "E-mail: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Ссылка на архив с фотографиями: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Количество страниц: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "accent": "rgb(134, 8, 8)",
+      "count": 5,
+      "overflow": false,
+      "fields": [
+        {
+          "text": "Имя: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Телефон: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "E-mail: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Ссылка на архив с фотографиями: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Количество страниц: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "accent": "rgb(134, 8, 8)",
+      "count": 5,
+      "overflow": false,
+      "fields": [
+        {
+          "text": "Имя: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Телефон: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "E-mail: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Ссылка на архив с фотографиями: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        },
+        {
+          "text": "Количество страниц: Поле обязательно для заполнения",
+          "color": "rgb(134, 8, 8)",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgb(134, 8, 8)",
+          "below": true,
+          "inside": true,
+          "before": "none"
+        }
+      ]
+    }
+  ],
+  "corrected": true
+}

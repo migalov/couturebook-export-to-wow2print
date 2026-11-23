@@ -1,0 +1,234 @@
+[
+  {
+    "label": "hero",
+    "visible": false,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 390,
+        "height": 41.65625
+      },
+      {
+        "x": 0,
+        "y": 605.34375,
+        "width": 390,
+        "height": 197
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 545,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "after hero with cookie",
+    "visible": true,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 390,
+        "height": 41.65625
+      },
+      {
+        "x": 0,
+        "y": 731.34375,
+        "width": 390,
+        "height": 71
+      },
+      {
+        "x": 0,
+        "y": 534.34375,
+        "width": 390,
+        "height": 197
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 474,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "cookie dismissed",
+    "visible": true,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 390,
+        "height": 41.65625
+      },
+      {
+        "x": 0,
+        "y": 731.34375,
+        "width": 390,
+        "height": 71
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 671,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "collection changed",
+    "visible": true,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 390,
+        "height": 41.65625
+      },
+      {
+        "x": 0,
+        "y": 731.34375,
+        "width": 390,
+        "height": 71
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 671,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "without bottom navigation",
+    "visible": true,
+    "bands": [
+      {
+        "x": 0,
+        "y": 773,
+        "width": 390,
+        "height": 71
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 713,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "navigation restored",
+    "visible": true,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 390,
+        "height": 41.65625
+      },
+      {
+        "x": 0,
+        "y": 731.34375,
+        "width": 390,
+        "height": 71
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 671,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "form entering viewport",
+    "visible": false,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 390,
+        "height": 41.65625
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 742,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "after form",
+    "visible": false,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 390,
+        "height": 41.65625
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 742,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "return above form",
+    "visible": true,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 390,
+        "height": 41.65625
+      },
+      {
+        "x": 0,
+        "y": 731.34375,
+        "width": 390,
+        "height": 71
+      }
+    ],
+    "chat": {
+      "x": 330,
+      "y": 671,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "320 px",
+    "visible": true,
+    "bands": [
+      {
+        "x": 0,
+        "y": 802.34375,
+        "width": 320,
+        "height": 41.65625
+      },
+      {
+        "x": 0,
+        "y": 731.34375,
+        "width": 320,
+        "height": 71
+      }
+    ],
+    "chat": {
+      "x": 260,
+      "y": 671,
+      "width": 48,
+      "height": 48
+    }
+  },
+  {
+    "label": "tablet hidden",
+    "visible": false
+  }
+]

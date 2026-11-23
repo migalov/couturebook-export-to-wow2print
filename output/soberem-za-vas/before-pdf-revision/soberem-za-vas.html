@@ -1,0 +1,4398 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Соберем за вас — Couture Book</title>
+  <meta name="description" content="Соберем фотокнигу из ваших фотографий: выберите коллекцию, рассчитайте стоимость сборки макета и оставьте заявку.">
+  <link rel="icon" href="https://couturebook.ru/favicon.ico">
+  <link href="couturebook-assets/fonts.css" rel="stylesheet"/>
+  <link fetchpriority="high" href="https://couturebook.ru/css/header.css" rel="stylesheet"/>
+  <link fetchpriority="high" href="https://couturebook.ru/splide.min.css" rel="stylesheet"/>
+  <link fetchpriority="high" href="https://couturebook.ru/css/catalog-page.css" rel="stylesheet"/>
+  <link href="couturebook-assets/icomoon.css" rel="stylesheet" type="text/css"/>
+  <link href="https://couturebook.ru/css/5.1.5.81/2c850972fcd74db13e63e9247a8de1b0.css" rel="stylesheet" type="text/css"/>
+  <style>
+  :root { --color-gray-3: #d7d8d9; }
+</style>
+<style>
+  :root {
+    --color-white: #fff;
+    --color-black: #231F20;
+    --color-brown: #ab9371;
+    --color-gray-4: #F2F3F3;
+    --color-gray-5: #848381;
+    --global-gap: clamp(1rem, 0.8494rem + 0.6426vw, 1.5rem);
+
+    --header-height: 81px;
+  }
+
+@media (min-width: 768px) {
+   :root {
+    --header-height: 170px;
+   }
+}
+
+@media (min-width: 992px) {
+   :root {
+    --header-height: 176px;
+   }
+}
+
+  a,
+  a::after,
+  .cb-icon {
+    transition: var(--transition-default);
+  }
+
+  .cb-header a:hover {
+    color: var(--color-mauve-wine) !important;
+  }
+
+  .gallery-widget {
+    display: none;
+  }
+
+  .cb-gallery-widget-splide button {
+    filter: invert(1);
+  }
+
+  .widget-products__button-wrapper,
+  .product-signature {
+    display: none;
+  }
+
+  .product-min-price-container {
+    padding-top: 0;
+  }
+
+  .product-text-params {
+    word-break: auto-phrase !important;
+  }
+
+  @media (max-width: 992px) {
+    .b24-widget-button-inner-container[data-b24-crm-button-block-button] {
+      transform: scale(.5) translate(7em, 1em) !important;
+    }
+  }
+
+  .content-grid section :is(h1, h2, h3) :is(em, i) {
+    font-family: var(--font-unique) !important;
+  }
+
+  .cb-collection-block :is(h1, h2, h3) :is(em, i) {
+    font-family: var(--font-unique) !important;
+  }
+
+  .cb-status h3 {
+    font-family: 'FontBold' !important;
+  }
+
+  .cb-banner-type-4 li::marker {
+    font-family: 'Font2Regular';
+  }
+
+  .product-vendor-code {
+    display: none
+  }
+
+  @media (max-width: 767.99px) {
+    .cookie-container {
+      bottom: 60px !important;
+    }
+  }
+
+  .content-html-source :is(section, div, ul)[id] {
+  	scroll-margin-top: var(--header-height);
+  }
+</style>
+<style type="text/css">
+    @font-face {font-family: FontRegular;src: url('couturebook-assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}
+@font-face {font-family: FontLight;src: url('couturebook-assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}
+@font-face {font-family: OpenSansRegular;src: url('couturebook-assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}
+@font-face {font-family: OpenSansLight;src: url('couturebook-assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}
+@font-face {font-family: FontMedium;src: url('couturebook-assets/Inter-Medium_69f1f0e3c4a881.31283442.ttf') format('truetype');font-weight: 500;font-style: normal;font-display: swap;}
+@font-face {font-family: FontSemiBold;src: url('couturebook-assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}
+@font-face {font-family: OpenSansSemiBold;src: url('couturebook-assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}
+@font-face {font-family: FontBold;src: url('couturebook-assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}
+@font-face {font-family: OpenSansBold;src: url('couturebook-assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}    @font-face {font-family: Font2Regular;src: url('couturebook-assets/TT-Livret-Display-Regular_69f1fec867b3a2.71178416.ttf') format('truetype');font-weight: 400;font-style: normal;font-display: swap;}
+@font-face {font-family: Font2Medium;src: url('couturebook-assets/TT-Livret-Display-Medium_69f1fec867f924.40865583.ttf') format('truetype');font-weight: 500;font-style: normal;font-display: swap;}
+@font-face {font-family: Font2SemiBold;src: url('couturebook-assets/TT-LIVRET-DISPLAY-MEDIUM_0_69f1fadde500c6.61045879.ttf') format('truetype');font-weight: 600;font-style: normal;font-display: swap;}
+@font-face {font-family: Font2Bold;src: url('couturebook-assets/TT-LIVRET-DISPLAY-MEDIUM_0_69f1fadde500c6.61045879.ttf') format('truetype');font-weight: 600;font-style: normal;font-display: swap;}</style>
+<style type="text/css">
+
+        :root {
+            --company-color1: #413F57;
+            --link-color: #002A56;
+        }
+
+        .company-color-text,
+        .company-color-text-hover:hover {
+            color: #413F57 !important;
+        }
+
+        /*
+        * Typographic System
+         */
+        body {
+            font-size: 16px;
+            color: #1A202C;
+            font-family: FontRegular !important;
+            ;
+        }
+
+        h0, .h0 {
+            font-size: 20px;
+            font-family: Font2Regular !important;
+            line-height: 1.2;
+            ;
+        }
+
+        h1, .h1 {
+            font-size: 20px;
+            font-family: Font2Regular !important;
+            line-height: 1.2;
+            ;
+        }
+
+        h2, .h2 {
+            font-size: 20px;
+            font-family: Font2Regular !important;
+            line-height: 1.25;
+            ;
+        }
+
+        h3, .h3 {
+            font-size: 22px;
+            font-family: Font2Regular !important;
+            line-height: 1.33;
+            ;
+        }
+
+        h4, .h4 {
+            font-size: 22px;
+            font-family: FontMedium !important;
+            line-height: 1.3;
+            ;
+        }
+
+
+        @media (min-width: 768px) {
+            h0, .h0 {
+                font-size: 24px;
+            }
+
+            h1, .h1 {
+                font-size: 24px;
+            }
+
+            h2, .h2 {
+                font-size: 22px;
+            }
+
+            h3, .h3 {
+                font-size: 22px;
+            }
+
+            h4, .h4 {
+                font-size: 22px;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            h0, .h0 {
+                font-size: 24px;
+            }
+
+            h1, .h1 {
+                font-size: 24px;
+            }
+
+            h2, .h2 {
+                font-size: 22px;
+            }
+
+            h3, .h3 {
+                font-size: 22px;
+            }
+
+            h4, .h4 {
+                font-size: 22px;
+            }
+
+            .top-menu-background-color {
+                background: #413F57;
+            }
+        }
+
+        @media (min-width: 1440px) {
+            h0, .h0 {
+                font-size: 26px;
+            }
+
+            h1, .h1 {
+                font-size: 26px;
+            }
+
+            h2, .h2 {
+                font-size: 24px;
+            }
+
+            h3, .h3 {
+                font-size: 24px;
+            }
+
+            h4, .h4 {
+                font-size: 24px;
+            }
+        }
+
+        .block-title {
+            font-size: 16px;
+            font-family: FontRegular !important;
+            line-height: 1.33;
+            ;
+        }
+
+        .text-1 {
+            font-size: 16px;
+            font-family: FontRegular !important;
+            line-height: 1.375;
+            ;
+        }
+
+        .text-2 {
+            font-size: 16px;
+            font-family: FontRegular !important;
+            line-height: 1.375;
+            ;
+        }
+
+        .text-2-it {
+            font-size: 16px !important;
+            font-family: FontRegular !important;
+            ;
+        }
+
+        .text-3 {
+            font-size: 18px;
+            font-family: FontRegular !important;
+            ;
+        }
+
+        .small-text {
+            font-size: 16px;
+            font-family: FontRegular !important;
+            line-height: 1.42;
+            ;
+        }
+
+        .small-text-it {
+            font-size: 16px !important;
+            font-family: FontRegular !important;
+            ;
+        }
+
+        .extra-small-text {
+            font-size: 12px;
+            font-family: FontRegular !important;
+        }
+
+        .signature, .alert-signature {
+            font-size: 14px;
+            font-family: FontMedium !important;
+            ;
+        }
+
+        a, .btn-link, .link, .catalog-filter-reset {
+            font-size: 16px;
+            color: #002A56;
+            font-family: FontRegular !important;
+            ;
+        }
+
+        .button, .button_white, .btn {
+            font-family: FontRegular !important;
+        }
+
+        .product-tags .product-tag,
+        .product-tags .tag {
+            font-family: FontRegular !important;
+        }
+
+        h0 [style*="Font"],
+        .h0 [style*="Font"],
+        h1 [style*="Font"],
+        .h1 [style*="Font"],
+        h2 [style*="Font"],
+        .h2 [style*="Font"],
+        h3 [style*="Font"],
+        .h3 [style*="Font"],
+        h4 [style*="Font"],
+        .h4 [style*="Font"],
+        .block-title [style*="Font"],
+        .text-1 [style*="Font"],
+        .text-2 [style*="Font"],
+        .text-3 [style*="Font"],
+        .small-text [style*="Font"],
+        .signature [style*="Font"] {
+            font-family: inherit !important;
+        }
+
+        [style*="FontBold"] {
+            font-family: Font2Regular !important;
+        }
+
+        [style*="FontSemiBold"] {
+            font-family: Font2Regular !important;
+        }
+
+        [style*="FontMedium"] {
+            font-family: FontRegular !important;
+        }
+
+        [style*="FontRegular"],
+        [style*="FontLight"] {
+            font-family: FontRegular !important;
+        }
+
+        .catalog-filter-reset {
+            color: #002A56 !important;
+        }
+
+        a:hover, .btn-link:hover, .link:hover {
+            color: #002A56;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        .currency-icon {
+            font-size: 24px;
+        }
+
+        /* Color shades */
+                .text-gray-100 {
+            color: #f8f9fb !important;
+        }
+
+        .text-gray-200 {
+            color: #eef0f5 !important;
+        }
+
+        .text-gray-300 {
+            color: #e1e5ed !important;
+        }
+
+        .text-gray-400 {
+            color: #cbd2e0 !important;
+        }
+
+        .text-gray-500 {
+            color: #98a6c2 !important;
+        }
+
+        .text-gray-600 {
+            color: #6479a4 !important;
+        }
+
+        .text-gray-700 {
+            color: #42516f !important;
+        }
+
+        .text-gray-800 {
+            color: #2b3549 !important;
+        }
+
+        .text-gray-900 {
+            color: #1A202C !important;
+        }
+
+        .text-gray-900-hover:hover {
+            color: #1A202C !important;
+        }
+
+        .btn-gray-200 {
+            background-color: #eef0f5 !important;
+        }
+
+        .btn-gray-300 {
+            background-color: #e1e5ed !important;
+        }
+
+        .btn-gray-500 {
+            background-color: #98a6c2 !important;
+        }
+
+        .highlight-tag {
+            background-color: #000000 !important;
+            color: #ffffff !important;
+            border: 0 !important;
+        }
+
+        .line-through-price:before {
+            border-color: #6479a4 !important;
+        }
+
+        .inherit-text {
+            color: inherit !important;
+        }
+
+        /*
+        * Buttons
+         */
+                .btn {
+            border-radius: 0;
+        }
+
+        .btn-primary {
+            background-color: #000000;
+            border-color: #000000;
+            color: #ffffff;
+                }
+
+        .photos-list-previews .active {
+            border-color: #000000;
+            border-width: 1px;
+            border-style: solid;
+        }
+
+        .btn-primary:hover {
+            background-color: #141414;
+        }
+
+        .btn-primary:not(:disabled):not(.disabled):active, .btn-primary:focus {
+            background-color: #262626;
+        }
+
+        .btn-outline-primary {
+            border-color: #000000;
+            color: #000000;
+        }
+
+        .btn-outline-primary:hover {
+            border-color: #141414;
+            color: #141414;
+        }
+
+        .btn-outline-primary:not(:disabled):not(.disabled):active {
+            border-color: #262626;
+            color: #262626;
+        }
+
+
+        /*
+        * Form
+         */
+        .error .errorMessage, .errorMessage {
+            font-size: 14px;
+            font-family: FontMedium;
+        }
+
+        .success .form-control {
+            border-color: #413F57;
+        }
+
+        .bootstrap-select .dropdown-item.active {
+            color: #413F57;
+        }
+
+        .bootstrap-select .dropdown-item:hover {
+            background-color: inherit;
+            color: #413F57;
+        }
+
+
+        /*
+        * Tabs
+         */
+        .nav-tabs .nav-link.active {
+            border-bottom: 2px solid #413F57;
+        }
+
+        /*
+        * Custom checkbox, radiobutton
+         */
+        .custom-input[type=checkbox]:checked {
+            background-color: #413F57;
+            border-color: #413F57;
+        }
+
+        .custom-input[type=radio]:checked {
+            border-color: #413F57;
+            background-image: url("data:image/svg+xml, %0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Csvg%20width%3D%2710%27%20height%3D%2710%27%20viewBox%3D%270%200%2010%2010%27%20fill%3D%27none%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Crect%20width%3D%2710%27%20height%3D%2710%27%20rx%3D%275%27%20fill%3D%27%23413F57%27%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3C%2Fsvg%3E");
+        }
+
+        .custom-label-block.active, .custom-input[type=checkbox]:checked + label {
+            border: 2px solid #413F57;
+        }
+
+        .modal-update-delivery .addresses-block input:checked + label {
+            background: #EDF2F7;
+            color:  #413F57;
+        }
+
+        .border-company-color:hover {
+            border-color: #413F57;
+        }
+
+        .border-company-color-it:hover {
+            border-color: #413F57 !important;
+        }
+
+
+        /*
+        * Catalog filter color
+         */
+        .catalog-filter-param.checked .catalog-filter-color {
+            border: 2px solid #413F57;
+        }
+
+        /*
+        * Filter tags
+         */
+                .filter-tags a {
+            display: block;
+            border-radius: 8px;
+            padding: 8px 16px;
+            color: #4A5568;
+            background-color: #EDF2F7;
+            font-family: FontMedium;
+            border: 0;
+        }
+
+        .filter-tags a:hover {
+            color: #2D3748;
+            background-color: #E2E8F0;
+            text-decoration: none;
+        }
+
+        .filter-tags a.active {
+            color: #F2F2F2;
+            background-color: #4A5568;
+        }
+
+        .filter-tags a.active:hover {
+            background-color: #2D3748;
+        }
+
+        
+
+        /*
+        * Souvenir Widget
+        */
+        .widget-category-menu .category-link.active a {
+            color: #413F57 !important;
+        }
+
+        /*
+        * Cart
+         */
+        .recipient-select input:checked + label {
+            color: #413F57;
+        }
+
+        /**
+         * Footer
+         */
+
+        .footer {
+            background-color: #F3F3F3;
+        }
+
+        .footer, .footer ul li a, .footer .footer__title a, .footer .footer__title .signature, .footer .footer-item, .footer__address a, .footer__mail a, .social-image a {
+            color: #404040 !important;
+        }
+
+        .footer ul li a:hover, .footer__address a:hover, .footer__mail a:hover, .social-image a:hover {
+            color: #595959 !important;
+            text-decoration: none;
+        }
+
+        .footer ul li a:active, .footer__address a:active, .footer__mail a:active, .social-image a:active {
+            color: #727272 !important;
+            text-decoration: none;
+        }
+
+        .bg-company-color {
+            background-color: #413F57;
+            color: #ffffff;
+        }
+
+        .bg-company-color-text {
+            color: #ffffff;
+        }
+
+        /**
+        * Header
+         */
+        .header-search-result .result-item:hover {
+            color: #413F57;
+        }
+
+        .modal-change-city-location .select-city:hover {
+            color: #413F57;
+        }
+
+        .custom-control-input:checked ~ .custom-control-label::before {
+            color: #ffffff;
+            border-color: #413F57;
+            background-color: #413F57;
+        }
+
+        .custom-switch .custom-control-input:checked ~ .custom-control-label::after {
+            background-color: #ffffff;
+        }
+
+        /**
+         * Cart Page
+         */
+
+        .cart-change-radio-block .payment-method label.checked,
+        .cart-change-radio-block .cart-payers-block label.checked,
+        .cart-change-radio-block .select-user-for-send label.checked,
+        .delivery-row-type-2 .points-block input:checked + label,
+        .delivery-points-list input:checked + label .delivery-point-address,
+        .cart-change-radio-block.cart-address-block .rich-radio label.checked {
+            color: #413F57;
+        }
+
+        .calc-delivery-variants .delivery-block.active, .branch-company-points .points-block.active {
+            border: 2px solid #413F57 !important;
+        }
+
+        /**
+         * Instructions Page
+         */
+
+        .template-block__icon {
+            color: #413F57;
+        }
+
+        /**
+        * Menu
+        */
+                    @media (min-width: 1025px) {
+                                    .cd-dropdown-trigger.first-megamenu {
+                        background-color: #413F57;
+                         color: white !important;                     }
+
+                            }
+        
+        .cd-dropdown-under-child-link:hover .menu-product-name {
+            color: #413F57 !important;
+        }
+
+
+        .templates-container .template-label .small-text.upload-file-block {
+            color: #002A56;
+        }
+
+
+        /*
+        * Calculation
+         */
+        .card-calculation-container .navigation-gallery-item::after {
+            background-color: #413F57;
+        }
+
+        .card-calculation-container .navigation-gallery-item.slick-current:after {
+            background-color: #413F57;
+        }
+
+        .calculation-module .background-label.selected {
+            border-color: #413F57 !important;
+        }
+
+        @media (min-width: 768px) {
+            .calculation-module .background-label:hover,
+            .calculation-module .bootstrap-select .dropdown-toggle:hover,
+            .custom-label-block:hover {
+                border-color: #413F57 !important;
+            }
+        }
+
+        .production-time-calc-modal .production-time-price.selected {
+            border-color: #413F57;
+        }
+
+        .souvenir-colors a.active {
+            border: 2px solid #413F57;
+        }
+
+        .calculation-quantity-container .size-block.active {
+            border: 2px solid #413F57;
+        }
+
+        .production-time-price.selected, .production-time-price:hover {
+            border-color: #413F57;
+        }
+
+        /**
+         * Design Page
+         */
+
+        .design-change-constructor {
+            color: #002A56;
+        }
+
+        @media (min-width: 1440px) {
+            .design-change-constructor {
+                color: #1A202C;
+            }
+        }
+
+        /**
+         * Design Widget
+         */
+
+        .select-design-items-block .filter-option-inner-inner {
+            color: #413F57 !important;
+        }
+
+        .select-design-items-block .bootstrap-select .dropdown-toggle::after {
+            border-color: #413F57 !important;
+        }
+
+        /**
+         * Profile
+         */
+        .status-boxes span.active {
+            background-color: #413F57;
+        }
+
+        .modal-update-delivery .select-background-block.active {
+            border: 2px solid #413F57;
+        }
+
+        .discount-product-block {
+            background-color: #fde0e7;
+        }
+
+        .discount-product-block .discount-icon span {
+            color: #F22958;
+        }
+
+        .w2p-spinner {
+            border-color: #413F57;
+        }
+
+        .invoice-sent {
+            border: 17px solid;
+            border-color: #413F57;
+            background-color: #413F57;
+            border-radius: 50%;
+            color: #FFFFFF;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+
+        
+        .calculation-stepping-icon:hover svg {
+            fill: #413F57;
+        }
+
+        a.cd-dropdown-trigger {
+ font-size: 13px!important;
+}
+
+.container {
+    max-width: 1405px;
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+a.cd-dropdown-trigger {
+ font-size: 9999999999px!important;
+}
+*/
+
+
+.heading-line h1 {
+text-align: center;
+}
+
+
+        
+        .widget-title {
+            text-align: center !important;
+            justify-content: center !important;
+            margin-bottom: 32px;
+        }
+    </style>
+<style>
+.menu-container {display: none;}
+.tags-for-group__item span {
+color: #000!important;
+}
+@media (max-width: 767.99px){
+.tags-for-group {
+display: flex;
+flex-direction: column;
+row-gap: 0.4em;
+}}
+.b24-form-control-label {
+    font-family: var(--font-text);
+}
+.b24-form-btn {
+    font-family: var(--font-title);
+font-weight: 700;
+text-transform: uppercase;
+}
+@media (min-width: 768px) {
+.cb-main-menu-level-one-item--for-mobile {display: none!important}
+}
+.cb-preheader-notification {
+font-size: 1rem;
+  align-items: center;
+  color: var(--color-black);
+  padding: 1em 0;
+  text-align: center;
+  justify-content: center;
+font-family: var(--font-text);
+}
+.cb-preheader-notification a {font-weight: 700}
+.cb-prehead-menu {
+background-color: var(--color-gray-3);
+}
+
+@media (max-width: 768px) {
+  .cb-main-menu {
+    /*transition: var(--transition-default);*/
+  }
+}
+
+.cb-header {
+    /* width: calc(100vw - 0.5 * var(--gap-column));*/
+   width: 100vw;
+}
+.cb-main-menu-level-one .cb-icon {
+pointer-events: none;
+}
+.cb-prehead-menu-dropdown {left: inherit; right:0}
+</style>
+  <link href="https://couturebook.ru/css/footer.css" rel="stylesheet" type="text/css"/>
+  <link fetchpriority="high" href="https://couturebook.ru/css/global.css" rel="stylesheet"/>
+  <link href="https://couturebook.ru/css/site-css.css" rel="stylesheet" type="text/css"/>
+  <link href="https://couturebook.ru/css/product-page.css" rel="stylesheet" type="text/css"/>
+  <link fetchpriority="low" href="https://couturebook.ru/css/seo.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="main">
+    <div class="cb-header">
+<div class="cb-prehead-menu">
+<ul class="cb-prehead-menu__contacts">
+<li><a href="tel:+74952150418">+7(495) 215-04-18</a></li>
+<li>
+<a href="mailto:support@couturebook.ru">support@couturebook.ru</a>
+</li>
+<li><span>10:00-19:00 ПН-ПТ</span></li>
+<li>
+<a href="https://t.me/Couturebook_bot"><span class="cb-icon icon-tg"></span></a>
+</li>
+<!-- <li><a href="https://wa.me/+74952150418"><span class="cb-icon icon-ws"></span></a></li> -->
+</ul>
+<ul class="cb-prehead-menu__mini-navigation">
+<li class="cb-prehead-menu__mobile-item"><a href="https://couturebook.ru/">Главная</a></li>
+<li class="cb-prehead-menu__mobile-item">
+<a href="https://couturebook.ru/fotoknigi">Каталог</a>
+</li>
+<li class="cb-prehead-menu__mobile-item">
+<a href="https://couturebook.ru/kollekcii">Коллекции</a>
+</li>
+<li class="cb-prehead-menu__desktop-item">
+<a href="https://couturebook.ru/about_project">О бренде</a>
+<ul class="cb-prehead-menu-dropdown">
+<li><a href="https://couturebook.ru/about_project/offer">Договор оферты</a></li>
+<li><a href="https://couturebook.ru/about_project/personal-data-consent">Согласие на обработку персональных данных</a></li>
+<li><a href="https://couturebook.ru/about_project/privacy-policy">Положение на обработку персональных данных</a></li>
+<!--<li><a href="https://couturebook.ru/about_project/privat-policy">Политика конфиденциальности</a></li>-->
+</ul>
+</li>
+<li class="cb-prehead-menu__desktop-item">
+<span style="display: block; padding: 1em 0; cursor: pointer">Привилегии</span>
+<ul class="cb-prehead-menu-dropdown">
+<li><a href="https://couturebook.ru/connoisseurs">Привилегии для ценителей</a></li>
+<li><a href="https://couturebook.ru/about_project/pro-photographer">Привилегии для фотографов</a></li>
+</ul>
+</li>
+<li class="cb-prehead-menu__desktop-item">
+<a href="https://couturebook.ru/blog">Блог</a>
+</li>
+<li class="cb-prehead-menu__desktop-item">
+<a href="https://couturebook.ru/common-faq">Помощь</a>
+<ul class="cb-prehead-menu-dropdown">
+<li><a href="https://couturebook.ru/kak-zakazat-fotoknigu">Как заказать</a></li>
+<li><a href="https://couturebook.ru/pay-faq">Оплата и доставка</a></li>
+<!-- <li><a href="">Материалы Couture Book</a></li>-->
+<li><a href="https://couturebook.ru/common-faq">FAQ</a></li>
+<li><a href="https://couturebook.ru/report-defect">Если вы столкнулись с браком</a></li>
+<li><a href="https://couturebook.ru/fotokniga-za-vas">Поможем собрать фотокнигу</a></li>
+<li><a href="https://couturebook.ru/prepletnie/cover_material">Материалы для обложек книг</a></li>
+<li><a href="https://couturebook.ru/book-construction">Как устроены книги</a></li>
+<li><a href="https://couturebook.ru/kak-zagruzit-foto-v-oblachnyy-servis-yandeks-disk">Как загрузить фото на Яндекс.Диск</a></li>
+</ul>
+</li>
+<li class="cb-prehead-menu__desktop-item">
+<a href="https://couturebook.ru/contacts">Контакты</a>
+</li>
+</ul>
+</div>
+<!-- <nav class="content-grid"> -->
+<div class="cb-grid-menu">
+<div class="cb-head-logo-user content-grid">
+<div class="cb-top-menu">
+<label aria-labelledby="menuButtonLabel" class="cb-menu-burger-button" id="menuButton">
+<input hidden="" type="checkbox"/>
+<span class="cb-menu-burger-button__line">
+<span id="menuButtonLabel" style="display: none">Главное меню</span>
+</span>
+</label>
+<a class="cb-top-menu__logo" href="https://couturebook.ru/">
+<!--<img src="https://couturebook.ru/logo.svg" alt="" />-->
+<svg fill="none" height="73" width="126" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h126v73H0z" fill="#fff"></path><mask height="65" id="a" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#a)"><path d="M33.889 50.894c-.255-1.164-.837-2.282-1.737-3.319a11.102 11.102 0 00-2.955-2.373c1.336-.882 2.264-2.291 2.746-4.192l.045-.182h-.473c.037-.1.064-.218.11-.363.063-.246.1-.519.1-.846 0-.837-.146-1.664-.437-2.455a7.107 7.107 0 00-1.264-2.146c-.545-.637-1.236-1.146-2.055-1.537-.81-.382-1.755-.573-2.81-.573H14.157v11.185h-.755v8.21h.71v7.502h12.693c1.146 0 2.155-.209 2.992-.609a6.317 6.317 0 002.119-1.627 7.109 7.109 0 001.263-2.301 8.183 8.183 0 00.419-2.619 4.13 4.13 0 00-.091-.873c-.055-.254-.1-.482-.146-.709h.573l-.045-.173zm-4.483-9.957a5.014 5.014 0 01-.546 1.237 3.723 3.723 0 01-.773.864c-.3.245-.682.445-1.127.6-.464.164-1.01.318-1.582.455h-9.912v-9.884h9.384c1 0 1.855.154 2.555.463.691.3 1.255.7 1.7 1.2a4.52 4.52 0 01.946 1.71 7.27 7.27 0 01.291 2.046c0 .491-.072.891-.209 1.21h-.69l-.037.1zM15.42 52.286h.79v-5.72h9.285a9.637 9.637 0 013.628 1.637c1.073.79 1.782 1.718 2.119 2.755l.027.1h.636c.155.627.228 1.155.228 1.582 0 .737-.11 1.473-.319 2.182-.2.682-.536 1.3-1.009 1.837-.445.528-1.037.955-1.746 1.273-.709.319-1.555.473-2.61.473H15.42v-6.12z" fill="#000"></path></g><mask height="65" id="b" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#b)"><path d="M59.104 36.618a13.107 13.107 0 00-4.047-2.964 11.618 11.618 0 00-4.946-1.082h-.082v-.719h-.146c-1.873.028-3.637.428-5.246 1.183a13.424 13.424 0 00-4.247 3.11c-1.191 1.309-2.146 2.855-2.846 4.6-.691 1.746-1.046 3.638-1.046 5.629v.145h.828a14.06 14.06 0 00.355 3.065 13.78 13.78 0 001.009 2.855l.036.082h1.255l-.09-.21c-.41-.854-.747-1.8-1.001-2.8a12.368 12.368 0 01-.382-2.992h.827v-.145c0-1.6.282-3.137.837-4.547.555-1.409 1.31-2.664 2.264-3.728a10.816 10.816 0 013.337-2.518 9.767 9.767 0 014.092-.964h.136v-.864h.082c1.573 0 3.083.327 4.465.982a11.822 11.822 0 013.655 2.673c1.028 1.11 1.855 2.455 2.447 3.992.59 1.528.89 3.174.89 4.901 0 1.482-.218 2.901-.654 4.22a12.717 12.717 0 01-1.828 3.564h-.936l-.046.055a11.017 11.017 0 01-3.5 2.755 9.584 9.584 0 01-4.347 1.018h-.364v.9c-.373 0-.727-.027-1.055-.072-.4-.046-.79-.11-1.182-.182l-.163-.037v1.191l.118.019c.727.145 1.5.218 2.291.227v.718h.364c2.373 0 4.556-.582 6.492-1.727a13.786 13.786 0 004.738-4.647l.136-.218h-1.082a14.207 14.207 0 001.673-3.492c.428-1.337.646-2.782.646-4.292 0-1.882-.337-3.673-1.01-5.32a14.227 14.227 0 00-2.727-4.364z" fill="#000"></path></g><mask height="65" id="c" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#c)"><path d="M88.301 36.61a13.002 13.002 0 00-4.055-2.965 11.589 11.589 0 00-4.947-1.082h-.082v-.719h-.145c-1.873.028-3.637.428-5.247 1.182a13.424 13.424 0 00-4.246 3.11c-1.2 1.319-2.155 2.865-2.846 4.601-.691 1.737-1.046 3.628-1.046 5.629v.145h.818c.01 1.037.137 2.064.364 3.065.237 1.01.573 1.973 1.01 2.864l.036.082h1.264l-.1-.21a16.09 16.09 0 01-1-2.8 12.475 12.475 0 01-.382-2.992h.827v-.145c0-1.6.282-3.128.837-4.547.554-1.418 1.318-2.673 2.264-3.728a10.678 10.678 0 013.337-2.518 9.768 9.768 0 014.092-.964h.136v-.864h.073c1.573 0 3.082.327 4.465.982a11.823 11.823 0 013.655 2.673c1.037 1.119 1.855 2.455 2.446 3.983.591 1.528.891 3.173.891 4.901 0 1.491-.218 2.91-.655 4.22a12.37 12.37 0 01-1.827 3.564H87.3l-.045.054a11.308 11.308 0 01-3.501 2.765 9.583 9.583 0 01-4.347 1.018h-.363v.9a9.93 9.93 0 01-1.064-.072c-.41-.055-.8-.119-1.173-.182l-.173-.037v1.191l.118.019c.737.145 1.5.218 2.292.227v.718h.363c2.365 0 4.547-.582 6.493-1.727a13.813 13.813 0 004.746-4.647l.137-.218h-1.082a14.165 14.165 0 001.664-3.492c.427-1.327.645-2.773.645-4.292 0-1.882-.336-3.673-1-5.328a13.85 13.85 0 00-2.71-4.365z" fill="#000"></path></g><mask height="65" id="d" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#d)"><path d="M25.632 26.107c-.109.19-.3.373-.555.563a3.345 3.345 0 01-.363.228v-.582l-.4.182c-.846.382-1.564.645-2.146.782-.728.163-1.073.2-1.237.2h-.109a5.135 5.135 0 01-2.291-.519 6.342 6.342 0 01-1.91-1.418 6.848 6.848 0 01-1.328-2.082 6.807 6.807 0 01-.518-2.51v-.3l-.41.027c.028-.864.201-1.71.52-2.491a7.148 7.148 0 011.4-2.255 6.713 6.713 0 012.073-1.519 5.8 5.8 0 012.518-.564c.973 0 1.828.164 2.547.482.7.318 1.364.837 1.946 1.546l.081.1 1.373.036-.327-.472c-.71-1.01-1.537-1.746-2.455-2.165-.91-.418-2-.627-3.228-.627a7.114 7.114 0 00-2.964.636 7.816 7.816 0 00-2.42 1.737 8.304 8.304 0 00-1.645 2.592c-.373.91-.573 1.891-.61 2.955h-.381l.009.291a8.993 8.993 0 002.4 6.038 8.08 8.08 0 002.528 1.818 7.346 7.346 0 003.856.619c.264-.028.527-.073.8-.128.264-.054.527-.109.773-.172.255-.064.482-.119.691-.182l.882-.328v-.381c.127-.037.264-.1.418-.191.228-.137.455-.291.673-.464.21-.173.4-.364.6-.582.191-.21.337-.428.437-.628l.209-.409h-1.355l-.082.137z" fill="#000"></path></g><mask height="65" id="e" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#e)"><path d="M40.508 15.277a7.673 7.673 0 00-2.427-1.773 6.95 6.95 0 00-2.82-.646v-.427h-.29a7.584 7.584 0 00-3.137.709 7.875 7.875 0 00-2.537 1.864 8.834 8.834 0 00-1.7 2.746 9.168 9.168 0 00-.628 3.355v.291h.49c.02.564.092 1.11.21 1.628.145.618.355 1.2.6 1.719l.082.163h1.182l-.2-.409a9.214 9.214 0 01-.573-1.6 7.192 7.192 0 01-.209-1.491h.473v-.291c0-.919.154-1.783.473-2.583.318-.8.745-1.518 1.282-2.119a6.18 6.18 0 011.882-1.427 5.375 5.375 0 012.3-.537l.282-.009v-.49a5.736 5.736 0 012.356.554 6.725 6.725 0 012.073 1.51 7.03 7.03 0 011.391 2.264c.337.873.51 1.81.51 2.791 0 .846-.128 1.655-.373 2.4a6.944 6.944 0 01-.983 1.938h-.527l-.09.1a6.35 6.35 0 01-1.983 1.563 5.322 5.322 0 01-2.446.573h-.419v.519a5.19 5.19 0 01-.39-.037 9.393 9.393 0 01-.673-.109l-.337-.063v1.109l.228.045c.381.073.763.119 1.172.137v.418h.419c1.418 0 2.728-.345 3.892-1.037a8.357 8.357 0 002.837-2.773l.272-.436h-.627a8.64 8.64 0 00.8-1.774 8.44 8.44 0 00.391-2.564c0-1.136-.2-2.21-.609-3.182a8.034 8.034 0 00-1.619-2.62z" fill="#000"></path></g><mask height="65" id="f" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#f)"><path d="M50.329 27.77h-.391c-.682 0-1.291-.127-1.81-.372a3.941 3.941 0 01-1.29-1c-.346-.41-.62-.9-.82-1.464a5.82 5.82 0 01-.308-1.783l.018-9.856H44.6v9.865c.018.955.182 1.8.482 2.51.31.71.71 1.31 1.2 1.782a4.892 4.892 0 001.683 1.064 5.422 5.422 0 001.936.364c.255 0 .546-.027.855-.073l.246-.036v-1.11l-.346.073c-.109.018-.218.037-.327.037z" fill="#000"></path></g><mask height="65" id="g" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#g)"><path d="M78.09 27.77h-.391c-.682 0-1.291-.127-1.81-.372a3.859 3.859 0 01-1.3-1c-.346-.41-.618-.9-.818-1.464a5.81 5.81 0 01-.31-1.774l.019-9.856H55.667v9.466h.454c0 .336 0 .554-.009.654-.01.137-.01.237-.01.255-.072.71-.235 1.31-.49 1.8a4.3 4.3 0 01-1.01 1.273l-.1.091v1.337l.455-.318a5.149 5.149 0 001.482-1.655c.391-.682.637-1.51.755-2.51.01-.036.018-.09.027-.227.01-.091.01-.218.01-.382v-.328h.636v-7.274h6.12v4.574h.545v9.093h1.21V20.06h.527v-4.638h6.101v7.73c.019.954.173 1.79.482 2.51a5.41 5.41 0 001.21 1.781 4.892 4.892 0 001.682 1.064 5.422 5.422 0 001.937.364c.254 0 .536-.027.854-.073l.246-.036v-1.11l-.346.073a1.72 1.72 0 01-.345.046z" fill="#000"></path></g><mask height="65" id="h" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#h)"><path d="M83.427 22.76h.455c0 .337-.009.555-.009.655-.009.137-.009.227-.009.255-.073.709-.237 1.31-.491 1.8-.264.491-.6.919-1.01 1.273l-.1.091v1.337l.455-.319c.582-.409 1.082-.972 1.473-1.654.391-.682.646-1.51.755-2.51.01-.037.018-.091.027-.227.01-.091.01-.219.01-.373v-.328h.636v-9.465h-2.192v9.465z" fill="#000"></path></g><mask height="65" id="i" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#i)"><path d="M98.276 21.133c.491-.31.9-.682 1.228-1.1.318-.419.564-.873.718-1.383.155-.5.237-1 .237-1.49 0-.52-.091-1.028-.255-1.51a4.07 4.07 0 00-.755-1.328 3.748 3.748 0 00-1.254-.946c-.51-.245-1.1-.372-1.755-.372h-3.41v-.346h-5.065v11.485h.436v5.01h1.164v-5.01h.437v-2.365h4.928l3.983 7.384h1.473l-4.137-7.384h.282c.672-.118 1.254-.336 1.745-.645zm-8.265-6.438h3.019v-.455h3.41c.809 0 1.409.2 1.855.619.445.418.736.954.873 1.618.054.173.081.418.081.71 0 .363-.063.736-.2 1.109-.127.364-.309.69-.554 1-.246.3-.546.564-.9.782a3.803 3.803 0 01-1.2.473h-6.393v-5.856h.009z" fill="#000"></path></g><path d="M95.14 4.72v2.146h25.351v59.26H95.139v2.154H121.5V4.72H95.14zm-90.64 0v63.56h26.37v-2.155H5.51V6.865h25.36V4.72H4.5z" fill="#000"></path><path d="M103.014 42.983l10.848-9.73h-2.046L97.558 46.13V33.254H96.03v18.768h-.89v7.793h3.136v-7.793h-.718V48.02l4.419-4.056 5.02 6.875h1.664l-5.647-7.857zm9.238 11.157l-.045-.054h-1.055l-.564-.791h-1.664l.564.79h-1.155l3.992 5.73h3.956l-4.029-5.674zm1.392-40.89h-5.411v1.1h5.411v-1.1zm-9.575 13.666v-4.374h4.737v-.445h4.137v-1.228h-4.137v-.527h-4.737v-2.71h-.5v-3.283h1.909v-1.127h-3.119v4.41h-.564v11.52h12.131v-2.236h-9.857z" fill="#000"></path></svg>
+</a>
+<div class="cb-top-menu__user-actions cb-user-actions">
+<a href="https://couturebook.ru/profile">
+<svg fill="none" height="19" viewbox="0 0 36 39" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.0298 16.96C22.1609 16.96 25.5098 13.6111 25.5098 9.48C25.5098 5.34891 22.1609 2 18.0298 2C13.8987 2 10.5498 5.34891 10.5498 9.48C10.5498 13.6111 13.8987 16.96 18.0298 16.96Z" stroke="black" stroke-miterlimit="10" stroke-width="2.126"></path>
+<path d="M33.98 38.4708C33.98 28.7108 26.82 20.8008 17.99 20.8008C9.16 20.8008 2 28.7108 2 38.4708" stroke="black" stroke-miterlimit="10" stroke-width="2.126"></path>
+</svg>
+</a>
+<label class="cb-user-actions-label" for="user-actions">
+<input id="user-actions" type="checkbox"/>
+<span class="cb-user-actions__name-user"></span>
+<ul class="cb-prehead-menu-dropdown">
+<li><a href="https://couturebook.ru/orders">Мои заказы</a></li>
+<li><a href="https://couturebook.ru/profile">Мой профиль</a></li>
+<li><a href="https://couturebook.ru/profile/editor/projects">Мои проекты</a></li>
+<li><a href="https://couturebook.ru/logout">Выйти</a></li>
+</ul>
+</label>
+<a href="https://couturebook.ru/cart">
+<svg fill="none" height="19" viewbox="0 0 36 39" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="M26.9101 11.85C26.9101 6.41 23.0901 2 18.3701 2C13.6501 2 9.83008 6.41 9.83008 11.85" stroke="black" stroke-miterlimit="10" stroke-width="2.126"></path>
+<path d="M34.73 37.48H2L4 9.54004H32.73L34.73 37.48Z" stroke="black" stroke-miterlimit="10" stroke-width="2.126"></path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<div class="cb-grid-menu-row cb-scrollbar cb-main-menu">
+<ul class="cb-main-menu-level-one cb-scrollbar">
+<li>
+<a href="https://couturebook.ru/fotoknigi">Фотокниги</a>
+<label for="main-menu-dropdown-109">
+<input class="cb-main-menu-toggle-dropdown" id="main-menu-dropdown-109" name="main-menu" type="checkbox"/>
+<span class="cb-icon"><img src="https://static0.wow2print.com/storage/1619/content/image/14104732569e1df67b960b2.20682051.svg"/></span>
+</label>
+<div class="cb-main-menu-dropdown">
+<div class="cb-main-menu-dropdown-inner">
+<div class="cb-main-menu-dropdown-list">
+<strong>Идеи фотокниг</strong>
+<ul>
+<li><a href="https://couturebook.ru/boot-of-travel">Путешествия</a></li>
+<!--<li><a href="https://couturebook.ru/fotoknigi-puteshestviya-dlya-ceniteley-russia">Путешествия</a></li>-->
+<li><a href="https://couturebook.ru/family-book">Семья</a></li>
+<!--<li><a class="cb-main-menu__all-catalog" href="https://couturebook.ru/forher">Для нее</a></li>-->
+<li><a href="https://couturebook.ru/forher">Для нее</a></li>
+<li><a href="https://couturebook.ru/lovestorybook">Про любовь</a></li>
+<li><a href="https://couturebook.ru/svadba">Свадьба</a></li>
+<!--<li><a href="https://couturebook.ru/svadebnie-fotoknigi-dlya-ceniteley-russia">Свадьба</a></li>-->
+<li><a href="https://couturebook.ru/pregnancy">Беременность</a></li>
+<li><a href="https://couturebook.ru/kids">Детство</a></li>
+<li><a href="https://couturebook.ru/arhiv">Архив</a></li>
+<!--<li><a href="https://couturebook.ru/new-year">Новый год</a></li>-->
+</ul>
+</div>
+<div class="cb-main-menu-dropdown-list">
+<strong><a href="https://couturebook.ru/kollekcii">Коллекции</a></strong>
+<ul>
+<li>
+<a href="https://couturebook.ru/heritage-collection">Коллекция Heritage</a>
+<span class="cb-main-menu__marker">Exsclusive</span>
+</li>
+<li>
+<a href="https://couturebook.ru/kollekciya-klassika">Коллекция Classic</a>
+<span class="cb-main-menu__marker">New</span>
+</li>
+<li>
+<a href="https://couturebook.ru/kollekciya-light">Коллекция Light</a>
+<span class="cb-main-menu__marker">Top seller</span>
+</li>
+<!--
+                      <li>
+                        <a href="https://couturebook.ru/la-couture-collection"
+                          >Коллекция La Couture</a
+                        >
+                      </li>-->
+<li>
+<a href="https://couturebook.ru/premium-collection">Коллекция Premium</a>
+<span class="cb-main-menu__marker">Top seller</span>
+</li>
+<li>
+<a href="https://couturebook.ru/kollekciya-minimalizm">Коллекция Minimalism</a>
+<span class="cb-main-menu__marker">New</span>
+</li>
+<!--<li>
+                        <a>Коллекция Heritage</a>
+                        <span class="cb-main-menu__marker">New</span>
+                      </li>-->
+<li>
+<a class="cb-main-menu__all-catalog" href="https://couturebook.ru/kollekcii">Все коллекции</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li><a href="https://couturebook.ru/photocards">Фотокарточки</a></li>
+<!--<li><a href="https://couturebook.ru/interior-print">Фотопостеры</a></li>-->
+<li>
+<a href="https://couturebook.ru/lyubitelyam" style="pointer-events: none;">Услуги</a>
+<label for="main-menu-dropdown-110">
+<input class="cb-main-menu-toggle-dropdown" id="main-menu-dropdown-110" name="main-menu" type="checkbox"/>
+<span class="cb-icon"><img src="https://static0.wow2print.com/storage/1619/content/image/14104732569e1df67b960b2.20682051.svg"/></span>
+</label>
+<div class="cb-main-menu-dropdown">
+<div class="cb-main-menu-dropdown-inner">
+<div class="cb-main-menu-dropdown-list">
+<ul>
+<li><a href="https://couturebook.ru/fotokniga-za-vas">Соберeм за вас</a></li>
+<li>
+<a href="https://couturebook.ru/produkciya/cvetoproba-couture-book">Цветопроба</a>
+</li>
+<li>
+<a href="https://couturebook.ru/individual-noe-ulishe">Индивидуальное тиснение</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<!--<li><a href="https://couturebook.ru/produkciya/el-sertificat-cbk">Сертификат</a></li>-->
+<li><a href="https://couturebook.ru/sertificat">Сертификаты</a></li>
+<li>
+<!--<a href="https://couturebook.ru/fotoknigi-dlya-fotografov-russia">Фотографам</a>-->
+<a href="https://couturebook.ru/profi-all">Фотографам</a>
+<label for="main-menu-dropdown-111">
+<input class="cb-main-menu-toggle-dropdown" id="main-menu-dropdown-111" name="main-menu" type="checkbox"/>
+<span class="cb-icon"><img src="https://static0.wow2print.com/storage/1619/content/image/14104732569e1df67b960b2.20682051.svg"/></span>
+</label>
+<div class="cb-main-menu-dropdown">
+<div class="cb-main-menu-dropdown-inner">
+<div class="cb-main-menu-dropdown-list">
+<strong>Виды фотокниг</strong>
+<ul>
+<li>
+<a href="https://couturebook.ru/photobook-flexbind">Фотокниги Flexbind</a>
+</li>
+<li>
+<a href="https://couturebook.ru/fotoknigi-kshs">Фотокниги в шитом переплете</a>
+</li>
+<li>
+<a href="https://couturebook.ru/produkciya/katalog-kshs">Фотокниги в мягком переплете</a>
+</li>
+<!--<li><a href="https://couturebook.ru/pas_photobook">Фотокниги с паспарту</a></li>-->
+<li>
+<a href="https://couturebook.ru/unpas_photobook">Фотокниги с фотохимией</a>
+</li>
+<li>
+<a class="cb-main-menu__all-catalog" href="https://couturebook.ru/professionalam">Все фотокниги</a>
+</li>
+</ul>
+</div>
+<div class="cb-main-menu-dropdown-list">
+<strong>Подарочная упаковка</strong>
+<ul>
+<li><a href="https://couturebook.ru/produkciya/cbk-sliver">Сливер</a></li>
+<li><a href="https://couturebook.ru/produkciya/cbk-bureau">Бюро</a></li>
+<li><a href="https://couturebook.ru/produkciya/cbk-bombe">Бомбе</a></li>
+<li><a href="https://couturebook.ru/produkciya/kofr">Кофр</a></li>
+</ul>
+</div>
+<div class="cb-main-menu-dropdown-list">
+<strong>Предложения</strong>
+<ul>
+<li><a href="https://couturebook.ru/about_project/pro-photographer">Привилегии</a></li>
+<li><a href="https://couturebook.ru/ambassador-cbk">Амбассадорство</a></li>
+<li><a href="https://couturebook.ru/materialcatalog">Каталог материалов</a></li>
+<li><a href="https://couturebook.ru/produkciya/cvetoproba-couture-book">Цветопроба</a></li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li>
+<a href="https://couturebook.ru/korporativnie-knigi">Компаниям</a>
+<label for="main-menu-dropdown-112">
+<input class="cb-main-menu-toggle-dropdown" id="main-menu-dropdown-112" name="main-menu" type="checkbox"/>
+<span class="cb-icon"><img src="https://static0.wow2print.com/storage/1619/content/image/14104732569e1df67b960b2.20682051.svg"/></span>
+</label>
+<div class="cb-main-menu-dropdown">
+<div class="cb-main-menu-dropdown-inner">
+<div class="cb-main-menu-dropdown-list">
+<ul>
+<!--<li>
+                        <a href="https://couturebook.ru/korporativnie-knigi">Корпоративные книги</a>
+                      </li>-->
+<li>
+<a href="https://couturebook.ru/creating-a-concept">Дизайн и концепция</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="cb-main-menu-level-one-item cb-main-menu-level-one-item--for-mobile">
+<a href="https://couturebook.ru/common-faq">Помощь</a>
+<label for="main-menu-dropdown-113">
+<input class="cb-main-menu-toggle-dropdown" id="main-menu-dropdown-113" name="main-menu" type="checkbox"/>
+<span class="cb-icon"><img src="https://static0.wow2print.com/storage/1619/content/image/14104732569e1df67b960b2.20682051.svg"/></span>
+</label>
+<div class="cb-main-menu-dropdown">
+<div class="cb-main-menu-dropdown-inner">
+<div class="cb-main-menu-dropdown-list">
+<ul>
+<li><a href="https://couturebook.ru/kak-zakazat-fotoknigu">Как заказать</a></li>
+<li><a href="https://couturebook.ru/pay-faq">Оплата и доставка</a></li>
+<li><a href="https://couturebook.ru/common-faq">FAQ</a></li>
+<li><a href="https://couturebook.ru/report-defect">Если вы столкнулись с браком</a></li>
+<li><a href="https://couturebook.ru/fotokniga-za-vas">Поможем собрать фотокнигу</a></li>
+<li><a href="https://couturebook.ru/prepletnie/cover_material">Материалы для обложек книг</a></li>
+<li><a href="https://couturebook.ru/book-construction">Как устроены книги</a></li>
+<li><a href="https://couturebook.ru/kak-zagruzit-foto-v-oblachnyy-servis-yandeks-disk">Как загрузить фото на Яндекс.Диск</a></li>
+</ul>
+</div>
+</div>
+</div>
+</li>
+<li class="cb-main-menu-level-one-item cb-main-menu-level-one-item--for-mobile">
+<a href="https://couturebook.ru/about_project">О бренде</a>
+<label for="main-menu-dropdown-114">
+<input class="cb-main-menu-toggle-dropdown" id="main-menu-dropdown-114" name="main-menu" type="checkbox"/>
+<span class="cb-icon"><img src="https://static0.wow2print.com/storage/1619/content/image/14104732569e1df67b960b2.20682051.svg"/></span>
+</label>
+<div class="cb-main-menu-dropdown">
+<div class="cb-main-menu-dropdown-inner">
+<div class="cb-main-menu-dropdown-list">
+<ul>
+<li><a href="https://couturebook.ru/about_project/offer">Договор оферты</a></li>
+<li><a href="https://couturebook.ru/about_project/personal-data-consent">Согласие на обработку персональных данных</a></li>
+<li><a href="https://couturebook.ru/about_project/privacy-policy">Положение на обработку персональных данных</a></li>
+</ul></div>
+</div>
+</div>
+</li>
+<!--<li class="cb-main-menu-level-one-item cb-main-menu-level-one-item--for-mobile"> <a href="https://couturebook.ru/about_project">О бренде</a></li>-->
+<li class="cb-main-menu-level-one-item cb-main-menu-level-one-item--for-mobile"> <a href="https://couturebook.ru/contacts">Контакты</a></li>
+</ul>
+</div>
+</div>
+
+</div>
+  </div>
+
+  <div class="container container-breadcrumb">
+    <ul class="breadcrumb">
+      <li><a href="https://couturebook.ru/">Главная</a></li>
+      <li class="active" aria-current="page">Соберем за вас</li>
+    </ul>
+  </div>
+  <div class="container page-full-container">
+    <div class="content-html-source">
+      <div class="cb-szv">
+	<style>
+		@font-face {
+			font-family: "CB SZV Livret";
+			font-weight: 300;
+			font-style: normal;
+			font-display: swap;
+			src: url("soberem-za-vas-assets/livret-display-light.woff") format("woff");
+		}
+		@font-face {
+			font-family: "CB SZV Livret";
+			font-weight: 300;
+			font-style: italic;
+			font-display: swap;
+			src: url("soberem-za-vas-assets/livret-display-italic.woff") format("woff");
+		}
+		/* Мобильная лента одной колонкой: каждый блок отвечает на один вопрос клиента — что это, как, сколько, что входит, заявка. На компьютере блоки раскрываются в две колонки. */
+		.cb-szv {
+			--ink: #231f20;
+			--text: #4a4647;
+			--muted: #848381;
+			--red: #860808;
+			--red-2: #6e0606;
+			--green: #1c3b2a;
+			--bronze: #ab9371;
+			--bronze-ink: #7f6a4d;
+			--gray: #f2f3f3;
+			--line: #eaeaea;
+			--line-2: #d7d9d9;
+			--white: #ffffff;
+			--f-display: "CB SZV Livret", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+			--f-text: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+			--wrap: 1200px;
+			--gut: max(16px, env(safe-area-inset-left, 0px));
+			--gut-r: max(16px, env(safe-area-inset-right, 0px));
+			color-scheme: light;
+		}
+		.cb-szv * {
+			box-sizing: border-box;
+		}
+		.cb-szv {
+			scroll-behavior: smooth;
+			scroll-padding-top: 16px;
+		}
+		@media (prefers-reduced-motion: reduce) {
+			.cb-szv {
+				scroll-behavior: auto;
+			}
+			.cb-szv * {
+				transition: none !important;
+			}
+		}
+		.cb-szv {
+			background: var(--white);
+			color: var(--ink);
+			font-family: var(--f-text);
+			font-size: 16px;
+			line-height: 1.6;
+			-webkit-font-smoothing: antialiased;
+		}
+		.cb-szv img {
+			max-width: 100%;
+			display: block;
+		}
+		.cb-szv a {
+			color: inherit;
+		}
+		.cb-szv :focus-visible {
+			outline: 2px solid var(--red);
+			outline-offset: 3px;
+		}
+		.cb-szv .w {
+			max-width: var(--wrap);
+			margin-inline: auto;
+			padding-left: var(--gut);
+			padding-right: var(--gut-r);
+		}
+		.cb-szv .sec {
+			padding-block: 56px;
+		}
+		.cb-szv .sec.gray {
+			background: var(--gray);
+		}
+		.cb-szv .hero-title,
+		.cb-szv h2,
+		.cb-szv h3 {
+			font-family: var(--f-display);
+			font-weight: 300;
+			color: var(--ink);
+			text-wrap: balance;
+			margin: 0;
+		}
+		.cb-szv .hero-title {
+			font-size: clamp(34px, 8.6vw, 56px);
+			line-height: 1.08;
+			letter-spacing: -0.005em;
+		}
+		.cb-szv h2 {
+			font-size: clamp(28px, 6.6vw, 40px);
+			line-height: 1.16;
+		}
+		.cb-szv .hero-title em,
+		.cb-szv h2 em,
+		.cb-szv h3 em {
+			font-style: italic;
+		}
+		.cb-szv .over {
+			display: flex;
+			align-items: center;
+			gap: 14px;
+			margin: 0 0 14px;
+			font-size: 13px;
+			line-height: 20px;
+			letter-spacing: 0.18em;
+			text-transform: uppercase;
+			color: var(--red);
+		}
+		.cb-szv .over::after {
+			content: "";
+			width: 48px;
+			height: 1px;
+			background: currentColor;
+			opacity: 0.5;
+			flex: none;
+		}
+		.cb-szv .lead {
+			font-size: 16px;
+			line-height: 26px;
+			color: var(--muted);
+			margin: 16px 0 0;
+			max-width: 60ch;
+		}
+		.cb-szv .head {
+			max-width: 720px;
+			margin-bottom: 32px;
+		}
+		.cb-szv .btn {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			gap: 10px;
+			min-height: 56px;
+			padding: 0 28px;
+			border: 1px solid transparent;
+			font: 500 14px/1 var(--f-text);
+			letter-spacing: 0.06em;
+			text-transform: uppercase;
+			text-decoration: none;
+			cursor: pointer;
+			transition:
+				background 0.15s,
+				transform 0.15s;
+		}
+		.cb-szv .btn:active {
+			transform: translateY(1px);
+		}
+		.cb-szv .btn.red {
+			background: var(--red);
+			color: #fff;
+		}
+		.cb-szv .btn.red:hover {
+			background: var(--red-2);
+		}
+		.cb-szv .btn.green {
+			background: var(--green);
+			color: #fff;
+		}
+		.cb-szv .btn.green:hover {
+			background: #264d38;
+		}
+		.cb-szv .btn.line {
+			background: transparent;
+			color: var(--ink);
+			border-color: var(--ink);
+		}
+		.cb-szv .btn.line:hover {
+			background: var(--ink);
+			color: #fff;
+		}
+		.cb-szv .btn.block {
+			width: 100%;
+		}
+		.cb-szv .link {
+			color: var(--red);
+			font-weight: 500;
+			text-decoration: none;
+			border-bottom: 1px solid rgba(134, 8, 8, 0.35);
+		}
+		.cb-szv .link:hover {
+			border-bottom-color: var(--red);
+		}
+
+		/* шапка */
+		.cb-szv .notice {
+			background: var(--green);
+			color: #e9efeb;
+			font-size: 12.5px;
+			line-height: 18px;
+			text-align: center;
+		}
+		.cb-szv .notice .w {
+			padding-block: 9px;
+		}
+		.cb-szv .top {
+			border-bottom: 1px solid var(--line);
+			background: #fff;
+		}
+		.cb-szv .top .w {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 16px;
+			min-height: 64px;
+		}
+		.cb-szv .logo {
+			display: block;
+			width: 96px;
+			height: auto;
+			fill: var(--ink);
+		}
+		.cb-szv .top-r {
+			display: flex;
+			align-items: center;
+			gap: 20px;
+			font-size: 14px;
+		}
+		.cb-szv .top-r .tel {
+			font-weight: 500;
+			text-decoration: none;
+			white-space: nowrap;
+		}
+		.cb-szv .top-r .hours {
+			color: var(--muted);
+			font-size: 12.5px;
+		}
+		@media (max-width: 640px) {
+			.cb-szv .top-r .hours {
+				display: none;
+			}
+			.cb-szv .logo {
+				width: 80px;
+			}
+		}
+
+		/* первый экран */
+		.cb-szv .hero {
+			padding-block: 32px 48px;
+		}
+		.cb-szv .hero .w {
+			display: grid;
+			gap: 28px;
+		}
+		.cb-szv .hero .hero-title {
+			margin-top: 2px;
+		}
+		.cb-szv .facts {
+			display: grid;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+			border-top: 1px solid var(--line);
+			border-bottom: 1px solid var(--line);
+			margin: 24px 0 0;
+		}
+		.cb-szv .facts div {
+			padding: 14px 10px 14px 0;
+			min-width: 0;
+		}
+		.cb-szv .facts div + div {
+			padding-left: 12px;
+			border-left: 1px solid var(--line);
+		}
+		.cb-szv .facts b {
+			display: block;
+			font-family: var(--f-display);
+			font-weight: 300;
+			font-size: clamp(22px, 5.4vw, 30px);
+			line-height: 1.1;
+			white-space: nowrap;
+		}
+		.cb-szv .facts span {
+			display: block;
+			font-size: 12.5px;
+			line-height: 17px;
+			color: var(--muted);
+			margin-top: 4px;
+		}
+		.cb-szv .hero-btns {
+			display: grid;
+			gap: 10px;
+			margin-top: 24px;
+		}
+		.cb-szv .hero-note {
+			margin: 12px 0 0;
+			font-size: 13.5px;
+			line-height: 20px;
+			color: var(--muted);
+			display: flex;
+			gap: 8px;
+		}
+		.cb-szv .hero-note::before {
+			content: "";
+			flex: none;
+			width: 6px;
+			height: 6px;
+			border-radius: 50%;
+			background: var(--green);
+			margin-top: 7px;
+		}
+		.cb-szv .hero-pic {
+			position: relative;
+			margin-inline: calc(-1 * var(--gut)) calc(-1 * var(--gut-r));
+		}
+		.cb-szv .hero-pic img {
+			width: 100%;
+			aspect-ratio: 4/3;
+			object-fit: cover;
+		}
+		.cb-szv .hero-pic figcaption {
+			position: absolute;
+			left: var(--gut);
+			bottom: 14px;
+			background: rgba(255, 255, 255, 0.94);
+			padding: 8px 12px;
+			font-size: 12.5px;
+			line-height: 17px;
+			max-width: 260px;
+		}
+		@media (min-width: 900px) {
+			.cb-szv .hero {
+				padding-block: 56px 72px;
+			}
+			.cb-szv .hero .w {
+				grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+				align-items: center;
+				gap: 56px;
+			}
+			.cb-szv .hero-btns {
+				grid-template-columns: auto auto;
+				justify-content: start;
+			}
+			.cb-szv .hero-pic {
+				margin: 0;
+			}
+			.cb-szv .hero-pic img {
+				aspect-ratio: 5/6;
+			}
+			.cb-szv .hero-pic figcaption {
+				left: 16px;
+			}
+		}
+
+		/* выбор пути */
+		.cb-szv .paths {
+			display: grid;
+			gap: 12px;
+		}
+		.cb-szv .path {
+			display: grid;
+			grid-template-columns: auto minmax(0, 1fr);
+			gap: 14px;
+			padding: 18px;
+			border: 1px solid var(--line);
+			background: #fff;
+			text-decoration: none;
+		}
+		.cb-szv .path.on {
+			border-color: var(--red);
+			box-shadow: inset 0 0 0 1px var(--red);
+		}
+		.cb-szv .path i {
+			width: 22px;
+			height: 22px;
+			border-radius: 50%;
+			border: 1.5px solid var(--line-2);
+			margin-top: 3px;
+			position: relative;
+		}
+		.cb-szv .path.on i {
+			border-color: var(--red);
+		}
+		.cb-szv .path.on i::after {
+			content: "";
+			position: absolute;
+			inset: 4px;
+			border-radius: 50%;
+			background: var(--red);
+		}
+		.cb-szv .path b {
+			display: block;
+			font-weight: 500;
+			font-size: 16px;
+		}
+		.cb-szv .path span {
+			display: block;
+			color: var(--muted);
+			font-size: 14px;
+			line-height: 21px;
+			margin-top: 2px;
+		}
+		.cb-szv .path em {
+			font-style: normal;
+			color: var(--red);
+			font-weight: 500;
+			white-space: nowrap;
+		}
+		@media (min-width: 760px) {
+			.cb-szv .paths {
+				grid-template-columns: 1fr 1fr;
+			}
+		}
+
+		/* шаги */
+		.cb-szv .steps {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: grid;
+			gap: 12px;
+			counter-reset: s;
+		}
+		.cb-szv .step {
+			background: #fff;
+			border: 1px solid var(--line);
+			padding: 22px 20px 20px;
+			display: grid;
+			grid-template-columns: auto minmax(0, 1fr);
+			gap: 4px 16px;
+			counter-increment: s;
+		}
+		.cb-szv .step::before {
+			content: "0" counter(s);
+			grid-row: span 3;
+			font-family: var(--f-display);
+			font-weight: 300;
+			font-size: 48px;
+			line-height: 0.9;
+			color: var(--red);
+		}
+		.cb-szv .step h3 {
+			font-family: var(--f-text);
+			font-weight: 500;
+			font-size: 18px;
+			line-height: 26px;
+		}
+		.cb-szv .step p {
+			margin: 0;
+			color: var(--muted);
+			font-size: 15px;
+			line-height: 23px;
+		}
+		.cb-szv .step .when {
+			font-size: 12.5px;
+			letter-spacing: 0.06em;
+			text-transform: uppercase;
+			color: var(--bronze-ink);
+			margin-top: 6px;
+		}
+		@media (min-width: 900px) {
+			.cb-szv .steps {
+				grid-template-columns: repeat(4, minmax(0, 1fr));
+			}
+			.cb-szv .step {
+				grid-template-columns: 1fr;
+				padding: 28px 24px;
+			}
+			.cb-szv .step::before {
+				grid-row: auto;
+				font-size: 72px;
+				margin-bottom: 14px;
+			}
+		}
+
+		/* калькулятор */
+		.cb-szv .calc {
+			display: grid;
+			gap: 16px;
+		}
+		.cb-szv .tabs {
+			display: flex;
+			gap: 8px;
+			overflow-x: auto;
+			scrollbar-width: none;
+			margin-inline: calc(-1 * var(--gut)) calc(-1 * var(--gut-r));
+			padding-inline: var(--gut) var(--gut-r);
+			padding-bottom: 2px;
+		}
+		.cb-szv .tabs::-webkit-scrollbar {
+			display: none;
+		}
+		.cb-szv .tab {
+			flex: none;
+			display: grid;
+			gap: 2px;
+			text-align: left;
+			padding: 12px 16px;
+			min-width: 132px;
+			border: 1px solid var(--line-2);
+			background: #fff;
+			cursor: pointer;
+			font: inherit;
+			color: var(--ink);
+		}
+		.cb-szv .tab b {
+			font-weight: 500;
+			font-size: 15px;
+		}
+		.cb-szv .tab small {
+			font-size: 12.5px;
+			color: var(--muted);
+		}
+		.cb-szv .tab[aria-selected="true"] {
+			background: var(--ink);
+			border-color: var(--ink);
+			color: #fff;
+		}
+		.cb-szv .tab[aria-selected="true"] small {
+			color: #c9c7c6;
+		}
+		.cb-szv .card {
+			background: #fff;
+			border: 1px solid var(--line);
+			display: grid;
+		}
+		.cb-szv .card-pic img {
+			width: 100%;
+			aspect-ratio: 16/10;
+			object-fit: cover;
+		}
+		.cb-szv .card-body {
+			padding: 22px 20px 24px;
+			display: grid;
+			gap: 18px;
+			min-width: 0;
+		}
+		.cb-szv .card-body h3 {
+			font-size: 28px;
+			line-height: 1.15;
+		}
+		.cb-szv .card-sub {
+			color: var(--muted);
+			font-size: 14px;
+			margin-top: 4px;
+		}
+		.cb-szv .lbl {
+			font-size: 12.5px;
+			letter-spacing: 0.06em;
+			text-transform: uppercase;
+			color: var(--muted);
+			margin-bottom: 8px;
+		}
+		.cb-szv .pages {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+		}
+		.cb-szv .pg {
+			min-height: 44px;
+			min-width: 76px;
+			padding: 0 14px;
+			border: 1px solid var(--line-2);
+			background: #fff;
+			font: inherit;
+			font-size: 14.5px;
+			cursor: pointer;
+			color: var(--ink);
+		}
+		.cb-szv .pg[aria-pressed="true"] {
+			border-color: var(--red);
+			box-shadow: inset 0 0 0 1px var(--red);
+			color: var(--red);
+			font-weight: 500;
+		}
+		.cb-szv .inc {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: grid;
+			gap: 8px;
+			font-size: 15px;
+			line-height: 22px;
+		}
+		.cb-szv .inc li {
+			display: grid;
+			grid-template-columns: 18px minmax(0, 1fr);
+			gap: 10px;
+		}
+		.cb-szv .inc li::before {
+			content: "";
+			width: 12px;
+			height: 7px;
+			border-left: 1.5px solid var(--green);
+			border-bottom: 1.5px solid var(--green);
+			transform: rotate(-45deg);
+			margin-top: 6px;
+		}
+		.cb-szv .price {
+			display: flex;
+			align-items: baseline;
+			justify-content: space-between;
+			gap: 12px;
+			border-top: 1px solid var(--line);
+			padding-top: 16px;
+			flex-wrap: wrap;
+		}
+		.cb-szv .price span {
+			color: var(--muted);
+			font-size: 14px;
+		}
+		.cb-szv .price b {
+			font-family: var(--f-display);
+			font-weight: 300;
+			font-size: 40px;
+			line-height: 1;
+			white-space: nowrap;
+		}
+		.cb-szv .fits {
+			font-size: 13px;
+			line-height: 19px;
+			color: var(--muted);
+			margin: -6px 0 0;
+		}
+		.cb-szv .calc-note {
+			font-size: 13.5px;
+			line-height: 20px;
+			color: var(--muted);
+			background: #fff;
+			border-left: 2px solid var(--bronze);
+			padding: 12px 14px;
+			margin: 0;
+		}
+		@media (min-width: 900px) {
+			.cb-szv .card {
+				grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+			}
+			.cb-szv .card-pic img {
+				height: 100%;
+				aspect-ratio: auto;
+				min-height: 100%;
+			}
+			.cb-szv .card-body {
+				padding: 36px 40px;
+			}
+		}
+
+		/* что входит */
+		.cb-szv .dual {
+			display: grid;
+			gap: 12px;
+		}
+		.cb-szv .box {
+			padding: 24px 20px;
+			border: 1px solid var(--line);
+		}
+		.cb-szv .box.yes {
+			background: var(--green);
+			border-color: var(--green);
+			color: #fff;
+		}
+		.cb-szv .box h3 {
+			font-family: var(--f-text);
+			font-weight: 500;
+			font-size: 18px;
+			margin-bottom: 14px;
+		}
+		.cb-szv .box.yes h3 {
+			color: #fff;
+		}
+		.cb-szv .box ul {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: grid;
+			gap: 12px;
+			font-size: 15px;
+			line-height: 22px;
+		}
+		.cb-szv .box li {
+			display: grid;
+			grid-template-columns: 18px minmax(0, 1fr);
+			gap: 10px;
+		}
+		.cb-szv .box.yes li::before {
+			content: "";
+			width: 12px;
+			height: 7px;
+			border-left: 1.5px solid #fff;
+			border-bottom: 1.5px solid #fff;
+			transform: rotate(-45deg);
+			margin-top: 6px;
+		}
+		.cb-szv .box.no li::before {
+			content: "";
+			width: 12px;
+			height: 1.5px;
+			background: var(--muted);
+			margin-top: 10px;
+		}
+		.cb-szv .box.no li span {
+			color: var(--muted);
+		}
+		.cb-szv .box.no {
+			background: #fff;
+		}
+		@media (min-width: 760px) {
+			.cb-szv .dual {
+				grid-template-columns: 1fr 1fr;
+			}
+			.cb-szv .box {
+				padding: 32px;
+			}
+		}
+
+		/* команда */
+		.cb-szv .team {
+			display: grid;
+			gap: 24px;
+			align-items: center;
+		}
+		.cb-szv .team img {
+			width: 100%;
+			aspect-ratio: 3/2;
+			object-fit: cover;
+			filter: grayscale(1);
+		}
+		.cb-szv .team p {
+			margin: 14px 0 0;
+			color: var(--muted);
+		}
+		@media (min-width: 900px) {
+			.cb-szv .team {
+				grid-template-columns: 1fr 1fr;
+				gap: 56px;
+			}
+		}
+
+		/* форма */
+		.cb-szv .form-sec {
+			background: var(--gray);
+		}
+		.cb-szv .form-wrap {
+			display: grid;
+			gap: 28px;
+		}
+		.cb-szv .form-card {
+			background: #fff;
+			padding: 24px 18px 26px;
+			border: 1px solid var(--line);
+		}
+		.cb-szv .f {
+			display: grid;
+			gap: 6px;
+			margin-bottom: 18px;
+			min-width: 0;
+		}
+		.cb-szv .f label,
+		.cb-szv .f .fl {
+			font-size: 13px;
+			color: var(--muted);
+		}
+		.cb-szv .f label b,
+		.cb-szv .f .fl b {
+			color: var(--red);
+			font-weight: 500;
+		}
+		.cb-szv .in {
+			width: 100%;
+			min-height: 52px;
+			padding: 14px 16px;
+			border: 1px solid transparent;
+			background: var(--gray);
+			font: inherit;
+			font-size: 16px;
+			color: var(--ink);
+			border-radius: 0;
+			-webkit-appearance: none;
+			appearance: none;
+		}
+		.cb-szv .in::placeholder {
+			color: #a9a8a6;
+		}
+		.cb-szv .in:focus {
+			outline: 0;
+			border-color: var(--ink);
+			background: #fff;
+		}
+		.cb-szv .in[aria-invalid="true"] {
+			border-color: var(--red);
+			background: #fbf4f4;
+		}
+		.cb-szv textarea.in {
+			min-height: 104px;
+			resize: vertical;
+			line-height: 24px;
+		}
+		.cb-szv select.in {
+			background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+				linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+			background-position:
+				calc(100% - 22px) 23px,
+				calc(100% - 16px) 23px;
+			background-size: 6px 6px;
+			background-repeat: no-repeat;
+			padding-right: 40px;
+		}
+		.cb-szv .err {
+			font-size: 12.5px;
+			color: var(--red);
+			min-height: 0;
+		}
+		.cb-szv .ways {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 6px;
+		}
+		.cb-szv .way {
+			min-height: 46px;
+			border: 1px solid var(--line-2);
+			background: #fff;
+			font: inherit;
+			font-size: 13.5px;
+			cursor: pointer;
+			color: var(--ink);
+			padding: 0 4px;
+		}
+		.cb-szv .way[aria-pressed="true"] {
+			border-color: var(--ink);
+			background: var(--ink);
+			color: #fff;
+		}
+		.cb-szv .hint {
+			font-size: 12.5px;
+			line-height: 18px;
+			color: var(--muted);
+			margin: 0;
+		}
+		.cb-szv .photo-tip {
+			background: #f7f4ef;
+			border-left: 2px solid var(--bronze);
+			padding: 12px 14px;
+			font-size: 13.5px;
+			line-height: 20px;
+			color: var(--text);
+			margin: 0 0 18px;
+		}
+		.cb-szv .photo-tip b {
+			font-weight: 500;
+		}
+		.cb-szv .chk {
+			display: grid;
+			grid-template-columns: 22px minmax(0, 1fr);
+			gap: 10px;
+			font-size: 12.5px;
+			line-height: 18px;
+			color: var(--muted);
+			margin: 4px 0 20px;
+			cursor: pointer;
+		}
+		.cb-szv .chk input {
+			width: 20px;
+			height: 20px;
+			margin: 0;
+			accent-color: var(--red);
+		}
+		.cb-szv .chk a {
+			color: var(--ink);
+		}
+		.cb-szv .sent {
+			display: none;
+			text-align: left;
+		}
+		.cb-szv .sent h3 {
+			font-size: 30px;
+			margin-bottom: 10px;
+		}
+		.cb-szv .sent p {
+			color: var(--muted);
+			margin: 0 0 10px;
+		}
+		.cb-szv .form-card.done form {
+			display: none;
+		}
+		.cb-szv .form-card.done .sent {
+			display: block;
+		}
+		.cb-szv .side-steps {
+			list-style: none;
+			margin: 20px 0 0;
+			padding: 0;
+			display: grid;
+		}
+		.cb-szv .side-steps li {
+			display: grid;
+			grid-template-columns: 34px minmax(0, 1fr);
+			gap: 10px;
+			padding: 12px 0;
+			border-bottom: 1px solid var(--line-2);
+			font-size: 15px;
+			line-height: 22px;
+		}
+		.cb-szv .side-steps li span {
+			color: var(--red);
+			font-weight: 500;
+		}
+		.cb-szv .side-contact {
+			margin-top: 20px;
+			font-size: 14px;
+			color: var(--muted);
+		}
+		.cb-szv .side-contact b {
+			color: var(--ink);
+			font-weight: 500;
+		}
+		@media (min-width: 900px) {
+			.cb-szv .form-wrap {
+				grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+				gap: 56px;
+				align-items: start;
+			}
+			.cb-szv .form-card {
+				padding: 36px 36px 38px;
+			}
+			.cb-szv .form-intro {
+				position: sticky;
+				top: 24px;
+			}
+		}
+		.cb-szv .row2 {
+			display: grid;
+			gap: 0 14px;
+		}
+		@media (min-width: 560px) {
+			.cb-szv .row2 {
+				grid-template-columns: 1fr 1fr;
+			}
+		}
+
+		/* доп. услуги и вопросы */
+		.cb-szv .acc {
+			border-top: 1px solid var(--line-2);
+		}
+		.cb-szv .acc details {
+			border-bottom: 1px solid var(--line-2);
+		}
+		.cb-szv .acc summary {
+			list-style: none;
+			cursor: pointer;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 16px;
+			padding: 18px 0;
+			font-size: 17px;
+			line-height: 24px;
+			font-weight: 500;
+			min-height: 60px;
+		}
+		.cb-szv .acc summary::-webkit-details-marker {
+			display: none;
+		}
+		.cb-szv .acc summary::after {
+			content: "";
+			flex: none;
+			width: 14px;
+			height: 14px;
+			background:
+				linear-gradient(var(--red), var(--red)) center/14px 1.5px no-repeat,
+				linear-gradient(var(--red), var(--red)) center/1.5px 14px no-repeat;
+			transition: transform 0.2s;
+		}
+		.cb-szv .acc details[open] summary::after {
+			transform: rotate(45deg);
+		}
+		.cb-szv .acc summary small {
+			display: block;
+			font-weight: 400;
+			font-size: 13.5px;
+			color: var(--muted);
+			margin-top: 2px;
+		}
+		.cb-szv .acc .body {
+			padding: 0 0 20px;
+			color: var(--text);
+			font-size: 15px;
+			line-height: 24px;
+		}
+		.cb-szv .acc .body p {
+			margin: 0 0 10px;
+		}
+		.cb-szv .plist {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+		}
+		.cb-szv .plist li {
+			display: flex;
+			justify-content: space-between;
+			gap: 16px;
+			padding: 11px 0;
+			border-bottom: 1px dashed var(--line-2);
+			font-size: 15px;
+			line-height: 21px;
+		}
+		.cb-szv .plist li:last-child {
+			border-bottom: 0;
+		}
+		.cb-szv .plist li span {
+			min-width: 0;
+		}
+		.cb-szv .plist li span small {
+			display: block;
+			color: var(--muted);
+			font-size: 13px;
+		}
+		.cb-szv .plist li b {
+			font-weight: 500;
+			white-space: nowrap;
+			font-variant-numeric: tabular-nums;
+		}
+		.cb-szv .two-col {
+			display: grid;
+			gap: 40px;
+		}
+		@media (min-width: 900px) {
+			.cb-szv .two-col {
+				grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+				gap: 56px;
+			}
+		}
+
+		/* подвал */
+		.cb-szv .foot {
+			background: var(--ink);
+			color: #c9c7c6;
+			font-size: 14px;
+			line-height: 22px;
+		}
+		.cb-szv .foot .w {
+			padding-block: 40px calc(96px + env(safe-area-inset-bottom, 0px));
+			display: grid;
+			gap: 24px;
+		}
+		.cb-szv .foot b {
+			color: #fff;
+			font-weight: 500;
+		}
+		.cb-szv .foot .logo {
+			fill: #fff;
+			width: 110px;
+		}
+		@media (min-width: 760px) {
+			.cb-szv .foot .w {
+				grid-template-columns: auto 1fr 1fr;
+				gap: 56px;
+				padding-bottom: 40px;
+			}
+		}
+
+		/* нижняя панель на телефоне */
+		.cb-szv .dock {
+			position: fixed;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			z-index: 20;
+			background: rgba(255, 255, 255, 0.96);
+			-webkit-backdrop-filter: blur(12px);
+			backdrop-filter: blur(12px);
+			border-top: 1px solid var(--line);
+			padding: 10px var(--gut-r) calc(10px + env(safe-area-inset-bottom, 0px)) var(--gut);
+			display: flex;
+			align-items: center;
+			gap: 12px;
+			transform: translateY(110%);
+			transition: transform 0.25s;
+		}
+		.cb-szv .dock.show {
+			transform: none;
+		}
+		.cb-szv .dock div {
+			min-width: 0;
+			font-size: 12.5px;
+			line-height: 16px;
+			color: var(--muted);
+		}
+		.cb-szv .dock div b {
+			display: block;
+			color: var(--ink);
+			font-size: 15px;
+			font-weight: 500;
+			white-space: nowrap;
+		}
+		.cb-szv .dock .btn {
+			flex: 1;
+			min-height: 50px;
+			padding: 0 14px;
+		}
+		@media (min-width: 900px) {
+			.cb-szv .dock {
+				display: none;
+			}
+		}
+
+		/* отзывы */
+		.cb-szv .rev .head {
+			margin-inline: auto;
+			text-align: center;
+		}
+		.cb-szv .rev .over {
+			justify-content: center;
+		}
+		.cb-szv .rev .over::before {
+			content: "";
+			width: 48px;
+			height: 1px;
+			background: currentColor;
+			opacity: 0.5;
+			flex: none;
+		}
+		.cb-szv .rev .lead {
+			margin-inline: auto;
+		}
+		.cb-szv .rev-badge {
+			display: flex;
+			justify-content: center;
+			margin: 0 0 24px;
+		}
+		.cb-szv .rev-badge span {
+			display: inline-flex;
+			gap: 8px;
+			align-items: center;
+			background: var(--ink);
+			color: #fff;
+			font-size: 13px;
+			line-height: 18px;
+			padding: 10px 14px;
+		}
+		.cb-szv .rev-badge b {
+			color: #f2c94c;
+			font-weight: 400;
+			letter-spacing: 0.1em;
+		}
+
+		.cb-szv .rev-cta {
+			display: flex;
+			justify-content: center;
+			margin-top: 28px;
+		}
+		@media (max-width: 640px) {
+			.cb-szv .rev .head,
+			.cb-szv .rev .over {
+				text-align: left;
+				justify-content: flex-start;
+			}
+			.cb-szv .rev .over::before {
+				display: none;
+			}
+			.cb-szv .rev-badge,
+			.cb-szv .rev-cta {
+				justify-content: flex-start;
+			}
+			.cb-szv .rev-cta .btn {
+				width: 100%;
+			}
+		}
+
+		/* слайдер книг в карточке тарифа */
+		.cb-szv .card-pic {
+			position: relative;
+			min-width: 0;
+			overflow: hidden;
+			background: var(--gray);
+		}
+		.cb-szv .sl {
+			display: flex;
+			overflow-x: auto;
+			scroll-snap-type: x mandatory;
+			scrollbar-width: none;
+			height: 100%;
+			overscroll-behavior-x: contain;
+		}
+		.cb-szv .sl::-webkit-scrollbar {
+			display: none;
+		}
+		.cb-szv .sl img {
+			flex: 0 0 100%;
+			scroll-snap-align: start;
+			width: 100%;
+			height: auto;
+			aspect-ratio: 16/10;
+			object-fit: cover;
+		}
+		.cb-szv .sl-btn {
+			position: absolute;
+			top: 50%;
+			transform: translateY(-50%);
+			width: 44px;
+			height: 44px;
+			border: 0;
+			border-radius: 50%;
+			background: rgba(255, 255, 255, 0.92);
+			color: var(--ink);
+			font-size: 20px;
+			line-height: 1;
+			cursor: pointer;
+			display: grid;
+			place-items: center;
+			box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+		}
+		.cb-szv .sl-btn.prev {
+			left: 12px;
+		}
+		.cb-szv .sl-btn.next {
+			right: 12px;
+		}
+		.cb-szv .sl-btn[disabled] {
+			opacity: 0.35;
+			cursor: default;
+		}
+		.cb-szv .sl-dots {
+			position: absolute;
+			left: 50%;
+			transform: translateX(-50%);
+			bottom: 12px;
+			display: flex;
+			justify-content: center;
+			gap: 6px;
+			background: rgba(35, 31, 32, 0.38);
+			padding: 6px 9px;
+			border-radius: 12px;
+		}
+		.cb-szv .sl-dots button {
+			width: 8px;
+			height: 8px;
+			padding: 0;
+			border: 0;
+			border-radius: 50%;
+			background: rgba(255, 255, 255, 0.6);
+			cursor: pointer;
+			box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+		}
+		.cb-szv .sl-dots button[aria-current="true"] {
+			background: #fff;
+			width: 20px;
+			border-radius: 4px;
+		}
+		.cb-szv .card-pic.one .sl-btn,
+		.cb-szv .card-pic.one .sl-dots {
+			display: none;
+		}
+		@media (max-width: 640px) {
+			.cb-szv .sl-btn {
+				display: none;
+			}
+		}
+		@media (min-width: 900px) {
+			.cb-szv .card-pic {
+				min-height: 440px;
+			}
+			.cb-szv .sl {
+				position: absolute;
+				inset: 0;
+				height: auto;
+			}
+			.cb-szv .sl img {
+				height: 100%;
+				aspect-ratio: auto;
+			}
+		}
+
+		/* калькулятор: мобильная версия */
+		.cb-szv .c-head {
+			display: flex;
+			align-items: flex-start;
+			justify-content: space-between;
+			gap: 12px;
+		}
+		.cb-szv .c-head > div {
+			min-width: 0;
+		}
+		.cb-szv .c-mprice {
+			display: none;
+			font-family: var(--f-display);
+			font-weight: 300;
+			font-size: 30px;
+			line-height: 1.1;
+			white-space: nowrap;
+			text-align: right;
+		}
+		.cb-szv .c-mprice small {
+			display: block;
+			font-family: var(--f-text);
+			font-size: 11.5px;
+			line-height: 15px;
+			color: var(--muted);
+			letter-spacing: 0.02em;
+		}
+		.cb-szv .sl-count {
+			position: absolute;
+			top: 12px;
+			right: 12px;
+			background: rgba(35, 31, 32, 0.72);
+			color: #fff;
+			font-size: 12px;
+			line-height: 16px;
+			padding: 4px 9px;
+			border-radius: 12px;
+			pointer-events: none;
+		}
+		.cb-szv .card-pic.one .sl-count {
+			display: none;
+		}
+		@media (max-width: 640px) {
+			.cb-szv .tabs {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 8px;
+				overflow: visible;
+				margin-inline: 0;
+				padding-inline: 0;
+			}
+			.cb-szv .tab {
+				min-width: 0;
+				min-height: 60px;
+				padding: 10px 12px;
+				align-content: center;
+			}
+			.cb-szv .tab b {
+				font-size: 15px;
+				line-height: 20px;
+			}
+			.cb-szv .tab small {
+				font-size: 12.5px;
+				line-height: 17px;
+			}
+			.cb-szv .calc {
+				gap: 12px;
+			}
+			.cb-szv .card {
+				margin-inline: calc(-1 * var(--gut)) calc(-1 * var(--gut-r));
+				border-inline: 0;
+			}
+			.cb-szv .sl img {
+				aspect-ratio: 4/3;
+			}
+			.cb-szv .sl-dots {
+				bottom: 10px;
+			}
+			.cb-szv .card-body {
+				padding: 18px var(--gut-r) 22px var(--gut);
+				gap: 16px;
+			}
+			.cb-szv .card-body h3 {
+				font-size: 26px;
+				line-height: 1.15;
+			}
+			.cb-szv .card-sub {
+				font-size: 13.5px;
+				line-height: 19px;
+			}
+			.cb-szv .c-mprice {
+				display: block;
+			}
+			.cb-szv .price {
+				display: none;
+			}
+			.cb-szv .pages {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 8px;
+			}
+			.cb-szv .pages.n4 {
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+			}
+			.cb-szv .pages.n1 {
+				grid-template-columns: 1fr;
+			}
+			.cb-szv .pg {
+				min-width: 0;
+				min-height: 48px;
+				padding: 0 8px;
+			}
+			.cb-szv .inc {
+				font-size: 14.5px;
+				gap: 6px;
+			}
+			.cb-szv .calc-note {
+				font-size: 13px;
+			}
+		}
+
+		.cb-szv .calc-note.gift {
+			margin-top: 24px;
+			max-width: 720px;
+			font-size: 14.5px;
+			line-height: 22px;
+			color: var(--ink);
+		}
+		.cb-szv .calc-note.gift b {
+			font-weight: 500;
+		}
+
+		/* баннер: подарочный сертификат */
+		.cb-szv .gift-ban {
+			background: #efe9e1;
+			display: grid;
+			overflow: hidden;
+		}
+		.cb-szv .gift-ban .pic {
+			position: relative;
+			min-height: 240px;
+		}
+		.cb-szv .gift-ban .pic img {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+		.cb-szv .gift-ban .pic .tag {
+			position: absolute;
+			left: 16px;
+			top: 16px;
+			background: #fff;
+			color: var(--ink);
+			font-size: 12px;
+			line-height: 16px;
+			letter-spacing: 0.14em;
+			text-transform: uppercase;
+			padding: 8px 12px;
+		}
+		.cb-szv .gift-ban .txt {
+			padding: 32px var(--gut-r) 36px var(--gut);
+			display: grid;
+			gap: 16px;
+			align-content: center;
+		}
+		.cb-szv .gift-ban .over {
+			color: var(--bronze-ink);
+			margin: 0;
+		}
+		.cb-szv .gift-ban h2 {
+			font-size: clamp(28px, 6.6vw, 40px);
+		}
+		.cb-szv .gift-ban p.t {
+			margin: 0;
+			font-size: 16px;
+			line-height: 26px;
+			color: var(--text);
+		}
+		.cb-szv .gift-ban ul {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: grid;
+			gap: 8px;
+			font-size: 15px;
+			line-height: 22px;
+		}
+		.cb-szv .gift-ban li {
+			display: grid;
+			grid-template-columns: 18px minmax(0, 1fr);
+			gap: 10px;
+		}
+		.cb-szv .gift-ban li::before {
+			content: "";
+			width: 12px;
+			height: 7px;
+			border-left: 1.5px solid var(--bronze-ink);
+			border-bottom: 1.5px solid var(--bronze-ink);
+			transform: rotate(-45deg);
+			margin-top: 6px;
+		}
+		.cb-szv .gift-ban .btn {
+			background: var(--ink);
+			color: #fff;
+			justify-self: start;
+		}
+		.cb-szv .gift-ban .btn:hover {
+			background: #000;
+		}
+		@media (max-width: 640px) {
+			.cb-szv .gift-sec .w {
+				padding-inline: 0;
+			}
+			.cb-szv .gift-ban .btn {
+				justify-self: stretch;
+			}
+		}
+		@media (min-width: 900px) {
+			.cb-szv .gift-ban {
+				grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+			}
+			.cb-szv .gift-ban .pic {
+				min-height: 440px;
+			}
+			.cb-szv .gift-ban .txt {
+				padding: 56px 64px;
+			}
+		}
+
+		.cb-szv .rev-sum {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 16px;
+			margin: 0 0 28px;
+			font-size: 14px;
+			line-height: 20px;
+		}
+		.cb-szv .rev-sum small {
+			font-size: 13px;
+			color: var(--muted);
+		}
+		.cb-szv .rev-num {
+			font-family: var(--f-display);
+			font-weight: 300;
+			font-size: 72px;
+			line-height: 1;
+		}
+		.cb-szv .rv-st {
+			color: var(--bronze);
+			letter-spacing: 0.12em;
+			font-size: 16px;
+		}
+		.cb-szv .rev-list {
+			display: grid;
+			gap: 20px;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+		.cb-szv .rv {
+			margin: 0;
+			background: var(--gray);
+			padding: 32px;
+			display: flex;
+			flex-direction: column;
+			gap: 16px;
+		}
+		.cb-szv .rv blockquote {
+			margin: 0;
+			font-size: 16px;
+			line-height: 26px;
+			flex: 1;
+		}
+		.cb-szv .rv figcaption {
+			border-top: 1px solid var(--line-2);
+			padding-top: 14px;
+			font-size: 13px;
+			line-height: 18px;
+			color: var(--muted);
+		}
+		.cb-szv .rv figcaption b {
+			display: block;
+			font-weight: 500;
+			font-size: 15px;
+			line-height: 22px;
+			color: var(--ink);
+		}
+		.cb-szv .rev-hint {
+			display: none;
+			font-size: 13px;
+			color: var(--muted);
+			margin: 10px 0 0;
+		}
+		@media (max-width: 900px) {
+			.cb-szv .rev-list {
+				grid-template-columns: none;
+				grid-auto-flow: column;
+				grid-auto-columns: min(300px, 82%);
+				overflow-x: auto;
+				scroll-snap-type: x mandatory;
+				scrollbar-width: none;
+				gap: 12px;
+				margin-inline: calc(-1 * var(--gut)) calc(-1 * var(--gut-r));
+				padding-inline: var(--gut) var(--gut-r);
+			}
+			.cb-szv .rev-list::-webkit-scrollbar {
+				display: none;
+			}
+			.cb-szv .rv {
+				scroll-snap-align: start;
+				padding: 22px 20px;
+			}
+			.cb-szv .rv blockquote {
+				font-size: 15px;
+				line-height: 23px;
+			}
+			.cb-szv .rev-hint {
+				display: block;
+			}
+		}
+		@media (max-width: 640px) {
+			.cb-szv .rev-sum {
+				justify-content: flex-start;
+			}
+		}
+
+		/* ===== Утвержденный макет Figma: фирменный стиль основного сайта ===== */
+		.cb-szv {
+			--red: #ab9371;
+			--red-2: #96805f;
+			--hero-bg: #d7d9d9;
+			--ok: #4c856b;
+		}
+		.cb-szv h2 {
+			font-size: clamp(26px, 5.6vw, 36px);
+			line-height: 1.22;
+		}
+		.cb-szv .link {
+			border-bottom-color: rgba(171, 147, 113, 0.45);
+		}
+		.cb-szv .err {
+			color: #b3261e;
+		}
+		.cb-szv .in[aria-invalid="true"] {
+			border-color: #b3261e;
+			background: #fbf4f4;
+		}
+		.cb-szv .btn.red {
+			background: var(--bronze);
+			color: #fff;
+		}
+		.cb-szv .btn.red:hover {
+			background: var(--red-2);
+		}
+		/* заголовки по центру */
+		.cb-szv .head.c {
+			margin-inline: auto;
+			text-align: center;
+		}
+		.cb-szv .head.c .over {
+			justify-content: center;
+		}
+		.cb-szv .head.c .over::before {
+			content: "";
+			width: 48px;
+			height: 1px;
+			background: currentColor;
+			opacity: 0.5;
+			flex: none;
+		}
+		.cb-szv .head.c .lead {
+			margin-inline: auto;
+		}
+		/* первый экран */
+		.cb-szv .hero {
+			background: var(--hero-bg);
+			padding: 0;
+		}
+		.cb-szv .hero .w {
+			max-width: none;
+			padding: 0;
+			gap: 0;
+		}
+		.cb-szv .hero-pic {
+			order: -1;
+			margin: 0;
+		}
+		.cb-szv .hero-pic img {
+			aspect-ratio: 4/3;
+			width: 100%;
+			object-fit: cover;
+		}
+		.cb-szv .hero-txt {
+			padding: 32px var(--gut-r) 40px var(--gut);
+		}
+		.cb-szv .hero .hero-title {
+			font-size: clamp(28px, 6.4vw, 40px);
+			line-height: 1.2;
+		}
+		.cb-szv .facts {
+			border-color: #c4c6c6;
+		}
+		.cb-szv .facts div + div {
+			border-left-color: #c4c6c6;
+		}
+		.cb-szv .hero .btn.line {
+			background: #fff;
+			border-color: #fff;
+		}
+		.cb-szv .hero .btn.line:hover {
+			background: var(--ink);
+			border-color: var(--ink);
+			color: #fff;
+		}
+		.cb-szv .hero-note::before {
+			background: var(--ink);
+		}
+		@media (min-width: 900px) {
+			.cb-szv .hero .w {
+				grid-template-columns: 1fr 1fr;
+				align-items: stretch;
+			}
+			.cb-szv .hero-pic img {
+				height: 100%;
+				min-height: 620px;
+				aspect-ratio: auto;
+			}
+			.cb-szv .hero-txt {
+				align-self: center;
+				padding: 72px max(48px, calc((100vw - var(--wrap)) / 2)) 72px 80px;
+				max-width: none;
+			}
+		}
+		/* два способа */
+		.cb-szv .path {
+			border: 1px solid transparent;
+			background: var(--gray);
+		}
+		.cb-szv .path.on {
+			background: #fff;
+			border-color: var(--bronze);
+			box-shadow: none;
+		}
+		/* шаги */
+		.cb-szv .step {
+			border: 0;
+		}
+		/* калькулятор */
+		.cb-szv .card {
+			border-color: var(--line);
+		}
+		.cb-szv .inc li::before {
+			border-color: var(--ok);
+		}
+		.cb-szv .calc-note {
+			background: var(--gray);
+		}
+		/* что входит */
+		.cb-szv .dual {
+			gap: 0;
+		}
+		.cb-szv .box {
+			border: 0;
+			padding: 28px 22px;
+		}
+		.cb-szv .box.yes {
+			background: var(--bronze);
+			color: #fff;
+		}
+		.cb-szv .box.no {
+			background: var(--gray);
+		}
+		.cb-szv .box h3 {
+			font-family: var(--f-display);
+			font-weight: 300;
+			font-size: 28px;
+			line-height: 1.2;
+			margin-bottom: 18px;
+		}
+		@media (min-width: 760px) {
+			.cb-szv .box {
+				padding: 40px 44px;
+			}
+		}
+		/* команда */
+		.cb-szv .team-sec {
+			padding: 0;
+			background: var(--gray);
+		}
+		.cb-szv .team-sec .w {
+			max-width: none;
+			padding: 0;
+			gap: 0;
+		}
+		.cb-szv .team img {
+			filter: none;
+			aspect-ratio: 4/3;
+		}
+		.cb-szv .team > div {
+			padding: 32px var(--gut-r) 44px var(--gut);
+		}
+		@media (min-width: 900px) {
+			.cb-szv .team-sec .team {
+				grid-template-columns: 1fr 1fr;
+				align-items: stretch;
+			}
+			.cb-szv .team img {
+				height: 100%;
+				min-height: 520px;
+				aspect-ratio: auto;
+			}
+			.cb-szv .team > div {
+				align-self: center;
+				padding: 72px max(48px, calc((100vw - var(--wrap)) / 2)) 72px 80px;
+			}
+		}
+		/* форма */
+		.cb-szv .form-sec {
+			background: #fff;
+		}
+		.cb-szv .form-card {
+			background: var(--gray);
+			border: 0;
+		}
+		.cb-szv .in {
+			background: #fff;
+		}
+		.cb-szv .in:focus {
+			border-color: var(--ink);
+		}
+		.cb-szv .side-steps li span {
+			color: var(--bronze);
+		}
+		/* услуги и вопросы */
+		.cb-szv .acc summary::after {
+			background:
+				linear-gradient(var(--bronze), var(--bronze)) center/14px 1.5px no-repeat,
+				linear-gradient(var(--bronze), var(--bronze)) center/1.5px 14px no-repeat;
+		}
+		.cb-szv .acc details[open] summary::after {
+			transform: none;
+			background: linear-gradient(var(--bronze), var(--bronze)) center/14px 1.5px no-repeat;
+		}
+		.cb-szv .plist li {
+			border-bottom-style: solid;
+			border-bottom-color: var(--line);
+		}
+		.cb-szv .plist li:last-child {
+			border-bottom: 1px solid var(--line);
+		}
+
+		.cb-szv .hero-pic img,
+		.cb-szv .team img {
+			height: auto;
+		}
+		@media (min-width: 900px) {
+			.cb-szv .hero-pic img,
+			.cb-szv .team img {
+				height: 100%;
+			}
+			.cb-szv .tabs {
+				display: grid;
+				grid-template-columns: repeat(4, minmax(0, 1fr));
+				margin-inline: 0;
+				padding-inline: 0;
+			}
+			.cb-szv .tab {
+				min-width: 0;
+			}
+		}
+
+		/* Integration with the empty template: all overrides stay inside this page. */
+		.cb-szv {
+			isolation: isolate;
+			font-family: var(--f-text);
+			color: var(--ink);
+			line-height: 1.6;
+			padding-bottom: 24px;
+		}
+		.cb-szv :is(h2, h3) {
+			font-family: var(--f-display) !important;
+		}
+		.cb-szv :is(h2, h3) em {
+			font-family: var(--f-display) !important;
+			font-style: italic;
+		}
+		.cb-szv .step h3 {
+			font-family: var(--f-text) !important;
+		}
+		.cb-szv :is(p, figure, blockquote) {
+			margin-inline: 0;
+		}
+		.cb-szv button {
+			text-transform: none;
+			letter-spacing: normal;
+			border-radius: 0;
+		}
+		.cb-szv .btn {
+			text-transform: uppercase;
+			letter-spacing: 0.06em;
+		}
+		.cb-szv [hidden] {
+			display: none !important;
+		}
+		.cb-szv :is(input, textarea, select) {
+			box-sizing: border-box;
+		}
+		.cb-szv .hero-title {
+			font-family: var(--f-display) !important;
+			font-size: clamp(28px, 6.4vw, 40px);
+			line-height: 1.2;
+		}
+		.cb-szv .hero-title em {
+			font-family: var(--f-display) !important;
+		}
+		.cb-szv .form-feedback {
+			margin: 16px 0 0;
+			color: #b3261e;
+			font-size: 14px;
+		}
+		.cb-szv .form-feedback a {
+			text-decoration: underline;
+		}
+		.cb-szv .dock {
+			z-index: 50;
+		}
+		@media (min-width: 900px) {
+			.cb-szv .hero-txt,
+			.cb-szv .team > div {
+				padding: 48px 40px;
+			}
+			.cb-szv .form-intro {
+				top: calc(var(--header-height, 176px) + 24px);
+			}
+		}
+		@media (max-width: 899px) {
+			.cb-szv {
+				padding-bottom: 90px;
+			}
+		}
+		@media (max-width: 767.99px) {
+			.cb-szv .dock {
+				bottom: var(--preheader-menu, 60px);
+			}
+		}
+		@media (prefers-reduced-motion: reduce) {
+			.cb-szv * {
+				scroll-behavior: auto !important;
+				animation: none !important;
+				transition: none !important;
+			}
+		}
+	/* Scoped to inline form 51. Bitrix keeps validation, consent and submission. */
+.cb-szv #zayavka .form-wrap { gap:40px; }
+.cb-szv #zayavka .form-intro { position:static; }
+.cb-szv #zayavka h2 { font-size:clamp(26px,2.1vw,32px); line-height:1.3; margin-bottom:24px; }
+.cb-szv #zayavka .form-intro .over { text-align:center; }
+.cb-szv #zayavka .lead { font-size:14px; color:var(--muted); }
+.cb-szv #zayavka .side-steps li { font-size:14px; grid-template-columns:20px minmax(0,1fr); }
+.cb-szv #zayavka .side-contact { font-size:12px; overflow-wrap:anywhere; }
+.cb-szv #zayavka .side-contact a { color:inherit; text-decoration:none; }
+.cb-szv #zayavka .form-card { padding:28px 20px; min-width:0; }
+.cb-szv #cb-b24-host .b24-form-wrapper { max-width:none; min-height:0; background:transparent; border:0; box-shadow:none; border-radius:0; font-family:var(--f-text); }
+.cb-szv #cb-b24-host .b24-form-content { padding:0; }
+.cb-szv #cb-b24-host .b24-form-header-padding { display:none; }
+.cb-szv #cb-b24-host .cb-b24-fields { display:flex; flex-direction:column; }
+.cb-szv #cb-b24-host .b24-form-field { margin:0 0 16px; min-width:0; }
+.cb-szv #cb-b24-host .b24-form-control-container { margin:0; }
+.cb-szv #cb-b24-host .b24-form-control-label { position:static; display:block; transform:none; opacity:1; padding:0; margin:0 0 6px; font-size:12px; line-height:18px; color:var(--muted); pointer-events:auto; }
+.cb-szv #cb-b24-host .b24-form-control-container:has(> .b24-form-control-label) { display:flex; flex-direction:column; }
+.cb-szv #cb-b24-host .b24-form-control-label { order:-1; }
+.cb-szv #cb-b24-host .b24-form-control { width:100%; height:46px; min-height:46px; padding:12px 14px; background:#fff; border:1px solid transparent; border-radius:0; box-shadow:none; font:14px/20px var(--f-text); color:var(--ink); }
+.cb-szv #cb-b24-host textarea.b24-form-control { height:84px; min-height:84px; resize:vertical; }
+.cb-szv #cb-b24-host .b24-form-control:focus { border-color:var(--bronze); outline:1px solid var(--bronze); }
+.cb-szv #cb-b24-host .b24-form-control::placeholder { color:#9b9b99; opacity:1; }
+.cb-szv #cb-b24-host .b24-form-control-required { color:var(--muted); }
+.cb-szv #cb-b24-host .b24-form-control-comment:empty { display:none; }
+.cb-szv #cb-b24-host .cb-b24-native-way { display:none; }
+.cb-szv #cb-b24-host .cb-b24-ways { order:3; margin:0 0 16px; padding:0; border:0; min-width:0; }
+.cb-szv #cb-b24-host .cb-b24-ways legend { padding:0; margin-bottom:6px; font:12px/18px var(--f-text); color:var(--muted); }
+.cb-szv #cb-b24-host .ways { gap:6px; }
+.cb-szv #cb-b24-host .way { min-height:44px; }
+.cb-szv #cb-b24-host .photo-tip { order:7; background:#fff; font-size:12px; line-height:18px; font-weight:400; border-left:2px solid var(--bronze); margin:0 0 16px; padding:12px; }
+.cb-szv #cb-b24-host .b24-form-field-agreement { order:20; }
+.cb-szv #cb-b24-host .b24-form-control-desc { font-size:11px; line-height:16px; color:var(--muted); }
+.cb-szv #cb-b24-host .b24-form-btn-container { padding:0; }
+.cb-szv #cb-b24-host .b24-form-btn { min-height:54px; padding:14px; background:var(--bronze); border:1px solid var(--bronze); border-radius:0; font:14px/24px var(--f-text); text-transform:uppercase; letter-spacing:.05em; }
+.cb-szv #cb-b24-host .b24-form-btn:hover { background:var(--bronze-ink); border-color:var(--bronze-ink); }
+.cb-szv #cb-b24-host :is(button,[role=combobox]):focus-visible { outline:2px solid var(--bronze-ink); outline-offset:3px; }
+@media(min-width:900px) {
+ .cb-szv #zayavka .form-wrap { grid-template-columns:minmax(0,.9fr) minmax(0,1fr); gap:80px; }
+ .cb-szv #zayavka .form-card { padding:32px; }
+}
+
+.cb-szv #zayavka { scroll-margin-top:150px; }
+.cb-szv #cb-b24-host .b24-form-control-list .b24-form-control-container::after { top:47px; right:14px; }
+.cb-szv #cb-b24-host .b24-form-control-list .b24-form-icon-remove {
+ position:absolute;
+ top:24px;
+ right:32px;
+ width:32px;
+ height:46px;
+ min-height:0;
+ margin:0;
+ padding:0;
+ transform:none;
+}
+.cb-szv #cb-b24-host .b24-form-control-list input.b24-form-control { padding-right:72px; }
+.cb-szv #zayavka .side-contact a { font-size:inherit; }
+
+/* Inline validation, matching the supplied reference. */
+.cb-szv #cb-b24-host .b24-form-control-alert .b24-form-control,
+.cb-szv #cb-b24-host .cb-b24-invalid .b24-form-control {
+ border:1px solid #ff2020;
+ background:#fcf5f5;
+ box-shadow:none;
+}
+.cb-szv #cb-b24-host .b24-form-control-alert .b24-form-control:focus,
+.cb-szv #cb-b24-host .cb-b24-invalid .b24-form-control:focus {
+ border-color:#ff2020;
+ outline:0;
+ background:#fcf5f5;
+}
+.cb-szv #cb-b24-host .b24-form-control-alert-message,
+.cb-szv #cb-b24-host .cb-field-error {
+ position:static;
+ width:auto;
+ margin:8px 0 0;
+ padding:0;
+ border:0;
+ border-radius:0;
+ background:transparent;
+ box-shadow:none;
+ color:#ff2020;
+ font:12px/18px var(--f-text);
+ text-align:left;
+}
+.cb-szv #cb-b24-host .b24-form-control-alert-message::before,
+.cb-szv #cb-b24-host .b24-form-control-alert-message::after { display:none; }
+.cb-szv #cb-b24-host .cb-contact-field .b24-form-control-alert-message { display:none!important; }
+
+</style>
+
+	<section class="hero">
+		<div class="w">
+			<div class="hero-txt">
+				<p class="over">Услуга «Соберем за вас»</p>
+				<h1 class="hero-title">Пришлите фото — <em>соберем фотокнигу</em> за вас</h1>
+				<p class="lead">
+					Специалист по сборке макета разложит снимки по композиции, подберет оформление и подготовит надпись
+					для тиснения на обложке. Вам остается утвердить макет.
+				</p>
+				<div class="facts">
+					<div><b>от 1 490 ₽</b><span>сборка макета</span></div>
+					<div><b>2 круга</b><span>правок включено</span></div>
+					<div><b>до 7 дней</b><span>в среднем на макет</span></div>
+				</div>
+				<div class="hero-btns">
+					<a class="btn red" href="#zayavka">Оставить заявку</a>
+					<a class="btn line" href="#ceny">Рассчитать стоимость</a>
+				</div>
+				<p class="hero-note">Фотографии можно прислать после заявки — расскажем, как передать их с телефона.</p>
+			</div>
+			<figure class="hero-pic" style="margin-block: 0">
+				<img src="soberem-za-vas-assets/cb_hero.jpg" alt="Фотокнига COUTURE BOOK" width="1200" height="760" />
+			</figure>
+		</div>
+	</section>
+
+	<section class="sec" aria-labelledby="h-path">
+		<div class="w">
+			<div class="head c">
+				<p class="over">Два способа</p>
+				<h2 id="h-path">Как вам <em>удобнее?</em></h2>
+			</div>
+			<div class="paths">
+				<a class="path on" href="#ceny"
+					><i aria-hidden="true"></i
+					><span
+						><b>Соберите за меня</b
+						><span
+							>Присылаете фото и пожелания — специалист по сборке собирает макет.
+							<em>от 1 490 ₽</em></span
+						></span
+					></a
+				>
+				<a class="path" href="https://couturebook.ru/catalog"
+					><i aria-hidden="true"></i
+					><span
+						><b>Соберу сам в онлайн-редакторе</b
+						><span>Шаблоны и инструменты в браузере, верстка бесплатно. Перейти в каталог →</span></span
+					></a
+				>
+			</div>
+		</div>
+	</section>
+
+	<section class="sec gray" aria-labelledby="h-steps">
+		<div class="w">
+			<div class="head c">
+				<p class="over">Как это работает</p>
+				<h2 id="h-steps">От заявки до книги — <em>четыре шага</em></h2>
+			</div>
+			<ol class="steps">
+				<li class="step">
+					<h3>Оставьте заявку</h3>
+					<p>Имя, телефон и пару слов о книге. Фото можно приложить ссылкой сразу или прислать позже.</p>
+					<span class="when">2 минуты</span>
+				</li>
+				<li class="step">
+					<h3>Обсудите детали с менеджером</h3>
+					<p>Тему, коллекцию, формат и пожелания. После этого оплачиваете сборку макета.</p>
+					<span class="when">в рабочие дни</span>
+				</li>
+				<li class="step">
+					<h3>Утвердите макет</h3>
+					<p>Макет придет письмом. Два круга правок включены, на согласование — до 14 дней.</p>
+					<span class="when">в среднем до 14 дней</span>
+				</li>
+				<li class="step">
+					<h3>Получите книгу</h3>
+					<p>Оплачиваете печать в личном кабинете и выбираете доставку по Москве или России.</p>
+					<span class="when">от 5 дней</span>
+				</li>
+			</ol>
+		</div>
+	</section>
+
+	<section class="sec gift-sec" id="sertifikat" aria-labelledby="h-gift">
+		<div class="w">
+			<div class="gift-ban">
+				<div class="pic">
+					<img
+						src="soberem-za-vas-assets/cb_family_book.jpg"
+						alt="Фотокнига в подарок"
+						loading="lazy"
+						width="800"
+						height="600"
+					/><span class="tag">Подарочный сертификат</span>
+				</div>
+				<div class="txt">
+					<p class="over">Не успеваете к празднику?</p>
+					<h2 id="h-gift">Подарите <em>сертификат</em> на фотокнигу</h2>
+					<p class="t">Вручите его в срок, а книгу соберем позже — без спешки, когда будут готовы фото.</p>
+					<ul>
+						<li><span>Можно вручить сразу — даже если до праздника пара дней</span></li>
+						<li><span>Макет соберет специалист по сборке COUTURE BOOK</span></li>
+					</ul>
+					<a class="btn" href="#zayavka" id="gift-go">Оформить сертификат</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="sec" id="ceny" aria-labelledby="h-calc">
+		<div class="w">
+			<div class="head c">
+				<p class="over">Сколько стоит</p>
+				<h2 id="h-calc">Выберите книгу — <em>покажем цену</em> сборки</h2>
+				<p class="lead">
+					Цена — за сборку макета. Печать книги оплачивается отдельно, после того как вы утвердите макет.
+				</p>
+			</div>
+			<div class="calc">
+				<div class="tabs" role="tablist" aria-label="Коллекция" id="tabs"></div>
+				<div class="card" id="card" role="tabpanel" aria-live="polite">
+					<div class="card-pic" id="c-pic">
+						<div class="sl" id="c-sl" aria-roledescription="слайдер" aria-label="Примеры книг"></div>
+						<button type="button" class="sl-btn prev" id="sl-prev" aria-label="Предыдущее фото">‹</button>
+						<button type="button" class="sl-btn next" id="sl-next" aria-label="Следующее фото">›</button>
+						<div class="sl-dots" id="sl-dots"></div>
+						<span class="sl-count" id="sl-count" aria-hidden="true"></span>
+					</div>
+					<div class="card-body">
+						<div class="c-head">
+							<div>
+								<h3 id="c-name">Light</h3>
+								<div class="card-sub" id="c-sub">Мягкий переплет</div>
+							</div>
+							<b class="c-mprice" id="c-mprice">1 490 ₽<small>сборка макета</small></b>
+						</div>
+						<div>
+							<div class="lbl" id="c-pl">Сколько страниц</div>
+							<div class="pages" id="c-pages"></div>
+						</div>
+						<ul class="inc" id="c-inc"></ul>
+						<p class="fits" id="c-fits" hidden></p>
+						<div class="price"><span>Сборка макета</span><b id="c-price">1 490 ₽</b></div>
+						<button class="btn red block" type="button" id="c-go">Оставить заявку</button>
+					</div>
+				</div>
+				<p class="calc-note">
+					Не знаете, что выбрать? Оставьте заявку без выбора — менеджер подберет коллекцию и формат под ваши
+					фото.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="sec" aria-labelledby="h-inc">
+		<div class="w">
+			<div class="head c">
+				<p class="over">Что входит</p>
+				<h2 id="h-inc"><em>Что сделает специалист по сборке</em></h2>
+			</div>
+			<div class="dual">
+				<div class="box yes">
+					<h3>Входит в сборку</h3>
+					<ul>
+						<li><span>Раскладка фотографий по разворотам с учетом композиции</span></li>
+						<li><span>Декоративные элементы и подписи — по вашему желанию</span></li>
+						<li><span>Надпись для клише и тиснения на обложке</span></li>
+						<li><span>Два круга правок до печати (в Heritage — до пяти)</span></li>
+					</ul>
+				</div>
+				<div class="box no">
+					<h3>Оплачивается отдельно</h3>
+					<ul>
+						<li><span>Ретушь и цветокоррекция фотографий</span></li>
+						<li><span>Полная переработка готового макета — как новая работа</span></li>
+						<li><span>Печать книги — после утверждения макета</span></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="sec team-sec" aria-labelledby="h-team">
+		<div class="w team">
+			<img
+				src="soberem-za-vas-assets/cb_team.jpg"
+				alt="Команда COUTURE BOOK"
+				width="1200"
+				height="780"
+				loading="lazy"
+			/>
+			<div>
+				<p class="over">Кто соберет книгу</p>
+				<h2 id="h-team">Специалисты, которые <em>каждый день</em> собирают фотокниги</h2>
+				<p>
+					Мы знаем, как ляжет кадр на разворот и где пройдет сгиб. Каждая книга проходит пять этапов проверки,
+					и мы отвечаем за результат: если с книгой что-то не так, все исправим.
+				</p>
+				<p>
+					Шоурум в Москве: ул. Зорге, 15, корп. 1, офис 302, 5 этаж. Можно приехать, посмотреть коллекции и
+					передать фото на флешке.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="sec rev" id="otzyvy" aria-labelledby="h-rev">
+		<div class="w">
+			<div class="head c">
+				<p class="over">Отзывы</p>
+				<h2 id="h-rev">Что говорят <em>клиенты</em></h2>
+				<p class="lead">Реальные отзывы с Яндекс Карт — их пишут люди, которые уже получили свои книги.</p>
+			</div>
+			<div class="rev-sum">
+				<b class="rev-num">5,0</b>
+				<div>
+					<span class="rv-st">★★★★★</span><br />147 оценок · 107 отзывов<br /><small
+						>Рейтинг на Яндекс Картах</small
+					>
+				</div>
+			</div>
+			<div class="rev-list">
+				<figure class="rv">
+					<div class="rv-st" aria-label="5 из 5">★★★★★</div>
+					<blockquote>
+						Наш свадебный альбом превзошел абсолютно все ожидания😍 Долго просидела в конструкторе фотоальбома, подбирая каждую фотографию и, получив альбом, поняла, что труды не напрасны) Качество печати на высшем уровне... цвета невероятно глубокие и насыщенные, бумага плотная, матовая, очень приятная на ощупь. Доставили в срок. Отдельное спасибо за упаковку, коробочка была такой красивой, что распаковывать ее было настоящим предвкушением праздника. В итоге мы получили роскошный подарок для самих себя. А когда близкие увидели этот альбом вживую, они моментально передумали насчет своих слов о том, что альбом им не нужен) Теперь хотят такой же) Обязательно вернемся к вам снова!
+					</blockquote>
+					<figcaption><b>Анастасия</b>Яндекс Карты · 14 сентября</figcaption>
+				</figure>
+				<figure class="rv">
+					<div class="rv-st" aria-label="5 из 5">★★★★★</div>
+					<blockquote>
+						Огромное спасибо за прекрасную фотокнигу, спасибо, что взяли в работу срочный заказ, выполнили его раньше срока и по очень приятной стоимости, просто спасли меня! Отмечу профессиональную работу Анны и Ирины, которые консультировали, вели заказ и предлагали лучшие решения для повышения качества и скорости. Фотокнига получилась лучше, чем я ожидала!
+					</blockquote>
+					<figcaption><b>Женя С.</b>Яндекс Карты · 23 августа</figcaption>
+				</figure>
+				<figure class="rv">
+					<div class="rv-st" aria-label="5 из 5">★★★★★</div>
+					<blockquote>
+						Получила свои книги , спешу выразить вам свою благодарность то ,что делает ваша команда - это магия! Меня переполняют искренние чувства . И всё благодаря вам .
+					</blockquote>
+					<figcaption><b>Оксана Бувалец</b>Яндекс Карты · 12 августа</figcaption>
+				</figure>
+			</div>
+			<p class="rev-hint">Листайте, чтобы прочитать еще →</p>
+			<div class="rev-cta">
+				<a
+					class="btn line"
+					href="https://yandex.ru/maps/org/couture_book/78676151951/reviews/"
+					target="_blank"
+					rel="noopener"
+					>Все отзывы на Яндекс Картах</a
+				>
+			</div>
+		</div>
+	</section>
+
+	<section class="sec form-sec" id="zayavka" aria-labelledby="h-form">
+		<div class="w form-wrap">
+			<div class="form-intro">
+				<p class="over">Заявка на сборку</p>
+				<h2 id="h-form">Поделитесь пожеланиями — остальное сделаем мы</h2>
+				<p class="lead">Заполнение займет пару минут. Обязательны только имя и телефон.</p>
+				<ul class="side-steps">
+					<li><span>01</span>Специалист по сборке макета книги свяжется с вами в рабочее время</li>
+					<li><span>02</span>Пришлет инструкцию, как передать фото, если их еще нет</li>
+					<li><span>03</span>Специалист оформит книгу — вы одобрите проект для печати</li>
+				</ul>
+				<p class="side-contact">
+					Нужна консультация без сборки? <a href="tel:+74952150418">+7 495 215-04-18</a> · <a href="mailto:support@couturebook.ru">support@couturebook.ru</a>
+				</p>
+			</div>
+			<div class="form-card" id="form-card">
+ <div id="cb-b24-host">
+  <p class="cb-b24-status" role="status">Загрузка формы…</p>
+  <fieldset class="cb-b24-ways"><legend>Где удобнее общаться</legend><div class="ways"><button type="button" class="way" data-cb-way="171" aria-pressed="true">Telegram</button><button type="button" class="way" data-cb-way="247" aria-pressed="false">E-mail</button></div></fieldset>
+  <p class="photo-tip">Фото на телефоне? Оставьте поле пустым — после заявки пришлем короткую инструкцию, как передать снимки через Яндекс Диск, Google Диск или Telegram.</p>
+  <script>(function () {
+  var root = document.querySelector('.cb-szv');
+  if (!root) return;
+  var host = root.querySelector('#cb-b24-host'), crm, pendingPlan;
+  var WAY = 'DEAL_UF_CRM_DEAL_1768818563730', PLAN = 'DEAL_UF_CRM_6AFD91C762DF1';
+  var planValues = { 'light:0': '461', 'light:1': '463', 'light:2': '465', 'premium:0': '467', 'heritage:0': '469', 'pages:0': '471', 'pages:1': '473', 'pages:2': '475', 'pages:3': '477', gift: '459' };
+  function setPlan(value) {
+    pendingPlan = value;
+    if (crm) { var values = {}; values[PLAN] = planValues[value] || '457'; crm.setValues(values); }
+  }
+  root.addEventListener('cb:plan', function (e) { setPlan(e.detail); });
+  window.addEventListener('b24:form:init', function (event) {
+    var form = event.detail && event.detail.object;
+    if (!form || String(form.identification && form.identification.id) !== '51') return;
+    // Only the inline instance mounted inside this page's application block.
+    if (form.node && !host.contains(form.node)) return;
+    crm = form;
+    var fields = form.getFields(), byId = {};
+    fields.forEach(function (field) { byId[field.id] = field; });
+    var fieldOrder = ['CONTACT_NAME','CONTACT_PHONE',WAY,'DEAL_UF_CRM_1761749056','CONTACT_EMAIL',PLAN,'DEAL_UF_CRM_6AFD91C77EA4E','DEAL_COMMENTS'];
+    fields.sort(function (a,b) { return fieldOrder.indexOf(a.id) - fieldOrder.indexOf(b.id); });
+    form.buttonCaption = 'Отправить заявку';
+    byId.CONTACT_NAME.placeholder = 'Как к вам обращаться';
+    byId.CONTACT_PHONE.placeholder = '+7 900 000-00-00';
+    byId.CONTACT_EMAIL.placeholder = 'name@mail.ru';
+    byId[WAY].label = 'Где удобнее общаться';
+    byId.DEAL_UF_CRM_1761749056.label = 'Ник в Telegram';
+    byId.DEAL_UF_CRM_1761749056.placeholder = '@username';
+    byId.DEAL_UF_CRM_1761749056.hint = '';
+    byId.DEAL_UF_CRM_6AFD91C77EA4E.label = 'Ссылка на фото — можно позже';
+    byId.DEAL_UF_CRM_6AFD91C77EA4E.placeholder = 'https://disk.yandex.ru/…';
+    byId.DEAL_COMMENTS.placeholder = 'Тема книги, ключевые кадры, подписи, настроение';
+    byId.DEAL_COMMENTS.hint = '';
+    var buttons = host.querySelectorAll('[data-cb-way]');
+    function chooseWay(value) {
+      var values = {}; values[WAY] = value; form.setValues(values);
+      byId.CONTACT_EMAIL.visible = value === '247';
+      byId.DEAL_UF_CRM_1761749056.visible = value === '171';
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.cbWay === value ? 'true' : 'false'); });
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { chooseWay(b.dataset.cbWay); }); });
+    chooseWay('171'); setPlan(pendingPlan || '');
+    // Keep these two messages visible below the fields, including while focused.
+    var checked = false;
+    function validateContacts() {
+      var firstInvalid;
+      ['name', 'phone'].forEach(function (name) {
+        var input = host.querySelector('input[name="' + name + '"]');
+        if (!input) return;
+        var field = input.closest('.b24-form-field');
+        var message = field.querySelector('.cb-field-error');
+        if (!message) {
+          message = document.createElement('div');
+          message.className = 'cb-field-error';
+          message.id = 'cb-error-' + name;
+          message.setAttribute('role', 'alert');
+          field.appendChild(message);
+        }
+        var digits = input.value.replace(/\D/g, '');
+        var invalid = name === 'name' ? !input.value.trim() : !/^(?:[78])?\d{10}$/.test(digits);
+        var text = name === 'name' ? 'Напишите, как к вам обращаться' : 'Проверьте номер: нужно 10 цифр после +7';
+        if (message.textContent !== (invalid ? text : '')) message.textContent = invalid ? text : '';
+        message.hidden = !invalid;
+        field.classList.add('cb-contact-field');
+        field.classList.toggle('cb-b24-invalid', invalid);
+        input.setAttribute('aria-invalid', invalid ? 'true' : 'false');
+        var described = (input.getAttribute('aria-describedby') || '').split(/\s+/).filter(function (id) { return id && id !== message.id; });
+        if (invalid) described.push(message.id);
+        if (described.length) input.setAttribute('aria-describedby', described.join(' '));
+        else input.removeAttribute('aria-describedby');
+        if (invalid && !firstInvalid) firstInvalid = input;
+      });
+      return firstInvalid;
+    }
+    host.addEventListener('submit', function (event) {
+      checked = true;
+      var invalid = validateContacts();
+      if (invalid) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        invalid.focus({preventScroll:true});
+        invalid.closest('.b24-form-field').scrollIntoView({block:'nearest'});
+      }
+    }, true);
+    host.addEventListener('input', function (event) {
+      if (checked && /^(name|phone)$/.test(event.target.name)) validateContacts();
+    });
+    var labels = ['Имя', 'Телефон', 'Где удобнее общаться', 'Ник в Telegram', 'E-mail', 'Что собираем', 'Ссылка на фото — можно позже', 'Пожелания'];
+    function decorate() {
+      var nativeFields = host.querySelectorAll('.b24-form-field');
+      if (!nativeFields.length) return;
+      host.querySelector('.cb-b24-status').hidden = true;
+      nativeFields.forEach(function (el) {
+        var label = el.querySelector('.b24-form-control-label');
+        if (!label) return;
+        var text = label.textContent.replace(/\*/g, '').trim(), index = labels.indexOf(text);
+        if (index < 0) return;
+        el.style.order = index + 1;
+        var placeholders = {'Имя':'Как к вам обращаться','Телефон':'+7 900 000-00-00','Ник в Telegram':'@username','E-mail':'name@mail.ru','Ссылка на фото — можно позже':'https://disk.yandex.ru/…','Пожелания':'Тема книги, ключевые кадры, подписи, настроение'};
+        var control = el.querySelector('input,textarea');
+        if (control && placeholders[text]) control.setAttribute('placeholder', placeholders[text]);
+        el.parentElement.classList.add('cb-b24-fields');
+        if (text === 'Где удобнее общаться') {
+          el.classList.add('cb-b24-native-way');
+          var ways = host.querySelector('.cb-b24-ways');
+          if (ways.parentElement !== el.parentElement) el.parentElement.insertBefore(ways, el);
+        }
+        if (text === 'Ссылка на фото — можно позже') {
+          var tip = host.querySelector('.photo-tip');
+          if (tip.parentElement !== el.parentElement) el.parentElement.insertBefore(tip, el.nextSibling);
+        }
+      });
+    }
+    // Bitrix mounts asynchronously and can rebuild fields on reset or validation.
+    var queued = false;
+    new MutationObserver(function (changes) {
+      if (queued || !changes.some(function (c) { return c.addedNodes.length; })) return;
+      queued = true; requestAnimationFrame(function () { queued = false; decorate(); });
+    }).observe(host, {childList:true, subtree:true});
+    requestAnimationFrame(decorate);
+  });
+  setTimeout(function () {
+    var status = host.querySelector('.cb-b24-status');
+    if (!status.hidden) status.innerHTML = 'Форма не загрузилась. Позвоните <a href="tel:+74952150418">+7 495 215-04-18</a> или напишите <a href="mailto:support@couturebook.ru">support@couturebook.ru</a>.';
+  }, 15000);
+})();
+</script>
+  <script data-b24-form="inline/51/cb60ko" data-skip-moving="true">
+   (function(w,d,u){var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);d.head.appendChild(s);})(window,document,'https://cdn-ru.bitrix24.ru/b35515002/crm/form/loader_51.js');
+  </script>
+ </div>
+ <select id="f-plan" hidden aria-hidden="true" tabindex="-1"><option value="">Помогите выбрать</option><option value="gift">Подарочный сертификат</option></select>
+</div>
+		</div>
+	</section>
+
+	<section class="sec" aria-labelledby="h-more">
+		<div class="w two-col">
+			<div>
+				<p class="over">Если нужно больше</p>
+				<h2 id="h-more" style="margin-bottom: 24px">Дополнительные <em>услуги</em></h2>
+				<div class="acc">
+					<details>
+						<summary>
+							<span>Индивидуальная верстка<small>от 300 ₽ за страницу</small></span>
+						</summary>
+						<div class="body">
+							<ul class="plist">
+								<li>
+									<span>Сдержанный стиль<small>за страницу / за разворот</small></span
+									><b>300 / 600 ₽</b>
+								</li>
+								<li><span>С поиском и добавлением декора</span><b>500 / 1 000 ₽</b></li>
+								<li><span>Сложные концепции, ИИ-изображения</span><b>650 / 1 300 ₽</b></li>
+								<li><span>Коллаж из большого количества фото</span><b>5 000 ₽</b></li>
+							</ul>
+							<p class="hint" style="margin-top: 8px">ИИ используем, только если вы об этом попросили.</p>
+						</div>
+					</details>
+					<details>
+						<summary>
+							<span>Ретушь и реставрация<small>по техническому заданию</small></span>
+						</summary>
+						<div class="body">
+							<p>
+								Стоимость считаем по техническому заданию — опишите задачу в заявке, специалист назовет
+								цену до начала работы.
+							</p>
+						</div>
+					</details>
+					<details>
+						<summary>
+							<span>Дизайн фотообложки<small>от 1 500 ₽</small></span>
+						</summary>
+						<div class="body">
+							<ul class="plist">
+								<li><span>Базовый, 1 вариант</span><b>1 500 ₽</b></li>
+								<li><span>Расширенный с ретушью, 1 вариант</span><b>3 500 ₽</b></li>
+								<li><span>Расширенный с ретушью, 2 варианта</span><b>5 000 ₽</b></li>
+							</ul>
+						</div>
+					</details>
+					<details>
+						<summary>
+							<span>Дизайн кальки<small>от 1 500 ₽</small></span>
+						</summary>
+						<div class="body">
+							<ul class="plist">
+								<li><span>Базовый, 2 варианта</span><b>от 1 500 ₽</b></li>
+							</ul>
+						</div>
+					</details>
+					<details>
+						<summary>
+							<span>Персональное тиснение<small>от 500 ₽</small></span>
+						</summary>
+						<div class="body">
+							<ul class="plist">
+								<li><span>Расположить ваш файл в масштабе 1:1</span><b>500 ₽</b></li>
+								<li><span>Перевести клише из JPG в PDF</span><b>1 000 ₽</b></li>
+								<li><span>Базовый дизайн обложки</span><b>2 500 ₽</b></li>
+								<li><span>Расширенный, 2 варианта</span><b>3 500 ₽</b></li>
+								<li><span>Максимальный с орнаментом, 2 варианта</span><b>5 000 ₽</b></li>
+							</ul>
+							<p class="hint" style="margin-top: 8px">
+								Для тиснения нужен файл с разметкой в реальных размерах обложки и клише в миллиметрах.
+								Если его нет — специалист по сборке подготовит.
+							</p>
+						</div>
+					</details>
+				</div>
+			</div>
+			<div>
+				<p class="over">Вопросы</p>
+				<h2 style="margin-bottom: 24px">Частые <em>вопросы</em></h2>
+				<div class="acc">
+					<details>
+						<summary>Сколько фотографий присылать?</summary>
+						<div class="body">
+							<p>
+								Обычно 60–100. Присылайте все, что хотите видеть в книге: отбор — часть нашей работы.
+								Удобнее всего — одной ссылкой на папку и с номерами в имени файла по порядку: 01, 02,
+								03.
+							</p>
+						</div>
+					</details>
+					<details>
+						<summary>Как передать фото с телефона?</summary>
+						<div class="body">
+							<p>
+								Загрузите их в Яндекс Диск или Google Диск, нажмите «Поделиться» и пришлите ссылку. Не
+								получается — отправьте в Telegram или привезите на флешке в шоурум.
+							</p>
+						</div>
+					</details>
+					<details>
+						<summary>Сколько времени займет макет?</summary>
+						<div class="body">
+							<p>
+								В среднем до 14 дней после того, как мы получили фото и обсудили детали. Если не
+								успеваем к нужной дате, предложим подарочный сертификат: его можно вручить сразу, а
+								книгу собрать позже.
+							</p>
+						</div>
+					</details>
+					<details>
+						<summary>Сколько будет правок?</summary>
+						<div class="body">
+							<p>
+								Два круга правок до печати, в коллекции Heritage — до пяти. Полная переработка готового
+								макета оплачивается как новая работа.
+							</p>
+						</div>
+					</details>
+					<details>
+						<summary>Можно добавить подписи и тексты?</summary>
+						<div class="body"><p>Да. Напишите текст и укажите, к какой фотографии он относится.</p></div>
+					</details>
+					<details>
+						<summary>Можно выбрать обложку самому?</summary>
+						<div class="body"><p>Да. Или доверьте выбор нам — подберем обложку под тему книги.</p></div>
+					</details>
+					<details>
+						<summary>Фото обработают?</summary>
+						<div class="body">
+							<p>
+								В базовой сборке фотографии не редактируются. Ретушь и цветокоррекцию можно заказать
+								отдельно. В Premium включена ИИ-обработка до 10 фото, в Heritage — ручная обработка.
+							</p>
+						</div>
+					</details>
+					<details>
+						<summary>Когда и что я оплачиваю?</summary>
+						<div class="body">
+							<p>
+								Сначала — сборку макета, после обсуждения деталей. Печать оплачиваете в личном кабинете,
+								когда утвердите макет. Если не ответите по макету 14 дней, он будет считаться
+								утвержденным и появится в личном кабинете.
+							</p>
+						</div>
+					</details>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="dock" id="dock" aria-hidden="true">
+		<div><b id="dock-price">от 1 490 ₽</b>сборка макета</div>
+		<a class="btn red" href="#zayavka" tabindex="-1">Оставить заявку</a>
+	</div>
+
+	<script>
+		(function () {
+			// тарифы со страницы couturebook.ru/fotokniga-za-vas
+			var C = [
+				{
+					id: "light",
+					name: "Light",
+					tab: "от 1 490 ₽",
+					sub: "Мягкий переплет",
+					imgs: [
+						"soberem-za-vas-assets/cb_book_love_blue.jpg",
+						"soberem-za-vas-assets/cb_book_love_grey.jpg",
+						"soberem-za-vas-assets/cb_book_lovestory.jpg",
+						"soberem-za-vas-assets/cb_book_hands.jpg",
+					],
+					label: "Сколько страниц",
+					opts: [
+						["28 стр.", 1490],
+						["48 стр.", 2690],
+						["64 стр.", 2990],
+					],
+					inc: ["До 100 фотографий", "Сборка в онлайн-редакторе", "2 круга правок"],
+				},
+				{
+					id: "premium",
+					name: "Premium",
+					tab: "3 990 ₽",
+					sub: "Твердый тканевый переплет",
+					imgs: ["soberem-za-vas-assets/cb_col_premium.jpg"],
+					label: "Сколько страниц",
+					opts: [["80 стр.", 3990]],
+					inc: ["До 200 фотографий", "ИИ-обработка до 10 фото", "2 круга правок"],
+				},
+				{
+					id: "heritage",
+					name: "Heritage",
+					tab: "4 990 ₽",
+					sub: "Твердый переплет с паспарту",
+					imgs: ["soberem-za-vas-assets/cb_col_heritage.jpg"],
+					label: "Сколько страниц",
+					opts: [["22 стр.", 4990]],
+					inc: ["До 100 фотографий", "Ручная обработка и улучшение качества", "До 5 кругов правок"],
+				},
+				{
+					id: "pages",
+					name: "Другие книги",
+					tab: "от 2 790 ₽",
+					sub: "Классика, Минимализм, FlexBind, КШС, фотохимия — цена по числу страниц",
+					imgs: [
+						"soberem-za-vas-assets/cb_col_classic.jpg",
+						"soberem-za-vas-assets/cb_family_book.jpg",
+						"soberem-za-vas-assets/cb_hero.jpg",
+						"soberem-za-vas-assets/cb_des_portrait.jpg",
+						"soberem-za-vas-assets/cb_des_passepartout.jpg",
+					],
+					label: "Сколько страниц в книге",
+					opts: [
+						["20–38", 2790, "До 100 фото · ИИ-обработка до 10 фото", "Фотохимия, FlexBind, КШС"],
+						[
+							"40–80",
+							3990,
+							"До 200 фото · ИИ-обработка до 20 фото",
+							"Фотохимия до 60 стр., FlexBind, КШС, Минимализм, Классика",
+						],
+						[
+							"82–160",
+							5990,
+							"До 300 фото · ИИ-обработка до 30 фото",
+							"FlexBind, КШС, Минимализм, Классика",
+						],
+						[
+							"162–204",
+							7990,
+							"До 400 фото · ИИ-обработка до 40 фото",
+							"FlexBind, КШС, Минимализм, Классика",
+						],
+					],
+					inc: ["2 круга правок"],
+				},
+			];
+			var fmt = function (n) {
+				return n.toLocaleString("ru-RU").replace(/ /g, " ") + " ₽";
+			};
+			var root = document.querySelector(".cb-szv");
+			var $ = function (id) {
+				return root.querySelector("#" + id);
+			};
+			var cur = 0,
+				opt = 0,
+				slFor = -1;
+			var sl = $("c-sl"),
+				dots = $("sl-dots"),
+				prv = $("sl-prev"),
+				nxt = $("sl-next");
+			function slIdx() {
+				return Math.round(sl.scrollLeft / (sl.clientWidth || 1));
+			}
+			function slGo(i) {
+				sl.scrollTo({ left: i * sl.clientWidth, behavior: "smooth" });
+			}
+			function slSync() {
+				var i = slIdx(),
+					n = sl.children.length;
+				Array.prototype.forEach.call(dots.children, function (d, j) {
+					d.setAttribute("aria-current", j === i ? "true" : "false");
+				});
+				prv.disabled = i <= 0;
+				nxt.disabled = i >= n - 1;
+				$("sl-count").textContent = i + 1 + " / " + n;
+			}
+			function slider(c) {
+				sl.innerHTML = "";
+				dots.innerHTML = "";
+				c.imgs.forEach(function (src, j) {
+					var im = document.createElement("img");
+					im.src = src;
+					im.alt =
+						"Фотокнига " + c.name + (c.imgs.length > 1 ? ", фото " + (j + 1) + " из " + c.imgs.length : "");
+					im.width = 520;
+					im.height = 520;
+					if (j) im.loading = "lazy";
+					sl.appendChild(im);
+					var d = document.createElement("button");
+					d.type = "button";
+					d.setAttribute("aria-label", "Фото " + (j + 1));
+					d.onclick = function () {
+						slGo(j);
+					};
+					dots.appendChild(d);
+				});
+				$("c-pic").classList.toggle("one", c.imgs.length < 2);
+				sl.scrollLeft = 0;
+				slSync();
+			}
+			sl.addEventListener(
+				"scroll",
+				function () {
+					window.requestAnimationFrame(slSync);
+				},
+				{ passive: true },
+			);
+			prv.onclick = function () {
+				slGo(slIdx() - 1);
+			};
+			nxt.onclick = function () {
+				slGo(slIdx() + 1);
+			};
+			var tabs = $("tabs"),
+				plan = $("f-plan");
+
+			C.forEach(function (c, i) {
+				var b = document.createElement("button");
+				b.type = "button";
+				b.className = "tab";
+				b.id = "t-" + c.id;
+				b.setAttribute("role", "tab");
+				b.setAttribute("aria-controls", "card");
+				b.innerHTML = "<b>" + c.name + "</b><small>" + c.tab + "</small>";
+				b.onclick = function () {
+					cur = i;
+					opt = 0;
+					draw();
+					var cd = $("card"),
+						r = cd.getBoundingClientRect();
+					if (r.top < 0 || r.top > window.innerHeight * 0.6)
+						cd.scrollIntoView({ behavior: "smooth", block: "start" });
+				};
+				tabs.appendChild(b);
+				c.opts.forEach(function (o, j) {
+					var op = document.createElement("option");
+					op.value = c.id + ":" + j;
+					op.textContent =
+						c.name + (c.id === "pages" ? ", " + o[0] + " стр." : ", " + o[0]) + " — " + fmt(o[1]);
+					plan.appendChild(op);
+				});
+			});
+
+			function draw() {
+				var c = C[cur],
+					o = c.opts[opt];
+				$("card").setAttribute("aria-labelledby", "t-" + c.id);
+				Array.prototype.forEach.call(tabs.children, function (b, i) {
+					b.setAttribute("aria-selected", i === cur ? "true" : "false");
+					b.tabIndex = i === cur ? 0 : -1;
+				});
+				if (slFor !== cur) {
+					slFor = cur;
+					slider(c);
+				}
+				$("c-name").textContent = c.name;
+				$("c-sub").textContent = c.sub;
+				$("c-pl").textContent = c.label;
+				var pg = $("c-pages");
+				pg.innerHTML = "";
+				pg.className = "pages n" + c.opts.length;
+				c.opts.forEach(function (x, j) {
+					var b = document.createElement("button");
+					b.type = "button";
+					b.className = "pg";
+					b.textContent = c.id === "pages" ? x[0] + " стр." : x[0];
+					b.setAttribute("aria-pressed", j === opt ? "true" : "false");
+					b.onclick = function () {
+						opt = j;
+						draw();
+					};
+					pg.appendChild(b);
+				});
+				var inc = c.id === "pages" ? [o[2]].concat(c.inc) : c.inc;
+				$("c-inc").innerHTML = inc
+					.map(function (t) {
+						return "<li><span>" + t + "</span></li>";
+					})
+					.join("");
+				var fits = $("c-fits");
+				if (o[3]) {
+					fits.hidden = false;
+					fits.textContent = "Подходит для: " + o[3];
+				} else fits.hidden = true;
+				$("c-price").textContent = fmt(o[1]);
+				$("c-mprice").firstChild.nodeValue = fmt(o[1]);
+				$("dock-price").textContent = fmt(o[1]);
+				$("c-go").textContent = "Оставить заявку · " + fmt(o[1]);
+			}
+			draw();
+			tabs.addEventListener("keydown", function (e) {
+				if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+				cur = (cur + (e.key === "ArrowRight" ? 1 : C.length - 1)) % C.length;
+				opt = 0;
+				draw();
+				tabs.children[cur].focus();
+			});
+			$("c-go").onclick = function () {
+				plan.value = C[cur].id + ":" + opt;
+ root.dispatchEvent(new CustomEvent("cb:plan", {detail:plan.value}));
+				$("dock-price").textContent = fmt(C[cur].opts[opt][1]);
+				$("zayavka").scrollIntoView({
+					behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+					block: "start",
+				});
+				setTimeout(function () {
+					var input = root.querySelector("#cb-b24-host input[name=name]");
+ if (input) input.focus({ preventScroll: true });
+				}, 450);
+			};
+ $("gift-go").addEventListener("click", function () {
+  plan.value = "gift";
+  root.dispatchEvent(new CustomEvent("cb:plan", {detail:"gift"}));
+ });
+
+
+			// нижняя панель на телефоне: появляется после первого экрана, прячется у формы
+			var dock = $("dock"),
+				hero = root.querySelector(".hero"),
+				form = $("zayavka");
+			var heroOut = false,
+				formIn = false,
+				goIn = false;
+			function upd() {
+				var s = heroOut && !formIn && !goIn;
+				dock.classList.toggle("show", s);
+				dock.setAttribute("aria-hidden", s ? "false" : "true");
+				dock.querySelector("a").tabIndex = s ? 0 : -1;
+			}
+			if ("IntersectionObserver" in window) {
+				new IntersectionObserver(function (es) {
+					heroOut = !es[0].isIntersecting;
+					upd();
+				}).observe(hero);
+				new IntersectionObserver(
+					function (es) {
+						formIn = es[0].isIntersecting;
+						upd();
+					},
+					{ rootMargin: "0px 0px -30% 0px" },
+				).observe(form);
+				new IntersectionObserver(function (es) {
+					goIn = es[0].isIntersecting;
+					upd();
+				}).observe($("c-go"));
+			}
+		})();
+	</script>
+</div>
+
+    </div>
+  </div>
+
+  <footer class="cb-footer content-grid">
+<div class="cb-footer-map-site">
+<div class="fap-sitemap-lists">
+<div class="fap-sitemap-list" data-grid-area="4">
+<h4 class="cb-footer-menu-list-title">Фотографам</h4>
+<ul>
+<li><a href="https://couturebook.ru/svoe-portfolio">Портфолио</a></li>
+</ul>
+</div>
+<div class="fap-sitemap-list" data-grid-area="4">
+<h4 class="cb-footer-menu-list-title">Компаниям</h4>
+<ul>
+<li><a href="https://couturebook.ru/small-circulations">Книги малыми тиражами</a></li>
+<li><a href="https://couturebook.ru/eksklyuziv">Эксклюзив</a></li>
+<li><a href="https://couturebook.ru/katalogi-dlja-hudozhnikov">Каталоги для художников</a></li>
+<li><a href="https://couturebook.ru/katalogi-dlja-shourum">Каталоги для шоурум</a></li>
+<li><a href="https://couturebook.ru/katalogi-dlja-vystavok">Каталоги для выставок</a></li>
+<li>
+<a href="https://couturebook.ru/katalogi-dlja-stilista">Каталоги для стилиста</a>
+</li>
+</ul>
+</div>
+<div class="fap-sitemap-list" data-grid-area="4">
+<h4 class="cb-footer-menu-list-title">О нас</h4>
+<ul>
+<li>
+<a href="https://couturebook.ru/about_project/our-principles">Наши принципы </a>
+</li>
+<!--<li><a href="https://couturebook.ru/loyalty-program">Программа лояльности</a></li>-->
+<li>
+<a href="https://couturebook.ru/produkciya/flexbind-promo">Промо-книга с фотообложкой</a>
+</li>
+<li>
+<a href="https://couturebook.ru/about_project/privat-policy">Политика конфиденциальности</a>
+</li>
+<li>
+<a href="https://couturebook.ru/about_project/quality_assurance">Гарантия качества</a>
+</li>
+<li><a href="https://couturebook.ru/about_project/term_of_use"> Условия сервиса</a></li>
+<li><a href="https://couturebook.ru/about_project/achievements">Наши достижения</a></li>
+</ul>
+</div>
+<div class="fap-sitemap-list" data-grid-area="4">
+<h4 class="cb-footer-menu-list-title">Поддержка</h4>
+<ul>
+<li>
+<a href="https://couturebook.ru/book-construction">Как устроены книги от COUTURE BOOK</a>
+</li>
+<li><a href="https://couturebook.ru/about_project/print-tech">Виды печати</a></li>
+<li><a href="https://couturebook.ru/about_project/formats"> Форматы</a></li>
+<li><a href="https://couturebook.ru/prepletnie/cover_material">Материалы для обложек</a></li>
+<li><a href="https://couturebook.ru/cover_decor">Декор обложек</a></li>
+<li><a href="https://couturebook.ru/printable/paper">Форматы печати</a></li>
+<li><a href="https://couturebook.ru/prepletnie/flyleaf">Дизайнерская бумага для форзацев</a></li>
+<li>
+<a href="https://couturebook.ru/gost_poligrafiya.pdf">ГОСТы полиграфической продукции</a>
+</li>
+<li>
+<a href="https://couturebook.ru/about_project/hranenie-knig">Правила хранения книг</a>
+</li>
+<li>
+<a href="https://couturebook.ru/files/cb_catalog.pdf">COUTURE BOOK (цифровая версия)</a>
+</li>
+<li><a href="https://couturebook.ru/bonus-za-otziv">Бонус за отзыв</a></li>
+</ul>
+</div>
+<div class="fap-sitemap-list" data-grid-area="5">
+<h4 class="cb-footer-menu-list-title">Покупателям</h4>
+<ul>
+<li><a href="https://couturebook.ru/fotoknigi-dlya-fotografov-russia">Для фотографов</a></li>
+<li><a href="https://couturebook.ru/fotoknigi-dlya-ceniteley-russia">Для ценителей</a></li>
+<li><a href="https://couturebook.ru/svadebnie-fotoknigi-dlya-ceniteley-russia">Свадьба</a></li>
+<li><a href="https://couturebook.ru/fotoknigi-puteshestviya-dlya-ceniteley-russia">Путешествия</a></li>
+</ul>
+</div>
+</div>
+<svg class="cb-sitemap-close" fill="none" height="15" onclick="toogleSiteMap()" viewbox="0 0 15 15" width="15" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 1L13.5 13.5" stroke="#fff" stroke-linecap="round" stroke-width="2"></path>
+<path d="M13.8571 1L1.35715 13.5" stroke="#fff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="cb-footer-wrap cb-footer-part-menus">
+<div class="cb-footer-menu-list-block">
+<label class="cb-footer-menu-list-label" for="fml-1">
+<a href="https://couturebook.ru/about_project"><h5 class="cb-footer-menu-list-title">О бренде</h5></a>
+<input id="fml-1" type="checkbox"/>
+<span class="cb-icon icon-arrow"></span>
+</label>
+<div class="cb-footer-menu-dropdown">
+<ul class="cb-footer-menu-list">
+<li><a href="https://couturebook.ru/blog">Блог – советы, инструкции, идеи</a></li>
+<li><a href="https://couturebook.ru/common-faq">FAQ</a></li>
+<li><a href="https://couturebook.ru/about_project/offer">Договор оферты</a></li>
+<li><a href="https://couturebook.ru/about_project/personal-data-consent">Согласие на обработку персональных данных</a></li>
+<li><a href="https://couturebook.ru/about_project/privacy-policy">Положение об обработке персональных данных</a></li>
+<!--<li><a href="https://couturebook.ru/loyalty-program">Партнерские программы</a></li>-->
+</ul>
+</div>
+</div>
+<div class="cb-footer-menu-list-block">
+<label class="cb-footer-menu-list-label" for="fml-2">
+<h5 class="cb-footer-menu-list-title">Продукты</h5>
+<input id="fml-2" type="checkbox"/>
+<span class="cb-icon icon-arrow"></span>
+</label>
+<div class="cb-footer-menu-dropdown">
+<ul class="cb-footer-menu-list">
+<li><a href="https://couturebook.ru/fotoknigi">Фотокниги</a></li>
+<li><a href="https://couturebook.ru/photocards">Фотокарточки</a></li>
+<!--<li><a href="https://couturebook.ru/interior-print">Фотопостеры</a></li>
+              <li><a href="https://couturebook.ru/produkciya/el-sertificat-cbk">Сертификаты</a></li>-->
+<li><a href="https://couturebook.ru/sertificat">Сертификаты</a></li>
+</ul>
+</div>
+</div>
+<div class="cb-footer-menu-list-block">
+<label class="cb-footer-menu-list-label" for="fml-3">
+<a href="https://couturebook.ru/idei-fotoknig"><h5 class="cb-footer-menu-list-title">Идеи</h5></a>
+<input id="fml-3" type="checkbox"/>
+<span class="cb-icon icon-arrow"></span>
+</label>
+<div class="cb-footer-menu-dropdown">
+<ul class="cb-footer-menu-list">
+<li><a href="https://couturebook.ru/new-year">Новый год</a> </li>
+<!--<li><a href="https://couturebook.ru/fotoknigi-puteshestviya-dlya-ceniteley-russia">Путешествия</a></li>-->
+<li><a href="https://couturebook.ru/travel">Путешествия</a></li>
+<li><a href="https://couturebook.ru/love">Love Story</a></li>
+<li><a href="https://couturebook.ru/pregnancy">Беременность</a></li>
+<li><a href="https://couturebook.ru/svadba">Свадьба</a></li>
+<!--<li><a href="https://couturebook.ru/svadebnie-fotoknigi-dlya-ceniteley-russia">Свадьба</a></li>-->
+<li><a href="https://couturebook.ru/family">Семья</a></li>
+<!--<li><a href="https://couturebook.ru/new-year">New Year</a></li>-->
+<li><a href="https://couturebook.ru/kids">Детство</a></li>
+<li><a href="https://couturebook.ru/arhiv">Aрхив</a></li>
+</ul>
+</div>
+</div>
+<div class="cb-footer-menu-list-block">
+<label class="cb-footer-menu-list-label" for="fml-4">
+<a href="https://couturebook.ru/kollekcii"><h5 class="cb-footer-menu-list-title">Коллекции</h5></a>
+<input id="fml-4" type="checkbox"/>
+<span class="cb-icon icon-arrow"></span>
+</label>
+<div class="cb-footer-menu-dropdown">
+<ul class="cb-footer-menu-list">
+<li><a href="https://couturebook.ru/kollekciya-light">Коллекция Light</a></li>
+<li><a href="https://couturebook.ru/premium-collection">Коллекция Premium</a></li>
+<!--<li><a href="https://couturebook.ru/kollekciya-svadebnaya">Коллекция Wedding</a></li>-->
+<!--<li><a href="https://couturebook.ru/la-couture-collection">Коллекция La Couture</a></li>
+              <li><a href="https://couturebook.ru/kollekciya-eko">Коллекция ECO</a></li>-->
+<!--<li><a href="https://couturebook.ru/pattern-collection">Коллекция Pattern</a></li>
+              <li><a href="https://couturebook.ru/kollekciya-children">Коллекция Children</a></li>-->
+<li><a href="https://couturebook.ru/kollekciya-minimalizm">Коллекция Minimalism</a></li>
+<li><a href="https://couturebook.ru/kollekciya-klassika">Коллекция Classic</a></li>
+<li><a href="https://couturebook.ru/heritage-collection">Коллекция Heritage</a></li>
+</ul>
+</div>
+</div>
+<div class="cb-footer-menu-list-block">
+<label class="cb-footer-menu-list-label" for="fml-5">
+<a href="https://couturebook.ru/lyubitelyam"><h5 class="cb-footer-menu-list-title">Услуги</h5></a>
+<input id="fml-5" type="checkbox"/>
+<span class="cb-icon icon-arrow"></span>
+</label>
+<div class="cb-footer-menu-dropdown">
+<ul class="cb-footer-menu-list">
+<li><a href="https://couturebook.ru/fotokniga-za-vas">Соберем фотокнигу</a></li>
+<li><a href="https://couturebook.ru/individual-noe-ulishe">Индивидуальное тиснение</a></li>
+<li><a href="https://couturebook.ru/semeiniy-arhiv">Семейный архив</a></li>
+<li><a href="https://couturebook.ru/about_project/pro-photographer">Фотографам</a></li>
+<li><a href="https://couturebook.ru/korporativnym-klientam">Компаниям</a></li>
+</ul>
+</div>
+</div>
+<div class="cb-footer-menu-list cb-footer-contacts" itemscope="" itemtype="https://schema.org/LocalBusiness">
+<meta content="Couturebook" itemprop="name"/>
+<h5 class="cb-footer-menu-list-title">Шоурум</h5>
+<ul class="cb-footer-menu-list">
+<li>
+<a href="https://yandex.ru/map-widget/v1/?z=12&amp;ol=biz&amp;oid=78676151951">
+<svg fill="none" height="32" viewbox="0 0 32 32" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 5.33301V4.83301V4.83301V5.33301ZM25.333 14.667L25.833 14.667V14.667H25.333ZM16.4023 26.4707L16.6287 26.9165H16.6287L16.4023 26.4707ZM15.5977 26.4707L15.3713 26.9165H15.3713L15.5977 26.4707ZM6.66699 14.667H6.16699V14.667L6.66699 14.667ZM12 14.667H11.5V14.667L12 14.667ZM20 14.667L20.5 14.667V14.667H20ZM16 5.33301V5.83301C20.8784 5.83301 24.833 9.78841 24.833 14.667H25.333H25.833C25.833 9.23626 21.4309 4.83301 16 4.83301V5.33301ZM25.333 14.667L24.833 14.667C24.8329 17.9024 23.1454 20.5059 21.1873 22.4379C19.2302 24.3689 17.0484 25.5819 16.176 26.0249L16.4023 26.4707L16.6287 26.9165C17.5452 26.4512 19.8287 25.1832 21.8896 23.1498C23.9495 21.1174 25.8329 18.2731 25.833 14.667L25.333 14.667ZM16.4023 26.4707L16.176 26.0249C16.0643 26.0816 15.9357 26.0816 15.824 26.0249L15.5977 26.4707L15.3713 26.9165C15.7676 27.1177 16.2324 27.1177 16.6287 26.9165L16.4023 26.4707ZM15.5977 26.4707L15.824 26.0249C14.9516 25.5819 12.7698 24.3689 10.8127 22.4379C8.85456 20.5059 7.1671 17.9024 7.16699 14.667L6.66699 14.667L6.16699 14.667C6.16711 18.2731 8.05053 21.1174 10.1104 23.1498C12.1713 25.1832 14.4548 26.4512 15.3713 26.9165L15.5977 26.4707ZM6.66699 14.667H7.16699C7.16699 9.78841 11.1216 5.83301 16 5.83301V5.33301V4.83301C10.5691 4.83301 6.16699 9.23626 6.16699 14.667H6.66699ZM16 10.667V10.167C13.5147 10.167 11.5 12.1817 11.5 14.667H12H12.5C12.5 12.734 14.067 11.167 16 11.167V10.667ZM12 14.667L11.5 14.667C11.5002 17.1521 13.5148 19.167 16 19.167V18.667V18.167C14.0672 18.167 12.5002 16.5999 12.5 14.667L12 14.667ZM16 18.667V19.167C18.4852 19.167 20.4998 17.1521 20.5 14.667L20 14.667L19.5 14.667C19.4998 16.5999 17.9328 18.167 16 18.167V18.667ZM20 14.667H20.5C20.5 12.1817 18.4853 10.167 16 10.167V10.667V11.167C17.933 11.167 19.5 12.734 19.5 14.667H20Z" fill="white"></path>
+</svg>
+</a>
+<div class="cb-footer-mails">
+<a href="https://yandex.ru/map-widget/v1/?z=12&amp;ol=biz&amp;oid=78676151951">
+<span itemprop="address" itemscope="" itemtype="https://schema.org/PostalAddress">
+<span itemprop="postalCode">125252</span>
+<span itemprop="addressLocality">Москва</span>, <span itemprop="streetAddress">ул. Зорге, д. 15, корп. 1, оф. 302, 5 этаж</span>
+</span>
+</a>
+<time datetime="Mo-Fr 10:00-19:00" itemprop="openingHours">Пн - Пт: 10:00 - 19:00</time>
+</div>
+</li>
+</ul>
+<h5 class="cb-footer-menu-list-title">Поддержка</h5>
+<ul class="cb-footer-menu-list">
+<li>
+<svg fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.9307 20C17.2449 20 15.5167 19.5779 13.7462 18.7337C11.9757 17.8894 10.3308 16.7044 8.8115 15.1788C7.29233 13.6532 6.11058 12.0084 5.26625 10.2443C4.42208 8.48008 4 6.75508 4 5.06925C4 4.76375 4.1 4.50917 4.3 4.3055C4.5 4.10183 4.75 4 5.05 4H7.523C7.79483 4 8.032 4.08558 8.2345 4.25675C8.43717 4.42792 8.57442 4.6475 8.64625 4.9155L9.14225 7.3C9.18842 7.5795 9.18008 7.82375 9.11725 8.03275C9.05442 8.24175 8.9435 8.41292 8.7845 8.54625L6.5905 10.5923C7.00067 11.3371 7.45417 12.0291 7.951 12.6683C8.44783 13.3074 8.97767 13.9128 9.5405 14.4845C10.1212 15.0653 10.7462 15.6054 11.4155 16.1048C12.0847 16.6041 12.8193 17.0756 13.6193 17.5193L15.7578 15.3423C15.9206 15.1666 16.1036 15.0509 16.3068 14.9953C16.5099 14.9394 16.7346 14.9282 16.9807 14.9615L19.0845 15.3923C19.3563 15.4589 19.5769 15.5958 19.7462 15.803C19.9154 16.01 20 16.2475 20 16.5155V18.95C20 19.25 19.8982 19.5 19.6945 19.7C19.4908 19.9 19.2362 20 18.9307 20ZM6.12125 9.65375L8.0405 7.8885C8.1045 7.83717 8.14617 7.76667 8.1655 7.677C8.18467 7.58717 8.18142 7.50383 8.15575 7.427L7.7115 5.30775C7.68583 5.20508 7.641 5.12817 7.577 5.077C7.51283 5.02567 7.4295 5 7.327 5H5.275C5.198 5 5.13392 5.02567 5.08275 5.077C5.03142 5.12817 5.00575 5.19225 5.00575 5.26925C5.02492 5.95258 5.132 6.666 5.327 7.4095C5.52183 8.15317 5.78658 8.90125 6.12125 9.65375ZM14.5712 17.9885C15.2467 18.3232 15.9669 18.5706 16.7318 18.7307C17.4964 18.8911 18.1627 18.977 18.7307 18.9885C18.8077 18.9885 18.8718 18.9628 18.923 18.9115C18.9743 18.8602 19 18.7961 19 18.7193V16.7115C19 16.609 18.9743 16.5257 18.923 16.4615C18.8718 16.3975 18.7949 16.3527 18.6923 16.327L16.8423 15.948C16.7654 15.9223 16.6982 15.9192 16.6405 15.9385C16.5827 15.9577 16.5218 15.9993 16.4578 16.0635L14.5712 17.9885Z" fill="white"></path>
+</svg>
+<div class="cb-footer-mails">
+<a href="tel:+74952150418"><span itemprop="telephone">+7 (495) 215 0418</span></a>
+<span>Пн - Пт: 10:00 - 19:00</span>
+</div>
+</li>
+<li>
+<svg fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.6155 19C4.15517 19 3.77083 18.8458 3.4625 18.5375C3.15417 18.2292 3 17.8448 3 17.3845V6.6155C3 6.15517 3.15417 5.77083 3.4625 5.4625C3.77083 5.15417 4.15517 5 4.6155 5H19.3845C19.8448 5 20.2292 5.15417 20.5375 5.4625C20.8458 5.77083 21 6.15517 21 6.6155V17.3845C21 17.8448 20.8458 18.2292 20.5375 18.5375C20.2292 18.8458 19.8448 19 19.3845 19H4.6155ZM12 12.1155L4 6.8845V17.3845C4 17.564 4.05767 17.7115 4.173 17.827C4.2885 17.9423 4.436 18 4.6155 18H19.3845C19.564 18 19.7115 17.9423 19.827 17.827C19.9423 17.7115 20 17.564 20 17.3845V6.8845L12 12.1155ZM12 11L19.6923 6H4.30775L12 11ZM4 6.8845V6V17.3845C4 17.564 4.05767 17.7115 4.173 17.827C4.2885 17.9423 4.436 18 4.6155 18H4V6.8845Z" fill="white"></path>
+</svg>
+<div class="cb-footer-mails">
+<a href="mailto:support@couturebook.ru"><span itemprop="email">support@couturebook.ru</span></a>
+<a href="mailto:corp@couturebook.ru"><span itemprop="email">corp@couturebook.ru</span></a>
+</div>
+</li>
+<!-- <li><span class="cb-icon icon-ws"></span><a href="">Написать в WhatsApp</a></li> -->
+<li>
+<svg fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.47581 2 2 6.47581 2 12C2 17.5242 6.47581 22 12 22C17.5242 22 22 17.5242 22 12C22 6.47581 17.5242 2 12 2ZM16.6371 8.80242C16.4879 10.3831 15.8347 14.2218 15.504 15.9919C15.3629 16.7419 15.0887 16.9919 14.8226 17.0161C14.2419 17.0685 13.8024 16.6331 13.2379 16.2621C12.3589 15.6855 11.8589 15.3266 11.0081 14.7621C10.0202 14.1129 10.6613 13.754 11.2218 13.1694C11.371 13.0161 13.9274 10.6895 13.9758 10.4798C13.9839 10.4516 13.9879 10.3548 13.9274 10.3024C13.8669 10.25 13.7823 10.2702 13.7218 10.2823C13.6331 10.3011 12.2272 11.2298 9.50403 13.0685C9.10618 13.3427 8.74462 13.4758 8.41935 13.4677C8.06048 13.4597 7.375 13.2661 6.8629 13.1008C6.2379 12.8992 5.7379 12.7903 5.78226 12.4435C5.80376 12.2634 6.05242 12.0793 6.52823 11.8911C9.4422 10.6223 11.3858 9.78495 12.3589 9.37903C15.1371 8.22581 15.7137 8.02419 16.0887 8.01613C16.1734 8.01613 16.3548 8.03629 16.4758 8.13306C16.5548 8.20247 16.6051 8.29877 16.6169 8.40323C16.6387 8.5351 16.6455 8.66902 16.6371 8.80242Z" fill="white"></path>
+</svg>
+<a href="https://t.me/Couturebook_bot">Написать в Telegram</a>
+</li>
+</ul>
+</div>
+<hr class="cb-footer-line"/>
+<a class="cb-footer-logo" href="https://couturebook.ru/" style="filter: invert(1)">
+<svg fill="none" height="73" width="126" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h126v73H0z" fill="#fff"></path><mask height="65" id="footer-logo-a" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-a)"><path d="M33.889 50.894c-.255-1.164-.837-2.282-1.737-3.319a11.102 11.102 0 00-2.955-2.373c1.336-.882 2.264-2.291 2.746-4.192l.045-.182h-.473c.037-.1.064-.218.11-.363.063-.246.1-.519.1-.846 0-.837-.146-1.664-.437-2.455a7.107 7.107 0 00-1.264-2.146c-.545-.637-1.236-1.146-2.055-1.537-.81-.382-1.755-.573-2.81-.573H14.157v11.185h-.755v8.21h.71v7.502h12.693c1.146 0 2.155-.209 2.992-.609a6.317 6.317 0 002.119-1.627 7.109 7.109 0 001.263-2.301 8.183 8.183 0 00.419-2.619 4.13 4.13 0 00-.091-.873c-.055-.254-.1-.482-.146-.709h.573l-.045-.173zm-4.483-9.957a5.014 5.014 0 01-.546 1.237 3.723 3.723 0 01-.773.864c-.3.245-.682.445-1.127.6-.464.164-1.01.318-1.582.455h-9.912v-9.884h9.384c1 0 1.855.154 2.555.463.691.3 1.255.7 1.7 1.2a4.52 4.52 0 01.946 1.71 7.27 7.27 0 01.291 2.046c0 .491-.072.891-.209 1.21h-.69l-.037.1zM15.42 52.286h.79v-5.72h9.285a9.637 9.637 0 013.628 1.637c1.073.79 1.782 1.718 2.119 2.755l.027.1h.636c.155.627.228 1.155.228 1.582 0 .737-.11 1.473-.319 2.182-.2.682-.536 1.3-1.009 1.837-.445.528-1.037.955-1.746 1.273-.709.319-1.555.473-2.61.473H15.42v-6.12z" fill="#000"></path></g><mask height="65" id="footer-logo-b" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-b)"><path d="M59.104 36.618a13.107 13.107 0 00-4.047-2.964 11.618 11.618 0 00-4.946-1.082h-.082v-.719h-.146c-1.873.028-3.637.428-5.246 1.183a13.424 13.424 0 00-4.247 3.11c-1.191 1.309-2.146 2.855-2.846 4.6-.691 1.746-1.046 3.638-1.046 5.629v.145h.828a14.06 14.06 0 00.355 3.065 13.78 13.78 0 001.009 2.855l.036.082h1.255l-.09-.21c-.41-.854-.747-1.8-1.001-2.8a12.368 12.368 0 01-.382-2.992h.827v-.145c0-1.6.282-3.137.837-4.547.555-1.409 1.31-2.664 2.264-3.728a10.816 10.816 0 013.337-2.518 9.767 9.767 0 014.092-.964h.136v-.864h.082c1.573 0 3.083.327 4.465.982a11.822 11.822 0 013.655 2.673c1.028 1.11 1.855 2.455 2.447 3.992.59 1.528.89 3.174.89 4.901 0 1.482-.218 2.901-.654 4.22a12.717 12.717 0 01-1.828 3.564h-.936l-.046.055a11.017 11.017 0 01-3.5 2.755 9.584 9.584 0 01-4.347 1.018h-.364v.9c-.373 0-.727-.027-1.055-.072-.4-.046-.79-.11-1.182-.182l-.163-.037v1.191l.118.019c.727.145 1.5.218 2.291.227v.718h.364c2.373 0 4.556-.582 6.492-1.727a13.786 13.786 0 004.738-4.647l.136-.218h-1.082a14.207 14.207 0 001.673-3.492c.428-1.337.646-2.782.646-4.292 0-1.882-.337-3.673-1.01-5.32a14.227 14.227 0 00-2.727-4.364z" fill="#000"></path></g><mask height="65" id="footer-logo-c" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-c)"><path d="M88.301 36.61a13.002 13.002 0 00-4.055-2.965 11.589 11.589 0 00-4.947-1.082h-.082v-.719h-.145c-1.873.028-3.637.428-5.247 1.182a13.424 13.424 0 00-4.246 3.11c-1.2 1.319-2.155 2.865-2.846 4.601-.691 1.737-1.046 3.628-1.046 5.629v.145h.818c.01 1.037.137 2.064.364 3.065.237 1.01.573 1.973 1.01 2.864l.036.082h1.264l-.1-.21a16.09 16.09 0 01-1-2.8 12.475 12.475 0 01-.382-2.992h.827v-.145c0-1.6.282-3.128.837-4.547.554-1.418 1.318-2.673 2.264-3.728a10.678 10.678 0 013.337-2.518 9.768 9.768 0 014.092-.964h.136v-.864h.073c1.573 0 3.082.327 4.465.982a11.823 11.823 0 013.655 2.673c1.037 1.119 1.855 2.455 2.446 3.983.591 1.528.891 3.173.891 4.901 0 1.491-.218 2.91-.655 4.22a12.37 12.37 0 01-1.827 3.564H87.3l-.045.054a11.308 11.308 0 01-3.501 2.765 9.583 9.583 0 01-4.347 1.018h-.363v.9a9.93 9.93 0 01-1.064-.072c-.41-.055-.8-.119-1.173-.182l-.173-.037v1.191l.118.019c.737.145 1.5.218 2.292.227v.718h.363c2.365 0 4.547-.582 6.493-1.727a13.813 13.813 0 004.746-4.647l.137-.218h-1.082a14.165 14.165 0 001.664-3.492c.427-1.327.645-2.773.645-4.292 0-1.882-.336-3.673-1-5.328a13.85 13.85 0 00-2.71-4.365z" fill="#000"></path></g><mask height="65" id="footer-logo-d" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-d)"><path d="M25.632 26.107c-.109.19-.3.373-.555.563a3.345 3.345 0 01-.363.228v-.582l-.4.182c-.846.382-1.564.645-2.146.782-.728.163-1.073.2-1.237.2h-.109a5.135 5.135 0 01-2.291-.519 6.342 6.342 0 01-1.91-1.418 6.848 6.848 0 01-1.328-2.082 6.807 6.807 0 01-.518-2.51v-.3l-.41.027c.028-.864.201-1.71.52-2.491a7.148 7.148 0 011.4-2.255 6.713 6.713 0 012.073-1.519 5.8 5.8 0 012.518-.564c.973 0 1.828.164 2.547.482.7.318 1.364.837 1.946 1.546l.081.1 1.373.036-.327-.472c-.71-1.01-1.537-1.746-2.455-2.165-.91-.418-2-.627-3.228-.627a7.114 7.114 0 00-2.964.636 7.816 7.816 0 00-2.42 1.737 8.304 8.304 0 00-1.645 2.592c-.373.91-.573 1.891-.61 2.955h-.381l.009.291a8.993 8.993 0 002.4 6.038 8.08 8.08 0 002.528 1.818 7.346 7.346 0 003.856.619c.264-.028.527-.073.8-.128.264-.054.527-.109.773-.172.255-.064.482-.119.691-.182l.882-.328v-.381c.127-.037.264-.1.418-.191.228-.137.455-.291.673-.464.21-.173.4-.364.6-.582.191-.21.337-.428.437-.628l.209-.409h-1.355l-.082.137z" fill="#000"></path></g><mask height="65" id="footer-logo-e" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-e)"><path d="M40.508 15.277a7.673 7.673 0 00-2.427-1.773 6.95 6.95 0 00-2.82-.646v-.427h-.29a7.584 7.584 0 00-3.137.709 7.875 7.875 0 00-2.537 1.864 8.834 8.834 0 00-1.7 2.746 9.168 9.168 0 00-.628 3.355v.291h.49c.02.564.092 1.11.21 1.628.145.618.355 1.2.6 1.719l.082.163h1.182l-.2-.409a9.214 9.214 0 01-.573-1.6 7.192 7.192 0 01-.209-1.491h.473v-.291c0-.919.154-1.783.473-2.583.318-.8.745-1.518 1.282-2.119a6.18 6.18 0 011.882-1.427 5.375 5.375 0 012.3-.537l.282-.009v-.49a5.736 5.736 0 012.356.554 6.725 6.725 0 012.073 1.51 7.03 7.03 0 011.391 2.264c.337.873.51 1.81.51 2.791 0 .846-.128 1.655-.373 2.4a6.944 6.944 0 01-.983 1.938h-.527l-.09.1a6.35 6.35 0 01-1.983 1.563 5.322 5.322 0 01-2.446.573h-.419v.519a5.19 5.19 0 01-.39-.037 9.393 9.393 0 01-.673-.109l-.337-.063v1.109l.228.045c.381.073.763.119 1.172.137v.418h.419c1.418 0 2.728-.345 3.892-1.037a8.357 8.357 0 002.837-2.773l.272-.436h-.627a8.64 8.64 0 00.8-1.774 8.44 8.44 0 00.391-2.564c0-1.136-.2-2.21-.609-3.182a8.034 8.034 0 00-1.619-2.62z" fill="#000"></path></g><mask height="65" id="footer-logo-f" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-f)"><path d="M50.329 27.77h-.391c-.682 0-1.291-.127-1.81-.372a3.941 3.941 0 01-1.29-1c-.346-.41-.62-.9-.82-1.464a5.82 5.82 0 01-.308-1.783l.018-9.856H44.6v9.865c.018.955.182 1.8.482 2.51.31.71.71 1.31 1.2 1.782a4.892 4.892 0 001.683 1.064 5.422 5.422 0 001.936.364c.255 0 .546-.027.855-.073l.246-.036v-1.11l-.346.073c-.109.018-.218.037-.327.037z" fill="#000"></path></g><mask height="65" id="footer-logo-g" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-g)"><path d="M78.09 27.77h-.391c-.682 0-1.291-.127-1.81-.372a3.859 3.859 0 01-1.3-1c-.346-.41-.618-.9-.818-1.464a5.81 5.81 0 01-.31-1.774l.019-9.856H55.667v9.466h.454c0 .336 0 .554-.009.654-.01.137-.01.237-.01.255-.072.71-.235 1.31-.49 1.8a4.3 4.3 0 01-1.01 1.273l-.1.091v1.337l.455-.318a5.149 5.149 0 001.482-1.655c.391-.682.637-1.51.755-2.51.01-.036.018-.09.027-.227.01-.091.01-.218.01-.382v-.328h.636v-7.274h6.12v4.574h.545v9.093h1.21V20.06h.527v-4.638h6.101v7.73c.019.954.173 1.79.482 2.51a5.41 5.41 0 001.21 1.781 4.892 4.892 0 001.682 1.064 5.422 5.422 0 001.937.364c.254 0 .536-.027.854-.073l.246-.036v-1.11l-.346.073a1.72 1.72 0 01-.345.046z" fill="#000"></path></g><mask height="65" id="footer-logo-h" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-h)"><path d="M83.427 22.76h.455c0 .337-.009.555-.009.655-.009.137-.009.227-.009.255-.073.709-.237 1.31-.491 1.8-.264.491-.6.919-1.01 1.273l-.1.091v1.337l.455-.319c.582-.409 1.082-.972 1.473-1.654.391-.682.646-1.51.755-2.51.01-.037.018-.091.027-.227.01-.091.01-.219.01-.373v-.328h.636v-9.465h-2.192v9.465z" fill="#000"></path></g><mask height="65" id="footer-logo-i" maskunits="userSpaceOnUse" style="mask-type:luminance" width="118" x="4" y="4"><path d="M121.5 4.72H4.5v63.56h117V4.72z" fill="#fff"></path></mask><g mask="url(#footer-logo-i)"><path d="M98.276 21.133c.491-.31.9-.682 1.228-1.1.318-.419.564-.873.718-1.383.155-.5.237-1 .237-1.49 0-.52-.091-1.028-.255-1.51a4.07 4.07 0 00-.755-1.328 3.748 3.748 0 00-1.254-.946c-.51-.245-1.1-.372-1.755-.372h-3.41v-.346h-5.065v11.485h.436v5.01h1.164v-5.01h.437v-2.365h4.928l3.983 7.384h1.473l-4.137-7.384h.282c.672-.118 1.254-.336 1.745-.645zm-8.265-6.438h3.019v-.455h3.41c.809 0 1.409.2 1.855.619.445.418.736.954.873 1.618.054.173.081.418.081.71 0 .363-.063.736-.2 1.109-.127.364-.309.69-.554 1-.246.3-.546.564-.9.782a3.803 3.803 0 01-1.2.473h-6.393v-5.856h.009z" fill="#000"></path></g><path d="M95.14 4.72v2.146h25.351v59.26H95.139v2.154H121.5V4.72H95.14zm-90.64 0v63.56h26.37v-2.155H5.51V6.865h25.36V4.72H4.5z" fill="#000"></path><path d="M103.014 42.983l10.848-9.73h-2.046L97.558 46.13V33.254H96.03v18.768h-.89v7.793h3.136v-7.793h-.718V48.02l4.419-4.056 5.02 6.875h1.664l-5.647-7.857zm9.238 11.157l-.045-.054h-1.055l-.564-.791h-1.664l.564.79h-1.155l3.992 5.73h3.956l-4.029-5.674zm1.392-40.89h-5.411v1.1h5.411v-1.1zm-9.575 13.666v-4.374h4.737v-.445h4.137v-1.228h-4.137v-.527h-4.737v-2.71h-.5v-3.283h1.909v-1.127h-3.119v4.41h-.564v11.52h12.131v-2.236h-9.857z" fill="#000"></path></svg>
+</a>
+<div class="cb-footer-socials">
+<a href="https://ru.pinterest.com/couturebookofficial/" style="margin: 0 3px;">
+<svg height="28" viewbox="291.5 291.5 1017 1017" width="28" xmlns="http://www.w3.org/2000/svg">
+<circle cx="800" cy="800" fill="#000" r="508.5"></circle>
+<path d="M606 1269C421.4 1192.6 291.5 1011.3 291.5 800C291.5 519.2 519.2 291.5 800 291.5C1080.8 291.5 1308.5 519.2 1308.5 800C1308.5 1080.8 1080.8 1308.5 800 1308.5C753.2 1308.5 708 1302.2 665 1289C685 1253 709 1176 721 1130L756 989C781 1020 816 1035 857 1035C996 1035 1065 904 1065 774C1065 637 969 541 816 541C638 541 535 660 535 789C535 857 556 909 613 935C628 943 633 935 637 920L642 899C645 887 644 882 636 872C619 851 610 825 610 794C610 698 682 608 804 608C911 608 969 673 969 762C969 880 917 967 845 967C802 967 773 934 781 894C793 844 817 787 817 753C817 723 801 693 765 693C718 693 688 741 688 796C688 830 699 850 699 860C699 867 692 891 687 911L622 1184C610 1231 606 1246 606 1269Z" fill="#fff"></path>
+</svg>
+</a>
+<a href="https://max.ru/id00131">
+<svg fill="none" height="28" viewbox="0 0 28 28" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.5142 0.0197544C5.17354 0.457079 -0.332278 7.02096 0.0155842 15.298C0.167524 18.921 1.61895 22.0384 1.96281 25.4768C2.05078 26.3675 1.79488 27.4669 2.81847 27.8561C4.07797 28.3335 6.0092 27.5311 7.06479 26.7968C7.42464 26.5521 7.76851 26.2672 8.0324 25.9142C9.12397 26.6404 10.1596 27.3425 11.459 27.6554C17.1808 29.0316 23.4503 25.8821 26.2372 20.8227C31.4751 11.318 24.3939 -0.549971 13.5142 0.0197544ZM10.2755 19.8558C9.82369 20.2089 9.38786 20.6904 8.88806 20.9672C8.16435 21.3564 7.94044 20.9511 7.66855 20.3092C6.81289 18.267 6.70893 14.7885 7.20873 12.65C7.88046 9.74119 10.1236 7.18144 13.2063 6.90862C16.3251 6.63178 19.22 8.22059 20.5274 11.0893C23.4223 17.4726 16.0132 23.7757 10.2755 19.8598V19.8558Z" fill="white"></path>
+</svg>
+</a>
+<a href="https://t.me/couturebooktg" rel="nofollow">
+<svg fill="none" height="32" viewbox="0 0 32 32" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 2C8.26613 2 2 8.26613 2 16C2 23.7339 8.26613 30 16 30C23.7339 30 30 23.7339 30 16C30 8.26613 23.7339 2 16 2ZM22.4919 11.5234C22.2831 13.7363 21.3685 19.1105 20.9056 21.5887C20.7081 22.6387 20.3242 22.9887 19.9516 23.0226C19.1387 23.096 18.5234 22.4863 17.7331 21.9669C16.5024 21.1597 15.8024 20.6573 14.6113 19.8669C13.2282 18.9581 14.1258 18.4556 14.9105 17.6371C15.1194 17.4226 18.6984 14.1653 18.7661 13.8718C18.7774 13.8323 18.7831 13.6968 18.6984 13.6234C18.6137 13.55 18.4952 13.5782 18.4105 13.5952C18.2863 13.6215 16.318 14.9218 12.5056 17.496C11.9487 17.8798 11.4425 18.0661 10.9871 18.0548C10.4847 18.0435 9.525 17.7726 8.80806 17.5411C7.93306 17.2589 7.23306 17.1065 7.29516 16.621C7.32527 16.3688 7.67339 16.111 8.33952 15.8476C12.4191 14.0712 15.1401 12.8989 16.5024 12.3306C20.3919 10.7161 21.1992 10.4339 21.7242 10.4226C21.8427 10.4226 22.0968 10.4508 22.2661 10.5863C22.3767 10.6835 22.4471 10.8183 22.4637 10.9645C22.4942 11.1491 22.5037 11.3366 22.4919 11.5234Z" fill="white"></path>
+</svg>
+</a>
+<a href="https://vk.com/couturebook" rel="nofollow">
+<svg fill="none" height="32" viewbox="0 0 32 32" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.96875 3.96875C2 5.9375 2 9.10625 2 15.4375V16.5625C2 22.8938 2 26.0625 3.96875 28.0312C5.9375 30 9.10625 30 15.4375 30H16.5625C22.8938 30 26.0625 30 28.0312 28.0312C30 26.0625 30 22.8938 30 16.5625V15.4375C30 9.10625 30 5.9375 28.0312 3.96875C26.0625 2 22.8938 2 16.5625 2H15.4375C9.10625 2 5.9375 2 3.96875 3.96875ZM6.725 10.5188H9.91875C10.025 15.8625 12.3813 18.125 14.25 18.5875V10.5188H17.2625V15.125C19.1062 14.925 21.0375 12.825 21.6938 10.5188H24.7062C24.4562 11.7125 23.9688 12.85 23.2625 13.85C22.5563 14.85 21.6563 15.6938 20.6063 16.325C21.775 16.9063 22.8063 17.725 23.6313 18.7375C24.4625 19.7437 25.0625 20.9125 25.4062 22.1688H22.0875C21.7875 21.0813 21.1625 20.1 20.3062 19.3625C19.4437 18.6187 18.3875 18.15 17.2625 18.0063V22.1688H16.9C10.5187 22.1688 6.875 17.7938 6.725 10.5188Z" fill="white"></path>
+</svg>
+</a>
+</div>
+<div class="cb-footer-yandex-widgets">
+<iframe frameborder="0" height="50" loading="lazy" src="https://yandex.ru/sprav/widget/rating-badge/78676151951?theme=dark" title="Рейтинг Couture Book на Яндекс Картах" width="150"></iframe>
+</div>
+<div class="cb-footer-subscribe">
+<!--<span>Будьте в курсе трендов и специальных предложений</span>
+          <a class="cb-button-link cb-button-link cb-button-link--white" href="#">Подписаться</a>-->
+</div>
+<hr class="cb-footer-line"/>
+<span class="cb-footer-copyright">Copyright © 2026 ИП Степанов Никита Дмитриевич</span>
+<a class="cb-footer-conf" href="https://couturebook.ru/agreement">Политика конфиденциальности</a>
+<span class="cb-footer-map" onclick="toogleSiteMap()" style="font-family: FontRegular; cursor:  pointer;">Карта сайта</span>
+<a class="cb-footer-deal" href="https://couturebook.ru/dogovor_cb.pdf">Договор оферты</a>
+<span class="cb-footer-requisites">ОГРН 315774600368630 и ИНН 774393827554</span>
+<span class="cb-footer-prohibition"><em>* Компания Meta (Facebook, Instagram) признана экстремистcкой
+            организацией в России</em></span>
+</div>
+</footer>
+  <svg class="hidden" height="0" width="0">
+<symbol fill="none" id="arrow-down" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 9L12 15L6 9" stroke="black"></path>
+</symbol>
+<symbol fill="none" id="arrow-up" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 15L12 9L18 15" stroke="black"></path>
+</symbol>
+</svg>
+
+  <script>
+    const header = document.querySelector('.cb-header');
+    const preheader = header.querySelector('.cb-prehead-menu');
+    const topMenu = header.querySelector('.cb-head-logo-user');
+    const mainMenu = header.querySelector('.cb-main-menu-level-one');
+
+    function updateHeaderLayout() {
+      const isDesktop = window.matchMedia('(min-width: 768px)').matches;
+      document.body.style.setProperty('--preheader-menu', `${preheader.clientHeight}px`);
+      document.body.style.setProperty('--head-logo-user', `${topMenu.clientHeight}px`);
+      document.body.style.setProperty('--header-height', `${isDesktop ? header.clientHeight : topMenu.clientHeight}px`);
+      mainMenu.style.setProperty('--padding-menu', `${(window.innerWidth - mainMenu.clientWidth) / 2}px`);
+
+      header.querySelectorAll('.cb-scrollbar').forEach((menu) => {
+        menu.classList.toggle('cb-scrollbar--horizontal', menu.offsetWidth < menu.scrollWidth);
+      });
+    }
+
+    function toogleSiteMap() {
+      document.querySelector('.cb-footer-map-site').classList.toggle('show-map-site');
+    }
+
+    const headerObserver = new ResizeObserver(updateHeaderLayout);
+    headerObserver.observe(header);
+    window.addEventListener('resize', updateHeaderLayout);
+    updateHeaderLayout();
+  </script>
+</body>
+</html>

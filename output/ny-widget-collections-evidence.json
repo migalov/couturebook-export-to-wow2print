@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-11-19T14:57:40.430Z",
+  "sources": [
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=legkaya-light%3B",
+      "label": "Легкая | Light",
+      "products": [
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-woman",
+        "/produkciya/kshs-wedding",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/kshs-travel",
+        "/produkciya/kshs-hf",
+        "/produkciya/kshs-tf",
+        "/produkciya/kshs-mf",
+        "/produkciya/kshs-lf",
+        "/produkciya/kshs-lifestyle-red"
+      ]
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=premium-premium%3B",
+      "label": "Премиум | Premium",
+      "products": [
+        "/produkciya/premium-happy-days",
+        "/produkciya/premium-love-in",
+        "/produkciya/premium-our-wedding-biege",
+        "/produkciya/premium-our-wedding-white",
+        "/produkciya/premium-our-wedding-silver",
+        "/produkciya/premium-simple-stories",
+        "/produkciya/premium-stories-about-us"
+      ]
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=nasledie-heritage%3B",
+      "label": "Наследие | Heritage",
+      "products": [
+        "/produkciya/heritage-1",
+        "/produkciya/heritage-3",
+        "/produkciya/heritage-2",
+        "/produkciya/heritage-4",
+        "/produkciya/heritage-5"
+      ]
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=klassika-classic%3B",
+      "label": "Классика | Classic",
+      "products": [
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/cbk-classic-emb6s",
+        "/produkciya/cbk-classic-emb7s",
+        "/produkciya/cbk-classic-emb8s",
+        "/produkciya/cbk-classic-emb9s",
+        "/produkciya/cbk-classic-emb10s",
+        "/produkciya/cbk-classic-emb11s"
+      ]
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=minimalizm-minimalism%3B",
+      "label": "Минимализм | Minimalism",
+      "products": [
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/cbk-mini-4",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/cbk-mini-6",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-mini-9"
+      ]
+    }
+  ],
+  "widget": {
+    "/produkciya/cbk-mini-8": "Коллекция Минимализм | Minimalism",
+    "/produkciya/cbk-mini-4": "Коллекция Минимализм | Minimalism",
+    "/produkciya/kshs-travel": "Коллекция Легкая | Light",
+    "/produkciya/cbk-mini-6": "Коллекция Минимализм | Minimalism",
+    "/produkciya/cbk-mini-2": "Коллекция Минимализм | Minimalism",
+    "/produkciya/heritage-1": "Коллекция Наследие | Heritage",
+    "/produkciya/cbk-classic-tree": "Коллекция Классика | Classic",
+    "/produkciya/premium-stories-about-us": "Коллекция Премиум | Premium",
+    "/produkciya/cbk-classic-emb5": "Коллекция Классика | Classic",
+    "/produkciya/premium-simple-stories": "Коллекция Премиум | Premium",
+    "/produkciya/cbk-classic-365": "Коллекция Классика | Classic",
+    "/produkciya/premium-happy-days": "Коллекция Премиум | Premium",
+    "/produkciya/cbk-classic-emb1": "Коллекция Классика | Classic",
+    "/produkciya/heritage-4": "Коллекция Наследие | Heritage",
+    "/produkciya/kshs-lifestyle-red": "Коллекция Легкая | Light"
+  }
+}

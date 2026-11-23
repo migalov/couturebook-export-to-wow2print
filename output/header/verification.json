@@ -1,0 +1,84 @@
+{
+  "report": [
+    {
+      "width": 320,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 360,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 640,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 767,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 800,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 992,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "menus": "pass",
+      "escape": "pass",
+      "focus": "pass"
+    }
+  ],
+  "errors": [],
+  "outsideClick": true,
+  "resizeReset": true
+}

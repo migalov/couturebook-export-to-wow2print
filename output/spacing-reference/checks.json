@@ -1,0 +1,382 @@
+[
+  {
+    "width": 1920,
+    "documentWidth": 1920,
+    "sections": [
+      {
+        "id": "hero",
+        "top": 176,
+        "height": 904,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-path",
+        "top": 1080,
+        "height": 474.90625,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-steps",
+        "top": 1554.90625,
+        "height": 651.703125,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-gift",
+        "top": 2206.609375,
+        "height": 410,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-calc",
+        "top": 2616.609375,
+        "height": 1023.875,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-inc",
+        "top": 3640.484375,
+        "height": 493.5,
+        "paddingTop": 0,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-team",
+        "top": 4133.984375,
+        "height": 620,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-rev",
+        "top": 4753.984375,
+        "height": 984.5,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-form",
+        "top": 5738.484375,
+        "height": 1222.9375,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-more",
+        "top": 6961.421875,
+        "height": 702.90625,
+        "paddingTop": 0,
+        "paddingBottom": 112
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "documentWidth": 390,
+    "sections": [
+      {
+        "id": "hero",
+        "top": 81,
+        "height": 890.90625,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-path",
+        "top": 971.90625,
+        "height": 578.765625,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-steps",
+        "top": 1550.671875,
+        "height": 1088.4375,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-gift",
+        "top": 2639.109375,
+        "height": 768.3125,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-calc",
+        "top": 3407.421875,
+        "height": 1235.328125,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-inc",
+        "top": 4642.75,
+        "height": 756.09375,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-team",
+        "top": 5398.84375,
+        "height": 842.9375,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-rev",
+        "top": 6241.78125,
+        "height": 867.109375,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-form",
+        "top": 7108.890625,
+        "height": 1642.96875,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-more",
+        "top": 8751.859375,
+        "height": 1224.4375,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "documentWidth": 768,
+    "sections": [
+      {
+        "id": "hero",
+        "top": 0,
+        "height": 1146.78125,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-path",
+        "top": 1146.78125,
+        "height": 421.90625,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-steps",
+        "top": 1568.6875,
+        "height": 881.90625,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-gift",
+        "top": 2450.59375,
+        "height": 652.796875,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-calc",
+        "top": 3103.390625,
+        "height": 1362.328125,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-inc",
+        "top": 4465.71875,
+        "height": 614.28125,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-team",
+        "top": 5080,
+        "height": 906.46875,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-rev",
+        "top": 5986.46875,
+        "height": 879.296875,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-form",
+        "top": 6865.765625,
+        "height": 1413.984375,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-more",
+        "top": 8279.75,
+        "height": 1248.8125,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "documentWidth": 320,
+    "sections": [
+      {
+        "id": "hero",
+        "top": 82,
+        "height": 925.5625,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-path",
+        "top": 1007.5625,
+        "height": 675.71875,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-steps",
+        "top": 1683.28125,
+        "height": 1356.15625,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-gift",
+        "top": 3039.4375,
+        "height": 788.3125,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-calc",
+        "top": 3827.75,
+        "height": 1242.828125,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-inc",
+        "top": 5070.578125,
+        "height": 938.1875,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-team",
+        "top": 6008.765625,
+        "height": 900.265625,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-rev",
+        "top": 6909.03125,
+        "height": 939.109375,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-form",
+        "top": 7848.140625,
+        "height": 1742.765625,
+        "paddingTop": 56,
+        "paddingBottom": 56
+      },
+      {
+        "id": "h-more",
+        "top": 9590.90625,
+        "height": 1344.4375,
+        "paddingTop": 0,
+        "paddingBottom": 56
+      }
+    ]
+  },
+  {
+    "width": 901,
+    "documentWidth": 901,
+    "sections": [
+      {
+        "id": "hero",
+        "top": 158,
+        "height": 922,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-path",
+        "top": 1080,
+        "height": 517.90625,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-steps",
+        "top": 1597.90625,
+        "height": 720.703125,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-gift",
+        "top": 2318.609375,
+        "height": 556.390625,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-calc",
+        "top": 2875,
+        "height": 1047.875,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-inc",
+        "top": 3922.875,
+        "height": 581.5,
+        "paddingTop": 0,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-team",
+        "top": 4504.375,
+        "height": 650.125,
+        "paddingTop": 0,
+        "paddingBottom": 0
+      },
+      {
+        "id": "h-rev",
+        "top": 5154.5,
+        "height": 1080.5,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-form",
+        "top": 6235,
+        "height": 1277.3125,
+        "paddingTop": 112,
+        "paddingBottom": 112
+      },
+      {
+        "id": "h-more",
+        "top": 7512.3125,
+        "height": 702.90625,
+        "paddingTop": 0,
+        "paddingBottom": 112
+      }
+    ]
+  }
+]
