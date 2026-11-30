@@ -1,0 +1,976 @@
+<div class="content-html-source">
+	<div class="cb-travel cb-landing-page-v3">
+		<style>
+			.container.page-full-container:has(> .content-html-source > .cb-travel) { max-width: none; }
+			.container.container-breadcrumb {display:none}
+			.cb-travel {
+				--color-brown: #ab9371;
+				--color-black: #231f20;
+				--color-gray-3: #d7d9d9;
+				--color-gray-4: #f2f3f3;
+				--color-gray-5: #848381;
+				--global-gap: clamp(1rem, .8494rem + .6426vw, 1.5rem);
+				--font-unique: "TT Livret Display", Georgia, serif;
+				display: flex;
+				flex-direction: column;
+				gap: clamp(3rem, 2.6667rem + 1.4815vw, 4rem);
+				color: var(--color-black);
+				font: 16px/1.5 FontRegular, Arial, sans-serif;
+			}
+			.cb-travel *, .cb-travel *::before, .cb-travel *::after { box-sizing: border-box; }
+			.cb-travel :is(h1,h2,h3,ul,ol,figure) { margin: 0; }
+			.cb-travel img { display: block; max-width: 100%; }
+			.cb-travel :is(h1,h2,h3) { font-family: Font2Regular, Georgia, serif !important; font-weight: 400; line-height: 1.2; color: inherit; }
+			.cb-travel h1 { font-size: clamp(2rem, 1.466rem + 1.212vw, 2.6rem); }
+			.cb-travel h2 { font-family: var(--font-unique) !important; font-size: clamp(1.75rem, 1.466rem + 1.212vw, 2.2rem); font-weight: 300; }
+			.cb-travel :is(h1,h2,h3) em { font-family: var(--font-unique) !important; font-style: italic; font-weight: 300; }
+			.cb-travel .container { width: 100%; max-width: 1405px; padding-inline: var(--global-gap); margin-inline: auto; }
+			.cb-travel .cb-head-section { display: flex; flex-direction: column; align-items: center; gap: 1rem; max-width: var(--max-width,606px); margin-inline: auto; text-align: center; }
+			.cb-travel .cb-head-section :is(h1,h2) { margin: .5em 0; }
+			.cb-travel .cb-head-section h1 { font-weight: 300; font-family: var(--font-unique) !important; }
+			.cb-travel .cb-head-section p { color: var(--color-gray-5); }
+			.cb-travel .cb-hero-caption { position: relative; display: inline-block; max-width: calc(100% - 100px); font-size: clamp(.625rem,.537rem + .3756vw,.875rem); letter-spacing: .19em; text-transform: uppercase; color: var(--color-brown); text-align: center; }
+			.cb-travel .cb-hero-caption::before, .cb-travel .cb-hero-caption::after { position: absolute; top: 50%; content: ""; width: 3rem; height: 1px; background: var(--color-brown); }
+			.cb-travel .cb-hero-caption::before { right: calc(100% + 1.5rem); }
+			.cb-travel .cb-hero-caption::after { left: calc(100% + 1.5rem); }
+			.cb-travel .cb-hero-section { display: grid; grid-template-columns: calc(50% + var(--global-gap)) 1fr; background: var(--color-gray-3); height: calc(100dvh - var(--header-height,176px)); min-height: 0; }
+			.cb-travel .cb-hero-picture { position: relative; display: block; min-width: 0; min-height: 0; }
+			.cb-travel .cb-hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+			.cb-travel .cb-hero-content { display: grid; align-content: safe center; gap: 2rem; padding: clamp(24px,5dvh,56px) clamp(24px,4.4vw,56px); min-width: 0; min-height: 0; overflow-y: auto; text-align: center; }
+			.cb-travel .cb-buttons-group-v2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+			.cb-travel .cb-button-v2 { display: inline-flex; align-items: center; justify-content: center; padding: 1em 1.25em; font-size: clamp(1rem,.9623rem + .1606vw,1.125rem); line-height: 1.4; letter-spacing: .04em; text-align: center; text-transform: uppercase; text-decoration: none; color: inherit; }
+			.cb-travel .cb-button-v2--primary { background: var(--color-brown); color: white; }
+			.cb-travel .cb-button-v2--white { background: white; border: 1px solid white; }
+			.cb-travel .cb-button-v2--black { background: var(--color-black); color: white; }
+			.cb-travel .cb-button-v2:hover { opacity: .8; text-decoration: none; }
+			.cb-travel .cb-section-links { margin-top: calc(-1 * clamp(3rem,2.6667rem + 1.4815vw,4rem)); background: var(--color-gray-4); padding: clamp(2rem,1.3976rem + 2.5703vw,4rem) 0; }
+			.cb-travel .cb-section-links__list { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(.5rem,.2741rem + .9639vw,1.25rem); padding: 0; max-width: 1200px; list-style: none; }
+			.cb-travel .cb-section-links__list a { display: inline-block; padding: .5em; color: inherit; border-bottom: 1px solid transparent; text-decoration: none; }
+			.cb-travel .cb-section-links__list a:hover { border-color: currentColor; }
+			.cb-travel .travel-numbers { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; padding: 0; margin-top: 32px; list-style: none; }
+			.cb-travel .travel-numbers li { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: 24px; background: var(--color-gray-4); }
+			.cb-travel .travel-numbers li>span { margin-bottom: 16px; font: 72px/1 Font2Regular,Georgia,serif; color: var(--color-brown); }
+			.cb-travel .travel-numbers h3 { margin-bottom: 10px; font: 18px/1.4 FontRegular,Arial,sans-serif !important; }
+			.cb-travel .travel-numbers p { font-size: 15px; line-height: 1.5; color: var(--color-gray-5); }
+			.cb-travel .cb-features-section { display: flex; flex-direction: column; gap: 2rem; margin-inline: var(--global-gap); }
+			.cb-travel .cb-features-list { display: flex; gap: var(--global-gap); }
+			.cb-travel .cb-feature-item { flex: 1; min-width: 0; padding: 1rem; transition: color .3s, background .3s; }
+			.cb-travel .cb-feature-item img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+			.cb-travel .cb-feature-item__head { margin: .75rem 0; }
+			.cb-travel .cb-feature-item h3 { font: 15px/1.4 FontRegular,Arial,sans-serif !important; }
+			.cb-travel .cb-feature-item p { font-size: 12px; opacity: 0; transition: opacity .3s; }
+			.cb-travel .cb-feature-item:hover { color: white; background: var(--color-black); }
+			.cb-travel .cb-feature-item:hover p { opacity: 1; }
+			.cb-travel .cb-steps-section-v2__list { display: grid; gap: var(--global-gap); padding: 0; margin-top: 48px; list-style: none; }
+			.cb-travel .cb-steps-section-v2__list li { display: flex; flex-direction: column; gap: .5rem; padding: 2rem 1.5rem; background: var(--color-gray-4); }
+			.cb-travel .cb-steps-section-v2__list h3 { font: 20px/1.4 FontRegular,Arial,sans-serif !important; }
+			.cb-travel .cb-steps-section-v2__list :is(img, .travel-audience__icon, .travel-doubts__icon) { display: block; flex-shrink: 0; width: 40px; height: 40px; object-fit: contain; margin-bottom: 4px; }
+			.cb-travel .travel-audience { grid-template-columns: repeat(4,minmax(0,1fr)); }
+			.cb-travel .travel-doubts { grid-template-columns: repeat(2,minmax(0,1fr)); }
+			.cb-travel .travel-why { padding: 3.5rem var(--global-gap); background: var(--color-gray-4); }
+			.cb-travel .cb-categories-lists { display: flex; flex-direction: column; gap: 3rem; }
+			.cb-travel .cb-categories-lists-inner { background: var(--color-brown); }
+			.cb-travel .cb-categories-lists-inner .container { padding-block: 4rem 5rem; }
+			.cb-travel .travel-occasions-viewport { position: relative; min-width: 0; }
+			.cb-travel .cb-category-list { display: flex; gap: var(--global-gap); padding: 0; margin: 0; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+			.cb-travel .cb-category-list::-webkit-scrollbar { display: none; }
+			.cb-travel .cb-category-list li { flex: 0 0 calc((100% - 3 * var(--global-gap))/4); min-width: 0; aspect-ratio: 5/4; background: var(--bg) center/cover; scroll-snap-align: start; }
+			.cb-travel .cb-category-list .travel-occasions-caption { display: flex; align-items: flex-end; height: 100%; padding: 1rem; background: linear-gradient(transparent 45%,#0007); color: white; text-decoration: none; }
+			.cb-travel .cb-category-list .travel-occasions-caption span { max-width: 14ch; font-size: 15px; line-height: 1.4; }
+			.cb-travel .cb-category-list:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+			.cb-travel .travel-occasions-arrow { position: absolute; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #ffffff80; border-radius: 50%; background: #231f20c9; color: white; cursor: pointer; transition: opacity .2s, background .2s; }
+			.cb-travel .travel-occasions-arrow--prev { left: 8px; }
+			.cb-travel .travel-occasions-arrow--next { right: 8px; }
+			.cb-travel .travel-occasions-arrow:hover:not(:disabled) { background: var(--color-black); }
+			.cb-travel .travel-occasions-arrow:disabled { opacity: .35; cursor: default; }
+			.cb-travel .travel-occasions-arrow:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+			.cb-travel .travel-occasions-arrow[hidden], .cb-travel .travel-occasions-progress[hidden] { display: none; }
+			.cb-travel .travel-occasions-progress { position: relative; height: 1px; margin-top: 28px; background: #ffffff4d; }
+			.cb-travel .travel-occasions-progress-thumb { position: absolute; inset: 0 auto 0 0; height: 1px; background: white; }
+			.cb-travel .travel-club { display: flex; flex-direction: column; align-items: center; gap: 32px; }
+			.cb-travel .cb-hero-metrics { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 30px; max-width: 900px; width: 100%; list-style: none; padding: 0; text-align: center; }
+			.cb-travel .cb-hero-metrics li { display: flex; flex-direction: column; gap: 8px; }
+			.cb-travel .cb-hero-metrics__percent { font: clamp(1.75rem,1.466rem + 1.212vw,2.2rem)/1.1 Font2Regular,Georgia,serif; color: var(--color-brown); }
+			.cb-travel .travel-service-action { padding: 40px var(--global-gap); }
+			.cb-travel .cb-steps-form-bitrix { display: grid; gap: 2rem; padding: 2rem 0; background: var(--color-gray-4); }
+			.cb-travel .cb-steps-form-bitrix > .cb-head-section { padding-inline: var(--global-gap); }
+			.cb-travel .cb-steps-form-bitrix__container { display: grid; }
+			.cb-travel .cb-steps-form-bitrix__steps, .cb-travel .cb-steps-form-bitrix__form { min-width: 0; }
+			.cb-travel .cb-steps-form-bitrix__steps > h3 { font-size: clamp(1.9rem,1.957rem - .242vw,1.75rem); }
+			.cb-travel .cb-steps-form-bitrix .cb-steps-section-v2__list { display: flex; flex-direction: column; gap: var(--global-gap); margin-top: 48px; }
+			.cb-travel .cb-steps-form-bitrix .cb-steps-section-v2__list li { padding: 2rem 1.5rem; background: white; }
+			.cb-travel .cb-steps-form-bitrix .cb-steps-section-v2__list li > span { font: 300 6rem/.8 var(--font-unique); color: var(--color-brown); }
+			.cb-travel .cb-steps-form-bitrix .cb-steps-section-v2__list h3 { font: 20px/1.2 FontRegular,Arial,sans-serif !important; }
+			.cb-travel .cb-steps-form-bitrix .cb-steps-section-v2__list p { font-size: 16px; }
+			.cb-travel .cb-steps-form-bitrix .b24-form-field-layout-section { font-size: .875rem; }
+			.cb-travel .cb-steps-form-bitrix .b24-form-header { border-bottom: none; }
+			.cb-travel .cb-steps-form-bitrix .b24-form-state-container .b24-form-success { background-color: var(--color-brown); }
+			@media (min-width: 768px) {
+				.cb-travel .cb-steps-form-bitrix__container { grid-template-columns: 1rem 4fr 1fr 5fr 1rem; }
+			}
+			@media (min-width: 992px) {
+				.cb-travel .cb-steps-form-bitrix__container { grid-template-columns: 1fr 4fr 1fr 5fr 1fr; }
+			}
+			.cb-travel .ny-faq { width: min(940px,calc(100% - 48px)); margin-inline: auto; }
+			.cb-travel .ny-faq .cb-head-section { margin-bottom: 30px; }
+			.cb-travel .ny-faq-list { border-top: 1px solid #d6d2ce; }
+			.cb-travel .ny-faq details { border-bottom: 1px solid #d6d2ce; }
+			.cb-travel .ny-faq summary { display: grid; grid-template-columns: minmax(0,1fr) 24px; align-items: center; gap: 16px; padding: 16px 4px; font-size: clamp(16px,1.3vw,20px); line-height: 1.35; list-style: none; cursor: pointer; }
+			.cb-travel .ny-faq summary::-webkit-details-marker { display: none; }
+			.cb-travel .ny-faq summary:hover, .cb-travel .ny-faq details[open]>summary { color: var(--color-brown); }
+			.cb-travel .ny-faq-arrow { justify-self: center; width: 10px; height: 10px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; color: var(--color-brown); transform: translateY(-2px) rotate(45deg); }
+			.cb-travel .ny-faq details[open] .ny-faq-arrow { transform: translateY(2px) rotate(225deg); }
+			.cb-travel .ny-faq-answer { max-width: 73ch; padding: 0 4px 20px; color: var(--color-gray-5); }
+			.cb-travel .cb-seo { margin-top: 0 !important; }
+			.cb-travel .cb-seo-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+			.cb-travel .cb-seo h2 { margin-block: 20px 12px; font: 300 20px/1.3 var(--font-unique) !important; }
+			.cb-travel .cb-seo p, .cb-travel .cb-seo li { font-size: 14px; line-height: 1.6; margin-bottom: 14px; }
+			.cb-travel .cb-seo ul { padding-left: 20px; }
+			@media (max-width: 991.99px) {
+				.cb-travel .cb-hero-content { padding: 2.5rem 2rem; }
+				.cb-travel .cb-buttons-group-v2 { grid-template-columns: 1fr; }
+				.cb-travel .travel-audience { grid-template-columns: repeat(2,minmax(0,1fr)); }
+			}
+			@media (max-width: 767.99px) {
+				.cb-travel { gap: 48px; }
+				.cb-travel .cb-hero-section { display: flex; flex-direction: column; height: auto; min-height: calc(100svh - var(--header-height,81px)); }
+				.cb-travel .cb-hero-picture { width: 100%; height: 44svh; min-height: 260px; }
+				.cb-travel .cb-hero-content { width: 100%; padding: 32px 24px 40px; gap: 24px; }
+				.cb-travel .cb-hero-caption { max-width: calc(100% - 64px); }
+				.cb-travel .cb-hero-caption::before,.cb-travel .cb-hero-caption::after { width: 24px; }
+				.cb-travel .cb-hero-caption::before { right: calc(100% + 12px); }
+				.cb-travel .cb-hero-caption::after { left: calc(100% + 12px); }
+				.cb-travel .cb-hero-section h1 { font-size: 28px; }
+				.cb-travel .cb-hero-section p { font-size: 14px; }
+				.cb-travel .cb-section-links { margin-top: -48px; padding-inline: 16px; }
+				.cb-travel .cb-section-links .cb-head-section { gap: 16px; margin-bottom: 20px; }
+				.cb-travel .cb-section-links h2 { margin: 0; }
+				.cb-travel .cb-section-links__list { gap: 8px; font-size: 13px; }
+				.cb-travel .cb-section-links__list a { padding: 6px 8px; border: 1px solid var(--color-gray-5); font-size: inherit; line-height: 1.4; text-align: center; }
+				.cb-travel .travel-numbers { grid-template-columns: 1fr; gap: 16px; }
+				.cb-travel .travel-numbers li { padding: 20px; }
+				.cb-travel .travel-numbers li>span { font-size: 20px; margin-bottom: 16px; }
+				.cb-travel .travel-numbers h3 { font-size: 16px !important; }
+				.cb-travel .travel-numbers p { font-size: 13px; }
+				.cb-travel .cb-features-list { overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 0 16px; }
+				.cb-travel .cb-feature-item { flex: 0 0 75%; scroll-snap-align: start; }
+				.cb-travel .cb-feature-item p { opacity: 1; }
+				.cb-travel .cb-steps-section-v2__list { margin-top: 28px; gap: 12px; }
+				.cb-travel .cb-steps-section-v2__list li { padding: 20px 16px; }
+				.cb-travel .cb-steps-section-v2__list h3 { font-size: 16px !important; }
+				.cb-travel .cb-steps-section-v2__list p { font-size: 13px; }
+				.cb-travel .travel-doubts { grid-template-columns: 1fr; }
+				.cb-travel .cb-categories-lists-inner .container { padding: 84px 16px 78px; }
+				.cb-travel .travel-occasions-viewport { margin-right: -16px; }
+				.cb-travel .cb-category-list { gap: 24px; padding-right: 16px; scroll-padding-right: 16px; }
+				.cb-travel .cb-category-list li { flex-basis: clamp(144px,41.026vw,190px); aspect-ratio: 4/5; }
+				.cb-travel .cb-category-list .travel-occasions-caption { padding: 16px; }
+				.cb-travel .cb-category-list .travel-occasions-caption span { font-size: 14px; }
+				.cb-travel .travel-occasions-arrow { display: none; }
+				.cb-travel .cb-hero-metrics { grid-template-columns: 1fr 1fr; }
+				.cb-travel .cb-seo-wrap { grid-template-columns: 1fr; gap: 0; }
+			}
+			@media (prefers-reduced-motion: reduce) {
+				.cb-travel * { transition: none !important; }
+			}
+		</style>
+		<section class="cb-hero-section" aria-labelledby="travel-title">
+			<picture class="cb-hero-picture">
+				<img src="https://static0.wow2print.com/storage/1619/content/image/8844018216b0955767c3a08.05038687.webp" alt="Путешественница с красной фотокнигой на ступенях у колонны" width="810" height="1080" class="cb-hero-image" fetchpriority="high" />
+			</picture>
+			<div class="cb-hero-content">
+				<div class="cb-head-section" style="--max-width: 606px"><span class="cb-hero-caption">Для travel &amp; landscape фотографов</span>
+					<h1 id="travel-title">Показывайте <em>путешествие,</em><br />а не просто отдельные кадры
+					</h1>
+					<p>Фотокниги COUTURE BOOK позволяют фотографам превращать серии о путешествиях, природе и местах в авторские издания — для клиентов, учеников, брендов и собственного портфолио
+					</p>
+				</div>
+				<div class="cb-buttons-group-v2"><a class="cb-button-v2 cb-button-v2--primary" href="#questionnaire">Вступить в COUTURE CLUB</a><a class="cb-button-v2 cb-button-v2--white" href="https://couturebook.ru/fotoknigi">Создать фотокнигу</a>
+				</div>
+			</div>
+		</section>
+		<section class="cb-section-links">
+			<div class="cb-head-section" style="--max-width: 100%"><span class="cb-hero-caption">Экономим ваше время</span>
+				<h2>Если <em>коротко</em>
+				</h2>
+			</div>
+			<nav aria-label="Разделы страницы">
+				<ul class="cb-section-links__list container">
+					<li><a href="#travel-value">Зачем фотографу фотокнига</a>
+					</li>
+					<li><a href="#travel-audience">Кому подходит</a>
+					</li>
+					<li><a href="#travel-doubts">4 главных сомнения</a>
+					</li>
+					<li><a href="#travel-books">Фотокниги</a>
+					</li>
+					<li><a href="#travel-income">Дополнительный доход</a>
+					</li>
+					<li><a href="#travel-occasions">Поводы для фотокниги</a>
+					</li>
+					<li><a href="#travel-club">Программа привилегий для фотографов</a>
+					</li>
+					<li><a href="#travel-faq">FAQ</a>
+					</li>
+				</ul>
+			</nav>
+		</section>
+		<section id="travel-value" class="travel-number-section container">
+			<div class="cb-head-section" style="--max-width: 606px"><span class="cb-hero-caption">Ваша выгода</span>
+				<h2>Зачем фотографу <em>фотокнига</em>
+				</h2>
+			</div>
+			<ol class="travel-numbers">
+				<li><span>01</span>
+					<h3>Более высокий средний чек
+					</h3>
+					<p>Добавляйте издание к фототуру, съемке или коммерческому проекту
+					</p>
+				</li>
+				<li><span>02</span>
+					<h3>Собственный авторский продукт
+					</h3>
+					<p>Соберите свою серию в издание, которое можно продавать, дарить или использовать как портфолио
+					</p>
+				</li>
+				<li><span>03</span>
+					<h3>Вау‑эффект для клиентов
+					</h3>
+					<p>Клиент получает не папку с файлами, а осязаемую историю путешествия
+					</p>
+				</li>
+			</ol>
+		</section>
+		<section id="travel-income" class="cb-features-section">
+			<div class="cb-head-section" style="--max-width: 606px"><span class="cb-hero-caption">Дополнительный доход</span>
+				<h2>Как зарабатывать <em>не только на съемке</em>
+				</h2>
+			</div>
+			<div class="cb-features-list container">
+				<article class="cb-feature-item"><img src="https://static0.wow2print.com/storage/1619/content/image/21227669386b095729b74c13.70318486.webp" alt="Путешественница на фоне заснеженных гор" width="277" height="350" loading="lazy" />
+					<div class="cb-feature-item__head">
+						<h3>Фототур
+						</h3>
+					</div>
+					<p>Книга становится продолжением поездки и дополнительным продуктом для участников
+					</p>
+				</article>
+				<article class="cb-feature-item"><img src="https://static0.wow2print.com/storage/1619/content/image/18806286206b09572abe4bf7.50747542.webp" alt="Портрет путешественницы у светлой стены" width="277" height="350" loading="lazy" />
+					<div class="cb-feature-item__head">
+						<h3>Travel‑съемка
+						</h3>
+					</div>
+					<p>Вместо цифрового потока файлов клиент получает персональную историю путешествия
+					</p>
+				</article>
+				<article class="cb-feature-item"><img src="https://static0.wow2print.com/storage/1619/content/image/17912535956b09572a63ed02.38101579.webp" alt="Команда готовит модель к коммерческой фотосъемке" width="277" height="350" loading="lazy" />
+					<div class="cb-feature-item__head">
+						<h3>Коммерческий проект
+						</h3>
+					</div>
+					<p>Презентационное или подарочное издание о месте или проекте для travel‑бренда
+					</p>
+				</article>
+				<article class="cb-feature-item"><img src="https://static0.wow2print.com/storage/1619/content/image/4539758716b09572a0302b7.35257773.webp" alt="Фотограф с камерой на штативе снимает морской пейзаж" width="277" height="350" loading="lazy" />
+					<div class="cb-feature-item__head">
+						<h3>Авторская серия
+						</h3>
+					</div>
+					<p>Своя серия становится авторской книгой — для портфолио, подарка или коллекционного тиража
+					</p>
+				</article>
+				<article class="cb-feature-item"><img src="https://static0.wow2print.com/storage/1619/content/image/11688407916b09572b1e8d51.57271468.webp" alt="Практическое занятие по фотографии в студии" width="277" height="350" loading="lazy" />
+					<div class="cb-feature-item__head">
+						<h3>Обучение
+						</h3>
+					</div>
+					<p>Визуальный учебник и демонстрация авторского метода, который можно подарить ученикам
+					</p>
+				</article>
+			</div>
+		</section>
+		<section id="travel-audience" class="container">
+			<div class="cb-head-section" style="--max-width: 606px"><span class="cb-hero-caption">Для вас</span>
+				<h2>Кому <em>подходит</em>
+				</h2>
+			</div>
+			<ul class="cb-steps-section-v2__list travel-audience">
+				<li>
+					<svg class="travel-audience__icon" aria-hidden="true" focusable="false" width="40" height="31" viewBox="0 0 40 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M27.3183 12.51C29.4016 13.7267 33.2683 12.21 32.3183 9.17666C31.3183 5.74332 27.3183 6.87666 26.4683 7.84332C25.9904 8.58355 25.8123 9.47797 25.9702 10.3448C26.1281 11.2116 26.6101 11.9858 27.3183 12.51ZM27.9183 8.75999C28.085 8.60999 30.3516 7.09332 30.6516 9.54332C30.668 9.68271 30.6549 9.82398 30.613 9.95795C30.5712 10.0919 30.5017 10.2156 30.4089 10.3209C30.3162 10.4262 30.2023 10.5109 30.0747 10.5693C29.9471 10.6277 29.8086 10.6586 29.6683 10.66C28.2683 10.96 28.0016 10.56 27.8016 9.67666C27.7016 9.22666 27.685 8.92666 27.9183 8.75999Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M11.6666 17.71C12.3751 18.2215 12.8828 18.9644 13.1019 19.8103C13.321 20.6563 13.2377 21.5522 12.8666 22.3433C12.7971 22.4865 12.7811 22.6498 12.8215 22.8037C12.8619 22.9576 12.956 23.092 13.0869 23.1825C13.2177 23.2731 13.3766 23.3139 13.5349 23.2975C13.6932 23.2812 13.8404 23.2087 13.9499 23.0933C14.5023 22.5335 14.9002 21.84 15.1046 21.0805C15.3091 20.321 15.3132 19.5215 15.1166 18.76C14.9947 18.3447 14.7819 17.9617 14.4936 17.6388C14.2053 17.316 13.8488 17.0613 13.4499 16.8933C14.1288 17.0448 14.7845 17.2858 15.3999 17.61C18.6166 19.0767 18.4999 20.6767 19.3999 20.0767C19.5473 19.981 19.651 19.8311 19.6885 19.6595C19.7259 19.4878 19.6941 19.3083 19.5999 19.16C19.2108 18.1693 18.5902 17.2862 17.7899 16.5845C16.9896 15.8828 16.0329 15.3829 14.9999 15.1267C15.938 14.3341 17.0435 13.7643 18.2332 13.46C18.3285 13.4752 18.4259 13.4695 18.5187 13.4435C18.6115 13.4174 18.6976 13.3714 18.771 13.3088C18.8444 13.2463 18.9033 13.1685 18.9437 13.0809C18.9841 12.9934 19.005 12.8981 19.005 12.8017C19.005 12.7052 18.9841 12.6099 18.9437 12.5224C18.9033 12.4348 18.8444 12.357 18.771 12.2945C18.6976 12.2319 18.6115 12.1859 18.5187 12.1599C18.4259 12.1338 18.3285 12.1281 18.2332 12.1433C16.8223 11.9537 15.3903 12.2791 14.1999 13.06C14.4591 12.2518 14.4258 11.3782 14.1059 10.5921C13.786 9.80604 13.1998 9.15748 12.4499 8.75998C12.3842 8.70527 12.3085 8.66402 12.2268 8.63859C12.1452 8.61317 12.0594 8.60407 11.9743 8.6118C11.8892 8.61954 11.8064 8.64397 11.7308 8.68369C11.6551 8.72342 11.588 8.77766 11.5332 8.84332C11.4785 8.90898 11.4373 8.98477 11.4118 9.06638C11.3864 9.14798 11.3773 9.23379 11.3851 9.31891C11.3928 9.40403 11.4172 9.48679 11.4569 9.56247C11.4967 9.63815 11.5509 9.70527 11.6166 9.75999C12.9332 11.1933 11.8999 12.86 11.0999 14.8433C9.61657 12.9933 7.59991 12.21 4.16657 13.41C3.99639 13.4453 3.84723 13.5469 3.7519 13.6922C3.65657 13.8375 3.62288 14.0148 3.65824 14.185C3.6936 14.3552 3.79512 14.5043 3.94046 14.5997C4.0858 14.695 4.26306 14.7287 4.43324 14.6933C6.58328 14.5708 8.71425 15.1562 10.4999 16.36C8.58928 17.375 7.04342 18.9614 6.07827 20.8977C5.11312 22.8339 4.7769 25.0233 5.11657 27.16C5.23324 27.6433 6.23324 27.4767 6.11657 26.9267C6.16538 25.0415 6.70241 23.2013 7.6752 21.5859C8.64799 19.9704 10.0232 18.6349 11.6666 17.71Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M39.5169 17.2434C40.1503 8.57676 39.8336 9.62675 40.0003 4.12675C40.0836 1.09342 39.3503 1.22675 38.7503 1.39342C27.3169 4.02675 12.7336 4.36009 1.83359 0.0434213C1.75851 0.012205 1.67759 -0.00248694 1.59632 0.000343418C1.51506 0.00317378 1.43536 0.02346 1.36263 0.0598245C1.2899 0.096189 1.22585 0.14778 1.17483 0.211093C1.1238 0.274406 1.087 0.347959 1.06693 0.426755C1.04152 0.502457 1.04152 0.584385 1.06693 0.660088C1.00685 0.547183 0.91035 0.457919 0.793113 0.406812C0.675875 0.355705 0.544797 0.345759 0.421191 0.378592C0.297584 0.411425 0.188719 0.485106 0.112297 0.587654C0.0358739 0.690202 -0.00361172 0.815587 0.000259859 0.943421C0.423441 4.52696 0.590532 8.13611 0.50026 11.7434C0.766927 17.8768 1.83359 24.7268 0.616927 29.8601C0.594363 29.9433 0.588567 30.0301 0.599876 30.1155C0.611185 30.201 0.639373 30.2833 0.6828 30.3578C0.726227 30.4322 0.784025 30.4973 0.852832 30.5492C0.921639 30.6011 1.00008 30.6388 1.08359 30.6601C1.08359 30.6601 1.08359 30.6601 1.18359 30.6601C1.25792 30.7564 1.36124 30.8262 1.4783 30.8592C1.59535 30.8922 1.71992 30.8867 1.83359 30.8434C12.6836 26.5434 26.9836 26.8601 38.3169 29.4101C40.3669 30.0268 39.2003 22.8768 39.2003 22.7434C39.2336 20.8768 39.3836 19.0601 39.5169 17.2434ZM38.0003 27.9268C25.4003 24.4268 14.0336 23.9434 2.01693 29.4934C2.59656 27.2807 2.9374 25.0122 3.03359 22.7268C3.18122 15.4099 2.56116 8.09765 1.18359 0.910088C1.22687 0.986755 1.29026 1.05015 1.36693 1.09342C13.5836 6.97676 25.7503 6.49342 38.8503 2.76009C37.8679 11.1108 37.5836 19.5288 38.0003 27.9268Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M28.7494 14.56C26.5994 14.71 24.3827 15.46 22.0827 15.71C21.947 15.7332 21.8239 15.8036 21.7351 15.9089C21.6464 16.0141 21.5977 16.1473 21.5977 16.285C21.5977 16.4227 21.6464 16.5559 21.7351 16.6611C21.8239 16.7664 21.947 16.8368 22.0827 16.86C24.3494 16.9933 26.6161 16.6933 28.8661 16.7433C31.2292 16.7403 33.5897 16.5844 35.9327 16.2767C37.4827 15.7267 37.5994 15.2267 35.5661 14.7933C33.3005 14.5801 31.0242 14.5021 28.7494 14.56Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+					</svg>
+					<h3>Пейзажным фотографам
+					</h3>
+					<p>Авторские серии о природе, горах, море, городах и архитектуре
+					</p>
+				</li>
+				<li>
+					<svg class="travel-audience__icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<g clip-path="url(#travel-audience-2-clip0_1279_3184)">
+						<path d="M32.1478 6.66671C32.0145 3.61671 28.9978 4.05004 28.0312 4.65004C27.5614 4.97552 27.192 5.42578 26.9645 5.95004C26.7885 6.38123 26.7437 6.85476 26.8356 7.31132C26.9275 7.76789 27.1521 8.18718 27.4812 8.51671C27.7663 8.8482 28.1191 9.11488 28.5158 9.29885C28.9125 9.48282 29.3439 9.57983 29.7812 9.58337C30.4686 9.48052 31.0927 9.12418 31.5307 8.58443C31.9686 8.04468 32.1888 7.36059 32.1478 6.66671ZM29.6478 7.50004C29.5116 7.48574 29.3795 7.44449 29.2593 7.37868C29.1392 7.31287 29.0333 7.22382 28.9478 7.11671C28.79 7.00384 28.6684 6.84749 28.5978 6.66671C28.5978 6.66671 28.4978 6.56671 28.5145 6.51671C28.554 6.20443 28.6811 5.90973 28.8812 5.66671C29.001 5.5342 29.1576 5.44037 29.331 5.39717C29.5044 5.35397 29.6867 5.36336 29.8547 5.42413C30.0228 5.48491 30.1689 5.59432 30.2745 5.73844C30.3801 5.88255 30.4405 6.05485 30.4478 6.23337C30.5312 6.81671 30.2478 7.51671 29.6478 7.50004Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M18.332 9.86666C18.4592 9.84548 18.5826 9.80619 18.6987 9.74999C20.1987 9.01666 20.0653 8.83332 20.0653 8.69999C20.0653 8.01666 18.4987 7.79999 18.3987 7.78332C18.2386 7.75777 18.0754 7.75777 17.9153 7.78332C17.7617 7.81985 17.6152 7.88182 17.482 7.96666C16.0653 8.76666 16.0987 9.04999 16.1653 9.34999C16.2153 9.99999 18.232 9.86666 18.332 9.86666Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M11.9132 11.8832C12.013 11.8256 12.1031 11.7525 12.1799 11.6665C13.2465 10.4999 13.0465 10.3165 12.9965 10.1999C12.7632 9.61652 11.1965 9.99985 11.1632 9.99985C11.014 10.0424 10.8731 10.11 10.7465 10.1999C10.6237 10.2924 10.5119 10.3986 10.4132 10.5165C9.34653 11.9165 9.76319 12.1832 9.86319 12.3332C10.2132 12.6665 11.8799 11.8999 11.9132 11.8832Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M5.59989 18.8667C5.98323 19.0001 6.16656 18.8667 7.09989 17.6667C7.18728 17.5509 7.26531 17.4283 7.33323 17.3001C7.41282 17.172 7.46924 17.031 7.49989 16.8834C7.93323 15.2167 7.59989 15.0834 7.49989 15.0001C7.03323 14.7167 5.83323 15.8167 5.83323 15.9501C5.72541 16.0759 5.63566 16.2161 5.56656 16.3667C5.4889 16.5194 5.43281 16.682 5.39989 16.8501C4.99989 18.7334 5.44989 18.8167 5.59989 18.8667Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M5.58157 24.8501C5.59822 24.7005 5.59822 24.5496 5.58157 24.4001C5.56406 24.2579 5.53051 24.1181 5.48157 23.9834C4.89824 22.3167 4.59824 22.4334 4.44824 22.4334C3.9149 22.4334 3.5649 23.8334 3.5149 24.1001C3.48982 24.2714 3.48982 24.4454 3.5149 24.6167C3.54723 24.7828 3.59753 24.9449 3.6649 25.1001C4.38157 26.8667 4.8149 26.6501 4.9649 26.6167C5.1149 26.5834 5.48157 26.5501 5.58157 24.8501Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M7.01439 30.6667C6.97904 30.5617 6.92229 30.4652 6.84772 30.3834C5.81439 29.15 5.51439 29.4334 5.48105 29.4334C4.94772 29.6 5.01439 31.1 5.01439 31.1C5.01726 31.2413 5.05751 31.3793 5.13105 31.5C5.18905 31.6287 5.26789 31.747 5.36439 31.85C6.41439 32.9334 6.78105 32.8 7.03105 32.65C7.28105 32.5 7.03105 30.7 7.01439 30.6667Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M10.9324 35.9999C10.7453 35.8002 10.5323 35.6264 10.2991 35.4832C10.2991 35.4832 8.49909 34.5666 8.13242 34.9999C7.76575 35.4332 8.88242 36.8666 8.91575 36.8832C9.03186 37.0327 9.16624 37.1671 9.31575 37.2832C9.47503 37.3902 9.64217 37.4849 9.81575 37.5666C11.6991 38.3999 11.9158 37.8666 11.9991 37.6999C12.0824 37.5332 12.1991 37.2666 10.9324 35.9999Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M32.5494 33.05C32.4463 33.1475 32.3516 33.2535 32.266 33.3667C32.184 33.4887 32.1116 33.6168 32.0494 33.75C31.3994 35.3333 31.6827 35.4167 31.7994 35.5667C32.2494 35.9833 33.616 34.95 33.6494 34.9333C33.7762 34.8247 33.8833 34.6951 33.966 34.55C34.0634 34.411 34.1418 34.2597 34.1994 34.1C34.816 32.3333 34.3494 32.2 34.1994 32.1167C34.0494 32.0333 33.6327 32 32.5494 33.05Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M35.3797 23.9665C34.9797 23.9665 34.8297 23.9665 34.3463 25.9665C34.3463 26.1498 34.263 26.3332 34.2297 26.5332C34.1963 26.7332 34.2297 26.9165 34.2297 27.0998C34.2297 29.1998 34.5797 29.1332 34.763 29.1832C35.3797 29.3498 36.063 27.7832 36.1963 27.3998C36.2567 27.1867 36.3013 26.9695 36.3297 26.7498C36.3544 26.5283 36.3544 26.3047 36.3297 26.0832C36.063 23.8665 35.5797 23.9665 35.3797 23.9665Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M36.3477 19.0167C36.2919 18.8088 36.2137 18.6076 36.1144 18.4167C35.081 16.4333 34.6144 16.75 34.4477 16.75C34.281 16.75 33.9477 17.0667 34.2644 18.9833C34.3006 19.3034 34.3791 19.6172 34.4977 19.9167C34.4977 19.9167 35.4144 21.9333 36.031 21.75C36.231 21.75 36.631 21.6167 36.481 19.5833C36.4642 19.389 36.4193 19.1981 36.3477 19.0167Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M24.0325 10.4333C24.303 11.1829 24.626 11.9125 24.9991 12.6166C25.4328 13.4088 25.9347 14.1617 26.4991 14.8666C27.3356 15.8696 28.2258 16.8266 29.1658 17.7333C29.2143 17.792 29.2744 17.84 29.3424 17.8743C29.4104 17.9085 29.4847 17.9283 29.5608 17.9323C29.6368 17.9364 29.7129 17.9246 29.7841 17.8977C29.8553 17.8708 29.9202 17.8294 29.9746 17.7762C30.029 17.7229 30.0718 17.659 30.1002 17.5883C30.1286 17.5177 30.142 17.4419 30.1396 17.3658C30.1372 17.2897 30.1191 17.2149 30.0863 17.1462C30.0535 17.0775 30.0068 17.0163 29.9491 16.9666C29.0867 16.0534 28.285 15.0846 27.5491 14.0666C27.0758 13.4112 26.6735 12.7072 26.3491 11.9666C26.0448 11.3311 25.7886 10.6737 25.5825 9.99995C25.3886 9.31107 25.2438 8.60931 25.1491 7.89995C25.1147 7.41723 25.1147 6.93267 25.1491 6.44995C25.152 6.0242 25.2252 5.60185 25.3658 5.19995C25.6868 4.16156 26.3795 3.27801 27.3112 2.71836C28.2429 2.15871 29.3483 1.96227 30.4158 2.16662C31.4844 2.30447 32.4585 2.8493 33.1354 3.68759C33.8122 4.52588 34.1395 5.59299 34.0491 6.66662C33.9745 8.37629 33.6314 10.0636 33.0325 11.6666C32.4233 13.2592 31.4799 14.7027 30.2658 15.9C30.1464 16.0127 30.0768 16.1682 30.0721 16.3323C30.0674 16.4964 30.1281 16.6556 30.2408 16.775C30.3535 16.8943 30.509 16.964 30.6731 16.9687C30.8372 16.9734 30.9964 16.9127 31.1158 16.8C32.5387 15.5383 33.6752 13.987 34.4491 12.25C35.1885 10.5319 35.6606 8.71083 35.8491 6.84995C36.0795 5.28453 35.6839 3.69138 34.748 2.41552C33.8122 1.13966 32.4114 0.283796 30.8491 0.0332858C29.3022 -0.289303 27.6905 -0.0219196 26.3305 0.782933C24.9706 1.58779 23.9607 2.87196 23.4991 4.38329C23.3378 4.88432 23.2535 5.40694 23.2491 5.93329C23.2015 6.65644 23.2294 7.3826 23.3325 8.09995C23.4988 8.89627 23.733 9.67689 24.0325 10.4333Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M33.6468 23.6C33.7238 22.3809 33.6679 21.157 33.4801 19.95C33.3105 19.1294 33.0361 18.3339 32.6634 17.5833C32.6312 17.5086 32.584 17.4413 32.5249 17.3853C32.4658 17.3294 32.3959 17.2861 32.3195 17.258C32.2431 17.23 32.1618 17.2177 32.0805 17.2221C31.9993 17.2264 31.9197 17.2473 31.8468 17.2833C31.699 17.3522 31.5844 17.4767 31.5282 17.6298C31.472 17.7828 31.4787 17.9519 31.5468 18.1C31.9302 18.9261 32.1724 19.8105 32.2634 20.7167C32.3213 21.5713 32.3213 22.4288 32.2634 23.2833C30.5968 23.4833 28.9301 23.75 27.2634 23.9333H26.8968C26.8861 23.3202 26.8416 22.7082 26.7634 22.1C26.6009 20.9649 26.3273 19.8484 25.9468 18.7667C25.046 16.2851 23.7578 13.9619 22.1301 11.8833C22.0733 11.8149 22.0019 11.7599 21.9212 11.7224C21.8405 11.685 21.7524 11.6659 21.6634 11.6667C21.7546 11.564 21.8126 11.4362 21.8301 11.3C21.8346 11.2286 21.8247 11.157 21.801 11.0895C21.7772 11.022 21.7401 10.96 21.6919 10.9071C21.6437 10.8542 21.5854 10.8116 21.5203 10.7818C21.4553 10.7519 21.385 10.7354 21.3134 10.7333C18.8406 10.5231 16.3651 11.107 14.2468 12.4C12.2158 13.749 10.5084 15.5304 9.24677 17.6167C7.66783 20.2189 7.02677 23.2831 7.4301 26.3C7.57929 27.8573 8.08353 29.3597 8.90409 30.6916C9.72464 32.0236 10.8397 33.1497 12.1634 33.9833C14.2683 35.1688 16.6158 35.8585 19.0274 36.0001C21.439 36.1416 23.851 35.7312 26.0801 34.8C28.3048 33.8868 30.21 32.3364 31.5562 30.3437C32.9025 28.3509 33.6298 26.0048 33.6468 23.6ZM23.9968 19.3833C24.2728 20.3931 24.4954 21.4168 24.6634 22.45C24.6634 23 24.7801 23.55 24.8468 24.1167C23.1801 24.2167 21.6134 24.1167 19.9634 24.1167C18.9801 24.1167 17.9801 24.1167 16.9968 24C16.9968 23.65 16.9968 23.2833 17.1134 22.9333C17.2941 21.8092 17.539 20.6962 17.8468 19.6C18.6634 16.6 20.6301 11.75 21.1801 12.55C22.4303 14.6867 23.3782 16.9863 23.9968 19.3833ZM14.9968 13.6667C16.4182 12.7274 18.0501 12.1548 19.7468 12C18.126 14.1527 16.8341 16.5342 15.9134 19.0667C15.5033 20.2319 15.1966 21.431 14.9968 22.65V23.9833C13.0801 23.8333 11.1968 23.5833 9.3301 23.2833C9.42217 21.6458 9.8837 20.0504 10.6801 18.6167C11.7306 16.6645 13.2057 14.973 14.9968 13.6667ZM9.3301 26.15C9.25813 25.6531 9.21915 25.152 9.21343 24.65C11.0301 25.1 12.8968 25.4667 14.7968 25.75V26.3833C14.8533 28.7764 15.1946 31.1543 15.8134 33.4667C14.8993 33.1869 14.0211 32.8009 13.1968 32.3167C12.134 31.6446 11.237 30.7408 10.5731 29.6728C9.90929 28.6048 9.49572 27.4005 9.36343 26.15H9.3301ZM17.1634 33.8C16.7269 31.3702 16.5592 28.8998 16.6634 26.4333V26.0167C17.9968 26.15 19.3301 26.25 20.6634 26.25C21.9968 26.25 23.4968 26.1333 24.8801 26C24.997 28.3387 24.8348 30.683 24.3968 32.9833C24.3458 33.1233 24.3458 33.2767 24.3968 33.4167C22.0727 34.1779 19.5885 34.3101 17.1968 33.8H17.1634ZM25.7468 32.9667C26.4539 30.595 26.8462 28.1406 26.9134 25.6667L27.4468 25.5667C28.9801 25.2333 30.4801 24.8333 32.0134 24.5C31.8054 26.3331 31.1203 28.0795 30.0266 29.5651C28.9328 31.0508 27.4687 32.2236 25.7801 32.9667H25.7468Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M16.8492 38.05L16.3159 37.9167C16.1329 37.9002 15.9488 37.9002 15.7659 37.9167C13.7325 37.9167 13.7492 38.25 13.6992 38.4167C13.5325 39.0167 15.1992 39.7833 15.3659 39.8667C15.5677 39.9498 15.7815 40.0004 15.9992 40.0167C16.2213 40.0374 16.4451 40.0318 16.6659 40C18.8492 39.8167 18.7659 39.2333 18.7659 39.0333C18.7325 38.5333 18.5325 38.5167 16.8492 38.05Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M22.8663 37.6499H22.4329C22.2888 37.6759 22.1487 37.7207 22.0163 37.7833C20.3496 38.4499 20.4996 38.7333 20.4996 38.8833C20.4996 39.4333 21.9663 39.6999 22.3163 39.7333C22.4876 39.7581 22.6616 39.7581 22.8329 39.7333C23.0063 39.6925 23.1742 39.6309 23.3329 39.5499C24.9996 38.6999 24.8162 38.2333 24.7662 38.0833C24.6163 37.6833 24.3829 37.6333 22.8663 37.6499Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M28.5992 36.25C28.3431 36.2911 28.0918 36.3581 27.8492 36.45C27.8492 36.45 26.0992 37.3833 26.1826 37.95C26.2659 38.5167 28.1326 38.4333 28.1659 38.4333C28.3538 38.4203 28.5389 38.3811 28.7159 38.3167C28.8981 38.2632 29.072 38.1847 29.2326 38.0833C30.7492 37.15 30.7326 36.6833 30.5659 36.4167C30.3992 36.15 30.3659 35.9333 28.5992 36.25Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						</g>
+						<defs>
+						<clipPath id="travel-audience-2-clip0_1279_3184">
+						<rect width="40" height="40" fill="white"/>
+						</clipPath>
+						</defs>
+					</svg>
+					<h3>Travel‑фотографам
+					</h3>
+					<p>Цельные печатные истории вместо цифрового потока публикаций
+					</p>
+				</li>
+				<li>
+					<svg class="travel-audience__icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<g clip-path="url(#travel-audience-3-clip0_1279_3225)">
+						<path d="M20.0833 23.1C21.0833 26.1666 24.9166 26.9166 27.6166 24.7666C32.2666 21.2333 26.7166 16.1333 25.9499 17.55C25.9126 17.6151 25.889 17.6872 25.8805 17.7618C25.8721 17.8364 25.879 17.9119 25.9009 17.9837C25.9227 18.0556 25.9591 18.1221 26.0076 18.1794C26.0562 18.2366 26.116 18.2833 26.1833 18.3166C26.6852 18.6327 27.1073 19.0605 27.4166 19.5666C29.7833 23.2 23.1833 25.95 21.7999 22.4166C20.6833 19.6 23.9666 17.2666 25.1333 18C25.2438 18.0751 25.3796 18.1033 25.5109 18.0783C25.6422 18.0533 25.7581 17.9771 25.8333 17.8666C25.9084 17.7561 25.9366 17.6203 25.9116 17.489C25.8866 17.3577 25.8104 17.2418 25.6999 17.1666C23.5499 15.7166 18.7166 18.95 20.0833 23.1Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M26.8657 20C26.4657 18.4333 23.5324 19.5166 24.499 20C25.4657 20.4833 25.8324 21.8666 26.4157 21.6666C26.999 21.4666 26.899 20.0833 26.8657 20Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M28.6968 14.0334C28.5135 14.0334 27.3135 12.1834 26.2802 11.5167C25.8135 11.2167 25.6635 11.4001 24.1802 11.5167C22.46 11.6234 20.7699 12.0178 19.1802 12.6834C18.3802 13.1167 18.4302 13.7501 18.3135 14.3501C18.1968 14.9501 18.3135 16.3501 17.9302 16.5167L13.6968 17.8334C13.6244 17.868 13.5601 17.9176 13.5082 17.9789C13.4563 18.0402 13.4181 18.1119 13.3961 18.1891C13.374 18.2663 13.3686 18.3474 13.3802 18.4268C13.3918 18.5063 13.4202 18.5824 13.4635 18.6501C13.3793 18.6211 13.2889 18.6152 13.2016 18.633C13.1144 18.6507 13.0335 18.6914 12.9672 18.7508C12.9009 18.8103 12.8518 18.8864 12.8247 18.9712C12.7977 19.056 12.7938 19.1466 12.8135 19.2334C12.5775 20.8014 12.9665 22.3993 13.8968 23.6834C13.9401 23.8065 14.0246 23.9109 14.1359 23.979C14.2473 24.047 14.3787 24.0746 14.508 24.0569C14.6373 24.0393 14.7566 23.9776 14.8456 23.8822C14.9347 23.7868 14.9881 23.6636 14.9968 23.5334C15.134 21.9216 14.6907 20.3138 13.7468 19.0001C13.9468 19.0001 13.5468 19.1334 18.5802 17.9167C19.7802 17.3667 19.7135 15.6667 19.9302 14.7834C20.0302 14.3167 19.4635 14.2167 21.5968 13.8334C23.1135 13.5501 25.2135 13.4001 25.4635 13.3501C28.9302 16.7667 27.0135 15.8167 32.5135 15.0167C34.3968 14.7167 33.9302 15.1167 34.0968 15.0167L34.8468 17.7001C34.8734 17.8305 34.9506 17.945 35.0615 18.0184C35.1725 18.0919 35.3081 18.1182 35.4385 18.0917C35.5689 18.0652 35.6834 17.988 35.7569 17.877C35.8303 17.766 35.8567 17.6305 35.8302 17.5001C35.3135 14.5001 35.3968 13.8667 33.9135 13.6501C32.1653 13.5466 30.4111 13.6755 28.6968 14.0334Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M22.566 2.55004C24.2177 3.21388 25.6791 4.27689 26.8192 5.64392C27.9594 7.01095 28.7428 8.63935 29.0994 10.3834C29.0994 10.516 29.1521 10.6432 29.2458 10.7369C29.3396 10.8307 29.4668 10.8834 29.5994 10.8834C29.732 10.8834 29.8592 10.8307 29.9529 10.7369C30.0467 10.6432 30.0994 10.516 30.0994 10.3834C30.3046 8.233 29.6529 6.08852 28.2861 4.41583C26.9192 2.74314 24.9475 1.67736 22.7994 1.45004C22.7234 1.42368 22.6428 1.41377 22.5627 1.42099C22.4826 1.4282 22.405 1.45236 22.335 1.49187C22.265 1.53138 22.2042 1.58534 22.1567 1.65015C22.1091 1.71496 22.0759 1.78915 22.0592 1.86778C22.0425 1.94642 22.0428 2.0277 22.0599 2.10624C22.0771 2.18477 22.1107 2.25876 22.1587 2.32329C22.2066 2.38782 22.2677 2.44141 22.338 2.48051C22.4082 2.5196 22.4859 2.5433 22.566 2.55004Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M16.4821 25C14.481 25.1077 12.5562 25.8034 10.9488 27L10.5154 27.3833C10.4194 26.9077 10.2448 26.4515 9.99876 26.0333C9.96322 25.8875 9.87132 25.7618 9.74323 25.6837C9.61513 25.6056 9.46128 25.5815 9.31542 25.6166C8.86542 25.7166 8.38209 27.5166 9.14876 28.95C8.69232 29.5501 8.34791 30.2276 8.13209 30.95C7.86542 31.55 7.96542 31.8333 8.13209 31.9C8.31542 32.2333 8.69876 32.2333 9.16542 31.2666C9.2985 30.926 9.44869 30.5922 9.61542 30.2666C11.6654 26.9333 17.4654 25 18.7988 27.8C19.1248 28.5221 19.2036 29.3316 19.0228 30.103C18.842 30.8744 18.4117 31.5646 17.7988 32.0666C14.8821 34.7 12.0988 37.45 8.33209 37.8833C6.91051 38.1655 5.43835 38.0442 4.08209 37.5333C-0.00124438 35 1.66542 28.5333 4.63209 25C5.88486 23.341 7.38581 21.8851 9.08209 20.6833C9.55949 21.1072 10.0788 21.4814 10.6321 21.8C10.7594 21.8624 10.9054 21.8748 11.0414 21.8348C11.1774 21.7948 11.2935 21.7053 11.3667 21.584C11.44 21.4626 11.465 21.3182 11.437 21.1792C11.409 21.0403 11.33 20.9168 11.2154 20.8333C3.33209 15.6833 6.66542 0.183315 19.4821 1.18332C19.6147 1.19658 19.7471 1.15662 19.8503 1.07222C19.9534 0.987833 20.0188 0.865924 20.0321 0.733315C20.0453 0.600707 20.0054 0.468262 19.921 0.365117C19.8366 0.261972 19.7147 0.196576 19.5821 0.183315C5.61542 -1.45002 1.66542 13.0333 8.33209 20C7.67937 20.4108 7.06072 20.8734 6.48209 21.3833C-3.03458 29.7166 -0.817911 39.1666 5.31542 39.9C11.4488 40.6333 14.9988 37.1166 18.9988 33.3333C22.2321 30.2666 20.9154 25 16.4821 25Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M30.7472 27.6666C31.7139 27.2333 30.9806 26.4833 29.7472 26.65C26.7774 26.8537 23.8719 27.6111 21.1806 28.8833C21.0674 28.9256 20.9734 29.0073 20.9158 29.1136C20.8583 29.2198 20.8412 29.3432 20.8676 29.4611C20.894 29.5789 20.9622 29.6833 21.0596 29.7548C21.1569 29.8262 21.2769 29.8601 21.3972 29.85C24.5655 29.3641 27.6915 28.6341 30.7472 27.6666Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M30.9312 28.4834C30.8298 28.3627 30.689 28.2817 30.5336 28.255C30.3782 28.2283 30.2184 28.2575 30.0826 28.3374C29.9467 28.4173 29.8435 28.5428 29.7914 28.6916C29.7393 28.8404 29.7416 29.0028 29.7979 29.1501C30.8051 32.0373 31.5961 34.9955 32.1645 38.0001C32.1645 38.1504 32.2242 38.2945 32.3305 38.4008C32.4368 38.507 32.5809 38.5667 32.7312 38.5667C32.8815 38.5667 33.0256 38.507 33.1319 38.4008C33.2382 38.2945 33.2979 38.1504 33.2979 38.0001C33.7298 34.6433 32.8851 31.2468 30.9312 28.4834Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M39.3969 20.6333C39.0795 20.1196 38.6605 19.6761 38.1656 19.3301C37.6707 18.984 37.1104 18.7428 36.5189 18.621C35.9274 18.4993 35.3173 18.4997 34.726 18.6222C34.1347 18.7447 33.5747 18.9867 33.0802 19.3333C32.523 19.6928 32.0463 20.1638 31.6802 20.7166C28.6469 25.7166 31.9969 29.9666 36.6802 29.05C39.8635 28.3333 40.7469 23.1166 39.3969 20.6333ZM38.0969 24.8166C37.5135 26.95 36.6635 27.25 35.2135 27.2333C34.7599 27.2783 34.3032 27.1864 33.9022 26.9696C33.5012 26.7528 33.1743 26.4209 32.9635 26.0166C32.432 25.3595 32.1284 24.5475 32.0983 23.7028C32.0683 22.8581 32.3134 22.0266 32.7969 21.3333C33.0458 20.9129 33.3741 20.545 33.7635 20.25C34.3066 19.8703 34.9633 19.688 35.6243 19.7335C36.2854 19.779 36.9109 20.0495 37.3969 20.5C37.6964 20.6934 37.9382 20.964 38.0969 21.2833C38.4746 22.4308 38.4746 23.6692 38.0969 24.8166Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M11.3815 17.2667C11.433 17.3608 11.511 17.4378 11.6058 17.4882C11.7005 17.5385 11.8079 17.56 11.9148 17.5501C12.0134 17.5505 12.1102 17.5244 12.1952 17.4746C12.2803 17.4247 12.3503 17.3529 12.3981 17.2667C13.2796 16.851 14.1078 16.3306 14.8648 15.7167C14.9926 15.5951 15.0825 15.4393 15.1239 15.2678C15.1653 15.0963 15.1564 14.9166 15.0981 14.7501C14.3001 13.9165 13.274 13.3367 12.1481 13.0834C12.0531 13.0812 11.959 13.1029 11.8745 13.1466C11.79 13.1903 11.7179 13.2545 11.6648 13.3334C11.5648 13.5834 11.4648 13.7001 12.8481 15.0001C12.1148 15.7501 10.9648 16.6667 11.3815 17.2667Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M13.332 9.99993C9.99863 10.7166 8.99863 9.99993 8.91529 10.7999C8.906 10.9344 8.94959 11.0671 9.03677 11.1698C9.12395 11.2726 9.24782 11.3372 9.38196 11.3499C14.0486 12.0333 17.1153 11.5833 22.0486 7.68327C22.1486 7.59993 22.2986 7.5666 22.3653 7.49993L24.5153 9.78327C24.5634 9.84017 24.6223 9.88704 24.6886 9.92119C24.7549 9.95533 24.8272 9.9761 24.9015 9.98229C24.9758 9.98848 25.0506 9.97997 25.1216 9.95727C25.1926 9.93456 25.2584 9.89809 25.3153 9.84993C25.3722 9.80178 25.4191 9.74289 25.4532 9.67663C25.4874 9.61037 25.5081 9.53803 25.5143 9.46374C25.5205 9.38945 25.512 9.31468 25.4893 9.24367C25.4666 9.17267 25.4301 9.10684 25.382 9.04993C24.2653 7.54993 23.432 6.1666 22.6653 5.9166C21.8986 5.6666 20.9986 6.48327 20.482 6.74993C16.3986 8.99993 15.5986 9.6166 13.332 9.99993Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						</g>
+						<defs>
+						<clipPath id="travel-audience-3-clip0_1279_3225">
+						<rect width="40" height="40" fill="white"/>
+						</clipPath>
+						</defs>
+					</svg>
+					<h3>Фотографам фототуров
+					</h3>
+					<p>Книга как продолжение поездки и дополнительный продукт для участников
+					</p>
+				</li>
+				<li>
+					<svg class="travel-audience__icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<g clip-path="url(#travel-audience-4-clip0_1279_3210)">
+						<path d="M19.564 18.3333C19.6956 18.3026 19.8119 18.2258 19.8919 18.1169C19.9719 18.008 20.0103 17.8741 20.0002 17.7393C19.9902 17.6045 19.9323 17.4778 19.837 17.382C19.7417 17.2861 19.6154 17.2275 19.4806 17.2167C18.1468 17.2783 16.8313 16.887 15.748 16.1064C14.6648 15.3257 13.8774 14.2015 13.514 12.9167C13.0314 11.2893 12.9969 9.56196 13.414 7.91665C13.5005 7.99393 13.5955 8.06104 13.6973 8.11665C15.402 8.81518 17.2688 9.01994 19.0843 8.70753C20.8999 8.39511 22.5909 7.57813 23.964 6.34999C24.2683 7.00354 24.6488 7.6189 25.0973 8.18332C26.3973 9.43332 28.564 9.66665 29.064 10.4333C29.1094 10.5378 29.1928 10.6212 29.2973 10.6667C28.9698 12.4445 28.0894 14.0736 26.7816 15.3216C25.4737 16.5696 23.8052 17.3728 22.014 17.6167C21.9047 17.6587 21.8136 17.7378 21.7566 17.8401C21.6996 17.9424 21.6804 18.0614 21.7022 18.1765C21.724 18.2916 21.7855 18.3953 21.876 18.4697C21.9665 18.544 22.0802 18.5842 22.1973 18.5833C34.9973 16.3667 32.7306 -0.566681 22.0973 -1.42306e-05C7.03065 1.14999 9.78065 19.1333 19.564 18.3333ZM29.3973 8.86665C27.8677 7.70608 26.2705 6.63753 24.614 5.66665C25.3533 4.88676 26.0383 4.05703 26.664 3.18332C27.4903 3.8771 28.1609 4.73748 28.632 5.70823C29.103 6.67897 29.3638 7.7382 29.3973 8.81665V8.86665ZM25.6806 2.56665C24.1139 4.37703 22.0954 5.73994 19.8306 6.51665C18.3306 6.98332 14.9973 7.56665 13.914 6.83332C13.9358 6.76274 13.9358 6.68723 13.914 6.61665C15.914 2.31665 22.464 0.899986 25.6806 2.56665Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M18.4994 11.9667C18.5506 12.0186 18.6116 12.0599 18.6788 12.088C18.746 12.1161 18.8182 12.1306 18.8911 12.1306C18.964 12.1306 19.0361 12.1161 19.1034 12.088C19.1706 12.0599 19.2316 12.0186 19.2827 11.9667C19.6994 11.5667 19.1494 9.43341 17.2994 9.60008C15.1661 9.83341 15.1661 12.1667 16.1161 12.0334C17.0661 11.9001 17.1327 10.1834 18.4994 11.9667Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M26.0809 12.2001C26.4976 11.8001 25.5142 9.16677 23.8476 9.40011C22.8809 9.66677 21.7809 11.2834 22.3976 11.6501C22.4601 11.7172 22.5393 11.7665 22.6272 11.7929C22.7151 11.8193 22.8084 11.8217 22.8976 11.8001C23.0169 11.7877 23.1273 11.7313 23.2074 11.642C23.2875 11.5527 23.3315 11.4368 23.3309 11.3168C24.6142 10.3334 25.1476 13.0668 26.0809 12.2001Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M22.9663 14.9999C23.0429 14.8883 23.077 14.753 23.0624 14.6184C23.0478 14.4839 22.9855 14.359 22.8869 14.2663C22.7882 14.1737 22.6596 14.1194 22.5244 14.1134C22.3892 14.1073 22.2562 14.1498 22.1497 14.2333C21.8163 14.4666 21.4497 14.4166 20.2663 14.4166C19.9211 14.5088 19.5542 14.4733 19.233 14.3166C19.149 14.2172 19.029 14.1551 18.8993 14.1442C18.7695 14.1333 18.6408 14.1743 18.5413 14.2583C18.4419 14.3423 18.3799 14.4623 18.3689 14.592C18.358 14.7217 18.399 14.8505 18.483 14.9499C18.7047 15.3473 19.0274 15.6791 19.4185 15.9117C19.8096 16.1442 20.2552 16.2694 20.7102 16.2745C21.1652 16.2796 21.6134 16.1644 22.0096 15.9406C22.4058 15.7168 22.7358 15.3923 22.9663 14.9999Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M32.7991 35.6999C29.6286 36.0578 26.5087 36.7735 23.4991 37.8332C22.6147 38.1249 21.7468 38.4643 20.8991 38.8499C20.9991 38.5499 22.0991 24.2166 21.3324 23.4666C21.1714 23.2762 20.946 23.1516 20.6991 23.1166C19.5158 22.9999 18.2158 20.2832 14.2491 18.9832C12.4758 18.481 10.6422 18.2231 8.79911 18.2166C8.18245 18.2166 6.94911 18.0999 6.64911 18.6832C6.61964 18.7637 6.61001 18.8502 6.62105 18.9352C6.6321 19.0203 6.66348 19.1014 6.71255 19.1717C6.76161 19.242 6.82691 19.2995 6.90291 19.3392C6.97891 19.3789 7.06336 19.3998 7.14911 19.3999H8.64911C13.0991 20.4832 15.7658 20.8666 19.4658 23.8999C20.5991 24.9666 19.3324 28.2999 19.7991 38.1332C18.5857 37.6353 17.3309 37.2449 16.0491 36.9666C12.9324 35.8332 10.2658 36.1832 7.31578 35.8332H5.19911C4.46578 35.8332 4.26578 35.8332 4.26578 34.6666C4.26578 32.9999 4.78245 32.0999 3.99911 32.0332C3.87006 32.028 3.74372 32.0713 3.645 32.1546C3.54628 32.2379 3.48234 32.3551 3.46578 32.4832C3.26578 34.2666 2.09911 36.4999 4.56578 37.2666C5.3813 37.419 6.20486 37.5248 7.03245 37.5832C9.94911 38.1499 12.8991 37.7499 15.5824 38.4499C17.1099 39.2056 18.7671 39.6637 20.4658 39.7999C20.4658 39.9832 21.0658 40.4832 32.7491 37.0499C33.1046 36.8803 33.4309 36.6553 33.7158 36.3832C33.7573 36.2629 33.7594 36.1325 33.7219 36.0108C33.6844 35.8892 33.6092 35.7827 33.5072 35.7066C33.4051 35.6305 33.2815 35.5889 33.1542 35.5877C33.027 35.5865 32.9026 35.6258 32.7991 35.6999Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M10.1482 25.6332C9.99818 24.9999 9.78151 23.8499 8.89818 23.3332C7.14332 22.7026 5.21532 22.7562 3.49818 23.4832C2.94306 23.9727 2.50821 24.5836 2.22739 25.2683C1.94657 25.9531 1.82732 26.6934 1.8789 27.4317C1.93049 28.17 2.15152 28.8865 2.52484 29.5255C2.89815 30.1646 3.41372 30.709 4.03151 31.1166C4.61613 31.6256 5.32748 31.9671 6.09029 32.105C6.85311 32.2429 7.63901 32.172 8.36484 31.8999C10.5648 30.7166 10.8482 28.0666 10.1482 25.6332ZM7.44818 30.2999C7.28022 30.3743 7.09855 30.4128 6.91484 30.4128C6.73114 30.4128 6.54947 30.3743 6.38151 30.2999C2.78151 29.3332 2.56484 26.0166 4.28151 24.2832C5.43151 24.9499 7.24818 24.0499 8.08151 24.6166C8.33151 24.8166 9.54818 29.1332 7.44818 30.2999Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M4.99974 21.9C5.23307 20.5 5.44974 18.5667 4.51641 18.5667C4.36641 18.5667 4.16641 18.5666 4.06641 18.7166C3.74676 19.7194 3.57825 20.7642 3.56641 21.8167C3.64974 22.9833 4.89974 22.7667 4.99974 21.9Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M33.9972 19.9999C34.1639 20.7332 34.2805 21.2999 34.3805 21.7666C34.7972 22.8999 35.8972 22.5832 35.6972 21.2999C35.4668 20.4371 35.3107 19.5561 35.2305 18.6666C35.1973 18.1591 35.0049 17.675 34.6805 17.2832C34.3837 17.0329 34.0013 16.9074 33.6139 16.9332C31.6754 17.1779 29.7765 17.6708 27.9639 18.3999C26.6639 18.9166 21.2972 21.5832 21.1805 22.5499C21.1732 22.6818 21.2136 22.8119 21.2944 22.9165C21.3751 23.021 21.4908 23.093 21.6202 23.1193C21.7497 23.1456 21.8842 23.1245 21.9994 23.0597C22.1145 22.9949 22.2025 22.8909 22.2472 22.7666C25.3459 21.21 28.5963 19.9757 31.9472 19.0832C33.1639 18.7499 33.4472 17.6999 33.9972 19.9999Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M34.5635 32.9499C34.5158 34.1269 34.6622 35.3037 34.9968 36.4332C35.1468 36.6332 35.7468 36.7665 36.0135 35.9832C36.2728 35.0678 36.3853 34.1171 36.3468 33.1665C36.2764 32.9981 36.1626 32.8514 36.017 32.7413C35.8715 32.6312 35.6994 32.5615 35.5182 32.5395C35.337 32.5175 35.1532 32.5439 34.9855 32.616C34.8178 32.688 34.6722 32.8032 34.5635 32.9499Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M38.0812 25.7666C37.9465 24.7453 37.4426 23.8085 36.6645 23.1333C36.4812 22.9666 36.3479 23 35.9979 22.9833C35.7546 22.9703 35.5111 23.0064 35.2821 23.0895C35.053 23.1725 34.843 23.3008 34.6645 23.4666C33.9312 25.1333 31.9979 24.0333 30.6479 25.1333C30.3059 25.4832 30.0497 25.9076 29.8994 26.3732C29.749 26.8387 29.7086 27.3328 29.7812 27.8166C30.1077 29.2396 30.8923 30.5161 32.0145 31.45C32.3569 31.7926 32.7851 32.0368 33.2542 32.157C33.7234 32.2772 34.2163 32.269 34.6812 32.1333C37.0979 31.4166 38.3312 27.85 38.0812 25.7666ZM33.3312 30C33.2312 29.8666 32.0312 27.85 31.6645 27.1333C31.6645 26.5666 31.6645 26.2833 32.0145 26.15C32.9812 25.7 35.1812 25.7333 35.8979 23.7666C36.2451 24.1022 36.5123 24.5117 36.6796 24.9647C36.8469 25.4177 36.9101 25.9025 36.8645 26.3833C36.7211 27.366 36.3626 28.305 35.8145 29.1333C35.2145 30 34.0312 30.7833 33.3312 30Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						</g>
+						<defs>
+						<clipPath id="travel-audience-4-clip0_1279_3210">
+						<rect width="40" height="40" fill="white"/>
+						</clipPath>
+						</defs>
+					</svg>
+					<h3>Фотографам‑менторам
+					</h3>
+					<p>Визуальный учебник, демонстрация авторского метода, подарок ученикам
+					</p>
+				</li>
+				<li>
+					<svg class="travel-audience__icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<g clip-path="url(#travel-audience-5-clip0_1279_3253)">
+						<path d="M39.9983 23.3333C39.8483 12.1833 39.9149 12.8167 39.7483 12.1667C39.3149 10.7333 38.3316 10.2667 36.6649 9.88333C31.0149 8.56666 19.0316 9.46666 13.3316 9.99999C13.3316 8.78333 13.0483 6.18333 13.0816 6.36666C12.8483 5.09999 11.0649 5.28333 10.5816 5.19999C9.16891 4.99775 7.73016 5.07705 6.34826 5.43333C3.99826 6.23333 4.18159 7.84999 4.68159 10.3H4.53159C4.10065 10.1247 3.63778 10.0415 3.17277 10.0559C2.70776 10.0703 2.2509 10.1818 1.83159 10.3833C0.448259 11.2 0.281593 12.6667 0.114926 14.25C-0.0574881 16.6169 0.00392012 18.9951 0.298259 21.35C0.258412 24.643 0.45335 27.9347 0.881593 31.2C0.874023 31.8383 1.04116 32.4665 1.36493 33.0167C2.73159 34.8667 6.83159 34.2167 9.69826 34.5167C16.8483 35.2333 23.3149 34.7333 30.1483 34.7667C32.9983 34.7667 37.5316 35.4833 38.9983 33.2833C39.4669 32.357 39.7231 31.3378 39.7483 30.3C40.0357 27.9896 40.1194 25.6584 39.9983 23.3333ZM5.96493 7.59999C6.34826 6.96666 9.29826 6.96666 10.3316 7.04999C11.3649 7.13333 11.4483 6.66666 11.6649 7.46666C11.8702 8.30035 12.0205 9.14661 12.1149 9.99999C8.98159 9.99999 11.0483 9.83333 5.73159 10.1667C5.64748 9.30404 5.72664 8.4333 5.96493 7.59999ZM37.8649 30C37.8335 30.7667 37.67 31.5222 37.3816 32.2333C36.6483 33.3333 32.1649 32.85 30.1483 32.85C16.3816 32.85 24.5316 33.4833 4.41493 32.7333C2.29826 32.5 2.56493 32.3167 2.31493 30.9667C1.73159 25.9667 0.648259 16.8 1.39826 13.1167C1.55848 12.7803 1.79092 12.4835 2.079 12.2472C2.36708 12.011 2.70372 11.8412 3.06493 11.75C6.47209 11.356 9.90302 11.2057 13.3316 11.3C18.5983 10.9 30.7483 10.15 36.2483 11.5333C38.2483 12.0333 38.0149 12.4 38.0483 13.0667C38.0816 13.7333 38.0483 13.75 38.0483 23.2833C38.1723 25.5234 38.111 27.77 37.8649 30Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M10.0805 24.25L11.7471 24.1167C14.1138 23.9334 13.6138 22.95 11.7471 22.8167C7.09714 22.4167 8.53047 22.1834 4.78047 22.55C4.07081 22.5222 3.36268 22.6355 2.69714 22.8834C2.52532 22.972 2.38732 23.1145 2.30432 23.2891C2.22131 23.4637 2.19787 23.6607 2.23761 23.8499C2.27734 24.0391 2.37804 24.2101 2.52427 24.3365C2.6705 24.463 2.85418 24.538 3.04714 24.55C5.39345 24.8005 7.764 24.6994 10.0805 24.25Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M9.57999 16.75C10.4237 16.8008 11.2696 16.8008 12.1133 16.75C12.2276 16.7382 12.3361 16.6938 12.4259 16.6221C12.5158 16.5505 12.5831 16.4545 12.62 16.3457C12.6568 16.2368 12.6617 16.1197 12.6339 16.0082C12.6061 15.8967 12.5469 15.7955 12.4633 15.7167C11.5227 15.4352 10.5571 15.2454 9.57999 15.15C7.08016 14.9139 4.55927 15.043 2.09666 15.5333C1.16332 15.9 1.39666 16.6833 2.54666 16.9167C4.88842 17.166 7.25266 17.11 9.57999 16.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M11.0646 20.2834C13.4146 20.5667 12.7312 18.8834 11.8979 19.1C11.8979 19.0167 11.3812 19.1 11.3146 19.0167L9.64791 18.6834C8.06339 18.5167 6.46576 18.5167 4.88124 18.6834C4.12436 18.7588 3.37291 18.8812 2.63124 19.05C1.74791 19.35 1.86457 19.8834 2.63124 20.2667C7.36457 20.75 7.06457 20.2 11.0646 20.2834Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M29.1134 13.3334C29.0079 13.2326 28.8677 13.1763 28.7217 13.1763C28.5758 13.1763 28.4355 13.2326 28.3301 13.3334C27.8301 13.8334 28.4467 14.3334 28.9967 14.6667C30.0904 15.0828 31.0842 15.7245 31.9134 16.5501C32.768 17.4704 33.3104 18.6369 33.4634 19.8834C33.7212 21.6847 33.625 23.519 33.1801 25.2834C32.9788 25.9448 32.577 26.5272 32.0301 26.9501C31.4642 27.3795 30.8619 27.7588 30.2301 28.0834C26.0134 30.2501 17.9967 28.0001 17.8467 23.3334C17.8361 21.8718 18.0439 20.4169 18.4634 19.0167C18.6804 18.2415 19.0541 17.5191 19.5616 16.8941C20.069 16.2692 20.6993 15.755 21.4134 15.3834C24.1467 13.9834 26.2301 14.6667 26.6134 14.3167C26.6608 14.2716 26.6985 14.2173 26.7243 14.1571C26.7501 14.097 26.7634 14.0322 26.7634 13.9667C26.7634 13.9013 26.7501 13.8365 26.7243 13.7764C26.6985 13.7162 26.6608 13.6619 26.6134 13.6167C26.3801 13.1334 24.1967 13.3334 24.0634 13.3334C22.9237 13.3878 21.8086 13.6833 20.7915 14.2004C19.7745 14.7176 18.8787 15.4446 18.1634 16.3334C17.255 17.626 16.651 19.1075 16.3967 20.6667C16.0136 22.1536 16.0136 23.7133 16.3967 25.2001C18.0634 29.5501 24.2134 31.4334 28.6967 30.5334C30.3154 30.1231 31.8161 29.3413 33.0801 28.2501C35.0801 26.5834 35.1467 24.2834 35.0967 21.7334C34.9967 14.7834 29.9967 14.0667 29.1134 13.3334Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M21.864 20.1332C21.6306 21.7999 20.5806 24.5332 22.4973 25.4999C23.0943 25.7035 23.7172 25.8213 24.3473 25.8499C25.2381 26.0094 26.1424 26.082 27.0473 26.0666C27.7991 26.1238 28.5468 25.9122 29.1572 25.4697C29.7677 25.0271 30.2012 24.3822 30.3806 23.6499C30.4508 22.4205 30.3214 21.1879 29.9973 19.9999C29.564 16.6666 28.6973 16.9666 23.8306 17.1499C21.664 16.9999 21.9806 19.3499 21.864 20.1332ZM23.1306 18.1166C23.8473 18.3499 27.7306 18.1166 28.2306 18.6832C28.7306 23.8832 29.314 24.4832 24.5473 24.0332C24.1973 24.0332 23.1473 24.0332 23.064 23.8999C22.4306 22.7999 23.4806 18.7999 23.1306 18.1166Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						</g>
+						<defs>
+						<clipPath id="travel-audience-5-clip0_1279_3253">
+						<rect width="40" height="40" fill="white"/>
+						</clipPath>
+						</defs>
+					</svg>
+					<h3>Фотографам travel‑брендов
+					</h3>
+					<p>Презентационные и подарочные издания о местах и проектах
+					</p>
+				</li>
+				<li>
+					<svg class="travel-audience__icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M28.1821 20.9249C26.6886 21.1892 25.2649 21.7564 23.9988 22.5915C23.8684 22.6777 23.7776 22.8122 23.7463 22.9654C23.7151 23.1185 23.7459 23.2778 23.8321 23.4082C23.9183 23.5386 24.0528 23.6294 24.2059 23.6607C24.3591 23.6919 24.5184 23.6611 24.6488 23.5749C25.795 22.867 27.0792 22.4124 28.4155 22.2415C35.6321 21.1415 40.0821 27.6082 37.2988 33.4582C36.7517 34.5938 35.9541 35.5904 34.966 36.3731C33.978 37.1558 32.8253 37.7042 31.5947 37.977C30.3641 38.2497 29.0876 38.2398 27.8614 37.9478C26.6352 37.6559 25.4911 37.0896 24.5155 36.2915C21.1821 33.7249 20.7488 28.3082 22.4821 26.2082C22.5338 26.1581 22.5745 26.0977 22.6014 26.0309C22.6284 25.9642 22.6411 25.8925 22.6388 25.8205C22.6365 25.7486 22.6191 25.6779 22.5878 25.613C22.5566 25.5482 22.5121 25.4905 22.4573 25.4439C22.4024 25.3972 22.3385 25.3625 22.2694 25.342C22.2004 25.3215 22.1278 25.3157 22.0564 25.3249C21.985 25.3341 21.9163 25.3581 21.8547 25.3954C21.7931 25.4327 21.74 25.4825 21.6988 25.5415C19.4821 28.0082 19.6821 34.2749 23.4988 37.5249C24.6682 38.5357 26.056 39.2617 27.5532 39.6459C29.0505 40.03 30.6164 40.0618 32.128 39.7388C33.6396 39.4159 35.0558 38.7468 36.2653 37.7843C37.4747 36.8218 38.4446 35.592 39.0988 34.1915C39.8675 32.5633 40.1577 30.7502 39.9355 28.9634C39.7133 27.1766 38.9879 25.4898 37.8438 24.0994C36.6997 22.7091 35.1841 21.6725 33.4735 21.1104C31.763 20.5484 29.9279 20.484 28.1821 20.9249Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M26.8816 28.3416C26.8816 31.6749 31.8816 30.6249 31.9983 31.4249C32.1649 32.6749 28.3983 32.7082 28.1149 31.9582C27.7483 30.9416 26.0316 31.9582 27.6649 33.1749C28.2426 33.5747 28.9149 33.8161 29.6149 33.8749C29.3604 34.331 29.2911 34.8675 29.4214 35.3733C29.5517 35.8791 29.8717 36.3153 30.3149 36.5916C30.8483 36.5916 31.6483 35.0749 30.9649 33.8749C33.0983 33.6749 33.8816 32.5916 33.8483 31.2582C33.8483 30.4416 33.2816 29.5916 31.8483 29.1916C30.8816 28.9416 28.7649 29.1082 28.6816 28.2416C28.4983 26.7416 31.0816 26.5749 32.1149 27.3249C32.1667 27.3734 32.2279 27.4107 32.2947 27.4345C32.3615 27.4583 32.4324 27.4681 32.5032 27.4633C32.5739 27.4585 32.6429 27.4391 32.7059 27.4065C32.7689 27.3739 32.8244 27.3286 32.8691 27.2736C32.9138 27.2186 32.9468 27.1549 32.9658 27.0866C32.9849 27.0183 32.9896 26.9468 32.9799 26.8766C32.9701 26.8063 32.946 26.7389 32.909 26.6784C32.872 26.6179 32.823 26.5656 32.7649 26.5249C32.2217 26.0725 31.5643 25.7784 30.8649 25.6749C30.9501 25.2514 30.9226 24.813 30.7851 24.4035C30.6476 23.9941 30.405 23.6278 30.0816 23.3416C29.9316 23.3416 29.7483 23.3416 29.4483 23.8249C29.2238 24.0739 29.0748 24.3817 29.0188 24.7122C28.9627 25.0428 29.0018 25.3824 29.1316 25.6916C28.4909 25.7668 27.9026 26.082 27.4851 26.5737C27.0675 27.0655 26.8519 27.6972 26.8816 28.3416Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M11.9973 3.34173C8.81397 4.04173 7.86397 5.82506 8.33063 7.99173C9.2473 12.8917 17.6806 10.9084 15.7973 5.7084C15.5706 4.91265 15.0561 4.22965 14.3537 3.79223C13.6514 3.35481 12.8115 3.19423 11.9973 3.34173ZM9.78063 7.64173C8.91397 4.6084 13.3306 3.22506 14.114 6.19173C14.8973 9.1584 10.4306 9.9084 9.78063 7.64173Z" fill="#848381"/>
+						<path d="M30.5142 1.05827C30.4676 1.0104 30.4119 0.972341 30.3503 0.946356C30.2888 0.920371 30.2226 0.906982 30.1558 0.906982C30.089 0.906982 30.0229 0.920371 29.9614 0.946356C29.8998 0.972341 29.8441 1.0104 29.7975 1.05827C29.5808 1.30827 29.7975 1.32494 29.7975 2.27494C29.7975 3.49161 28.9142 18.7583 30.4642 18.8083C30.6161 18.8129 30.7639 18.7579 30.8759 18.6552C30.988 18.5525 31.0556 18.4101 31.0642 18.2583C31.2308 16.3749 31.4308 14.2749 31.4975 12.1749C31.6642 7.37494 30.9975 1.44161 30.5142 1.05827Z" fill="#848381"/>
+						<path d="M2.98242 23.825C1.98242 23.5583 2.29909 23.575 2.23242 22.8417C2.16575 22.1083 1.66575 4.20833 2.28242 2.175C3.94909 1.74167 15.1824 1.50833 17.2824 1.54167C28.3324 1.675 28.5824 2.05833 28.5991 1.175C28.6013 1.10058 28.5888 1.02645 28.5624 0.956842C28.536 0.887239 28.4961 0.82353 28.445 0.769356C28.3939 0.715182 28.3326 0.671605 28.2647 0.641116C28.1968 0.610627 28.1235 0.593824 28.0491 0.591668C0.93242 -0.558332 0.715754 0.00833432 0.349087 1.94167C-0.300913 5.35833 -0.000912845 23.3417 0.899087 24.5083C2.33242 26.4917 15.8991 25.9417 18.2991 25.8417C18.4317 25.8417 18.5589 25.789 18.6526 25.6952C18.7464 25.6015 18.7991 25.4743 18.7991 25.3417C18.7991 25.2091 18.7464 25.0819 18.6526 24.9881C18.5589 24.8943 18.4317 24.8417 18.2991 24.8417C17.2324 24.8417 6.78242 24.8583 2.98242 23.825Z" fill="#848381"/>
+						<path d="M29.083 13.7083C26.933 10.3749 23.783 8.34159 20.0497 10.3749C16.7163 12.3583 15.0497 16.5749 13.6163 20.1083C13.6163 20.2916 13.6163 20.3416 13.283 19.7249C12.4919 18.4543 11.3278 17.459 9.94966 16.8749C6.19966 15.4583 4.41633 16.2916 2.61633 18.3416C2.16633 18.9249 2.383 20.3083 2.883 19.7749C4.74966 17.7249 5.56633 17.4083 9.333 18.6583C10.9043 19.1894 12.2381 20.2576 13.0997 21.6749C13.0997 21.8749 12.7163 23.0083 12.4997 23.8083C12.383 24.2749 13.483 24.7583 13.6497 23.8083C15.4163 18.8083 19.4997 10.1249 24.1663 11.4749C25.4797 11.9955 26.6631 12.7977 27.633 13.8249C27.9646 14.1888 28.3271 14.5234 28.7163 14.8249C29.233 15.1749 29.3997 14.1249 29.083 13.7083Z" fill="#848381"/>
+					</svg>
+					<h3>Коммерческим фотографам
+					</h3>
+					<p>Коллекционные серии вместо отдельных снимков
+					</p>
+				</li>
+				<li>
+					<svg class="travel-audience__icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M37.9169 25.5833V20.1833C38.0323 18.9137 38.0323 17.6362 37.9169 16.3666C37.8292 15.6871 37.5519 15.046 37.1169 14.5166C36.6566 14.0228 36.0853 13.6457 35.4503 13.4166C34.8428 13.2172 34.2062 13.1215 33.5669 13.1333H25.7169H13.6669C10.8336 13.3333 8.10026 13.3333 5.53359 13.5C5.46228 13.495 5.39074 13.5054 5.3238 13.5305C5.25685 13.5556 5.19606 13.5947 5.14551 13.6452C5.09497 13.6958 5.05585 13.7566 5.03079 13.8235C5.00574 13.8905 4.99532 13.962 5.00026 14.0333C5.0001 14.0997 5.01362 14.1654 5.03997 14.2263C5.06631 14.2872 5.10493 14.3421 5.1534 14.3874C5.20187 14.4328 5.25917 14.4676 5.32171 14.4899C5.38426 14.5121 5.45071 14.5212 5.51693 14.5166C8.06693 14.3833 10.7836 14.3666 13.5336 14.3833C17.6169 14.3833 21.7669 14.55 25.5669 14.6333L33.4336 14.7333C33.8944 14.7405 34.3508 14.825 34.7836 14.9833C35.175 15.1041 35.5263 15.3288 35.8003 15.6333C36.0875 16.0673 36.233 16.5798 36.2169 17.1C36.2774 18.1046 36.2774 19.112 36.2169 20.1166C36.1336 21.9833 36.0836 23.7833 36.0669 25.5833V33.7333C36.1086 34.505 36.1086 35.2783 36.0669 36.05C36.0641 36.4155 35.9602 36.7731 35.7669 37.0833C35.5256 37.3811 35.2248 37.6253 34.8836 37.8C34.5419 37.9733 34.1665 38.07 33.7836 38.0833H4.90026C4.54346 38.0749 4.19878 37.9522 3.91693 37.7333C3.78966 37.6295 3.6854 37.5003 3.6108 37.3539C3.53619 37.2076 3.49287 37.0473 3.48359 36.8833V31.8833C3.48359 30.4166 3.56693 29.1166 3.48359 27.8166C3.40026 26.5166 3.48359 25.2166 3.35026 23.75L3.33359 18.3333C3.29659 17.6069 3.3526 16.8788 3.50026 16.1666C3.59733 15.7641 3.81897 15.4025 4.13359 15.1333C4.25262 15.0409 4.33124 14.9059 4.35299 14.7568C4.37474 14.6077 4.33793 14.4559 4.25026 14.3333C4.20458 14.2738 4.14755 14.224 4.08247 14.1867C4.01739 14.1495 3.94556 14.1255 3.87115 14.1162C3.79673 14.1069 3.72121 14.1125 3.64897 14.1326C3.57672 14.1527 3.50918 14.1869 3.45026 14.2333C2.92218 14.6574 2.54753 15.2428 2.38359 15.9C2.18 16.6949 2.07918 17.5127 2.08359 18.3333V23.8166C2.16693 25.2333 2.18359 26.5166 2.16693 27.8C2.15026 29.0833 2.08359 30.35 2.01693 31.8L1.93359 36.8C1.94277 37.1756 2.02884 37.5455 2.1865 37.8866C2.34416 38.2277 2.57006 38.5329 2.85026 38.7833C3.3921 39.2674 4.09044 39.5396 4.81693 39.55L11.2836 39.7L21.2836 39.85H33.6836C34.3747 39.8572 35.0566 39.691 35.6669 39.3666C36.2818 39.0665 36.8183 38.6271 37.2336 38.0833C37.5584 37.6349 37.77 37.1145 37.8503 36.5666C37.9327 35.5739 37.9327 34.576 37.8503 33.5833C37.9503 30.9166 37.9169 28.3333 37.9169 25.5833Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M7.75064 29.0668C6.52899 30.4383 5.88937 32.2317 5.96731 34.0668C5.96508 34.1324 5.97582 34.1979 5.99891 34.2594C6.02201 34.3209 6.057 34.3773 6.10189 34.4253C6.14677 34.4733 6.20068 34.5119 6.26052 34.5391C6.32036 34.5662 6.38497 34.5813 6.45064 34.5834C6.51686 34.588 6.58331 34.5789 6.64586 34.5567C6.7084 34.5344 6.76569 34.4996 6.81417 34.4542C6.86264 34.4089 6.90126 34.354 6.9276 34.2931C6.95395 34.2322 6.96747 34.1665 6.96731 34.1001C7.10782 32.6261 7.8052 31.2611 8.91731 30.2834C9.34025 29.9293 9.8117 29.6374 10.3173 29.4168C11.0699 29.0728 11.89 28.9019 12.7173 28.9168C13.3411 28.9269 13.9567 29.0602 14.5287 29.309C15.1008 29.5579 15.618 29.9173 16.0506 30.3668C17.0301 31.2492 17.7114 32.4139 18.0006 33.7001C18.0134 33.8519 18.0851 33.9927 18.2003 34.0924C18.3156 34.1921 18.4652 34.2427 18.6173 34.2334C18.6918 34.2292 18.7647 34.2103 18.8318 34.1778C18.8989 34.1453 18.959 34.0999 19.0085 34.0442C19.0581 33.9884 19.0961 33.9234 19.1205 33.853C19.1449 33.7825 19.1551 33.7079 19.1506 33.6334C18.9944 31.9893 18.3103 30.4399 17.2006 29.2168C16.2072 28.0616 14.8379 27.2943 13.334 27.0501C14.3187 26.8146 15.1904 26.2429 15.7989 25.4336C16.4074 24.6244 16.7145 23.6282 16.6673 22.6168C16.7051 22.0997 16.6217 21.5809 16.4239 21.1017C16.226 20.6225 15.9191 20.1961 15.5275 19.8563C15.1359 19.5165 14.6705 19.2727 14.1682 19.1443C13.6659 19.016 13.1406 19.0065 12.634 19.1168C12.501 19.1494 12.3844 19.2291 12.3056 19.3411C12.2269 19.4531 12.1913 19.5898 12.2056 19.726C12.2198 19.8621 12.2828 19.9885 12.383 20.0818C12.4832 20.1751 12.6138 20.229 12.7506 20.2334C13.0634 20.2052 13.3785 20.2481 13.6724 20.3588C13.9663 20.4695 14.2313 20.6453 14.4477 20.8729C14.6641 21.1005 14.8262 21.3741 14.922 21.6732C15.0177 21.9723 15.0446 22.2892 15.0006 22.6001C15.0204 23.2254 14.8112 23.8364 14.4122 24.3182C14.0132 24.8 13.452 25.1196 12.834 25.2168C12.3754 25.2742 11.9097 25.2193 11.4771 25.0567C11.0445 24.8941 10.6579 24.6287 10.3506 24.2834C10.0065 23.952 9.75716 23.5348 9.62824 23.0748C9.49932 22.6148 9.49555 22.1287 9.61731 21.6668C9.76237 21.2937 10.011 20.9699 10.334 20.7334C10.6949 20.4497 11.1084 20.2401 11.5506 20.1168C11.6154 20.103 11.6768 20.0764 11.7313 20.0387C11.7857 20.0009 11.8321 19.9528 11.8678 19.8969C11.9035 19.8411 11.9277 19.7788 11.939 19.7135C11.9504 19.6482 11.9487 19.5814 11.934 19.5168C11.9022 19.3881 11.8222 19.2766 11.7105 19.2053C11.5989 19.1339 11.4641 19.1082 11.334 19.1334C10.6243 19.2605 9.95224 19.5453 9.36731 19.9668C8.93147 20.278 8.57702 20.6896 8.33398 21.1668C8.03539 21.871 7.93806 22.6442 8.05282 23.4004C8.16758 24.1566 8.48992 24.8662 8.98397 25.4501C9.66609 26.275 10.6154 26.8352 11.6673 27.0334C11.0941 27.0883 10.5323 27.2288 10.0006 27.4501C9.14213 27.8192 8.37432 28.3709 7.75064 29.0668Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M23.0514 29.0666C21.8298 30.4382 21.1902 32.2315 21.2681 34.0666C21.2681 34.1992 21.3208 34.3264 21.4145 34.4201C21.5083 34.5139 21.6355 34.5666 21.7681 34.5666C21.9007 34.5666 22.0279 34.5139 22.1216 34.4201C22.2154 34.3264 22.2681 34.1992 22.2681 34.0666C22.4091 32.5964 23.0995 31.2334 24.2014 30.2499C24.6328 29.899 25.1092 29.6075 25.6181 29.3833C26.3706 29.0392 27.1908 28.8684 28.0181 28.8833C28.6418 28.8934 29.2574 29.0267 29.8295 29.2755C30.4016 29.5244 30.9188 29.8838 31.3514 30.3333C32.3309 31.2157 33.0122 32.3804 33.3014 33.6666C33.3057 33.7411 33.3246 33.8139 33.3571 33.8811C33.3895 33.9482 33.435 34.0083 33.4907 34.0578C33.5464 34.1074 33.6114 34.1454 33.6819 34.1698C33.7524 34.1942 33.827 34.2044 33.9014 34.1999C33.9766 34.198 34.0507 34.1806 34.1189 34.1489C34.1871 34.1171 34.2481 34.0718 34.2981 34.0155C34.3481 33.9593 34.386 33.8934 34.4095 33.8219C34.433 33.7504 34.4416 33.6749 34.4348 33.5999C34.2867 31.9569 33.6081 30.4066 32.5014 29.1833C31.519 28.0433 30.1688 27.2827 28.6848 27.0333C29.6493 26.7753 30.4964 26.1946 31.0847 25.3879C31.6731 24.5812 31.9672 23.5972 31.9181 22.5999C31.9559 22.0829 31.8725 21.5641 31.6747 21.0849C31.4768 20.6057 31.1699 20.1792 30.7783 19.8394C30.3867 19.4996 29.9213 19.2559 29.419 19.1275C28.9167 18.9991 28.3913 18.9897 27.8848 19.0999C27.8039 19.0973 27.7233 19.112 27.6486 19.1431C27.5739 19.1742 27.5066 19.2209 27.4515 19.2802C27.3963 19.3394 27.3545 19.4098 27.3288 19.4865C27.3032 19.5633 27.2942 19.6447 27.3026 19.7252C27.311 19.8057 27.3366 19.8834 27.3776 19.9532C27.4186 20.023 27.474 20.0833 27.5403 20.1298C27.6065 20.1764 27.6819 20.2082 27.7614 20.2232C27.841 20.2382 27.9228 20.2359 28.0014 20.2166C28.3194 20.1774 28.6422 20.2121 28.9446 20.3179C29.247 20.4238 29.521 20.598 29.7451 20.8269C29.9692 21.0559 30.1375 21.3335 30.2369 21.6381C30.3363 21.9427 30.3641 22.2662 30.3181 22.5833C30.3379 23.2085 30.1286 23.8195 29.7296 24.3014C29.3306 24.7832 28.7694 25.1027 28.1514 25.1999C27.6928 25.2588 27.2266 25.2046 26.7938 25.0419C26.3609 24.8792 25.9744 24.613 25.6681 24.2666C25.3355 23.9318 25.0984 23.5143 24.9812 23.0572C24.864 22.6002 24.871 22.1201 25.0014 21.6666C25.1465 21.2935 25.3951 20.9697 25.7181 20.7333C26.079 20.4495 26.4925 20.24 26.9348 20.1166C27.0652 20.0879 27.1788 20.0085 27.2507 19.896C27.3226 19.7835 27.3468 19.647 27.3181 19.5166C27.2894 19.3862 27.21 19.2726 27.0975 19.2007C26.985 19.1288 26.8485 19.1045 26.7181 19.1333C26.0084 19.2604 25.3364 19.5451 24.7514 19.9666C24.3217 20.2798 23.9731 20.6912 23.7348 21.1666C23.4362 21.8708 23.3388 22.644 23.4536 23.4002C23.5684 24.1565 23.8907 24.866 24.3848 25.4499C25.0542 26.265 25.9843 26.8242 27.0181 27.0333C26.4448 27.0882 25.8831 27.2286 25.3514 27.4499C24.4749 27.8127 23.6895 28.3647 23.0514 29.0666Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M22.8442 17.0169C22.5442 16.8004 22.1782 16.6781 21.7988 16.6675C21.4194 16.6569 21.0462 16.7585 20.7328 16.9578C20.4375 17.1032 20.1796 17.3065 19.9771 17.5537C19.8913 17.4387 19.7927 17.3326 19.6828 17.237C19.5356 17.0713 19.3457 16.9431 19.1309 16.8642C18.916 16.7854 18.6832 16.7585 18.4541 16.786C18.0292 16.8229 17.6208 16.9576 17.2657 17.1779C16.3311 17.7899 16.5907 19.0676 17.3695 19.9588C18.0582 20.6387 18.8658 21.2051 19.7578 21.6338C19.7752 21.6471 19.7955 21.6567 19.8173 21.662C19.8391 21.6673 19.8618 21.6682 19.884 21.6645C19.9062 21.6608 19.9272 21.6527 19.9457 21.6408C19.9642 21.6288 19.9796 21.6132 19.991 21.5952C20.0024 21.5771 20.0095 21.557 20.0117 21.5361C20.0139 21.5153 20.0112 21.4942 20.0039 21.4744C19.9965 21.4546 19.9847 21.4365 19.9691 21.4214C19.9535 21.4063 19.9346 21.3945 19.9136 21.3869C19.0912 20.9368 18.348 20.3719 17.7099 19.7119C17.5027 19.4816 17.3528 19.2116 17.271 18.921C17.1892 18.6305 17.1775 18.3267 17.2368 18.0315C17.3359 17.8358 17.4913 17.6695 17.6858 17.551C17.8804 17.4326 18.1063 17.3666 18.3387 17.3604C18.5077 17.3146 18.6877 17.3178 18.8546 17.3696C19.0216 17.4214 19.1677 17.5193 19.2733 17.6503C19.6252 17.9671 19.5559 18.0637 19.7232 18.2302C19.7586 18.2674 19.803 18.2961 19.8528 18.3141C19.9025 18.3321 19.9562 18.3387 20.0093 18.3335C20.0623 18.3282 20.1133 18.3112 20.1579 18.2839C20.2024 18.2566 20.2393 18.2198 20.2655 18.1765C20.3117 18.112 20.352 18.0047 20.3867 17.9617C20.6419 17.6406 21.0022 17.4051 21.4135 17.2907C21.5876 17.2125 21.7824 17.1831 21.9741 17.2061C22.1659 17.229 22.3463 17.3032 22.4936 17.4198C22.6408 17.5364 22.7485 17.6902 22.8036 17.8627C22.8587 18.0351 22.8588 18.2187 22.8038 18.3912C22.5211 19.5132 21.477 20.442 20.4501 21.0755C20.416 21.1012 20.3933 21.1376 20.3862 21.1779C20.3791 21.2182 20.3882 21.2595 20.4117 21.294C20.4352 21.3284 20.4715 21.3537 20.5137 21.3649C20.5559 21.376 20.601 21.3724 20.6405 21.3547C21.4555 20.896 22.1652 20.2922 22.7288 19.5777C23.3461 18.708 23.6576 17.6879 22.8442 17.0169Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+					</svg>
+					<h3>Семейным фотографам
+					</h3>
+					<p>Коллекционные серии вместо отдельных снимков
+					</p>
+				</li>
+				<li>
+					<svg class="travel-audience__icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M38.5505 23.5168C37.6839 22.8449 36.6265 22.4652 35.5304 22.4323C34.4343 22.3993 33.356 22.7149 32.4505 23.3335C31.5974 23.7849 30.8525 24.4161 30.2672 25.1835C30.0195 24.8265 29.7346 24.4969 29.4172 24.2002C28.9919 23.6859 28.4433 23.2878 27.8225 23.043C27.2017 22.7982 26.529 22.7147 25.8672 22.8002C24.6396 22.9147 23.4597 23.3328 22.4339 24.0168C19.7339 25.9168 20.4839 29.8835 22.7339 32.6502C24.7235 34.7609 27.0566 36.5192 29.6339 37.8502C29.6841 37.8914 29.7428 37.9213 29.8057 37.9378C29.8686 37.9542 29.9343 37.9568 29.9984 37.9454C30.0624 37.934 30.1232 37.9089 30.1765 37.8717C30.2299 37.8345 30.2746 37.7863 30.3075 37.7302C30.3404 37.6741 30.3608 37.6115 30.3672 37.5468C30.3737 37.4821 30.366 37.4168 30.3447 37.3553C30.3235 37.2938 30.2891 37.2377 30.2441 37.1908C30.1991 37.1439 30.1444 37.1073 30.0839 37.0835C27.7079 35.6864 25.5607 33.9326 23.7172 31.8835C23.1185 31.1687 22.6855 30.3303 22.4492 29.4283C22.2129 28.5264 22.1792 27.5833 22.3505 26.6668C22.6368 26.0593 23.0858 25.543 23.6477 25.1752C24.2097 24.8074 24.8626 24.6026 25.5339 24.5835C26.022 24.4411 26.542 24.451 27.0244 24.6118C27.5069 24.7726 27.9288 25.0767 28.2339 25.4835C29.2505 26.4668 29.0505 26.7668 29.5339 27.2835C29.636 27.399 29.7644 27.4884 29.9081 27.5442C30.0519 27.6 30.2069 27.6206 30.3602 27.6043C30.5135 27.588 30.6608 27.5352 30.7895 27.4504C30.9183 27.3656 31.025 27.2512 31.1005 27.1168C31.2339 26.9168 31.3505 26.5835 31.4505 26.4502C32.1881 25.4531 33.229 24.7221 34.4172 24.3668C34.9203 24.1243 35.483 24.033 36.0369 24.1042C36.5909 24.1754 37.1122 24.4059 37.5376 24.7678C37.963 25.1297 38.2742 25.6073 38.4333 26.1426C38.5924 26.678 38.5926 27.248 38.4339 27.7835C37.6172 31.2668 34.6005 34.1502 31.6339 36.1168C31.5354 36.1966 31.4697 36.3098 31.4492 36.4348C31.4288 36.5599 31.455 36.6881 31.5229 36.7951C31.5908 36.9021 31.6956 36.9804 31.8175 37.0152C31.9394 37.0499 32.0698 37.0386 32.1839 36.9835C34.5385 35.5597 36.5889 33.685 38.2172 31.4668C40.0005 28.7668 40.9005 25.6002 38.5505 23.5168Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M12.0181 5.53354C8.85139 6.1502 7.88473 7.95021 8.33473 10.1169C9.20139 15.0002 17.6514 13.0169 15.7514 7.81687C15.5093 7.04993 14.998 6.39638 14.3119 5.97676C13.6258 5.55713 12.8111 5.39971 12.0181 5.53354ZM9.80139 9.7502C8.93473 6.66687 13.4181 5.3502 14.1514 8.33354C14.8847 11.3169 10.4514 12.0169 9.80139 9.7502Z" fill="#848381"/>
+						<path d="M30.5353 3.16685C30.4418 3.07524 30.3162 3.02393 30.1853 3.02393C30.0544 3.02393 29.9288 3.07524 29.8353 3.16685C29.602 3.41685 29.8353 3.43352 29.8353 4.40019C29.8353 5.36685 28.9686 20.8669 30.5186 20.9169C30.5936 20.9214 30.6687 20.9106 30.7393 20.885C30.81 20.8594 30.8746 20.8196 30.9293 20.768C30.9839 20.7165 31.0274 20.6543 31.0571 20.5853C31.0868 20.5163 31.1021 20.442 31.102 20.3669C31.2686 18.5002 31.4686 16.3835 31.552 14.2835C31.6686 9.48352 31.0186 3.55019 30.5353 3.16685Z" fill="#848381"/>
+						<path d="M3.0014 25.9334C2.01807 25.6668 2.31807 25.7001 2.26807 24.9501C2.21807 24.2001 1.66807 6.33344 2.31807 4.28344C3.98473 3.85011 15.2014 3.61678 17.3181 3.65011C28.3014 3.76678 28.6181 4.18344 28.6347 3.30011C28.6393 3.14815 28.5844 3.0004 28.4817 2.88833C28.3789 2.77626 28.2365 2.70873 28.0847 2.70011C0.951401 1.55011 0.734734 2.10011 0.368068 4.05011C-0.265266 7.46678 0.0847342 25.4168 0.918068 26.6668C2.3514 28.6501 15.9181 28.1168 18.3181 28.0168C18.4371 27.9951 18.5448 27.9324 18.6223 27.8395C18.6998 27.7466 18.7423 27.6294 18.7423 27.5084C18.7423 27.3874 18.6998 27.2703 18.6223 27.1774C18.5448 27.0845 18.4371 27.0218 18.3181 27.0001C17.2514 26.9501 6.81807 26.9668 3.0014 25.9334Z" fill="#848381"/>
+						<path d="M29.1015 15.8334C26.9515 12.5001 23.8015 10.4501 20.0681 12.5001C16.7348 14.4667 15.0681 18.7001 13.6515 22.2167C13.6515 22.4001 13.6515 22.4501 13.3181 21.8501C12.5255 20.5768 11.3624 19.5765 9.98479 18.9834C6.25145 17.5834 4.46812 18.4167 2.66812 20.4501C2.20146 21.0334 2.41812 22.4167 2.91812 21.9001C4.80146 19.8334 5.60145 19.5334 9.36812 20.7834C10.9605 21.2802 12.3211 22.3332 13.2015 23.7501C13.2015 23.9667 12.8348 25.1001 12.6015 25.8834C12.4848 26.3501 13.5848 26.8334 13.7681 25.8834C15.4348 20.8834 19.6015 12.2001 24.2681 13.5501C25.5838 14.0663 26.7681 14.869 27.7348 15.9001C28.0664 16.264 28.4289 16.5986 28.8181 16.9001C29.2681 17.3001 29.4181 16.2334 29.1015 15.8334Z" fill="#848381"/>
+					</svg>
+					<h3>Lifestyle‑фотографам
+					</h3>
+					<p>Фотокниги для тех, кто ловит жизнь на ходу — эмоции и кинематографичность вместо застывших кадров
+					</p>
+				</li>
+			</ul>
+		</section>
+		<section class="travel-why">
+			<div class="cb-head-section" style="--max-width: 900px"><span class="cb-hero-caption">Почему это важно</span>
+				<h2><em>Фотокнига меняет</em> способ смотреть — серия становится <em>авторским рассказом</em> о месте
+				</h2>
+			</div>
+		</section>
+		<div class="widget-container" data-hash="b671408d861f954e8efb41657703a8d4">Для travel и landscape фотографов: Разнообразие форматов</div>
+		<section id="travel-doubts" class="container">
+			<div class="cb-head-section" style="--max-width: 900px"><span class="cb-hero-caption">Частые вопросы от фотографов</span>
+				<h2>4 главных сомнения <em>и честные ответы</em>
+				</h2>
+			</div>
+			<ul class="cb-steps-section-v2__list travel-doubts">
+				<li>
+					<svg class="travel-doubts__icon" aria-hidden="true" focusable="false" data-source-icon="Group(1).svg" width="41" height="38" viewBox="0 0 41 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M28.1021 22.9002C27.7101 22.6672 27.255 22.5628 26.8006 22.6017C26.3463 22.6405 25.9155 22.8207 25.5688 23.1168C25.3688 23.2668 25.1854 23.4335 25.0188 23.5835C25.0268 23.4503 25.0268 23.3167 25.0188 23.1835C24.9744 22.7973 24.8337 22.4285 24.6094 22.1111C24.3851 21.7936 24.0846 21.5377 23.7354 21.3668C23.2323 21.2391 22.7052 21.2391 22.2021 21.3668C21.8228 21.4294 21.4665 21.5903 21.1688 21.8335C21.1841 20.4918 21.1173 19.1504 20.9688 17.8168C20.856 16.5507 20.5526 15.3089 20.0688 14.1335C19.7701 13.5131 19.2627 13.0175 18.6354 12.7335C18.3039 12.569 17.9389 12.4834 17.5688 12.4834C17.1987 12.4834 16.8336 12.569 16.5021 12.7335C15.8597 13.0967 15.3821 13.6937 15.1688 14.4002C14.8329 15.5805 14.6922 16.8078 14.7521 18.0335V22.5668C14.7521 23.5835 14.7521 24.6168 14.9021 25.6168C14.9021 26.0668 15.0354 26.6335 15.1188 27.2002C14.7688 26.9835 14.4521 26.8168 14.4021 26.7668C13.2394 25.4748 11.7384 24.5338 10.0688 24.0502C9.6098 23.9725 9.13804 24.038 8.7176 24.2377C8.29715 24.4375 7.94841 24.7619 7.71877 25.1668C7.43514 25.6427 7.34001 26.2076 7.4521 26.7502C7.68756 27.7008 8.06395 28.6109 8.56877 29.4502C9.48544 31.2335 10.7521 32.4502 11.5521 33.9168C12.1189 34.8891 12.3748 36.0116 12.2854 37.1335C12.2786 37.1983 12.2849 37.2639 12.304 37.3262C12.3231 37.3885 12.3546 37.4463 12.3967 37.4962C12.4387 37.546 12.4904 37.5868 12.5486 37.6161C12.6068 37.6454 12.6704 37.6627 12.7354 37.6668C12.8081 37.6743 12.8815 37.6658 12.9505 37.6419C13.0195 37.618 13.0824 37.5793 13.1348 37.5284C13.1872 37.4776 13.2279 37.4159 13.2539 37.3477C13.2799 37.2794 13.2907 37.2063 13.2854 37.1335C13.3852 36.1638 13.2656 35.184 12.9354 34.2668C12.2521 32.3835 10.7354 30.9335 9.70211 28.8835C9.3471 28.2417 9.05678 27.5661 8.83544 26.8668C8.76841 26.7145 8.7338 26.5499 8.7338 26.3835C8.7338 26.2171 8.76841 26.0525 8.83544 25.9002C8.99528 25.6632 9.23993 25.4965 9.51899 25.4345C9.79805 25.3725 10.0903 25.4198 10.3354 25.5668C11.4306 26.1347 12.4133 26.8971 13.2354 27.8168C13.8356 28.4788 14.4877 29.0919 15.1854 29.6502C15.2947 29.7531 15.4284 29.8265 15.5738 29.8634C15.7193 29.9003 15.8718 29.8995 16.0169 29.8612C16.162 29.8228 16.2949 29.7481 16.4032 29.6441C16.5114 29.5401 16.5913 29.4103 16.6354 29.2668C16.7636 28.8402 16.8199 28.3953 16.8021 27.9502C16.8021 27.1002 16.5854 26.1502 16.5521 25.4835C16.5188 24.8168 16.5521 24.0002 16.5521 23.2668V18.0002C16.5534 17.2575 16.6147 16.5162 16.7354 15.7835C16.8354 15.2335 16.9354 14.6835 17.3354 14.4668C17.4136 14.4298 17.499 14.4105 17.5854 14.4105C17.6719 14.4105 17.7573 14.4298 17.8354 14.4668C18.0359 14.5619 18.1998 14.7199 18.3021 14.9168C18.7043 15.9093 18.9678 16.9524 19.0854 18.0168C19.2484 19.7173 19.3152 21.4255 19.2854 23.1335C19.2854 23.8168 19.4021 25.7835 19.4521 26.6002C19.4376 26.7603 19.4679 26.9213 19.5397 27.0651C19.6114 27.209 19.7218 27.3301 19.8584 27.4148C19.995 27.4995 20.1525 27.5446 20.3133 27.545C20.4741 27.5453 20.6318 27.501 20.7688 27.4168C21.6354 27.1668 21.0688 26.5502 21.5521 24.8168C22.1688 22.6168 23.2188 22.8668 23.2188 23.1502C23.3579 23.5422 23.4421 23.9517 23.4688 24.3668C23.5688 25.4335 23.4688 26.5335 23.4688 26.7502C23.4776 26.9821 23.5168 27.2118 23.5854 27.4335C23.6525 27.6261 23.7893 27.7866 23.9688 27.8835C24.0905 27.9427 24.2253 27.9701 24.3605 27.963C24.4958 27.956 24.627 27.9147 24.7419 27.8431C24.8568 27.7715 24.9517 27.6719 25.0176 27.5536C25.0835 27.4353 25.1183 27.3022 25.1188 27.1668C25.0838 26.5984 25.1749 26.0293 25.3854 25.5002C25.6218 24.9908 25.9829 24.5493 26.4354 24.2168C26.5574 24.105 26.7111 24.0337 26.8752 24.0128C27.0394 23.9919 27.206 24.0224 27.3521 24.1002C27.5305 24.1987 27.6835 24.3373 27.7992 24.5051C27.9149 24.6728 27.99 24.8651 28.0188 25.0668C28.188 26.1357 28.2439 27.2195 28.1854 28.3002C28.0854 30.9002 27.5354 33.3002 27.5688 36.1668C27.5688 36.3171 27.6285 36.4613 27.7347 36.5675C27.841 36.6738 27.9851 36.7335 28.1354 36.7335C28.2857 36.7335 28.4299 36.6738 28.5361 36.5675C28.6424 36.4613 28.7021 36.3171 28.7021 36.1668C28.7021 33.3168 29.3354 30.9502 29.5021 28.3668C29.578 27.1992 29.539 26.0269 29.3854 24.8668C29.3267 24.4656 29.1815 24.082 28.9599 23.7425C28.7383 23.4029 28.4457 23.1155 28.1021 22.9002Z" fill="#848381"/>
+						<path d="M1.81756 9.48349L1.73423 9.36683L3.86756 7.01683C4.45089 7.51683 5.28423 8.25016 5.90089 8.68349C6.23052 8.95346 6.62865 9.12656 7.05089 9.18349C7.27437 9.19688 7.49628 9.13848 7.68423 9.01683C8.15726 8.51382 8.56595 7.95398 8.90089 7.35016C9.91756 5.68349 11.4509 3.15016 12.3842 2.01683C12.437 1.95278 12.4988 1.89665 12.5676 1.85016C13.4009 2.13349 14.4009 2.30016 15.1676 2.50016L15.0676 2.78349C13.0927 6.29471 10.9341 9.69943 8.60089 12.9835C8.50626 13.1052 8.46365 13.2594 8.48239 13.4125C8.50113 13.5655 8.57969 13.7049 8.70089 13.8002C8.75981 13.8466 8.82735 13.8808 8.8996 13.9009C8.97185 13.921 9.04737 13.9266 9.12178 13.9173C9.19619 13.908 9.26802 13.884 9.3331 13.8467C9.39818 13.8095 9.45521 13.7596 9.50089 13.7002C11.2842 11.5168 14.0676 7.38349 15.7176 4.78349C16.3509 3.78349 16.8176 3.00016 17.0009 2.61683C17.0918 2.4682 17.1467 2.30036 17.1612 2.12672C17.1757 1.95307 17.1493 1.77846 17.0842 1.61683C16.8761 1.31649 16.5695 1.09836 16.2176 1.00016C15.3842 0.700161 13.4009 0.200161 12.5176 0.00016109C12.188 -0.00405701 11.8626 0.0746237 11.5714 0.228973C11.2802 0.383323 11.0324 0.608391 10.8509 0.883494C9.57139 2.65869 8.38641 4.50014 7.30089 6.40016C7.15701 6.63584 7.02895 6.88083 6.91756 7.13349C6.20089 6.68349 5.15089 5.78349 4.63423 5.46683C4.49047 5.33675 4.32182 5.23719 4.13848 5.17416C3.95513 5.11114 3.76091 5.08596 3.56756 5.10016C3.42203 5.1351 3.28922 5.21017 3.18423 5.31683C2.91756 5.46683 1.83423 6.80016 1.05089 7.76683C0.693831 8.16548 0.365243 8.58875 0.0675593 9.03349C0.00442203 9.18225 -0.0150015 9.34592 0.0115656 9.50533C0.0381326 9.66473 0.109589 9.81325 0.217559 9.93349C0.592358 10.3371 0.993218 10.7157 1.41756 11.0668C2.85089 12.2835 5.16756 14.0835 6.23423 14.8502L6.78423 15.2335C6.93442 15.2913 7.1007 15.2913 7.25089 15.2335C8.70089 14.8335 5.96756 13.8002 1.81756 9.48349Z" fill="#848381"/>
+						<path d="M39.7014 10.3001C38.7456 9.24937 37.7151 8.26904 36.618 7.36682C36.5125 7.29641 36.4122 7.21843 36.318 7.13348L36.4847 6.76682C37.1014 5.58348 38.1514 3.71682 38.6014 2.76682C38.7505 2.47208 38.8304 2.14713 38.8347 1.81682C38.8204 1.67507 38.77 1.53936 38.6883 1.42265C38.6066 1.30593 38.4963 1.21211 38.368 1.15015C37.3586 0.676152 36.3031 0.307535 35.218 0.0501487C34.9808 -0.00675977 34.7339 -0.0108807 34.4949 0.0380772C34.2558 0.087035 34.0305 0.187877 33.8347 0.333482C33.4014 0.816815 31.7347 3.33348 30.868 4.48348C30.318 3.80015 29.2847 2.61682 28.768 2.13348C28.5733 1.90359 28.3198 1.7308 28.0347 1.63348C27.8844 1.63348 27.7403 1.69318 27.634 1.79945C27.5277 1.90573 27.468 2.04986 27.468 2.20015C27.4674 2.28435 27.4867 2.36752 27.5243 2.44284C27.562 2.51816 27.6169 2.58349 27.6847 2.63348C27.6847 2.63348 27.8014 2.76682 27.918 2.90015C28.668 3.78348 30.568 6.05015 30.6514 6.08348C30.7837 6.15141 30.9352 6.17192 31.0808 6.14159C31.2264 6.11126 31.3572 6.03192 31.4514 5.91682L31.7347 5.46682C32.4514 4.51682 34.0347 2.31682 34.6514 1.60015C35.3654 1.98 36.128 2.26038 36.918 2.43348C36.318 3.60015 35.0847 5.53348 34.618 6.48348C34.4289 6.83556 34.3478 7.23555 34.3847 7.63348C34.5204 7.9292 34.713 8.19535 34.9514 8.41681C35.6347 9.06682 37.168 10.3835 37.9014 11.2335L35.7014 12.9501C34.7129 11.7228 33.5954 10.6052 32.368 9.61681C32.194 9.52715 31.9965 9.49344 31.8026 9.52029C31.6087 9.54714 31.4278 9.63324 31.2847 9.76682C31.2014 9.76682 31.0514 10.0001 30.8347 10.2335C30.218 10.9668 29.018 12.4835 28.2347 13.4001C28.1652 13.4808 28.0869 13.5535 28.0014 13.6168C27.7127 13.5425 27.4332 13.4363 27.168 13.3001C26.6347 12.9501 26.0847 12.5335 25.7514 12.2668C26.668 11.0835 28.818 8.58348 28.918 8.30015C28.9828 8.11682 28.9828 7.91681 28.918 7.73348C28.7342 7.48841 28.5015 7.28411 28.2347 7.13348C26.8143 6.15148 25.4915 5.03524 24.2847 3.80015L24.4514 3.60015L26.6014 1.36682C26.6492 1.32022 26.6873 1.26451 26.7133 1.20296C26.7393 1.14142 26.7527 1.07529 26.7527 1.00848C26.7527 0.941676 26.7393 0.875546 26.7133 0.814001C26.6873 0.752455 26.6492 0.696741 26.6014 0.650149C26.4515 0.573403 26.2805 0.548141 26.1148 0.578264C25.9491 0.608387 25.798 0.69222 25.6847 0.816815C25.2514 1.21682 24.3514 2.28348 23.7847 2.76682C23.6514 2.88348 23.2514 3.13348 23.1347 3.38348C23.0822 3.48077 23.0547 3.58959 23.0547 3.70015C23.0547 3.81071 23.0822 3.91953 23.1347 4.01682C23.6142 4.80731 24.2358 5.50233 24.968 6.06682C25.868 6.83348 26.868 7.58348 27.3847 8.05015C26.7347 8.80015 25.068 10.5501 24.3514 11.3835C24.1985 11.5518 24.0643 11.7362 23.9514 11.9335C23.8872 12.0511 23.8535 12.1829 23.8535 12.3168C23.8535 12.4508 23.8872 12.5826 23.9514 12.7001C24.6932 13.5645 25.5514 14.3217 26.5014 14.9501C26.9891 15.3087 27.5653 15.5276 28.168 15.5835C28.5456 15.4814 28.883 15.2662 29.1347 14.9668C29.818 14.2668 31.1847 12.6001 31.9847 11.6335C32.8347 12.4001 33.968 13.9001 34.6014 14.5001C34.8611 14.7849 35.2061 14.9779 35.5847 15.0501C35.7293 15.061 35.8745 15.0397 36.01 14.9879C36.1454 14.936 36.2677 14.8548 36.368 14.7501C36.7514 14.3835 38.218 13.3668 39.0847 12.6501C39.4031 12.4032 39.6838 12.1113 39.918 11.7835C40.0243 11.5407 40.0603 11.273 40.022 11.0108C39.9837 10.7486 39.8726 10.5024 39.7014 10.3001Z" fill="#848381"/>
+					</svg>
+					<h3>«У меня слишком много фотографий — я не знаю, что выбрать»
+					</h3>
+					<p>Поможем собрать фотокнигу и выстроить историю: от первого кадра до финального разворота
+					</p>
+				</li>
+				<li>
+					<svg class="travel-doubts__icon" aria-hidden="true" focusable="false" data-source-icon="Group-1(1).svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M20.0598 23.0441C21.0598 26.1107 24.8932 26.8607 27.5932 24.7107C32.2432 21.1774 26.6932 16.0774 25.9265 17.4941C25.8891 17.5592 25.8655 17.6313 25.8571 17.7059C25.8486 17.7805 25.8556 17.856 25.8774 17.9279C25.8993 17.9997 25.9356 18.0663 25.9842 18.1235C26.0328 18.1808 26.0925 18.2275 26.1598 18.2607C26.6617 18.5768 27.0838 19.0046 27.3932 19.5107C29.7598 23.1441 23.1598 25.8941 21.7765 22.3607C20.6598 19.5441 23.9432 17.2107 25.1098 17.9441C25.2203 18.0192 25.3562 18.0474 25.4874 18.0224C25.6187 17.9974 25.7347 17.9213 25.8098 17.8107C25.885 17.7002 25.9131 17.5644 25.8881 17.4331C25.8631 17.3019 25.787 17.1859 25.6765 17.1107C23.5265 15.6607 18.6932 18.8941 20.0598 23.0441Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M26.8423 19.9441C26.4423 18.3774 23.5089 19.4607 24.4756 19.9441C25.4422 20.4274 25.8089 21.8107 26.3923 21.6107C26.9756 21.4107 26.8756 20.0274 26.8423 19.9441Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M28.6734 13.9774C28.4901 13.9774 27.2901 12.1274 26.2567 11.4607C25.7901 11.1607 25.6401 11.3441 24.1567 11.4607C22.4366 11.5674 20.7465 11.9618 19.1567 12.6274C18.3567 13.0607 18.4067 13.6941 18.2901 14.2941C18.1734 14.8941 18.2901 16.2941 17.9067 16.4607L13.6734 17.7774C13.6009 17.812 13.5366 17.8616 13.4848 17.9229C13.4329 17.9843 13.3947 18.0559 13.3726 18.1331C13.3505 18.2104 13.3452 18.2914 13.3568 18.3709C13.3684 18.4503 13.3968 18.5264 13.4401 18.5941C13.3559 18.5652 13.2655 18.5593 13.1782 18.577C13.091 18.5947 13.01 18.6354 12.9438 18.6949C12.8775 18.7543 12.8283 18.8304 12.8013 18.9152C12.7743 19.0001 12.7704 19.0906 12.7901 19.1774C12.5541 20.7454 12.9431 22.3433 13.8734 23.6274C13.9167 23.7505 14.0011 23.8549 14.1125 23.923C14.2238 23.9911 14.3553 24.0186 14.4846 24.001C14.6139 23.9833 14.7331 23.9216 14.8222 23.8262C14.9113 23.7308 14.9647 23.6076 14.9734 23.4774C15.1106 21.8656 14.6673 20.2578 13.7234 18.9441C13.9234 18.9441 13.5234 19.0774 18.5567 17.8607C19.7567 17.3107 19.6901 15.6107 19.9067 14.7274C20.0067 14.2607 19.4401 14.1607 21.5734 13.7774C23.0901 13.4941 25.1901 13.3441 25.4401 13.2941C28.9067 16.7107 26.9901 15.7607 32.4901 14.9607C34.3734 14.6607 33.9067 15.0607 34.0734 14.9607L34.8234 17.6441C34.8499 17.7745 34.9271 17.889 35.0381 17.9624C35.1491 18.0359 35.2847 18.0623 35.4151 18.0357C35.5455 18.0092 35.66 17.932 35.7334 17.821C35.8069 17.7101 35.8332 17.5745 35.8067 17.4441C35.2901 14.4441 35.3734 13.8107 33.8901 13.5941C32.1419 13.4906 30.3877 13.6195 28.6734 13.9774Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M22.5426 2.49407C24.1943 3.15791 25.6556 4.22092 26.7958 5.58795C27.9359 6.95498 28.7194 8.58338 29.0759 10.3274C29.0759 10.46 29.1286 10.5872 29.2224 10.681C29.3162 10.7747 29.4433 10.8274 29.5759 10.8274C29.7086 10.8274 29.8357 10.7747 29.9295 10.681C30.0233 10.5872 30.0759 10.46 30.0759 10.3274C30.2811 8.17703 29.6295 6.03255 28.2626 4.35986C26.8958 2.68717 24.9241 1.62139 22.7759 1.39407C22.7 1.36771 22.6193 1.35781 22.5393 1.36502C22.4592 1.37223 22.3816 1.39639 22.3116 1.4359C22.2416 1.47541 22.1808 1.52937 22.1332 1.59418C22.0857 1.65899 22.0525 1.73318 22.0358 1.81181C22.0191 1.89045 22.0193 1.97173 22.0365 2.05027C22.0536 2.12881 22.0873 2.20279 22.1352 2.26732C22.1832 2.33185 22.2443 2.38544 22.3145 2.42454C22.3848 2.46363 22.4625 2.48733 22.5426 2.49407Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M16.4587 24.9441C14.4576 25.0518 12.5328 25.7475 10.9253 26.9441L10.492 27.3274C10.396 26.8518 10.2213 26.3956 9.97532 25.9774C9.93978 25.8316 9.84789 25.7059 9.71979 25.6278C9.59169 25.5497 9.43784 25.5256 9.29198 25.5607C8.84198 25.6607 8.35865 27.4607 9.12532 28.8941C8.66888 29.4942 8.32447 30.1717 8.10865 30.8941C7.84198 31.4941 7.94198 31.7774 8.10865 31.8441C8.29198 32.1774 8.67532 32.1774 9.14198 31.2107C9.27506 30.87 9.42525 30.5363 9.59198 30.2107C11.642 26.8774 17.442 24.9441 18.7753 27.7441C19.1014 28.4662 19.1801 29.2757 18.9993 30.0471C18.8185 30.8185 18.3883 31.5087 17.7753 32.0107C14.8587 34.6441 12.0753 37.3941 8.30865 37.8274C6.88708 38.1096 5.41491 37.9883 4.05865 37.4774C-0.0246819 34.9441 1.64198 28.4774 4.60865 24.9441C5.86142 23.2851 7.36237 21.8291 9.05865 20.6274C9.53606 21.0513 10.0554 21.4255 10.6087 21.7441C10.7359 21.8065 10.882 21.8189 11.018 21.7789C11.154 21.7389 11.27 21.6494 11.3433 21.528C11.4165 21.4067 11.4416 21.2623 11.4136 21.1233C11.3856 20.9843 11.3065 20.8609 11.192 20.7774C3.30865 15.6274 6.64198 0.127407 19.4586 1.12741C19.5913 1.14067 19.7237 1.10071 19.8268 1.01632C19.93 0.931924 19.9954 0.810015 20.0087 0.677407C20.0219 0.544799 19.982 0.412354 19.8976 0.309209C19.8132 0.206064 19.6913 0.140668 19.5587 0.127407C5.59198 -1.50593 1.64198 12.9774 8.30865 19.9441C7.65593 20.3549 7.03728 20.8175 6.45865 21.3274C-3.05802 29.6607 -0.841349 39.1107 5.29198 39.8441C11.4253 40.5774 14.9753 37.0607 18.9753 33.2774C22.2086 30.2107 20.892 24.9441 16.4587 24.9441Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M30.7238 27.6107C31.6905 27.1774 30.9571 26.4274 29.7238 26.5941C26.754 26.7978 23.8484 27.5552 21.1571 28.8274C21.044 28.8697 20.9499 28.9515 20.8924 29.0577C20.8349 29.1639 20.8177 29.2873 20.8441 29.4052C20.8706 29.5231 20.9388 29.6274 21.0361 29.6989C21.1335 29.7703 21.2534 29.8042 21.3738 29.7941C24.542 29.3082 27.668 28.5782 30.7238 27.6107Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M30.9077 28.4274C30.8064 28.3067 30.6655 28.2257 30.5102 28.199C30.3548 28.1723 30.195 28.2015 30.0591 28.2814C29.9232 28.3613 29.8201 28.4868 29.768 28.6356C29.7158 28.7844 29.7181 28.9468 29.7744 29.0941C30.7816 31.9813 31.5727 34.9395 32.1411 37.9441C32.1411 38.0944 32.2008 38.2385 32.3071 38.3448C32.4133 38.451 32.5575 38.5107 32.7077 38.5107C32.858 38.5107 33.0022 38.451 33.1084 38.3448C33.2147 38.2385 33.2744 38.0944 33.2744 37.9441C33.7063 34.5873 32.8616 31.1908 30.9077 28.4274Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M39.3734 20.5774C39.0561 20.0637 38.6371 19.6202 38.1422 19.2742C37.6473 18.9281 37.0869 18.6869 36.4955 18.5651C35.904 18.4434 35.2939 18.4438 34.7026 18.5663C34.1113 18.6888 33.5512 18.9307 33.0568 19.2774C32.4996 19.6369 32.0229 20.1079 31.6568 20.6607C28.6234 25.6607 31.9734 29.9107 36.6568 28.9941C39.8401 28.2774 40.7234 23.0607 39.3734 20.5774ZM38.0734 24.7607C37.4901 26.8941 36.6401 27.1941 35.1901 27.1774C34.7365 27.2224 34.2797 27.1305 33.8787 26.9137C33.4777 26.6969 33.1508 26.365 32.9401 25.9607C32.4086 25.3036 32.105 24.4915 32.0749 23.6469C32.0448 22.8022 32.29 21.9707 32.7734 21.2774C33.0224 20.857 33.3507 20.4891 33.7401 20.1941C34.2831 19.8144 34.9398 19.6321 35.6009 19.6776C36.262 19.7231 36.8875 19.9936 37.3734 20.4441C37.6729 20.6375 37.9148 20.9081 38.0734 21.2274C38.4512 22.3749 38.4512 23.6132 38.0734 24.7607Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M11.358 17.2107C11.4096 17.3048 11.4876 17.3818 11.5823 17.4322C11.6771 17.4825 11.7845 17.504 11.8914 17.4941C11.9899 17.4945 12.0868 17.4684 12.1718 17.4186C12.2568 17.3687 12.3269 17.2969 12.3747 17.2107C13.2562 16.795 14.0844 16.2746 14.8414 15.6607C14.9691 15.5391 15.0591 15.3833 15.1005 15.2118C15.1419 15.0403 15.1329 14.8606 15.0747 14.6941C14.2767 13.8605 13.2505 13.2807 12.1247 13.0274C12.0296 13.0252 11.9355 13.0469 11.851 13.0906C11.7666 13.1343 11.6945 13.1985 11.6414 13.2774C11.5414 13.5274 11.4414 13.6441 12.8247 14.9441C12.0914 15.6941 10.9414 16.6107 11.358 17.2107Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M13.3085 9.94407C9.97519 10.6607 8.97519 9.94407 8.89186 10.7441C8.88256 10.8785 8.92615 11.0112 9.01333 11.114C9.10051 11.2167 9.22438 11.2814 9.35852 11.2941C14.0252 11.9774 17.0919 11.5274 22.0252 7.62741C22.1252 7.54407 22.2752 7.51074 22.3419 7.44407L24.4919 9.7274C24.54 9.78431 24.5989 9.83118 24.6652 9.86532C24.7314 9.89947 24.8038 9.92023 24.878 9.92642C24.9523 9.93261 25.0271 9.92411 25.0981 9.9014C25.1691 9.87869 25.2349 9.84222 25.2919 9.79407C25.3488 9.74592 25.3956 9.68703 25.4298 9.62077C25.4639 9.55451 25.4847 9.48217 25.4909 9.40788C25.4971 9.33359 25.4886 9.25881 25.4659 9.18781C25.4431 9.11681 25.4067 9.05098 25.3585 8.99407C24.2419 7.49407 23.4085 6.11074 22.6419 5.86074C21.8752 5.61074 20.9752 6.42741 20.4585 6.69407C16.3752 8.94407 15.5752 9.56074 13.3085 9.94407Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+					</svg>
+					<h3>«Я фотограф, а не дизайнер»
+					</h3>
+					<p>Онлайн‑редактор или профессиональная верстка — фотографу не обязательно заниматься дизайном самостоятельно
+					</p>
+				</li>
+				<li>
+					<svg class="travel-doubts__icon" aria-hidden="true" focusable="false" data-source-icon="transfer-pictures-laptop-smartphone--Streamline-Freehand.svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<g clip-path="url(#travel-doubts-3-clip0_1057_3078)">
+						<path d="M5.00014 17.3167C5.10014 15.9 4.58347 16.3 7.65014 15.5333C9.7667 15.0715 11.9191 14.7927 14.0835 14.7C21.1668 14.25 21.8668 14.85 21.9001 13.8333C21.9024 13.748 21.8877 13.663 21.8571 13.5833C21.8265 13.5036 21.7804 13.4307 21.7216 13.3688C21.6628 13.3069 21.5924 13.2571 21.5143 13.2225C21.4363 13.1878 21.3522 13.1688 21.2668 13.1667C17.3001 12.9333 7.63347 12.55 4.10014 14.3333C3.18347 14.7833 2.98347 15.6 2.85014 16.7C2.28347 21.8833 3.58347 27.8667 4.30014 32.2C4.50014 32.6 5.6668 32.8 5.58347 31.95C4.93654 27.1008 4.74126 22.202 5.00014 17.3167Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M35.8494 26.9667C35.8494 24.3 35.6494 23.8333 35.0661 23.8C34.4828 23.7667 34.3661 23.9667 33.7994 26.8167C33.6196 28.5874 33.6644 30.3738 33.9328 32.1333C34.0027 32.2698 34.1089 32.3844 34.2398 32.4644C34.3707 32.5444 34.5211 32.5867 34.6744 32.5867C34.8278 32.5867 34.9782 32.5444 35.1091 32.4644C35.2399 32.3844 35.3462 32.2698 35.4161 32.1333C35.7125 30.4272 35.8575 28.6983 35.8494 26.9667Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M38.0826 33.1833C18.9493 32.6833 6.03263 32.4667 1.66597 33.3333C0.532633 33.55 0.5493 33.85 0.4493 34.2167C-1.66737 41.8167 10.9493 39.75 31.766 39.75C33.1993 39.75 35.7993 39.95 37.266 39.05C39.0493 37.9667 38.6493 36.4167 38.4826 34.3167C38.5876 34.2351 38.6643 34.1225 38.7017 33.9949C38.7392 33.8673 38.7355 33.7312 38.6913 33.6058C38.647 33.4804 38.5644 33.3721 38.4552 33.2963C38.3459 33.2205 38.2156 33.1809 38.0826 33.1833ZM35.9826 37.9333C33.6493 38.5667 31.766 37.25 15.4826 37.8333C6.41597 38.1667 0.7993 38.9833 1.4993 34.7167C6.4993 34.55 22.6993 34.9333 37.1826 34.5C37.2326 36.5333 37.516 37.5167 35.9826 37.9333Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M39.6649 3.41667C39.5108 2.66274 39.0682 1.99887 38.4316 1.56667C35.2149 -0.333334 29.3649 0.683333 26.3649 -4.05475e-07C25.7316 -0.15 24.3149 10.7 24.2149 11.8C23.9686 14.1804 23.8795 16.5745 23.9482 18.9667C23.9616 19.2122 24.0481 19.4481 24.1966 19.6441C24.3451 19.8401 24.5488 19.9873 24.7816 20.0667C27.3649 21.1333 33.5816 21.3167 34.7816 21.4333C34.9402 21.4303 35.0922 21.3694 35.209 21.2621C35.3258 21.1547 35.3993 21.0084 35.4157 20.8506C35.4321 20.6928 35.3902 20.5345 35.298 20.4055C35.2057 20.2764 35.0695 20.1856 34.9149 20.15C25.0816 18.8667 27.8482 18.3833 25.9649 18.0667C25.9649 16.4 26.1149 14.6167 26.2482 12.3833C29.5816 10 28.8816 10.6 29.4149 10C30.3863 11.4658 31.4495 12.8686 32.5982 14.2C32.7131 14.3348 32.8769 14.4185 33.0535 14.4325C33.2301 14.4466 33.4051 14.3899 33.5399 14.275C33.6747 14.1601 33.7583 13.9963 33.7724 13.8197C33.7865 13.6431 33.7298 13.4682 33.6149 13.3333L32.6816 11.5667L34.8816 10.25C35.0816 10.5 34.6982 10.1333 37.0982 12.3833C36.8493 15.2746 36.4488 18.1508 35.8982 21C35.8584 21.168 35.887 21.3449 35.9777 21.4918C36.0683 21.6387 36.2136 21.7435 36.3816 21.7833C36.5495 21.8231 36.7264 21.7945 36.8733 21.7039C37.0202 21.6133 37.1251 21.468 37.1649 21.3C37.9649 18 40.5149 6.66667 39.6649 3.41667ZM34.2816 8.06667C33.4103 8.69039 32.645 9.45008 32.0149 10.3167L31.3982 9.11667C29.3982 6.43333 28.6316 7.73333 26.3982 10.1833C26.9482 0.183333 26.8982 1.4 26.8982 1.28333C29.9316 1.91667 35.2316 1.95 37.2482 3.35C38.0316 3.88333 37.4316 7.86667 37.2482 10.0167C36.6649 8.9 35.3649 7.33333 34.2816 8.06667Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M21.1487 25.75C20.082 23.6 17.5487 18.2333 15.5487 19.5667C15.2487 19.7667 14.482 20.7 6.96535 29.2167C6.44869 29.7667 7.29869 30.5333 7.81535 29.9833C11.482 26.3667 12.482 26.1667 16.3654 21.8667C18.5154 23.95 19.8154 27.4 22.132 30C22.2488 30.106 22.4001 30.166 22.5579 30.1687C22.7156 30.1714 22.8689 30.1167 22.9892 30.0147C23.1096 29.9127 23.1887 29.7704 23.2119 29.6144C23.2351 29.4584 23.2008 29.2993 23.1154 29.1667C22.5909 28.4784 22.1333 27.7418 21.7487 26.9667L24.3654 25C25.3987 24.0667 24.1987 23.7 25.8987 25.2833C27.3487 26.45 29.0487 27.9167 30.282 29.15C30.3957 29.2768 30.5547 29.354 30.7247 29.3648C30.8947 29.3756 31.0622 29.3192 31.1911 29.2078C31.3199 29.0964 31.3999 28.9389 31.4138 28.7691C31.4277 28.5993 31.3744 28.4309 31.2654 28.3C30.5487 27.3167 29.7987 26.3833 28.9987 25.4833C27.5654 23.8167 25.332 21.05 23.782 22.6C22.9642 23.6987 22.085 24.7504 21.1487 25.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						</g>
+						<defs>
+						<clipPath id="travel-doubts-3-clip0_1057_3078">
+						<rect width="40" height="40" fill="white"/>
+						</clipPath>
+						</defs>
+					</svg>
+					<h3>«Зачем печатать то, что есть в социальных сетях?»
+					</h3>
+					<p>Социальные сети показывают отдельные кадры. Книга показывает ваш взгляд и всю историю целиком
+					</p>
+				</li>
+				<li>
+					<svg class="travel-doubts__icon" aria-hidden="true" focusable="false" data-source-icon="begging-giving--Streamline-Freehand.svg" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<g clip-path="url(#travel-doubts-4-clip0_1057_3098)">
+						<path d="M29.1319 29.4333C28.8386 29.4632 28.5486 29.519 28.2652 29.6C28.4245 29.0595 28.4051 28.4822 28.2099 27.9537C28.0147 27.4252 27.6542 26.9738 27.1819 26.6666C26.9392 26.4713 26.6603 26.3257 26.3612 26.2384C26.0621 26.1511 25.7488 26.1236 25.4391 26.1577C25.1294 26.1918 24.8295 26.2867 24.5565 26.4369C24.2836 26.5872 24.043 26.7898 23.8486 27.0333C23.216 27.913 22.3963 28.6415 21.4486 29.1666C20.4997 29.6888 19.4851 30.0812 18.4319 30.3333C17.7819 30.25 17.1819 30.15 16.7652 30.05V29.8833C16.7128 29.721 16.6792 29.5532 16.6652 29.3833C16.6127 28.5271 16.4503 27.6813 16.1819 26.8666C16.068 26.6212 15.9038 26.4023 15.6999 26.2243C15.4961 26.0463 15.2571 25.9131 14.9986 25.8333C14.694 25.644 14.3366 25.558 13.9793 25.5881C13.622 25.6181 13.2839 25.7625 13.0152 26C12.5992 26.4749 12.3122 27.0488 12.1819 27.6666C12.1411 28.0736 11.9978 28.4635 11.7652 28.8C11.4989 29.0211 11.1937 29.1907 10.8652 29.3C10.0986 29.5833 9.19855 29.75 8.49855 29.9833C8.18133 29.7745 7.89517 29.5221 7.64855 29.2333C7.83189 28.7666 8.48189 28.0333 8.64855 27.7L8.78189 27.45C8.79261 27.3725 8.79261 27.294 8.78189 27.2166C8.78189 26.6333 8.48189 26.4833 8.19855 26.4666C7.62014 26.4598 7.04324 26.527 6.48189 26.6666C5.18189 26.9166 3.83189 27.4 2.68189 27.6166C2.56256 27.6409 2.45678 27.7093 2.38571 27.8082C2.31464 27.9071 2.28352 28.0291 2.29855 28.15C2.319 28.2712 2.38649 28.3795 2.48637 28.4513C2.58624 28.5231 2.71041 28.5526 2.83189 28.5333C3.99855 28.3333 5.36522 27.9833 6.66522 27.8333H7.06522C6.78189 28.3166 6.44855 28.85 6.31522 29.15C6.23633 29.3018 6.19515 29.4705 6.19515 29.6416C6.19515 29.8128 6.23633 29.9814 6.31522 30.1333C6.6568 30.633 7.07925 31.0724 7.56522 31.4333C8.03939 31.7831 8.55427 32.0742 9.09855 32.3C9.09855 32.3 9.48189 32.3 9.78189 32.4V32.5666C9.49855 32.8833 9.16522 33.2333 8.91522 33.5333C8.67069 33.8153 8.49901 34.1529 8.41522 34.5166C8.41522 34.65 8.81522 36.85 9.03189 38.2166C7.96693 37.7265 6.84818 37.3629 5.69855 37.1333C5.13189 37.1333 4.66522 37.0333 4.24855 37.0166C3.18823 37.0744 2.12554 37.0744 1.06522 37.0166C0.925484 37.011 0.788605 37.0573 0.680918 37.1465C0.57323 37.2357 0.502341 37.3616 0.481888 37.5C0.47195 37.6381 0.514483 37.7749 0.600992 37.883C0.6875 37.9911 0.811617 38.0627 0.948554 38.0833C2.44855 38.2666 3.21522 38.1833 4.18189 38.2666C4.61373 38.2948 5.04277 38.3561 5.46522 38.45C6.75836 38.8554 8.01322 39.3741 9.21522 40C9.39641 40.0593 9.58812 40.0796 9.77772 40.0595C9.96732 40.0394 10.1505 39.9793 10.3152 39.8833C10.4128 39.8178 10.4948 39.7315 10.5553 39.6307C10.6158 39.5299 10.6533 39.4169 10.6652 39.3C10.6828 39.1003 10.6828 38.8996 10.6652 38.7C10.6652 38.3166 10.5486 37.7333 10.4652 37.1333C13.2652 37.2333 16.9486 37.4333 19.9486 37.45C21.5296 37.5084 23.1122 37.3854 24.6652 37.0833C26.2952 36.6173 27.8299 35.8669 29.1986 34.8666C29.7322 34.4974 30.1848 34.0232 30.5287 33.473C30.8726 32.9227 31.1005 32.3081 31.1986 31.6666C31.2853 31.1089 31.1474 30.5396 30.8152 30.0833C30.6178 29.835 30.3577 29.6439 30.0618 29.5297C29.7659 29.4154 29.4449 29.3821 29.1319 29.4333ZM22.7652 30.1333C23.688 29.6225 24.5121 28.9508 25.1986 28.15C25.4819 27.8166 25.8819 27.9333 26.1986 28.15C26.4087 28.2866 26.5853 28.4689 26.7152 28.6833C26.7152 28.8333 26.8819 28.9833 26.8152 29.1333C26.6458 29.5754 26.3643 29.966 25.9986 30.2666C25.9468 30.306 25.891 30.3395 25.8319 30.3666L25.2819 30.5C24.1053 30.6547 22.9168 30.6993 21.7319 30.6333C22.0873 30.4902 22.4325 30.3232 22.7652 30.1333ZM28.1152 33.4666C26.9375 34.3705 25.6125 35.0641 24.1986 35.5166C22.7943 35.8447 21.3573 36.0125 19.9152 36.0166C16.8819 36.1333 13.1152 36.0166 10.3152 36.1C10.2152 35.5 10.1319 34.9833 10.1152 34.8C10.0986 34.6166 10.4152 34.4 10.6319 34.1666C11.0065 33.8014 11.3214 33.3796 11.5652 32.9166C11.6762 32.703 11.7342 32.4657 11.7342 32.225C11.7342 31.9842 11.6762 31.7469 11.5652 31.5333C11.4553 31.3263 11.2793 31.162 11.0652 31.0666C10.7214 30.921 10.3641 30.8094 9.99855 30.7333C10.4213 30.6608 10.8389 30.5606 11.2486 30.4333C11.7126 30.2892 12.1472 30.0634 12.5319 29.7666C12.8101 29.5134 13.017 29.1915 13.1319 28.8333C13.2977 28.2638 13.5038 27.7069 13.7486 27.1666C13.8819 26.95 14.0986 26.8833 14.4486 27.05C14.7986 27.2166 14.8652 27.7333 14.9319 28.2166C14.9673 28.9152 15.0452 29.6109 15.1652 30.3C15.2258 30.5903 15.3628 30.8592 15.562 31.079C15.7612 31.2987 16.0155 31.4613 16.2986 31.55C17.8032 31.9154 19.3367 32.1496 20.8819 32.25C22.4388 32.4111 24.0083 32.4111 25.5652 32.25C26.6152 32.0666 27.6152 31.6 28.6486 31.35C28.862 31.295 29.0793 31.256 29.2986 31.2333H29.3819V31.5C29.231 32.2951 28.7768 33.0004 28.1152 33.4666Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M13.4492 5.51667C11.7559 5.80029 10.1642 6.51507 8.82724 7.5922C7.49032 8.66933 6.45322 10.0725 5.81582 11.6667C5.08534 13.3157 4.88542 15.151 5.24373 16.9187C5.60203 18.6863 6.50085 20.2989 7.81582 21.5333C8.30211 22.0068 8.81997 22.4467 9.36582 22.85C9.92738 23.2577 10.5377 23.5936 11.1825 23.85C11.9369 24.1288 12.7293 24.2918 13.5325 24.3333C14.6924 24.3791 15.854 24.3065 16.9992 24.1167C17.1171 24.0962 17.2227 24.0311 17.2941 23.935C17.3654 23.8388 17.3971 23.7189 17.3825 23.6C17.3764 23.5392 17.358 23.4802 17.3284 23.4267C17.2988 23.3732 17.2585 23.3263 17.2102 23.2889C17.1618 23.2514 17.1064 23.2243 17.0472 23.209C16.988 23.1937 16.9263 23.1906 16.8658 23.2C15.7908 23.3087 14.7075 23.3087 13.6325 23.2C12.9562 23.1103 12.2948 22.931 11.6658 22.6667C11.1209 22.3972 10.6115 22.0613 10.1492 21.6667C9.68359 21.2789 9.24894 20.8553 8.84916 20.4C7.81345 19.3391 7.12365 17.9891 6.87074 16.5282C6.61783 15.0673 6.81369 13.564 7.43249 12.2167C8.03063 10.8404 8.94683 9.62576 10.1058 8.67252C11.2647 7.71928 12.6334 7.05468 14.0992 6.73334C15.9569 6.3839 17.8766 6.59269 19.6158 7.33334C21.1913 7.7886 22.555 8.7863 23.4658 10.15C23.8325 10.5 24.4325 10.15 24.3825 9.56667C21.1325 4.36667 14.6825 5.30001 13.4492 5.51667Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M23.583 18.3333C23.333 18.7666 23.0663 19.1666 22.783 19.5666C22.4996 19.9666 22.183 20.3333 21.8496 20.6833C21.0718 21.5396 20.1083 22.2066 19.033 22.6333C18.966 22.6486 18.903 22.6775 18.8477 22.7183C18.7925 22.7591 18.7462 22.8107 18.7118 22.8702C18.6774 22.9296 18.6556 22.9954 18.6478 23.0637C18.64 23.1319 18.6463 23.201 18.6663 23.2666C18.6836 23.3342 18.7143 23.3975 18.7567 23.4529C18.7991 23.5082 18.8523 23.5544 18.913 23.5887C18.9738 23.623 19.0408 23.6446 19.1101 23.6522C19.1794 23.6599 19.2496 23.6535 19.3163 23.6333C21.2644 23.2628 23.0083 22.1892 24.2163 20.6166C24.5717 20.1461 24.8632 19.6305 25.083 19.0833C25.436 18.24 25.6499 17.3451 25.7163 16.4333L24.633 15.9666C24.373 16.7925 24.0208 17.5864 23.583 18.3333Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M40.9438 12.2443C40.8753 12.2018 40.7994 12.1744 40.7206 12.1635C40.6419 12.1527 40.5618 12.1587 40.4853 12.1812C40.4088 12.2037 40.3373 12.2422 40.2752 12.2945C40.2132 12.3467 40.1617 12.4116 40.124 12.4853C39.8587 12.9656 39.5016 13.3828 39.0754 13.7103C38.6574 14.0384 38.1756 14.2647 37.6646 14.3731C37.4176 14.4031 37.1681 14.4031 36.921 14.3731C35.6661 14.0939 34.39 13.9326 33.108 13.8911C31.6972 14.0718 29.2949 15.6383 27.255 16.0199C26.8034 16.1981 26.3045 16.1895 25.8588 15.9957C25.413 15.8019 25.0536 15.4374 24.8527 14.9756C24.5286 14.3329 25.1006 14.0317 25.6726 13.63C27.0834 12.666 29.0471 11.7422 29.8097 10.3163C30.0537 9.90279 30.2017 9.43445 30.2414 8.94936C30.2812 8.46428 30.2116 7.97616 30.0385 7.52473C29.2377 5.13483 27.846 4.47209 26.4161 4.71309C25.7342 4.797 25.0789 5.0408 24.4982 5.42657C23.9175 5.81235 23.4263 6.33028 23.0606 6.94232C23.0033 7.00141 22.9584 7.07254 22.9289 7.15109C22.8994 7.22963 22.8859 7.31384 22.8893 7.39824C22.8926 7.48265 22.9128 7.56536 22.9485 7.64101C22.9842 7.71666 23.0346 7.78356 23.0964 7.83736C23.1583 7.89116 23.2302 7.93067 23.3074 7.95331C23.3847 7.97595 23.4656 7.98122 23.5449 7.96879C23.6242 7.95635 23.7002 7.92648 23.7678 7.88112C23.8355 7.83576 23.8933 7.77591 23.9376 7.70548C24.3977 7.02479 25.0741 6.54029 25.8441 6.33982C26.9118 5.89799 27.9604 6.33982 28.437 8.00672C28.7421 9.17155 27.8841 9.71379 27.0452 10.3565C25.4056 11.6418 24.9862 11.2803 23.461 12.7664C23.0349 13.1461 22.7579 13.679 22.6839 14.2617C22.6099 14.8444 22.7442 15.4352 23.0606 15.9195C24.4905 18.5905 27.5791 18.3696 30.2291 17.0441C31.2089 16.4571 32.244 15.9792 33.3177 15.6182C34.5313 15.6042 35.7436 15.705 36.9401 15.9195C37.3129 15.9234 37.6847 15.8762 38.0459 15.7789C38.7459 15.6021 39.3981 15.2586 39.9524 14.7747C40.4992 14.3248 40.9478 13.7563 41.2679 13.1078C41.3053 13.0295 41.3265 12.9437 41.3301 12.8562C41.3338 12.7686 41.3199 12.6812 41.2893 12.5996C41.2587 12.5181 41.2121 12.4443 41.1526 12.3831C41.0931 12.3218 41.0219 12.2745 40.9438 12.2443Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M39.1964 6.43329L34.9964 4.19995C33.7964 3.46662 32.663 2.39995 31.463 1.54995C30.5862 0.888553 29.5903 0.40194 28.5297 0.11662C27.585 -0.0671018 26.6094 -0.0107881 25.6921 0.2804C24.7749 0.571589 23.9454 1.08834 23.2797 1.78329C22.3838 2.64527 21.5898 3.6071 20.913 4.64995C20.3464 5.53329 21.1964 5.98329 21.7964 5.34995C22.568 4.49475 23.3859 3.68242 24.2464 2.91662C24.7584 2.43056 25.381 2.07642 26.0605 1.88477C26.7399 1.69313 27.4558 1.66974 28.1464 1.81662C29.2238 2.13898 30.2344 2.65273 31.1297 3.33329C32.1568 4.09185 33.2251 4.79292 34.3297 5.43329L38.7464 7.38329C38.8706 7.44211 39.0128 7.45068 39.1432 7.40721C39.2736 7.36373 39.3822 7.27157 39.4464 7.14995C39.5047 7.02125 39.5113 6.87502 39.4648 6.74158C39.4182 6.60815 39.3221 6.49775 39.1964 6.43329Z" fill-rule="evenodd" clip-rule="evenodd" fill="#848381"/>
+						<path d="M15.4253 11.8505C15.5415 11.9284 15.494 12.0823 15.468 12.1658C15.4676 12.1674 15.4671 12.169 15.4667 12.1705C15.4605 12.1916 15.4589 12.2088 15.4572 12.2309C15.453 12.2836 15.4474 12.3549 15.3733 12.5028C15.3761 12.5457 15.3775 12.5907 15.3775 12.6324C15.3775 12.6658 15.377 12.6998 15.376 12.7346C15.3635 13.1677 15.2726 13.597 15.1653 14.0319C15.1659 14.0378 15.1665 14.0436 15.1671 14.0496C15.1791 14.1651 15.194 14.3113 15.1516 14.4021C15.0977 14.5198 15.0477 14.5956 15.0045 14.6615C14.9115 15.0329 14.8283 15.4018 14.794 15.7723C14.7832 15.8881 14.7773 16.0046 14.7773 16.1204C14.7773 16.2284 14.781 16.3336 14.7879 16.4412C14.8132 16.5043 14.8432 16.5624 14.8711 16.6173C14.9102 16.6941 14.9449 16.7642 14.9562 16.8201C14.9835 16.956 14.9404 17.1118 14.9084 17.2265C14.9032 17.2453 14.8982 17.2631 14.8939 17.2796C14.9098 17.372 14.9268 17.4619 14.9441 17.5538C14.9345 17.5599 14.9244 17.5661 14.9141 17.5724C14.7853 17.6514 14.787 17.7455 14.7894 17.8973C14.7904 17.9634 14.7916 18.0388 14.7822 18.1287C14.7762 18.1866 14.7252 18.2167 14.6836 18.2408C14.6713 18.2479 14.6598 18.2545 14.6506 18.2613C14.6189 18.2844 14.6532 18.3088 14.6936 18.3377C14.7461 18.3751 14.8092 18.4201 14.7522 18.4798C14.5707 18.6691 14.6938 18.7525 14.787 18.8159C14.8143 18.8346 14.839 18.8512 14.8527 18.8683C14.8972 18.9239 14.8532 19.0032 14.7927 19.0634C14.7447 19.1113 14.7923 19.2061 14.8527 19.2783C14.8756 19.3056 14.8762 19.3425 14.8767 19.3861C14.8773 19.4313 14.8778 19.4831 14.9035 19.5388C14.9683 19.6794 14.9997 19.7547 15.0249 19.8145C15.032 19.8316 15.0386 19.8476 15.0454 19.8635C15.0669 19.9139 15.0846 19.9764 15.1025 20.0399C15.1239 20.1157 15.1456 20.1924 15.1747 20.251C15.144 20.4031 15.106 20.5543 15.0681 20.7062C15.0484 20.784 14.9376 20.8588 14.755 20.9139C14.5722 20.969 14.3338 21 14.0868 21C13.8398 21 13.6014 20.969 13.4186 20.9139C13.236 20.8588 13.125 20.784 13.1053 20.7062C13.0661 20.549 13.0269 20.3925 12.9957 20.2352C12.9576 20.0442 12.9314 19.8528 12.9314 19.6615C12.9314 19.5277 12.9373 19.3941 12.9479 19.2602C12.949 19.2464 12.9502 19.2327 12.9513 19.2189C12.8905 19.1072 12.8352 18.994 12.8155 18.9154C12.7992 18.8503 12.8317 18.8028 12.8594 18.7618C12.8785 18.7337 12.8954 18.7089 12.8927 18.6838C12.8913 18.6703 12.8876 18.6519 12.883 18.6297C12.8646 18.5397 12.8334 18.3846 12.8927 18.2449C12.9191 18.1826 12.971 18.1097 13.0206 18.0407C13.0914 17.9423 13.1575 17.8497 13.1372 17.8031C13.1015 17.7212 13.1317 17.6284 13.1584 17.5449C13.1839 17.4657 13.2062 17.397 13.165 17.3579C13.1158 17.311 13.1359 17.2705 13.1656 17.211C13.1862 17.1697 13.2113 17.1193 13.2214 17.0507C13.2331 16.9706 13.2676 16.9144 13.2969 16.8667C13.3381 16.7998 13.3691 16.7491 13.3121 16.6733C13.2487 16.5891 13.2084 16.503 13.2284 16.4331C13.2375 16.4015 13.2353 16.3655 13.233 16.3282C13.2299 16.2787 13.2267 16.2275 13.2494 16.1793C13.2682 16.1398 13.3161 16.1074 13.3586 16.0788C13.3718 16.0699 13.3845 16.0613 13.3956 16.053C13.395 16.0219 13.3941 15.9909 13.3926 15.96C13.3849 15.9549 13.3764 15.9495 13.3675 15.9439C13.3233 15.9159 13.269 15.8814 13.2419 15.839C13.1991 15.7716 13.2259 15.7147 13.2544 15.6514C13.2765 15.6028 13.2997 15.5524 13.2914 15.4952C13.2857 15.4564 13.2661 15.4113 13.2467 15.3667C13.2179 15.3005 13.1895 15.2358 13.2075 15.1912C13.2143 15.1741 13.2444 15.1594 13.2743 15.1449C13.2745 15.1448 13.2747 15.1447 13.2749 15.1447C13.2769 15.1437 13.2789 15.1427 13.2809 15.1417C13.258 15.0308 13.2327 14.922 13.206 14.8112C13.1983 14.8017 13.1907 14.7921 13.1832 14.7826C13.1464 14.7362 13.1108 14.6913 13.0601 14.6612C13.0052 14.6287 12.9733 14.5482 12.9396 14.4641C12.9176 14.4077 12.8948 14.3501 12.8644 14.3036C12.8466 14.2763 12.8776 14.2511 12.9096 14.2236C12.9394 14.1983 12.9701 14.1725 12.9625 14.1445C12.9587 14.1304 12.9459 14.1153 12.9321 14.0992C12.92 14.085 12.9072 14.0701 12.8993 14.0545C12.8921 14.0405 12.909 14.007 12.9305 13.9649C12.9438 13.9389 12.9588 13.9095 12.9711 13.8789C12.9518 13.7995 12.9332 13.7142 12.916 13.6348C12.8888 13.6184 12.8535 13.6028 12.8082 13.5911C12.7756 13.5826 12.7367 13.5753 12.697 13.5679C12.6429 13.5579 12.587 13.5475 12.5425 13.5332C12.5076 13.5221 12.4938 13.509 12.5082 13.5002C12.515 13.4961 12.5277 13.493 12.5392 13.4902C12.5523 13.4869 12.564 13.484 12.5637 13.4805C12.5634 13.4779 12.5541 13.4753 12.5428 13.472C12.5248 13.4668 12.5015 13.4601 12.5007 13.4498C12.4976 13.4122 12.5051 13.366 12.5124 13.3233C12.5206 13.2755 12.5285 13.2298 12.5216 13.1913C12.5138 13.1485 12.5484 13.0914 12.5829 13.0303C12.607 12.988 12.631 12.9464 12.6408 12.9114C12.6504 12.8772 12.6313 12.8386 12.6126 12.8037C12.5998 12.7796 12.5872 12.7563 12.5845 12.7346C12.5824 12.7173 12.5858 12.7009 12.5989 12.6859C12.605 12.6788 12.6425 12.67 12.6895 12.6591C12.7228 12.6513 12.7608 12.6424 12.7959 12.6324C12.7959 12.5898 12.7974 12.5436 12.8003 12.4998C12.7952 12.4983 12.79 12.4967 12.7847 12.4951C12.7846 12.4951 12.7845 12.495 12.7843 12.495C12.6649 12.46 12.5016 12.4083 12.599 12.3396C12.6238 12.3221 12.6696 12.3118 12.7107 12.3011C12.7512 12.291 12.7874 12.2819 12.795 12.2689C12.8036 12.254 12.7788 12.2367 12.7518 12.2181C12.7138 12.1928 12.6715 12.1617 12.7109 12.132C12.7136 12.13 12.7166 12.1278 12.7195 12.1255C12.7476 12.1038 12.7891 12.0738 12.8726 12.0406C12.8949 11.9482 12.921 11.8512 12.9495 11.7584C12.997 11.6003 13.0512 11.4454 13.1053 11.2873C13.132 11.2115 13.2457 11.1381 13.4278 11.0841C13.6101 11.03 13.8444 11 14.0868 11C14.3291 11 14.5633 11.03 14.7456 11.0841C14.9277 11.1381 15.0414 11.2115 15.0681 11.2873C15.111 11.4118 15.1541 11.5362 15.1937 11.6608C15.1987 11.6674 15.2036 11.6741 15.2082 11.6809C15.2421 11.728 15.3103 11.7752 15.3786 11.8189C15.3943 11.8293 15.41 11.8398 15.4253 11.8505Z" fill="#848381"/>
+						<path d="M14.9622 9.5747C15.078 9.4579 15.2892 9.50873 15.3976 9.53755C15.3996 9.53803 15.4016 9.5385 15.4036 9.53898C15.4111 9.54092 15.4185 9.54249 15.4257 9.5438C15.4469 9.54712 15.4684 9.54888 15.493 9.55092C15.5775 9.55982 15.6862 9.56092 15.9844 9.6752C16.0742 9.6854 16.1676 9.70127 16.257 9.72191C16.3336 9.73953 16.4069 9.75988 16.4752 9.78146C16.8988 9.9174 17.2168 10.109 17.5007 10.3128C17.7513 10.4953 17.9611 10.6836 18.1672 10.882C18.1742 10.886 18.1816 10.8903 18.1889 10.8945C18.2632 10.9371 18.3468 10.9861 18.4225 11.0411C18.4916 11.0912 18.5566 11.1481 18.6011 11.2079C18.7194 11.3665 18.8099 11.517 18.8646 11.6361C18.885 11.6635 18.9045 11.6908 18.9226 11.7173C19.0572 11.9142 19.1574 12.1053 19.2458 12.2974C19.3295 12.4795 19.4008 12.6657 19.4604 12.8473C19.5099 12.9969 19.555 13.1541 19.5917 13.3044C19.5973 13.3271 19.6028 13.3497 19.6081 13.3721C19.6435 13.5221 19.6747 13.6702 19.7033 13.8224C19.7098 13.8568 19.716 13.8914 19.722 13.9262C19.7433 14.0506 19.7625 14.1771 19.7777 14.3083C19.8101 14.4038 19.8437 14.4985 19.871 14.5935C19.8843 14.6398 19.896 14.6859 19.9053 14.7332C19.916 14.9312 19.8858 15.0791 19.852 15.1875C19.7152 15.5872 19.4843 15.7551 19.3419 15.871C19.3208 15.8873 19.3009 15.9022 19.2828 15.9157C19.2759 15.9222 19.2692 15.9285 19.2625 15.9346C18.9789 16.2148 18.8856 16.2404 18.7639 16.3321C18.7513 16.3277 18.739 16.3227 18.7261 16.3176C18.6234 16.2762 18.5421 16.2839 18.4513 16.3175C18.3789 16.3469 18.3019 16.3806 18.2181 16.4127C18.1149 16.4524 18.0015 16.4895 17.8742 16.5153C17.8124 16.5278 17.7674 16.5083 17.7308 16.4844C17.7184 16.4766 17.7068 16.4684 17.696 16.4606C17.683 16.4512 17.6708 16.4425 17.6592 16.4358C17.6193 16.413 17.5936 16.4544 17.5617 16.5031C17.5207 16.5662 17.4678 16.642 17.3725 16.602C17.0742 16.4719 16.9849 16.6033 16.9063 16.7072C16.8838 16.7374 16.8631 16.7645 16.8408 16.7807C16.8019 16.8089 16.7507 16.8125 16.6985 16.8013C16.6533 16.7917 16.6074 16.7709 16.5675 16.746C16.4994 16.7035 16.3762 16.7598 16.2834 16.8257C16.2483 16.8506 16.1991 16.8539 16.1413 16.8573C16.0815 16.8608 16.0125 16.8644 15.9393 16.8928C15.7544 16.9644 15.6538 16.9973 15.5723 17.0237C15.549 17.0312 15.5274 17.038 15.5053 17.045C15.4544 17.0612 15.3938 17.0752 15.3283 17.0879C15.3037 17.0925 15.2804 17.097 15.255 17.1013C15.1438 17.1208 15.0253 17.1377 14.9292 17.1602C14.8452 17.1437 14.7579 17.1244 14.6651 17.1003C14.6186 17.0883 14.5708 17.075 14.5232 17.0605C14.4916 17.0484 14.3762 17.0227 14.4838 17.0323C14.4746 17.0334 14.4471 17.0252 14.4379 17.0259C14.4694 17.0187 14.4149 17.0008 14.3783 16.9877C14.3124 16.9654 14.2395 16.8645 14.1814 16.7002C14.1748 16.6898 14.1706 16.6791 14.1668 16.6682C14.0806 16.4882 14.2053 16.2362 14.0935 16.0032C13.9866 15.7698 14.1197 15.5082 14.1852 15.332C14.1894 15.3212 14.1937 15.3107 14.198 15.3004C14.2725 15.1375 14.3753 15.0402 14.4897 15.0281C14.5656 15.0217 14.626 15.0119 14.7584 15.0202L14.7197 15.0148C14.8754 15.0309 14.8357 15.0208 14.8714 15.0194C14.893 15.0162 14.9146 15.0128 14.9378 15.0093C14.9844 15.0022 15.0362 14.9947 15.091 14.9871C15.1714 14.9758 15.2574 14.9643 15.346 14.9542C15.4659 14.9407 15.5938 14.9302 15.722 14.9267C15.8787 14.9224 16.0372 14.9215 16.1936 14.9228C16.2098 14.9229 16.2258 14.9231 16.2419 14.9233C16.3408 14.8694 16.4368 14.8176 16.5122 14.784C16.5335 14.7746 16.5532 14.7667 16.5713 14.7605C16.6398 14.7373 16.6929 14.7636 16.7392 14.7858C16.7708 14.801 16.7991 14.8143 16.8246 14.808C16.8383 14.8046 16.8566 14.7981 16.8785 14.7902C16.9693 14.758 17.1083 14.7012 17.2523 14.7256C17.2602 14.727 17.2685 14.7286 17.2769 14.7305C17.3431 14.7425 17.4174 14.7691 17.4848 14.794C17.5948 14.8348 17.6849 14.87 17.7041 14.8391C17.7105 14.829 17.7173 14.8211 17.7243 14.8149C17.7976 14.7674 17.8882 14.75 17.9605 14.7373C18.0459 14.7225 18.1017 14.7139 18.078 14.6798C18.0612 14.6561 18.0464 14.6563 18.0036 14.7116C18.0206 14.7008 18.0419 14.6929 18.0655 14.6843C18.1066 14.6694 18.1564 14.6507 18.1941 14.6179C18.2366 14.5809 18.2751 14.5805 18.3057 14.585C18.3442 14.5949 18.3659 14.5959 18.3242 14.6497C18.3206 14.6443 18.3162 14.6385 18.311 14.6324C18.2504 14.561 18.2071 14.4831 18.2218 14.4156C18.2286 14.3848 18.2231 14.3496 18.2165 14.313C18.2084 14.2675 18.1987 14.2199 18.2091 14.1713C18.2099 14.168 18.2108 14.1646 18.2118 14.1613C18.224 14.1204 18.265 14.0794 18.3007 14.0417C18.3118 14.03 18.3223 14.0186 18.3314 14.0077C18.3239 13.9755 18.3157 13.9434 18.3064 13.9115C18.2977 13.9081 18.288 13.9046 18.278 13.9011C18.228 13.8833 18.1666 13.863 18.1288 13.8294C18.1224 13.8236 18.1167 13.8178 18.1118 13.8119C18.0707 13.7627 18.0782 13.7082 18.0839 13.6493C18.0889 13.5981 18.0925 13.5439 18.0621 13.4945C18.058 13.4878 18.0533 13.4812 18.0481 13.4746C18.0267 13.4475 17.9974 13.4218 17.9682 13.3976C17.914 13.3526 17.8601 13.3134 17.8544 13.2677C17.8522 13.2506 17.8711 13.2234 17.8895 13.196C17.8896 13.1958 17.8898 13.1957 17.8899 13.1955C17.8911 13.1937 17.8924 13.1918 17.8936 13.19C17.885 13.1809 17.8764 13.172 17.8677 13.1631C17.7995 13.0936 17.7267 13.0305 17.6545 12.9797C17.6433 12.9782 17.6321 12.9767 17.6212 12.9754C17.5939 12.9721 17.5675 12.97 17.5415 12.9717C17.5164 12.973 17.4924 12.9786 17.4682 12.9892C17.4134 13.0116 17.3651 13.0082 17.2915 12.992C17.2438 12.9816 17.186 12.9666 17.1293 12.963C17.1049 12.9614 17.0962 12.9387 17.0909 12.9094C17.0892 12.899 17.0878 12.8878 17.0862 12.8764C17.0811 12.8362 17.075 12.7945 17.0446 12.7827C17.0293 12.7767 17.0079 12.7776 16.985 12.7786C16.9648 12.7794 16.9435 12.7805 16.9243 12.7769C16.9064 12.7736 16.8853 12.739 16.8572 12.6946C16.84 12.6673 16.8201 12.6363 16.7972 12.6067C16.7084 12.5722 16.6201 12.5386 16.534 12.5066C16.5038 12.5202 16.4717 12.5421 16.4377 12.5746C16.4132 12.5979 16.3868 12.6274 16.3599 12.6577C16.3233 12.6988 16.2856 12.7415 16.2507 12.7727C16.2233 12.797 16.2051 12.8025 16.2047 12.7856C16.2045 12.7777 16.2082 12.7651 16.2114 12.7538C16.2151 12.7407 16.2184 12.7291 16.2152 12.7276C16.2128 12.7266 16.2059 12.7334 16.1975 12.7416C16.184 12.7547 16.1667 12.7716 16.1576 12.7674C16.1507 12.7642 16.144 12.7606 16.1373 12.7568C16.1105 12.7411 16.0844 12.7202 16.059 12.7001C16.0237 12.6721 15.9898 12.6461 15.9576 12.6381C15.9216 12.6292 15.8914 12.5767 15.8614 12.5262C15.8405 12.491 15.8198 12.4568 15.7989 12.4383C15.7783 12.4202 15.7478 12.4297 15.7212 12.4406C15.7054 12.4469 15.6909 12.4538 15.6795 12.4551C15.6673 12.4565 15.6589 12.4521 15.6551 12.4351C15.6536 12.4283 15.6594 12.391 15.6657 12.3442C15.6702 12.3111 15.6749 12.2731 15.6778 12.2377C15.6561 12.2328 15.637 12.2276 15.6139 12.2214C15.6124 12.2264 15.6108 12.2314 15.6092 12.2365C15.6092 12.2366 15.6091 12.2367 15.6091 12.2368C15.5714 12.3523 15.538 12.5124 15.4937 12.4119C15.4819 12.3863 15.4751 12.3401 15.4685 12.2986C15.4619 12.2577 15.4556 12.2212 15.4436 12.2131C15.4302 12.2039 15.4121 12.2281 15.3924 12.2545C15.3818 12.2684 15.371 12.2829 15.3595 12.2936C15.3375 12.3113 15.3147 12.3181 15.293 12.293C15.2906 12.2902 15.2881 12.2872 15.2854 12.2842C15.2602 12.2556 15.2232 12.2133 15.1871 12.1292C15.0765 12.1051 14.9685 12.0783 14.8669 12.0514C14.7663 12.0241 14.6626 11.998 14.6079 11.9726C14.5357 11.9604 14.4639 11.9485 14.4061 11.9365C14.3743 11.9294 14.3434 11.9047 14.3304 11.8597C14.3246 11.8368 14.3225 11.8098 14.3394 11.7697C14.358 11.7179 14.3936 11.7128 14.5359 11.4817C14.5475 11.4403 14.5446 11.4131 14.5384 11.3914C14.4148 11.2079 14.1486 11.2436 13.9132 11.2427C13.792 11.2465 13.6723 11.2079 13.5691 11.1464C13.4706 11.0778 13.3617 11.0189 13.3554 10.8107C13.3573 10.7727 13.3639 10.7278 13.3901 10.6659C13.6038 10.3468 13.6884 10.3347 13.7531 10.2612C13.8154 10.2037 13.8563 10.1645 13.894 10.1305C13.9679 10.0637 14.0252 10.0228 14.0827 10.0006C14.1831 9.96234 14.2682 9.92977 14.3521 9.89821C14.4825 9.86117 14.5834 9.83541 14.6819 9.81148C14.6919 9.80607 14.7022 9.80084 14.712 9.79595C14.7861 9.75957 14.8515 9.69036 14.9171 9.6216C14.9321 9.60581 14.9472 9.59002 14.9622 9.5747Z" fill="#848381"/>
+						<path d="M12.4251 16.5747C12.4647 16.4585 12.5406 16.506 12.5831 16.532C12.5839 16.5324 12.5846 16.5329 12.5854 16.5333C12.5951 16.5395 12.6044 16.5411 12.6155 16.5428C12.6426 16.547 12.677 16.5526 12.7519 16.6267C12.7728 16.6239 12.7948 16.6225 12.8166 16.6225C12.8865 16.6225 12.9556 16.6312 13.0266 16.6465C13.1885 16.6822 13.3528 16.7537 13.5155 16.8347C13.5185 16.8341 13.5215 16.8335 13.5245 16.8329C13.5835 16.8209 13.6562 16.806 13.7011 16.8484C13.7591 16.9023 13.7984 16.9523 13.8306 16.9955C14.016 17.0885 14.2011 17.1717 14.3861 17.206C14.4442 17.2168 14.5021 17.2227 14.5603 17.2227C14.6143 17.2227 14.6667 17.219 14.7208 17.2121C14.7518 17.1868 14.7812 17.1568 14.8087 17.1289C14.8475 17.0898 14.8816 17.0551 14.9099 17.0438C14.9785 17.0165 15.0555 17.0596 15.1134 17.0916C15.123 17.0968 15.1317 17.1018 15.1399 17.1061C15.1853 17.0902 15.2314 17.0732 15.277 17.0559C15.28 17.0655 15.2831 17.0756 15.2862 17.0859C15.3249 17.2147 15.3736 17.213 15.4486 17.2106C15.4813 17.2096 15.5199 17.2084 15.5644 17.2178C15.5932 17.2238 15.6081 17.2748 15.6202 17.3164C15.6238 17.3287 15.6272 17.3402 15.6306 17.3494C15.6422 17.3811 15.6545 17.3468 15.669 17.3064C15.6878 17.2539 15.7101 17.1908 15.7398 17.2478C15.8347 17.4293 15.8762 17.3062 15.9078 17.213C15.9171 17.1857 15.9255 17.161 15.9341 17.1473C15.9622 17.1028 16.0016 17.1468 16.0317 17.2073C16.0554 17.2553 16.1033 17.2077 16.1392 17.1473C16.1528 17.1244 16.1712 17.1238 16.193 17.1233C16.2155 17.1227 16.2417 17.1222 16.2695 17.0965C16.3397 17.0317 16.3772 17.0003 16.4073 16.9751C16.4159 16.968 16.4238 16.9614 16.4318 16.9546C16.4569 16.9331 16.4882 16.9154 16.5199 16.8975C16.5579 16.8761 16.5962 16.8544 16.6255 16.8253C16.7015 16.856 16.7771 16.894 16.8531 16.9319C16.892 16.9516 16.9294 17.0624 16.957 17.245C16.9845 17.4278 17 17.6662 17 17.9132C17 18.1602 16.9845 18.3986 16.957 18.5814C16.9294 18.764 16.892 18.875 16.8531 18.8947C16.7745 18.9339 16.6962 18.9731 16.6176 19.0043C16.5221 19.0424 16.4266 19.0686 16.3308 19.0686C16.264 19.0686 16.1969 19.0627 16.1302 19.0521C16.1233 19.051 16.1165 19.0498 16.1096 19.0487C16.0532 19.1095 15.9972 19.1648 15.9578 19.1845C15.925 19.2008 15.9012 19.1683 15.8809 19.1406C15.8669 19.1215 15.8545 19.1046 15.842 19.1073C15.8353 19.1087 15.8262 19.1124 15.815 19.117C15.7693 19.1354 15.693 19.1666 15.6223 19.1073C15.591 19.0809 15.5552 19.029 15.5205 18.9794C15.4708 18.9086 15.4249 18.8425 15.4018 18.8628C15.3607 18.8985 15.3138 18.8683 15.2726 18.8416C15.2332 18.8161 15.1983 18.7938 15.1788 18.835C15.1553 18.8842 15.1356 18.8641 15.1057 18.8344C15.0849 18.8138 15.0595 18.7887 15.0252 18.7786C14.9858 18.7669 14.9572 18.7324 14.9333 18.7031C14.8996 18.6619 14.8748 18.6309 14.8368 18.6879C14.7946 18.7513 14.7511 18.7916 14.7167 18.7716C14.7009 18.7625 14.6828 18.7647 14.6641 18.767C14.6393 18.7701 14.6135 18.7733 14.5898 18.7506C14.57 18.7318 14.5538 18.6839 14.5394 18.6414C14.5349 18.6282 14.5306 18.6155 14.5265 18.6044C14.5109 18.605 14.4954 18.6059 14.4799 18.6074C14.4774 18.6151 14.4748 18.6236 14.472 18.6325C14.458 18.6767 14.4407 18.731 14.4195 18.7581C14.3858 18.8009 14.3573 18.7741 14.3257 18.7456C14.3014 18.7235 14.2762 18.7003 14.2476 18.7086C14.2283 18.7143 14.2055 18.7339 14.1833 18.7533C14.1502 18.7821 14.1184 18.8105 14.0955 18.7925C14.0869 18.7857 14.0796 18.7556 14.0723 18.7257C14.0723 18.7255 14.0723 18.7253 14.0723 18.7251C14.0718 18.7231 14.0713 18.7211 14.0708 18.7191C14.0158 18.742 13.9605 18.7673 13.9057 18.794C13.901 18.8017 13.8962 18.8093 13.8915 18.8168C13.8684 18.8536 13.8452 18.8892 13.8305 18.9399C13.8142 18.9948 13.7749 19.0267 13.7317 19.0604C13.7037 19.0824 13.6758 19.1052 13.6519 19.1356C13.638 19.1534 13.625 19.1224 13.6116 19.0904C13.5991 19.0606 13.5864 19.0299 13.5725 19.0375C13.5657 19.0413 13.558 19.0541 13.5498 19.0679C13.5426 19.08 13.535 19.0928 13.527 19.1007C13.5197 19.1079 13.5033 19.091 13.4826 19.0695C13.4699 19.0562 13.4551 19.0412 13.4395 19.0289C13.3984 19.0482 13.3582 19.0668 13.3171 19.084C13.3086 19.1112 13.3013 19.1465 13.2955 19.1918C13.2914 19.2244 13.2878 19.2633 13.2842 19.303C13.2794 19.3571 13.2742 19.413 13.2669 19.4575C13.2612 19.4924 13.2546 19.5062 13.2502 19.4918C13.2481 19.485 13.2465 19.4723 13.2451 19.4608C13.2434 19.4477 13.242 19.436 13.2402 19.4363C13.2389 19.4366 13.2375 19.4459 13.2359 19.4572C13.2333 19.4752 13.2298 19.4985 13.2247 19.4993C13.2054 19.5024 13.1838 19.4949 13.1617 19.4876C13.1374 19.4794 13.115 19.4715 13.0959 19.4784C13.0772 19.4852 13.0519 19.4595 13.0266 19.4298C13.0228 19.4256 13.019 19.4213 13.0152 19.4171C12.994 19.393 12.9733 19.369 12.9558 19.3592C12.9383 19.3496 12.9194 19.3687 12.902 19.3874C12.8815 19.4098 12.8602 19.4315 12.843 19.4011C12.8395 19.395 12.8351 19.3575 12.8297 19.3105C12.8259 19.2772 12.8215 19.2392 12.8166 19.2041C12.7943 19.2041 12.7718 19.2026 12.7504 19.1997C12.7497 19.2048 12.7489 19.21 12.748 19.2153C12.748 19.2154 12.748 19.2155 12.748 19.2157C12.7289 19.3351 12.7054 19.4984 12.6698 19.401C12.6608 19.3762 12.6553 19.3304 12.6503 19.2893C12.6455 19.2488 12.6411 19.2126 12.6349 19.205C12.6275 19.1964 12.6185 19.2212 12.609 19.2482C12.5956 19.2862 12.5817 19.3285 12.5662 19.2891C12.5652 19.2864 12.5641 19.2834 12.5629 19.2805C12.5518 19.2524 12.537 19.2109 12.5204 19.1274C12.4741 19.1051 12.426 19.079 12.3791 19.0505C12.3008 19.003 12.2221 18.9488 12.1438 18.8947C12.106 18.868 12.069 18.7543 12.0421 18.5722C12.0151 18.3899 12 18.1556 12 17.9132C12 17.6709 12.0151 17.4367 12.0421 17.2544C12.069 17.0723 12.106 16.9586 12.1438 16.9319C12.2065 16.889 12.2677 16.8459 12.3308 16.8063C12.3339 16.8013 12.3371 16.7964 12.3403 16.7918C12.3648 16.7579 12.387 16.6897 12.4097 16.6214C12.4148 16.6057 12.4199 16.59 12.4251 16.5747Z" fill="#848381"/>
+						</g>
+						<defs>
+						<clipPath id="travel-doubts-4-clip0_1057_3098">
+						<rect width="40" height="40" fill="white"/>
+						</clipPath>
+						</defs>
+					</svg>
+					<h3>«Я не знаю, кому ее продавать»
+					</h3>
+					<p>Книга может быть частью фототура, коммерческого предложения, обучения или собственного авторского продукта
+					</p>
+				</li>
+			</ul>
+		</section>
+		<section id="travel-occasions" class="cb-categories-lists">
+			<div class="cb-head-section" style="--max-width: 606px">
+				<span class="cb-hero-caption">Поводы</span>
+				<h2>Поводы создать <em>тревел‑фотокнигу</em></h2>
+				<p>Каждый из них заслуживает настоящего издания</p>
+			</div>
+			<div class="cb-categories-lists-inner">
+				<div class="container">
+					<div class="cb-category travel-occasions-carousel" data-travel-occasions>
+						<div class="travel-occasions-viewport">
+							<ul class="cb-category-list" id="travel-occasions-list" tabindex="0" aria-label="Поводы создать фотокнигу — прокручиваемая галерея">
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/20688129926b095566442eb8.42507895.webp')">
+									<div class="travel-occasions-caption"><span>Авторский проект</span></div>
+								</li>
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/18467125636b09556945a333.88644687.webp')">
+									<div class="travel-occasions-caption"><span>Travel‑съемка для клиента</span></div>
+								</li>
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/6078368026b095566c3dd36.50642257.webp')">
+									<div class="travel-occasions-caption"><span>История путешествия</span></div>
+								</li>
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/4549201556b095568014f02.60578089.webp')">
+									<div class="travel-occasions-caption"><span>Фототур</span></div>
+								</li>
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/9232726256b0955678ec227.10235798.webp')">
+									<div class="travel-occasions-caption"><span>Экспедиция</span></div>
+								</li>
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/4160975946b0955660d77f9.75663569.webp')">
+									<div class="travel-occasions-caption"><span>Серия о месте</span></div>
+								</li>
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/5081221236b095565a1c392.13123079.webp')">
+									<div class="travel-occasions-caption"><span>Город глазами фотографа</span></div>
+								</li>
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/13701650616b095568703378.60489966.webp')">
+									<div class="travel-occasions-caption"><span>Фотопроект для бренда</span></div>
+								</li>
+								<li style="--bg: url('https://static0.wow2print.com/storage/1619/content/image/1663772296b0955684450b4.73663122.webp')">
+									<div class="travel-occasions-caption"><span>Авторское портфолио</span></div>
+								</li>
+							</ul>
+							<button class="travel-occasions-arrow travel-occasions-arrow--prev" type="button" aria-label="Предыдущие поводы" aria-controls="travel-occasions-list" data-travel-prev hidden><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M12 4L6 10L12 16" stroke="currentColor" stroke-width="1.5" /></svg></button>
+							<button class="travel-occasions-arrow travel-occasions-arrow--next" type="button" aria-label="Следующие поводы" aria-controls="travel-occasions-list" data-travel-next hidden><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M8 4L14 10L8 16" stroke="currentColor" stroke-width="1.5" /></svg></button>
+						</div>
+						<div class="travel-occasions-progress" data-travel-progress aria-hidden="true" hidden>
+							<div class="travel-occasions-progress-thumb" data-travel-thumb></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<script>
+			(() => {
+				const section = document.getElementById('travel-occasions');
+				if (!section) return;
+				const carousel = section.querySelector('[data-travel-occasions]');
+				const list = carousel.querySelector('.cb-category-list');
+				const previous = carousel.querySelector('[data-travel-prev]');
+				const next = carousel.querySelector('[data-travel-next]');
+				const progress = carousel.querySelector('[data-travel-progress]');
+				const thumb = carousel.querySelector('[data-travel-thumb]');
+				const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+				let scheduled = false;
+
+				function update() {
+					scheduled = false;
+					const maximum = Math.max(0, list.scrollWidth - list.clientWidth);
+					const position = Math.max(0, Math.min(maximum, list.scrollLeft));
+					const overflows = maximum > 2;
+					previous.hidden = next.hidden = progress.hidden = !overflows;
+					previous.disabled = !overflows || position <= 2;
+					next.disabled = !overflows || position >= maximum - 2;
+					const ratio = list.clientWidth / Math.max(list.scrollWidth, 1);
+					thumb.style.width = (ratio * 100) + '%';
+					const travel = progress.clientWidth * (1 - ratio);
+					thumb.style.transform = 'translateX(' + (maximum ? position / maximum * travel : 0) + 'px)';
+				}
+
+				function requestUpdate() {
+					if (scheduled) return;
+					scheduled = true;
+					window.requestAnimationFrame(update);
+				}
+
+				function stride() {
+					return list.firstElementChild.getBoundingClientRect().width + (parseFloat(window.getComputedStyle(list).columnGap) || 0);
+				}
+
+				function move(direction, page = true) {
+					const distance = stride();
+					const gap = parseFloat(window.getComputedStyle(list).columnGap) || 0;
+					const visible = page ? Math.max(1, Math.floor((list.clientWidth + gap + 1) / distance)) : 1;
+					list.scrollBy({ left: direction * distance * visible, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
+				}
+
+				previous.addEventListener('click', () => move(-1));
+				next.addEventListener('click', () => move(1));
+				list.addEventListener('scroll', requestUpdate, { passive: true });
+				list.addEventListener('keydown', (event) => {
+					if (event.target !== list || event.altKey || event.ctrlKey || event.metaKey) return;
+					if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+						event.preventDefault();
+						move(event.key === 'ArrowLeft' ? -1 : 1, false);
+					} else if (event.key === 'Home' || event.key === 'End') {
+						event.preventDefault();
+						list.scrollTo({ left: event.key === 'Home' ? 0 : list.scrollWidth, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
+					}
+				});
+				if ('ResizeObserver' in window) {
+					new ResizeObserver(requestUpdate).observe(list);
+				} else {
+					window.addEventListener('resize', requestUpdate);
+				}
+				update();
+			})();
+		</script>
+		<section id="travel-club" class="container travel-club">
+			<div class="cb-head-section" style="--max-width: 606px"><span class="cb-hero-caption">Привилегии для фотографов</span>
+				<h2>COUTURE BOOK — фотокниги для тех, кто <em>рассказывает истории</em>
+				</h2>
+				<p>Ссылка в облаке обесценивает ваш труд. Соберите путешествие в книгу, которую клиент захочет показывать друзьям и рекомендовать вас
+				</p>
+			</div>
+			<a class="cb-button-v2 cb-button-v2--black" href="#questionnaire">Стать участником клуба COUTURE BOOK</a>
+			<ul class="cb-hero-metrics">
+				<li><span class="cb-hero-metrics__percent">до 25%</span><span>кэшбэк с заказов</span>
+				</li>
+				<li><span class="cb-hero-metrics__percent">−35%</span><span>на Portfolio Book</span>
+				</li>
+				<li><span class="cb-hero-metrics__percent">4 раза</span><span>цветопроба бесплатно</span>
+				</li>
+				<li><span class="cb-hero-metrics__percent">−50%</span><span>на каталоги материалов</span>
+				</li>
+			</ul>
+		</section>
+		<section id="travel-steps" class="container travel-number-section">
+			<div class="cb-head-section" style="--max-width: 900px"><span class="cb-hero-caption">Три шага</span>
+				<h2><em>Создайте</em> в редакторе COUTURE BOOK
+				</h2>
+			</div>
+			<ol class="travel-numbers">
+				<li><span>01</span>
+					<h3>Выберите фотопродукт из каталога
+					</h3>
+					<p>Зарегистрируйтесь на сайте, перейдите в онлайн‑редактор
+					</p>
+				</li>
+				<li><span>02</span>
+					<h3>Загрузите фотографии и создайте макет
+					</h3>
+					<p>Загрузите фотографии и создайте макет
+					</p>
+				</li>
+				<li><span>03</span>
+					<h3>Доставим лично в руки или до пункта выдачи
+					</h3>
+					<p>При заказе от 6 000 ₽ доставка 0 ₽ до пункта выдачи в Мск и Спб
+					</p>
+				</li>
+			</ol>
+		</section>
+		<section id="travel-service" class="travel-service">
+			<div class="widget-container" data-hash="84d04b5f9e41e7727ae19b5d15513e97">Кто соберет книгу</div>
+		</section>
+		<section id="questionnaire" class="cb-section-v2 cb-steps-form-bitrix cb-section-v2--gray" aria-labelledby="travel-questionnaire-title">
+			<div class="cb-head-section" style="--max-width: 100%">
+				<span class="cb-hero-caption">Начните сегодня</span>
+				<h2 id="travel-questionnaire-title">Вступите в COUTURE CLUB</h2>
+				<p>Заполните форму, чтобы стать участником программы привилегии для фотографов COUTURE CLUB.</p>
+			</div>
+			<div class="cb-steps-form-bitrix__container container">
+				<div></div>
+				<div class="cb-steps-form-bitrix__steps">
+					<h3>Три шага, чтобы начать</h3>
+					<ol class="cb-steps-section-v2__list mt-6">
+						<li>
+							<span>01</span>
+							<h3>Зарегистрируйтесь в личном кабинете</h3>
+							<p class="cb-steps-section-v2__description">После регистрации на сайте вы автоматически становитесь участником программы и начинаете накапливать кешбэк с первого заказа.</p>
+						</li>
+						<li>
+							<span>02</span>
+							<h3>Оставьте заявку на статус профессионала</h3>
+							<p class="cb-steps-section-v2__description">Заполните форму — нам важно убедиться, что вы практикующий фотограф. Это открывает доступ к дополнительным привилегиям программы.</p>
+						</li>
+						<li>
+							<span>03</span>
+							<h3>Получите подтверждение и промокоды</h3>
+							<p class="cb-steps-section-v2__description">Менеджер проверит данные в течение 48 часов и пришлет письмо на почту с актуальными промокодами на все привилегии профессионала.</p>
+						</li>
+					</ol>
+				</div>
+				<div></div>
+				<div class="cb-steps-form-bitrix__form">
+					<script data-b24-form="inline/11/bb6wsd" data-skip-moving="true">
+						(function (w, d, u) {
+							var s = d.createElement("script");
+							s.async = true;
+							s.src = u + "?" + ((Date.now() / 180000) | 0);
+							var h = d.getElementsByTagName("script")[0];
+							h.parentNode.insertBefore(s, h);
+						})(window, document, "https://cdn-ru.bitrix24.ru/b35515002/crm/form/loader_11.js");
+					</script>
+				</div>
+				<div></div>
+			</div>
+		</section>
+		<section id="travel-faq" class="ny-faq">
+			<div class="cb-head-section" style="--max-width: 606px"><span class="cb-hero-caption">Вопросы и ответы</span>
+				<h2>FAQ
+				</h2>
+			</div>
+			<div class="ny-faq-list">
+				<details>
+					<summary><span>Сколько фотографий вмещает тревел‑фотокнига?</span><span class="ny-faq-arrow" aria-hidden="true"></span>
+					</summary>
+					<div class="ny-faq-answer">
+						<p>В зависимости от выбранной коллекции и плотности истории, объем может составлять от 20 до 80 разворотов (до 150⁠–⁠200 снимков). Для репортажных поездок мы рекомендуем делать ритмичную верстку: чередовать крупные панорамные виды с атмосферными деталями и портретами местных жителей.
+						</p>
+					</div>
+				</details>
+				<details>
+					<summary><span>Можно ли заказать создание макета за меня?</span><span class="ny-faq-arrow" aria-hidden="true"></span>
+					</summary>
+					<div class="ny-faq-answer">
+						<p>Да, вы можете доверить нам отбор и макетирование. Наши дизайнеры выстроят визуальную историю путешествия по законам жанровой драматургии: от первых дорожных впечатлений до кульминационных пейзажных точек. Вам останется только финально утвердить макет.
+						</p>
+					</div>
+				</details>
+				<details>
+					<summary><span>Как упаковываются книги для отправки клиентам в другие города?</span><span class="ny-faq-arrow" aria-hidden="true"></span>
+					</summary>
+					<div class="ny-faq-answer">
+						<p>Каждое издание защищено прочной стандартной или коллекционной упаковкой, а также дополнительно — транспортной упаковкой, чтобы выдерживать дальнюю логистику. Мы можем отправить готовый заказ напрямую вашему клиенту в любую точку страны.
+						</p>
+					</div>
+				</details>
+				<details>
+					<summary><span>Нужно ли быть дизайнером, чтобы создавать фотокниги?</span><span class="ny-faq-arrow" aria-hidden="true"></span>
+					</summary>
+					<div class="ny-faq-answer">
+						<p>Совсем не обязательно. В нашем онлайн‑редакторе уже есть минималистичные шаблоны и модульные сетки, разработанные дизайнерами. Если же вы привыкли собирать развороты самостоятельно в InDesign или SmartAlbums, вы можете загрузить готовые файлы в формате jpg в шаблоны редактора.
+						</p>
+					</div>
+				</details>
+				<details>
+					<summary><span>Какие сроки изготовления?</span><span class="ny-faq-arrow" aria-hidden="true"></span>
+					</summary>
+					<div class="ny-faq-answer">
+						<p>Производство книги занимает от 5 до 10 рабочих дней в зависимости от переплета и персонализации. Если вы заказываете услугу «Соберем за вас», добавьте дополнительно 2⁠–⁠5 рабочих дней на создание и согласование макета.
+						</p>
+					</div>
+				</details>
+				<details>
+					<summary><span>Есть ли образцы для фотографов?</span><span class="ny-faq-arrow" aria-hidden="true"></span>
+					</summary>
+					<div class="ny-faq-answer">
+						<p>Да, для профессиональных фотографов действуют специальные бонусы к программе привилегий заказа демонстрационных экземпляров на особых условиях, а также доступны каталоги материалов и бумаг. Фотокнига на встрече с парой работает лучше любых презентаций: тактильность материалов и качество печати снимают вопросы о стоимости вашей работы.
+						</p>
+					</div>
+				</details>
+				<details>
+					<summary><span>Можно ли убрать ваш брендинг?</span><span class="ny-faq-arrow" aria-hidden="true"></span>
+					</summary>
+					<div class="ny-faq-answer">
+						<p>Да. За 990 ₽ мы полностью уберем логотип COUTURE BOOK как с самой книги, так и с упаковки. Вы также можете нанести собственный логотип или монограмму студии на обложку, чтобы превратить книгу в полноценный фирменный продукт вашего бренда.
+						</p>
+					</div>
+				</details>
+				<details>
+					<summary><span>Есть ли у вас книги с переплетом FlexBind?</span><span class="ny-faq-arrow" aria-hidden="true"></span>
+					</summary>
+					<div class="ny-faq-answer">
+						<p>Да. Книги с технологией FlexBind — абсолютный фаворит для масштабных свадебных серий. Благодаря особой конструкции корешка блок раскрывается полностью горизонтально, фотографии на стыке разворота не «проваливаются» внутрь, а страницы листаются мягко и плавно, давая то самое премиальное ощущение монолитного издания.
+						</p>
+					</div>
+				</details>
+			</div>
+		</section>
+	</div>
+	<div class="cb-seo container mt-6">
+		<div class="cb-seo-wrap">
+			<div class="cb-seo-column">
+				<h2>Добро пожаловать в мир COUTURE BOOK!
+				</h2>
+				<p>
+					Фотокнига от COUTURE BOOK — это премиум‑издание, в котором сочетаются качественные материалы, современные
+					технологии печати и мастерство ручной работы. От оформления заказа до финальной печати — каждый этап
+					изготовления продуман до мелочей. Доверьтесь мастерству — и пусть ваши истории обретут премиальную форму.
+				</p>
+				<h2>О бренде COUTURE BOOK
+				</h2>
+				<p>
+					COUTURE BOOK — это дизайн‑бюро по созданию фотокниг. Это творческое пространство, где воспоминания обретают
+					форму искусства, а личные истории становятся частью семейного наследия. С 2015 года мы превращаем мгновения
+					жизни в эксклюзивные стильные издания, где каждая страница наполнена эстетикой.
+				</p>
+				<p>
+					Наша философия родилась из убеждения, что красота скрывается в деталях, а истинная ценность хранится
+					в премиальных изданиях — то, что невозможно передать цифровым форматом. Наши коллекции — от минималистичных
+					журналов и артбуков до роскошных изданий в тканевых переплетах и обложек из экокожи — созданы для тех, кто
+					ценит не только визуальное восприятие, но и эмоциональную глубину. В COUTURE BOOK мы разрабатываем коллекции
+					фотокниг, которые становятся отражением вкуса, стиля и жизненной философии их владельцев.
+				</p>
+				<p>
+					Мы работаем с фотографами, художниками, архитекторами, корпоративными изданиями — фокусируемся на балансе
+					между качеством и эстетикой. Каждая личная история заслуживает быть рассказанной на страницах премиальных
+					изданий.
+				</p>
+				<p>
+					Мы верим, что семейные альбомы, свадебные фото и портфолио профессионалов должны не просто хранить память,
+					а быть вдохновением и напоминать: даже самое простое мгновение может быть оформлено как произведение
+					искусства, если создавать его с любовью.
+				</p>
+				<h2>Коллекции COUTURE BOOK
+				</h2>
+				<p>
+					Каждой истории — своя фотокнига. В мире, где мгновения жизни часто растворяются в цифровом потоке, фотокниги
+					от бренда COUTURE BOOK становятся материальным воплощением памяти — изысканным, прочным и наполненным смыслом.
+					Каждая коллекция — это продуманная основа, которая задает вашей истории ритм и стильный образ.
+				</p>
+				<ul>
+					<li>
+						Коллекция Premium — включает семь стильных фотокниг с твердой обложкой. Персональное тиснение, фото
+						на обложке и финальный штрих — упаковка «Шубер» (футляр) — превращают издание в настоящее событие. Коллекция
+						подходит для оформления тематических фотосессий, свадьбы или семейного торжества.
+					</li>
+					<li>
+						Коллекция Light — это фотожурналы в европейском стиле. Это идеальный баланс между минимализмом
+						и выразительностью: здесь нет лишних деталей, только чистая эстетика, которая позволяет вашим фотоисториям
+						говорить самим за себя. Создайте свой журнал как личный фэшн‑проект в стиле Gloss. Для тех, кто верит,
+						что красота кроется в простоте, этот журнал — идеальный спутник.
+					</li>
+					<li>
+						Коллекция Wedding — превращает свадебные фотоистории в драгоценные реликвии, которые хочется перелистывать
+						снова и снова. Сохраните на страницах издания каждое мгновение: от трепетного взгляда в ожидании «да»
+						до танца молодых.
+					</li>
+					<li>
+						Коллекция Children — это трогательный дневник, в котором живут самые яркие мгновения детства: от первых
+						улыбок до снимков с выпускного. Здесь каждый кадр превращается в сказку, которую хочется перечитывать,
+						как самую драгоценную историю.
+					</li>
+					<li>
+						Коллекция Pattern — стильные ботанические мотивы оживляют фотоистории о путешествиях, свадьбах в духе бохо
+						или семейных портретах на фоне золотой осени. Геометрические принты сопровождают минималистичные портреты,
+						городские кадры или новогодние снимки, где узоры в виде «гусиной лапки» или «горошка» добавляют игривости
+						праздничному настроению.
+					</li>
+					<li>
+						Коллекция ECO — здесь нет места лишним деталям: только чистые линии, спокойные палитры и тиснение
+						с лаконичными фразами, которое поддерживают акцент, не нарушая образ издания. Такие книги подходят
+						для трепетных свадебных кадров или для семейных портретов, в которых улыбки передаются из поколения
+						в поколение.
+					</li>
+					<li>
+						Коллекция Minimalism — меньше деталей, больше эмоций. Минимализм позволяет сосредоточиться на главном —
+						на эмоциях, запечатленных в кадре, без лишних акцентов. Коллекция универсальна: в такие книги можно собрать
+						семейные архивы, фотографии путешествий или портреты детей. Здесь каждое изображение становится
+						выразительным элементом целостной фотоистории.
+					</li>
+					<li>
+						Коллекция Colorblock — подходят для создания арт‑альбомов, оформления  личных снимков. Выберите обложку,
+						которая отражает настроение события — цвет становится визуальным сопровождением фотоистории. Коллекция
+						создана для тех, кто видит красоту в ярких контрастах и не боится выражать себя через дерзские сочетания
+						и оттенки цвета.
+					</li>
+					<li>
+						Коллекция La Couture — в переводе с французского языка «ручное шитье». Это классический фотоальбом с твердым
+						переплетом сшитым на нитку, сочетает прочность и изящество. Такие фотокниги — отражение стиля вне времени
+						и трендов.
+					</li>
+					<li>
+						Коллекция Heritage — хранительница семейного древа, фамильных архивов, семейных торжеств и свадебных
+						мероприятий. Обложка выполнена из натуральных тканей, паспарту подчеркивают статус издания. Персональное
+						тиснение и роскошная упаковка напоминают: ваши воспоминания — это сокровище. Идеальный вариант как получить
+						роскошное издание для небольшого количества фотографий.
+					</li>
+				</ul>
+			</div>
+			<div class="cb-seo-column">
+				<h2>Как оформить фотокнигу
+				</h2>
+				<p>
+					Создайте фотокнигу с помощью сервиса от бренда COUTURE BOOK — это легко, даже если вы впервые беретесь
+					за такой проект. Начните с регистрации на нашем сайте: создайте аккаунт, указажите email и пароль. Ваш личный
+					кабинет станет надежным помощником — в онлайн‑редакторе вы сможете сохранять черновики, отслеживать заказы
+					и возвращаться к проектам в любое время. Расставляйте снимки на страницах, меняйте параметры расположения фото
+					в шаблонах, экспериментируйте с макетом, дополняйте фотографии текстом, наполняйте воспоминания чувствами.
+				</p>
+				<p>
+					Выбирая фотографии, отдавайте предпочтение снимкам с яркими эмоциями и четкими деталями. Сочетайте крупные
+					планы с панорамными видами, избегая повторов — оставьте 2⁠–⁠3 кадра на одно событие, чтобы сохранить динамику.
+					Хотите придать снимкам выразительность? Используйте вариант конвертации в черно‑белый цвет — отсутствие цвета
+					помогает сосредоточиться на эмоциях и добавляет шарм классической фотографии. Мы рекомендуем использовать
+					снимки из профессиональных фотосессий: их четкость, игра света и композиция идеально раскроются на страницах
+					издания от COUTURE BOOK.
+				</p>
+				<p>
+					Если времени мало, а идеи в процессе верстки не складываются в единый рассказ, воспользуйтесь услугой под ключ
+					«Соберем за вас». Просто отправьте нам фотографии, напишите ваши пожелания — и сотрудники проекта COUTURE BOOK
+					создадут макет фотоистории. Вы сможете внести правки или одобрить готовый проект в один клик.
+				</p>
+				<p>
+					Для тех, кто предпочитает принимать решения «вживую», наш шоурум в Москве — это возможность увидеть продукцию,
+					оценить текстуры материалов, примерить стиль будущих фотокниги к своей истории, просмотреть варианты размера
+					книг. Здесь опытные консультанты помогут подобрать формат издания — будь то тематическая коллекция, подарочный
+					экземпляр или даже корпоративный альбом.
+				</p>
+				<h2>Фотокниги от COUTURE BOOK
+				</h2>
+				<p>
+					Мы не просто следуем за трендами — мы формируем их. Художественный дизайн COUTURE BOOK проявляется в каждой
+					детали: от выбора текстуры бумаги до гармоничного сочетания цветовых палитр, от изысканного тиснения
+					на обложке до аккуратного расположения кадров в шаблонах фоторедактора.
+				</p>
+				<p>
+					Для печати используются передовые полиграфические технологии — современные машины HP INDIGO 7600, 7900
+					и 12000. Наши мастера уделяют внимание каждой детали в процессе производства, гарантируя безупречное качество
+					и внешний вид издания.
+				</p>
+				<p>
+					Специалисты компании COUTURE BOOK бережно упаковывают печатные издания, чтобы фотокниги дошли до своих
+					владельцев в идеальном состоянии. По Москве организована курьерская доставка. Для регионов России
+					предусмотрена надежная отправка через проверенные транспортные компании. Стоимость доставки рассчитывается
+					индивидуально, исходя из тиража издания.
+				</p>
+				<p>
+					Благодаря гибкой системе продаж, вы можете заказать как отдельный экземпляр, так и крупный тираж. Цена каждой
+					фотокниги формируется из нескольких параметров: формат издания, переплет, тип обложки и количество страниц.
+					Оплатить заказ теперь можно частями с помощью сервиса «Долями». Мы сохраняем баланс между премиальным
+					качеством и приемлемой стоимостью. Создайте свою историю уже сегодня: выберите подходящий шаблон, загрузите
+					фотографии — мы бережно оформим ваши счастливые моменты в премиальное издание, где каждый разворот станет
+					отражением стиля.
+				</p>
+			</div>
+		</div>
+		<div class="widget-container" data-hash="4e74d82d0716ee26af72af8689d9e6d3">Toggle SEO</div>
+	</div>
+</div>

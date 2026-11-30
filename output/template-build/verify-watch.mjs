@@ -55,12 +55,18 @@ try {
   await writeFile(join(directory, 'pages/two.html'), source('New page'));
   await writeFile(join(directory, 'pages.json'), JSON.stringify({ 'one.html': { title: 'Updated' }, 'two.html': { title: 'Two' } }));
   await until(async () => (await read('two.html')).includes('New page'), 'new page');
+
+  // Builder edits must be picked up by the existing process.
+  const builderPath = join(directory, 'build.mjs');
+  await writeFile(builderPath, (await read('build.mjs')).replace('<!-- CB_PAGE_CONTENT -->', '<!-- reloaded -->' + '<!-- CB_PAGE_CONTENT -->'));
+  await until(async () => (await read('one.html')).includes('<!-- reloaded -->'), 'builder hot reload');
   await delay(400);
   const stableLog = log;
   await delay(650);
   assert.equal(log, stableLog, 'Generated files must not trigger rebuild loops');
   assert.equal(child.exitCode, null, 'Watcher stays running');
-  console.log('PASS: initial build, saved content, atomic saves, shared template, metadata, error recovery, new pages, no rebuild loops.');
+  assert.equal(log.match(/Автосборка включена/g)?.length, 1, 'Builder reload must not start another watcher');
+  console.log('PASS: initial build, saved content, atomic saves, shared template, metadata, error recovery, new pages, builder hot reload, no rebuild loops.');
 } finally {
   if (child && child.exitCode === null) {
     const exited = new Promise(done => child.once('exit', done));

@@ -76,7 +76,10 @@
 }
 
 @media (max-width: 767.99px) {
-  .cookie-container { padding: 0 12px !important; }
+  .cookie-container { padding: 0 12px !important; font-family: Inter, sans-serif; font-size: 11px; }
+  .cookie-container > .container > .row > div,
+  .cookie-container a,
+  .cookie-container .agree-button { font-family: Inter, sans-serif !important; }
   .cookie-container > .container { padding: 16px !important; }
   .cookie-container > .container > .row { flex-direction: column; align-items: stretch; gap: 12px; }
   .cookie-container > .container > .row > div { flex: 0 1 auto !important; width: 100%; }

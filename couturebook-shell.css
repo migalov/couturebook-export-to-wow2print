@@ -1,3 +1,174 @@
+/* Global cart badge and city picker. */
+.cb-cart-link {
+	position: relative;
+}
+
+.cb-cart-link .count-shopping-cart-icon {
+	position: absolute;
+	top: -12px;
+	right: -14px;
+	min-width: 22px;
+	width: auto;
+	height: 22px;
+	padding: 0 4px;
+	border-radius: 50%;
+	background: #e61e46;
+	color: #fff;
+	font: 14px/22px FontSemiBold, sans-serif;
+	text-align: center;
+	box-sizing: border-box;
+}
+
+.cb-city-trigger {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	border: 0;
+	margin: 0;
+	padding: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+.cb-city-trigger .city-location-name {
+	font: inherit;
+}
+
+.cb-prehead-menu .cb-city-trigger {
+	font-size: 0.8125rem;
+}
+
+.cb-city-trigger::before {
+	content: "";
+	width: 16px;
+	height: 20px;
+	margin-right: 6px;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 20'%3E%3Cpath d='M8 19S1 11 1 7a7 7 0 0 1 14 0c0 4-7 12-7 12Z' fill='none' stroke='%234a5568'/%3E%3Ccircle cx='8' cy='7' r='2.5' fill='none' stroke='%234a5568'/%3E%3C/svg%3E") center / contain no-repeat;
+	flex-shrink: 0;
+}
+
+.cb-city-menu-item {
+	display: none !important;
+}
+
+@media (min-width: 768px) {
+	.cb-prehead-menu {
+		flex-wrap: wrap;
+		column-gap: 16px;
+	}
+	.cb-prehead-menu .cb-prehead-menu__contacts {
+		display: flex;
+		flex-wrap: wrap;
+	}
+}
+
+.cb-city-dialog {
+	box-sizing: border-box;
+	width: min(550px, calc(100% - 24px));
+	max-height: calc(100dvh - 24px);
+	margin: auto;
+	padding: 24px;
+	border: 0;
+	border-radius: 8px;
+	background: #fff;
+	color: #2d3748;
+	box-shadow: 0 4px 24px #0003;
+	font: 16px/1.5 FontRegular, sans-serif;
+	overflow-y: auto;
+}
+
+.cb-city-dialog::backdrop {
+	background: #0006;
+}
+
+.cb-city-dialog__heading {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.cb-city-dialog h2 {
+	margin: 0;
+	font: 24px/1.25 FontMedium, sans-serif;
+}
+
+.cb-city-close {
+	flex-shrink: 0;
+	width: 44px;
+	height: 44px;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: 28px/1 sans-serif;
+	cursor: pointer;
+}
+
+.cb-city-search {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 44px;
+	margin-top: 8px;
+	padding: 10px 12px;
+	border: 1px solid #718096;
+	border-radius: 4px;
+	background: #fff;
+	color: inherit;
+	font: inherit;
+}
+
+.cb-city-status {
+	margin: 12px 0;
+	font-size: 14px;
+}
+
+.cb-city-results {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 4px;
+}
+
+.cb-city-option,
+.cb-city-retry {
+	min-height: 44px;
+	padding: 10px;
+	border: 0;
+	border-radius: 4px;
+	background: #f7fafc;
+	color: inherit;
+	font: inherit;
+	text-align: left;
+	overflow-wrap: anywhere;
+	cursor: pointer;
+}
+
+.cb-city-option:hover,
+.cb-city-retry:hover {
+	background: #edf2f7;
+}
+
+.cb-city-trigger:focus-visible,
+.cb-city-dialog :focus-visible {
+	outline: 2px solid #4a5568;
+	outline-offset: 3px;
+}
+
+@media (max-width: 767.99px) {
+	.cb-city-menu-item {
+		display: block !important;
+	}
+	.cb-city-dialog {
+		padding: 16px;
+	}
+	.cb-city-results {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
 /* Submenu chevrons: mobile only, pointing up while expanded. */
 @media (min-width: 768px) {
 	.cb-header .cb-main-menu-level-one > li > label {
@@ -106,6 +277,13 @@
 @media (max-width: 767.99px) {
 	.cookie-container {
 		padding: 0 12px !important;
+		font-family: Inter, sans-serif;
+		font-size: 11px;
+	}
+	.cookie-container > .container > .row > div,
+	.cookie-container a,
+	.cookie-container .agree-button {
+		font-family: Inter, sans-serif !important;
 	}
 	.cookie-container > .container {
 		padding: 16px !important;
@@ -122,10 +300,11 @@
 }
 
 /* Move the entire Bitrix launcher, including its channels, as one unit. */
-@media (max-width: 992px) {
-	:root[data-cb-bottom-stack] :is(.cb-prehead-menu, [data-cb-bottom-layer="navigation"]) {
+@media (max-width: 1100px) {
+	:root[data-cb-bottom-stack] :is(.cbh-mobile-dock, .cb-prehead-menu, [data-cb-bottom-layer="navigation"]) {
 		bottom: var(--cb-navigation-bottom, 0px) !important;
 	}
+	:root[data-cb-bottom-stack] .cbh-mobile-dock { bottom: 0 !important; }
 
 	:root[data-cb-bottom-stack] :is(.ny-sticky-actions, [data-cb-bottom-layer="actions"]) {
 		bottom: var(--cb-actions-bottom, 0px) !important;
@@ -162,35 +341,41 @@
 		touch-action: manipulation;
 	}
 
-	/* The greeting is a card above the launcher, inside the viewport gutters. */
+	/* Keep the greeting beside the launcher, with a 12px gap and viewport gutters. */
 	.b24-widget-button-wrapper .b24-widget-button-popup {
 		box-sizing: border-box !important;
-		inset: auto 0 60px auto !important;
+		inset: auto 60px 0 auto !important;
 		width: min(
 			312px,
-			calc(100vw - 24px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px))
+			calc(100vw - 60px - max(12px, env(safe-area-inset-left, 0px)) - max(12px, env(safe-area-inset-right, 0px)))
 		) !important;
 		min-width: 0 !important;
 		max-width: none !important;
-		max-height: max(0px, calc(100dvh - var(--cb-chat-bottom, 12px) - 72px));
+		max-height: max(0px, calc(100dvh - max(calc(12px + env(safe-area-inset-bottom, 0px)), var(--cb-chat-bottom, 12px)) - 12px));
 		margin: 0 !important;
-		padding: 16px 36px 16px 14px !important;
+		padding: 12px 36px 12px 12px !important;
+		text-align: left !important;
 		overflow-y: auto;
 		overscroll-behavior: contain;
 	}
 
 	.b24-widget-button-wrapper .b24-widget-button-popup-inner {
+		display: flex;
+		align-items: flex-start;
+		gap: 10px;
 		min-width: 0;
 	}
 
 	.b24-widget-button-wrapper .b24-widget-button-popup-image {
 		flex: 0 0 42px;
+		margin: 0 !important;
 	}
 
 	.b24-widget-button-wrapper .b24-widget-button-popup-content {
 		flex: 1 1 0%;
 		width: auto !important;
 		min-width: 0 !important;
+		text-align: left !important;
 		overflow-wrap: anywhere;
 	}
 
@@ -232,8 +417,17 @@
 	}
 }
 
-@media (max-width: 992px) and (prefers-reduced-motion: reduce) {
+@media (max-width: 1100px) and (prefers-reduced-motion: reduce) {
 	.b24-widget-button-wrapper.b24-widget-button-position-bottom-right {
 		transition: none !important;
+	}
+}
+
+@media (max-width: 767.99px) {
+	.b24-widget-button-wrapper .b24-widget-button-popup-name,
+	.b24-widget-button-wrapper .b24-widget-button-popup-description {
+		font-family: Inter, sans-serif !important;
+		font-size: 11px !important;
+		line-height: 1.4 !important;
 	}
 }

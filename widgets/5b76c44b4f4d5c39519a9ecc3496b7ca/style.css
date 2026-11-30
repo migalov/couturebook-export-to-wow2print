@@ -1,0 +1,75 @@
+.cb-team-banner {
+	display: grid;
+	color-scheme: light;
+	margin: 0;
+	padding: 0;
+	color: #231f20;
+	font: 400 16px/1.6 Inter, Arial, sans-serif;
+	-webkit-font-smoothing: antialiased;
+}
+.cb-team-banner, .cb-team-banner * { box-sizing: border-box; }
+.cb-team-banner > img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+}
+.cb-team-banner__copy {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-width: 0;
+	padding: 32px 16px 40px;
+	background: var(--color-bronze, #ab9371);
+	color: #fff;
+	text-align: center;
+}
+.cb-team-banner .cb-team-banner__copy h2 {
+	margin: 0;
+	padding: 0;
+	color: inherit;
+	font: 300 28px/1.16 "TT Livret Display", Georgia, serif;
+	font-family: "TT Livret Display", Georgia, serif !important;
+	text-wrap: wrap;
+	letter-spacing: 0;
+}
+.cb-team-banner .cb-team-banner__copy em { font: inherit; font-family: inherit !important; font-style: italic; }
+.cb-team-banner__copy p {
+	max-width: 70ch;
+	margin: 24px 0 0;
+	padding: 0;
+	color: inherit;
+	font: 400 14px/26px Inter, Arial, sans-serif;
+}
+.cb-team-banner__copy .cb-team-banner__lead { font-size: 17px; }
+.cb-team-banner__copy .cb-team-banner__label {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	margin: 0 0 20px;
+	font-size: 12px;
+	line-height: 20px;
+	letter-spacing: .14em;
+	text-transform: uppercase;
+}
+.cb-team-banner__label::before, .cb-team-banner__label::after {
+	content: "";
+	width: 32px;
+	height: 1px;
+	flex: none;
+	background: currentColor;
+	opacity: .5;
+}
+@media (min-width: 900px) {
+	.cb-team-banner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.cb-team-banner > img { height: 100%; min-height: 620px; aspect-ratio: auto; }
+	.cb-team-banner__copy { padding: 64px clamp(40px, 6.25vw, 120px); }
+	.cb-team-banner .cb-team-banner__copy h2 { font-size: 36px; line-height: 1.22; text-wrap: balance; }
+	.cb-team-banner__copy p { margin-top: 14px; font-size: 16px; line-height: 1.6; }
+	.cb-team-banner__copy .cb-team-banner__lead { margin-top: 20px; font-size: 20px; line-height: 26px; }
+	.cb-team-banner__copy .cb-team-banner__label { gap: 14px; margin-bottom: 14px; font-size: 13px; letter-spacing: .18em; }
+	.cb-team-banner__label::before, .cb-team-banner__label::after { width: 48px; }
+}

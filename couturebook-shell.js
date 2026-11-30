@@ -24,13 +24,13 @@
   // Install independently of the loader: the CMS may have already loaded Bitrix.
   if (!window.__cbChatPositioning) {
     window.__cbChatPositioning = true;
-    var mobileChat = window.matchMedia('(max-width: 992px)');
+    var mobileChat = window.matchMedia('(max-width: 1100px)');
     var blockers = [];
     var positionFrame = 0;
     var scanRequired = true;
     var root = document.documentElement;
     var layerSelectors = [
-      '.cb-prehead-menu, [data-cb-bottom-layer="navigation"]',
+      '.cbh-mobile-dock, .cb-prehead-menu, [data-cb-bottom-layer="navigation"]',
       '.ny-sticky-actions, [data-cb-bottom-layer="actions"]',
       '.cookie-container, [data-cb-cookie], [data-cb-bottom-layer="cookie"]'
     ];
@@ -89,6 +89,15 @@
 
       // Pack the known bands in order; an absent band contributes zero height.
       layerSelectors.forEach(function (selector, index) {
+        // A fixed dock already follows the visible viewport. Measure its actual
+        // edge instead of adding browser-toolbar/keyboard displacement twice.
+        var dock = index === 0 && document.querySelector('.cbh-mobile-dock');
+        var dockRect = dock && visiblePanel(dock, viewportBottom, viewportRight);
+        if (dockRect) {
+          setOffset(offsetProperties[index], 0);
+          occupied = Math.max(occupied, window.innerHeight - dockRect.top);
+          return;
+        }
         setOffset(offsetProperties[index], occupied);
         var height = 0;
         document.querySelectorAll(selector).forEach(function (node) {

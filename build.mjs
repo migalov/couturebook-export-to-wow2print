@@ -31,10 +31,19 @@ export function contentRange(html) {
 const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
 export function render(template, source, settings) {
+  // CMS expands these tokens on the server. Static previews use neutral
+  // fallbacks and the existing local city dialog, without hardcoded user data.
+  template = template.replace(/^([\t ]*)\{CityLocationWidget\}/gm, (_, indent) => [
+    '<div class="change-city-location cb-city-trigger" role="button" tabindex="0" aria-label="Выбрать город" aria-haspopup="dialog" aria-controls="cb-city-dialog">',
+    '\t<i class="w2p-icon-pin2 w2p-size-20" aria-hidden="true"></i>',
+    '\t<span class="city-location-name" title="">Выбрать город</span>',
+    '</div>',
+  ].map(line => indent + line).join('\n'))
+    .replaceAll('{CartCount}', '<span class="count-shopping-cart-icon" data-cb-cart-count="" style="display: none;" aria-live="polite" aria-atomic="true"></span>');
   if (typeof settings.title !== 'string' || !settings.title.trim()) throw new Error('Укажите title в pages.json.');
   const sourceRange = contentRange(source);
   if ((source.slice(0, sourceRange.start) + source.slice(sourceRange.end)).trim()) {
-    throw new Error('В файле страницы разрешён только блок content-html-source.');
+    throw new Error('В файле страницы разрешен только блок content-html-source.');
   }
   const range = contentRange(template);
   let shell = template.slice(0, range.start) + '<!-- CB_PAGE_CONTENT -->' + template.slice(range.end);
@@ -44,10 +53,51 @@ export function render(template, source, settings) {
   shell = settings.showHeading === false
     ? shell.replace(heading, '')
     : shell.replace('<h1>empty</h1>', () => `<h1>${escapeHtml(settings.heading ?? settings.title)}</h1>`);
-  const meta = ['description', 'robots'].filter(key => settings[key] !== undefined).map(key => `  <meta name="${key}" content="${escapeHtml(settings[key])}">`).join('\n');
-  if (meta) shell = shell.replace('</head>', () => meta + '\n</head>');
+  const meta = ['description', 'robots'].filter(key => settings[key] !== undefined).map(key => `\t\t<meta name="${key}" content="${escapeHtml(settings[key])}">`).join('\n');
+  if (meta) shell = shell.replace(/^[\t ]*<\/head>/m, () => meta + '\n\t</head>');
+  const contentIndent = template.slice(0, range.start).match(/(?:^|\n)([\t ]*)$/)?.[1] ?? '';
+  const content = source.slice(sourceRange.start, sourceRange.end).replace(/\r?\n/g, '\n' + contentIndent);
   // Function replacement preserves literal $&, $`, etc. in page scripts.
-  return shell.replace('<!-- CB_PAGE_CONTENT -->', () => source.slice(sourceRange.start, sourceRange.end));
+  return shell.replace('<!-- CB_PAGE_CONTENT -->', () => content);
+}
+
+// CMS sources keep their installation code. Resolve locally available widgets for preview.
+async function expandWidgets(source) {
+  const marker = /^([\t ]*)<div class="widget-container" data-hash="([a-f0-9]{32})">[^<]*<\/div>[\t ]*(?=\r?$)/gm;
+  const styles = new Set(), scripts = new Set();
+  let html = '', offset = 0;
+  for (const match of source.matchAll(marker)) {
+    const [, indent, hash] = match;
+    const dir = 'widgets/' + hash;
+    const files = await readdir(join(root, dir)).catch(error => {
+      if (error.code === 'ENOENT') return [];
+      throw error;
+    });
+    if (!files.includes('index.html')) continue;
+    html += source.slice(offset, match.index);
+    if (files.includes('style.css') && !styles.has(hash)) {
+      html += indent + '<link rel="stylesheet" href="' + dir + '/style.css">\n';
+      styles.add(hash);
+    }
+    let fragment = await readFile(join(root, dir, 'index.html'), 'utf8');
+    // Standalone widgets can also open directly. Embed their body and resolve
+    // widget-local image filenames against the generated page.
+    if (/^<!doctype html>/i.test(fragment)) {
+      const body = fragment.match(/<body>\s*\n([\s\S]*?)\n<\/body>/i);
+      if (!body) throw new Error('Missing widget body: ' + dir);
+      fragment = body[1].replace(/^\t/gm, '').replace(
+        /\b(src|srcset)="\.\/([^"\s/,]+)"/g,
+        (_, attribute, filename) => attribute + '="' + dir + '/' + filename + '"'
+      );
+    }
+    html += fragment.trimEnd().split(/\r?\n/).map(line => indent + line).join('\n');
+    if (files.includes('script.js') && !scripts.has(hash)) {
+      html += '\n' + indent + '<script defer src="' + dir + '/script.js"></script>';
+      scripts.add(hash);
+    }
+    offset = match.index + match[0].length;
+  }
+  return html + source.slice(offset);
 }
 
 export async function build(selected = []) {
@@ -62,7 +112,7 @@ export async function build(selected = []) {
     if (!sources.includes(name) || !settings[name]) throw new Error(`Нет исходника или настроек для ${name}.`);
     if (name === 'empty.html') throw new Error('Имя empty.html зарезервировано для шаблона.');
     const source = await readFile(join(root, 'pages', name), 'utf8');
-    results.push([name, render(template, source, settings[name])]);
+    results.push([name, render(template, await expandWidgets(source), settings[name])]);
   }
   for (const [name, html] of results) {
     const path = join(root, name);
@@ -77,8 +127,16 @@ export async function watchPages(selected = []) {
   let timer;
   let queue = Promise.resolve();
   let closed = false;
+  let buildImplementation = build;
+  let reloadBuilder = false;
   const rebuild = () => {
-    queue = queue.then(() => build(selected)).catch(error => {
+    queue = queue.then(async () => {
+      if (reloadBuilder) {
+        buildImplementation = (await import(`${import.meta.url}?reload=${Date.now()}`)).build;
+        reloadBuilder = false;
+      }
+      await buildImplementation(selected);
+    }).catch(error => {
       // A half-written file or invalid edit must not stop watching.
       console.error(`Ошибка сборки: ${error.message}`);
     });
@@ -92,7 +150,15 @@ export async function watchPages(selected = []) {
   // Watch directories so editor saves that replace a file keep being detected.
   const watchers = [];
   try {
+    if ((await readdir(root)).includes('widgets')) {
+      watchers.push(watch(join(root, 'widgets'), { recursive: true }, schedule));
+    }
     watchers.push(watch(root, (_, filename) => {
+      if (String(filename) === 'build.mjs') {
+        reloadBuilder = true;
+        schedule();
+        return;
+      }
       if (!filename || ['empty.html', 'pages.json'].includes(String(filename))) schedule();
     }));
     watchers.push(watch(join(root, 'pages'), (_, filename) => {
@@ -106,7 +172,7 @@ export async function watchPages(selected = []) {
     console.error(`Ошибка наблюдения: ${error.message}`);
   }));
   await rebuild();
-  console.log('Автосборка включена: pages/*.html, pages.json, empty.html. Остановка: Ctrl+C.');
+  console.log('Автосборка включена: pages/*.html, pages.json, empty.html, build.mjs. Остановка: Ctrl+C.');
   return {
     async close() {
       closed = true;
@@ -117,7 +183,7 @@ export async function watchPages(selected = []) {
   };
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (!new URL(import.meta.url).search && process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
     const args = process.argv.slice(2);
     const selected = args.filter(arg => arg !== '--watch');

@@ -1,0 +1,163 @@
+/* All layout and palette values belong to this widget; fonts may be global. */
+.cb-travel-formats.cb-travel-formats {
+	--font-unique: "TT Livret Display", Georgia, serif;
+	--cb-tf-unit: 16px;
+	--cb-tf-bronze: #ab9371;
+	--cb-tf-text: #231f20;
+	--cb-tf-muted: #848381;
+	--cb-tf-background: #f2f3f3;
+	--cb-tf-gap: clamp(var(--cb-tf-unit), calc(var(--cb-tf-unit) * .8494 + .6426vw), calc(var(--cb-tf-unit) * 1.5));
+	display: block;
+	width: 100%;
+	max-width: 1405px;
+	min-width: 0;
+	margin: 0 auto;
+	padding: 0 var(--cb-tf-gap);
+	border: 0;
+	background: transparent;
+	color: var(--cb-tf-text);
+	font: 400 16px/1.5 Inter, Arial, sans-serif;
+	letter-spacing: normal;
+	text-align: left;
+	text-transform: none;
+	color-scheme: light;
+}
+.cb-travel-formats.cb-travel-formats,
+.cb-travel-formats.cb-travel-formats *,
+.cb-travel-formats.cb-travel-formats *::before,
+.cb-travel-formats.cb-travel-formats *::after {
+	box-sizing: border-box;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__head {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--cb-tf-unit);
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 0;
+	text-align: center;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption {
+	position: relative;
+	display: inline-block;
+	max-width: calc(100% - 100px);
+	margin: 0;
+	padding: 0;
+	color: var(--cb-tf-bronze);
+	font: 400 clamp(calc(var(--cb-tf-unit) * .625), calc(var(--cb-tf-unit) * .537 + .3756vw), calc(var(--cb-tf-unit) * .875))/1.5 Inter, Arial, sans-serif;
+	letter-spacing: .19em;
+	text-transform: uppercase;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption::before,
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption::after {
+	position: absolute;
+	top: 50%;
+	content: "";
+	width: calc(var(--cb-tf-unit) * 3);
+	height: 1px;
+	background: var(--cb-tf-bronze);
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption::before { right: calc(100% + var(--cb-tf-unit) * 1.5); }
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption::after { left: calc(100% + var(--cb-tf-unit) * 1.5); }
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__title {
+	margin: .5em 0;
+	padding: 0;
+	color: var(--cb-tf-text);
+	font: 300 clamp(calc(var(--cb-tf-unit) * 1.75), calc(var(--cb-tf-unit) * 1.466 + 1.212vw), calc(var(--cb-tf-unit) * 2.2))/1.2 var(--font-unique);
+	font-family: var(--font-unique) !important;
+	letter-spacing: normal;
+	text-transform: none;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__emphasis {
+	font: inherit;
+	font-family: var(--font-unique) !important;
+	font-style: italic;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: var(--cb-tf-gap);
+	margin: 32px 0 0;
+	padding: 0;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__card {
+	display: block;
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__link {
+	display: block;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	color: var(--cb-tf-text);
+	font: 400 16px/1.5 Inter, Arial, sans-serif;
+	text-decoration: none;
+	font-family: Inter, Arial, sans-serif !important;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__link:focus-visible {
+	outline: 2px solid var(--cb-tf-bronze);
+	outline-offset: 4px;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__image {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: 450px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	aspect-ratio: 4 / 5;
+	object-fit: contain;
+	background: var(--cb-tf-background);
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__preview--flexbind {
+	display: block;
+	width: 100%;
+	height: 450px;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	background: var(--cb-tf-background);
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__preview--flexbind .cb-travel-formats__image {
+	transform: scale(1.4);
+	transform-origin: center;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__name {
+	margin: 16px 0 0;
+	padding: 0;
+	color: var(--cb-tf-text);
+	font: 400 18px/1.4 Inter, Arial, sans-serif !important;
+	letter-spacing: normal;
+	text-transform: none;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__price {
+	display: block;
+	margin: 8px 0 0;
+	padding: 0;
+	color: var(--cb-tf-bronze);
+	font: 400 16px/1.5 Inter, Arial, sans-serif;
+}
+.cb-travel-formats.cb-travel-formats .cb-travel-formats__description {
+	margin: 8px 0 14px;
+	padding: 0;
+	color: var(--cb-tf-muted);
+	font: 400 14px/1.5 Inter, Arial, sans-serif;
+}
+@media (max-width: 991.99px) {
+	.cb-travel-formats.cb-travel-formats { --cb-tf-unit: 15px; }
+}
+@media (max-width: 767.99px) {
+	.cb-travel-formats.cb-travel-formats { --cb-tf-unit: 14px; }
+	.cb-travel-formats.cb-travel-formats .cb-travel-formats__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption { max-width: calc(100% - 64px); }
+	.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption::before,
+	.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption::after { width: 24px; }
+	.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption::before { right: calc(100% + 12px); }
+	.cb-travel-formats.cb-travel-formats .cb-travel-formats__caption::after { left: calc(100% + 12px); }
+}

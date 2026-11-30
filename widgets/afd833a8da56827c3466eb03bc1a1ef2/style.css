@@ -1,0 +1,118 @@
+.cb-wedding-selection.cb-wedding-selection {
+	--font-unique: "TT Livret Display", Georgia, serif;
+	--cb-ws-gold: #ab9371;
+	--cb-ws-ink: #231f20;
+	--cb-ws-muted: #848381;
+	--cb-ws-unit: 14px;
+	--cb-ws-gap: clamp(var(--cb-ws-unit), calc(var(--cb-ws-unit) * .8494 + .6426vw), calc(var(--cb-ws-unit) * 1.5));
+	display: block;
+	position: relative;
+	width: 100%;
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	color: var(--cb-ws-ink);
+	font: 400 16px/1.5 Inter, Arial, sans-serif;
+	text-align: left;
+	letter-spacing: normal;
+	text-transform: none;
+}
+.cb-wedding-selection.cb-wedding-selection *,
+.cb-wedding-selection.cb-wedding-selection *::before,
+.cb-wedding-selection.cb-wedding-selection *::after { box-sizing: border-box; }
+.cb-wedding-selection.cb-wedding-selection :is(h2,h3,p) { margin: 0; padding: 0; }
+.cb-wedding-selection.cb-wedding-selection img { display: block; max-width: 100%; }
+.cb-wedding-selection.cb-wedding-selection h3 { color: inherit; letter-spacing: normal; text-transform: none; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__head {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--cb-ws-unit);
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 0;
+	text-align: center;
+}
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption {
+	position: relative;
+	display: inline-block;
+	max-width: calc(100% - 100px);
+	margin: 0;
+	padding: 0;
+	color: var(--cb-ws-gold);
+	font: 400 clamp(calc(var(--cb-ws-unit) * .625), calc(var(--cb-ws-unit) * .537 + .3756vw), calc(var(--cb-ws-unit) * .875))/1.5 Inter, Arial, sans-serif;
+	letter-spacing: .19em;
+	text-transform: uppercase;
+}
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption::before,
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption::after {
+	position: absolute;
+	top: 50%;
+	content: "";
+	width: calc(var(--cb-ws-unit) * 3);
+	height: 1px;
+	background: var(--cb-ws-gold);
+}
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption::before { right: calc(100% + var(--cb-ws-unit) * 1.5); }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption::after { left: calc(100% + var(--cb-ws-unit) * 1.5); }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__title {
+	margin: .5em 0;
+	padding: 0;
+	color: var(--cb-ws-ink);
+	font: 300 clamp(calc(var(--cb-ws-unit) * 1.75), calc(var(--cb-ws-unit) * 1.466 + 1.212vw), calc(var(--cb-ws-unit) * 2.2))/1.2 var(--font-unique);
+	font-family: var(--font-unique) !important;
+	letter-spacing: normal;
+	text-transform: none;
+}
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__emphasis {
+	font: inherit;
+	font-family: var(--font-unique) !important;
+	font-style: italic;
+}
+.cb-wedding-selection.cb-wedding-selection { background: white; }
+.cb-wedding-selection.cb-wedding-selection > .cb-wedding-selection__head { margin-bottom: 48px; padding-inline: var(--cb-ws-gap); }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__inner { width: calc(100% - 48px); max-width: 1620px; margin-inline: auto; }
+.cb-wedding-selection.cb-wedding-selection :is(button,[tabindex]):focus:not(:focus-visible) { outline: none; box-shadow: none; }
+.cb-wedding-selection.cb-wedding-selection :is(a,button,[tabindex]):focus-visible { outline: 2px solid var(--cb-ws-gold); outline-offset: 4px; }
+.cb-wedding-selection.cb-wedding-selection a { color: inherit; text-decoration: none; font-family: inherit !important; font-size: inherit; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__tabs { display: flex; justify-content: safe center; gap: 8px; margin: 0 0 48px; padding: 4px; overflow-x: auto; overscroll-behavior-inline: contain; scrollbar-width: thin; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__tabs button { flex: 0 0 auto; min-height: 32px; padding: 6px 18px; border: 1px solid #d7d8d9; border-radius: 0; background: white; color: var(--cb-ws-ink); font: 400 13px/18px Inter, Arial, sans-serif; white-space: nowrap; cursor: pointer; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__tabs button[aria-selected="true"] { border-color: var(--cb-ws-gold); background: var(--cb-ws-gold); color: white; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__products { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 24px; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__products[hidden] { display: none; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__product { display: flex; flex-direction: column; min-width: 0; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__product :is(p,h3) { margin: 0; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__photo { display: block; position: relative; flex-shrink: 0; aspect-ratio: 1; background: #f2f2f2; margin-bottom: 18px; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__photo img { width: 100%; height: 100%; object-fit: cover; transition: filter .2s; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__photo:hover img { filter: brightness(.96); }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__product .cb-wedding-selection__collection { color: #98825f; font-size: 10px; line-height: 1.5; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__product h3 { font: 300 26px/1.15 var(--font-unique) !important; margin-bottom: 10px; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__description { font-size: 14px; line-height: 1.5; color: var(--cb-ws-muted); }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__product .cb-wedding-selection__price { font: 300 18px/1.4 var(--font-unique); color: var(--cb-ws-ink); margin-top: auto; padding-top: 18px; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__price small { display: inline-block; font: 12px/1.5 Inter, Arial, sans-serif; color: var(--cb-ws-muted); margin-left: 4px; }
+.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__status { font: 400 16px/1.5 Inter, Arial, sans-serif; position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 767.99px) {
+	.cb-wedding-selection.cb-wedding-selection > .cb-wedding-selection__head { margin-bottom: 24px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__inner { width: calc(100% - 32px); }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__tabs { justify-content: flex-start; margin-bottom: 16px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__products { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px 16px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__photo { margin-bottom: 12px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__product .cb-wedding-selection__collection { font-size: 9px; letter-spacing: 1.2px; margin-bottom: 6px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__product h3 { font-size: 19px !important; margin-bottom: 8px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__description { font-size: 12px; line-height: 1.3; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__product .cb-wedding-selection__price { font-size: 16px; line-height: 1.3; padding-top: 8px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__price small { display: block; font-size: 11px; line-height: 1.5; margin: 4px 0 0; }
+}
+
+@media (max-width: 991.99px) { .cb-wedding-selection.cb-wedding-selection { --cb-ws-unit: 15px; } }
+@media (max-width: 767.99px) {
+	.cb-wedding-selection.cb-wedding-selection { --cb-ws-unit: 14px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption { max-width: calc(100% - 64px); }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption::before,
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption::after { width: 24px; }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption::before { right: calc(100% + 12px); }
+	.cb-wedding-selection.cb-wedding-selection .cb-wedding-selection__caption::after { left: calc(100% + 12px); }
+}
+
+@media (min-width: 768px) { .cb-wedding-selection.cb-wedding-selection { --cb-ws-unit: 15px; } }
+@media (min-width: 992px) { .cb-wedding-selection.cb-wedding-selection { --cb-ws-unit: 16px; } }

@@ -1,0 +1,176 @@
+/* Home-specific exceptions to the components copied from the reference pages. */
+/* All home H2s, including shared sections and italic fragments, use the Light face. */
+#home-main.cb-home h2,
+#home-main.cb-home h2 em{
+ font-family:"TT Livret Display",Georgia,serif!important;
+ font-weight:300!important;
+}
+/* Approved typography: use real Light/Medium faces rather than synthetic alias weights. */
+.cb-home .hm-product :is(h3,.hm-price),
+.cb-home .hm-collection>div>span{
+ font-family:"TT Livret Display",Georgia,serif!important;
+ font-weight:300;
+}
+.cb-home .hm-collection h3{
+ font-family:Font2Medium,Georgia,serif!important;
+}
+.cb-home .hm-collection h3{font-family:"TT Livret Display",Georgia,serif!important;font-weight:300}
+.cb-home .hm-collection h3 em{font-weight:inherit}
+.cb-home .hm-collection p{font-family:FontRegular,Arial,sans-serif;font-weight:400}
+/* White collection captions over the photograph, as in the approved reference. */
+.cb-home a.hm-collection{position:relative;isolation:isolate;overflow:hidden;color:#fff!important;aspect-ratio:.85}
+.cb-home .hm-collection>img{width:100%;height:100%;object-fit:cover}
+.cb-home .hm-collection>div{
+ position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;
+ padding:28px;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.78) 100%);
+}
+.cb-home .hm-collection :is(h3,p,span){color:#fff}
+@media(max-width:767px){
+ .cb-home a.hm-collection{aspect-ratio:auto;min-height:280px}
+ .cb-home .hm-collection>img{position:absolute;inset:0;aspect-ratio:auto}
+ .cb-home .hm-collection>div{padding:14px;background:linear-gradient(180deg,transparent 25%,rgba(0,0,0,.85) 100%)}
+}
+.cb-home .hm-steps h3,
+.cb-home .hm-blog-grid h3{
+ font-family:FontRegular,Arial,sans-serif!important;
+ font-weight:400;
+}
+.cb-home .hm-seasonal{padding-bottom:0}
+.cb-home .hm-events-module{background:transparent}
+.cb-home .hm-events-module .ny-event h3{color:var(--color-bronze-dark,#98825f)}
+.cb-home .hm-events-module .ny-events-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.cb-home .hm-events-module .ny-event ul,
+.cb-home .hm-events-module .ny-event li{list-style:none!important;padding-inline-start:0}
+.cb-home .hm-events-module .ny-event li::marker,
+.cb-home .hm-events-module .ny-event li::before{content:none!important}
+.cb-home .hm-events-module .ny-event ul{margin-bottom:0}
+.cb-home .hm-events-module .ny-event a{font-size:14px}
+.cb-home .hm-seasonal .ny-plaid{background-image:url("https://static0.wow2print.com/storage/1619/content/image/3888415056af6ea949b4942.49804096.jpg")}
+.cb-home .hm-giving-module .ny-gift svg{color:var(--color-bronze-dark,#98825f)}
+.cb-home .hm-community-module{background:transparent}
+.cb-home .hm-community-module .ny-community{width:100%;margin-bottom:90px}
+.cb-home .hm-seasonal .ny-social a{font-size:0}
+.cb-home .hm-service.hm-team-module .team>div{background:var(--color-bronze,#ab9371);color:#fff}
+.cb-home .hm-service.hm-team-module .team :is(h2,p,.over){color:#fff}
+.cb-home .hm-service.hm-team-module .team img{filter:none}
+.cb-home .hm-service.hm-team-module{padding-bottom:0}
+.cb-home .hm-service.hm-reviews-module{padding-bottom:0}
+.cb-home .home-hero{--font-title:Font2Regular,Georgia,serif}
+.cb-home .home-hero__split--seasonal h1{max-width:22ch;font:400 clamp(27px,2vw,40px)/1.08 Font2Regular,Georgia,serif;color:inherit;margin:0}
+.cb-home .home-hero__kicker{max-width:54ch}
+.cb-home .home-hero__kicker::before,
+.cb-home .home-hero__kicker::after{flex:none}
+.cb-home .home-hero .home-hero__button{font-size:clamp(13px,.9vw,17px)}
+.cb-home .home-hero .home-hero__split--intro h2{font-family:Font2Regular,Georgia,serif}
+.cb-home .home-hero a:hover img{filter:none}
+.cb-home .home-hero__media img{object-fit:cover}
+/* The PDF's full-bleed sections stay flush; reading sections retain their gutters. */
+.cb-home .hm-team,.cb-home .hm-gift{margin-inline:0}
+.cb-home .hm-comfort-title{font-family:Font2Regular,Georgia,serif}
+/* Keep the price baseline aligned when descriptions have different lengths. */
+.cb-home .hm-product{display:flex;flex-direction:column}
+.cb-home .hm-product-photo{flex-shrink:0}
+.cb-home .hm-product .hm-price{margin-top:auto!important;padding-top:18px}
+/* The selection controls use the desktop face at every viewport width. */
+.cb-home .hm-selection :is(button,[tabindex]):focus:not(:focus-visible){outline:none;box-shadow:none}
+.cb-home .hm-selection .hm-heading{margin-bottom:64px}
+.cb-home .hm-tabs{
+ justify-content:safe center;
+ gap:36px;
+ margin:0 0 20px;
+ padding:0;
+ overflow-x:auto;
+ overscroll-behavior-inline:contain;
+}
+.cb-home .hm-tabs button{
+ flex:0 0 auto;
+ position:relative;
+ margin:0 0 9px;
+ padding:0;
+ min-height:0;
+ border:0;
+ font:400 13px/20px FontRegular,Arial,sans-serif;
+ letter-spacing:2px;
+}
+.cb-home .hm-tabs button::after{
+ content:"";
+ position:absolute;
+ inset:auto 0 -9px;
+ height:1px;
+ background:transparent;
+}
+.cb-home .hm-tabs button[aria-selected="true"]::after{background:var(--color-bronze-dark,#98825f)}
+.cb-home .hm-occasions{
+ justify-content:safe center;
+ gap:8px;
+ margin:0 0 48px;
+ padding:0;
+ overflow-x:auto;
+ overscroll-behavior-inline:contain;
+}
+.cb-home .hm-occasions button{
+ flex:0 0 auto;
+ min-height:32px;
+ padding:6px 18px;
+ border:1px solid #d7d8d9;
+ background:#fff;
+ color:var(--hm-ink);
+ font:400 13px/18px FontRegular,Arial,sans-serif;
+ white-space:nowrap;
+}
+.cb-home .hm-occasions button[aria-pressed="true"]{
+ border-color:var(--color-bronze,#ab9371);
+ background:var(--color-bronze,#ab9371);
+ color:#fff;
+}
+.cb-home :is(.hm-paths,.hm-start) .hm-steps h3{font-family:Inter,FontRegular,Arial,sans-serif!important;font-weight:400}
+.cb-home .hm-gift,.cb-home .hm-gift-copy{background:#fff}
+.cb-home .hm-giving-module .ny-kicker{color:var(--color-bronze-dark,#98825f)}
+.cb-home .hm-business-grid :is(h3,p,.hm-small-link){font-family:FontMedium,Arial,sans-serif!important;font-weight:500}
+.cb-home .hm-features h3{font-family:FontRegular,Arial,sans-serif!important;font-weight:400}
+/* One horizontal content boundary for the home page's inset sections. */
+.cb-home{--hm-content-max:1620px;--hm-content-gutter:24px}
+.cb-home :is(
+ section[aria-labelledby="trending-title"],
+ .hm-start>.hm-inner,
+ .hm-selection,
+ .hm-events-module .ny-events-grid,
+ .hm-giving-module .ny-gift-grid,
+ .hm-reviews-module .rev>.w,
+ .hm-bottom>.hm-inner
+){
+ width:calc(100% - 2 * var(--hm-content-gutter));
+ max-width:var(--hm-content-max);
+ margin-inline:auto;
+ padding-inline:0;
+}
+.cb-home .hm-events-module .ny-carousel{--ny-carousel-inset:0px}
+@media(min-width:768px){
+ .cb-home .home-hero__split--seasonal h1{max-width:none}
+}
+@media(min-width:768px) and (max-width:1100px){
+ .cb-home .hm-events-module .ny-events-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:767px){
+ .cb-home .hm-selection .hm-heading{margin-bottom:24px}
+ .cb-home .hm-tabs{justify-content:flex-start;gap:24px;margin-bottom:16px}
+ .cb-home .hm-occasions{justify-content:flex-start;margin-bottom:16px}
+ .cb-home .hm-product .hm-price{padding-top:8px}
+ .cb-home{--hm-content-gutter:16px}
+ .cb-home .hm-events-module .ny-events-grid{grid-template-columns:none}
+ .cb-home .hm-community-module .ny-community{margin-bottom:64px}
+}
+
+@media(max-width:767px){
+ .cb-home .hm-giving-module{background:#fff}
+ .cb-home .hm-giving-module .ny-gift-section{padding-block:60px}
+ .cb-home .hm-giving-module .ny-head{padding-inline:20px}
+ .cb-home .hm-giving-module .ny-head h2{font-size:26px!important;line-height:30px!important}
+ .cb-home .hm-giving-module .ny-kicker{font-size:12px}
+ .cb-home .hm-giving-module .ny-head>p:not(.ny-kicker){font-size:14px;line-height:22px;color:var(--hm-muted)}
+ .cb-home .hm-giving-module .ny-gift-grid{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:10px}
+ .cb-home .hm-giving-module .ny-gift{min-height:0;padding:12px 20px;background:transparent}
+ .cb-home .hm-giving-module .ny-gift svg{width:38px;height:38px;margin:10px 0 16px}
+ .cb-home .hm-giving-module .ny-gift h3{font-size:17px!important;line-height:1.4!important}
+ .cb-home .hm-giving-module .ny-gift p{font-size:16px;line-height:1.625;color:var(--hm-muted);margin:12px 0 0}
+}

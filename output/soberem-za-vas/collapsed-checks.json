@@ -1,8 +1,0 @@
-{
-  "static": {
-    "pageContainsFragment": true,
-    "items": 13,
-    "initiallyOpen": 0
-  },
-  "browser": "Skipped: local Chrome verification did not complete"
-}

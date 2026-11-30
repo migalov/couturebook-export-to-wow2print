@@ -10,13 +10,38 @@
     "robots": "noindex, nofollow"
   },
   "soberem-za-vas.html": {
-    "title": "Соберём за вас — Couture Book",
-    "heading": "Соберём за вас",
+    "title": "Соберем за вас — Couture Book",
+    "heading": "Соберем за вас",
     "showHeading": false,
-    "description": "Соберём фотокнигу из ваших фотографий: выберите коллекцию, рассчитайте стоимость сборки макета и оставьте заявку."
+    "description": "Соберем фотокнигу из ваших фотографий: выберите коллекцию, рассчитайте стоимость сборки макета и оставьте заявку."
   },
   "story-banner-page.html": {
     "title": "История в фотокниге — Couture Book",
     "heading": "История в фотокниге"
+  },
+  "index.html": {
+    "title": "Couture Book — фотокниги как искусство",
+    "heading": "Главная",
+    "showHeading": false,
+    "description": "Премиальные фотокниги ручной работы Couture Book. Выберите коллекцию, создайте книгу в онлайн‑редакторе или доверьте сборку дизайнеру."
+  },
+  "home-hero-widget.html": {
+    "title": "Hero: фотокниги и специальные предложения — Couture Book",
+    "heading": "Hero",
+    "showHeading": false,
+    "description": "Отдельный виджет главной карусели Couture Book.",
+    "robots": "noindex, nofollow"
+  },
+  "travel-landscape-photographers.html": {
+    "title": "Фотокниги для travel‑фотографов — COUTURE BOOK",
+    "heading": "Фотокниги для travel‑фотографов",
+    "showHeading": false,
+    "description": "Создавайте авторские фотокниги о путешествиях вместе с COUTURE BOOK: подберем формат, материалы и поможем подготовить издание."
+  },
+  "wedding-photographers.html": {
+    "title": "Фотокниги для свадебных фотографов — COUTURE BOOK",
+    "heading": "Фотокниги для свадебных фотографов",
+    "showHeading": false,
+    "description": "Премиальные свадебные фотокниги COUTURE BOOK: увеличивайте средний чек, создавайте семейные реликвии и получайте привилегии для фотографов."
   }
 }
