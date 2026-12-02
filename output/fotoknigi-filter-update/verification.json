@@ -1,0 +1,61 @@
+{
+  "coverGroups": 1,
+  "coverOptions": 10,
+  "bindingGroup": true,
+  "totalCards": 60,
+  "cases": [
+    {
+      "tag": "v-isk-kozhe-s-tisneniem",
+      "label": "В иск.коже с тиснением",
+      "count": 6
+    },
+    {
+      "tag": "myagkaya-fotooblozhka",
+      "label": "Мягкая фотообложка",
+      "count": 8
+    },
+    {
+      "tag": "myagkaya-s-tisneniem",
+      "label": "Мягкая с тиснением",
+      "count": 5
+    },
+    {
+      "tag": "fotooblozhka-s-tisneniem",
+      "label": "Фотообложка с тиснением",
+      "count": 3
+    },
+    {
+      "tag": "v-tkani-s-tisneniem",
+      "label": "В ткани с тиснением",
+      "count": 8
+    },
+    {
+      "tag": "v-tkani-s-superoblozhkoy",
+      "label": "В ткани с суперобложкой",
+      "count": 6
+    },
+    {
+      "tag": "v-tkani-so-sliverom",
+      "label": "В ткани со сливером",
+      "count": 2
+    },
+    {
+      "tag": "v-isk-kozhe-s-bol-shim-foto",
+      "label": "В иск.коже с большим фото",
+      "count": 6
+    },
+    {
+      "tag": "v-tkani-s-bol-shim-foto",
+      "label": "В ткани с большим фото",
+      "count": 3
+    },
+    {
+      "tag": "v-tkani-s-tisneniem-i-foto",
+      "label": "В ткани с тиснением и фото",
+      "count": 7
+    }
+  ],
+  "coverWithHardBinding": 7,
+  "mobileFiltering": true,
+  "errors": []
+}

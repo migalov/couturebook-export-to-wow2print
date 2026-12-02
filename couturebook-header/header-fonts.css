@@ -1,13 +1,125 @@
-/* Font aliases and source files match the site. Select each face by family. */
-@font-face { font-family: FontRegular; src: url("assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf") format("truetype"); font-style: normal; font-display: swap; }
-@font-face { font-family: FontMedium; src: url("assets/Inter-Medium_69f1f0e3c4a881.31283442.ttf") format("truetype"); font-style: normal; font-display: swap; }
-@font-face { font-family: FontSemiBold; src: url("assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf") format("truetype"); font-style: normal; font-display: swap; }
-@font-face { font-family: FontBold; src: url("assets/Inter-Regular_69f1f0e3c461f3.29104704.ttf") format("truetype"); font-style: normal; font-display: swap; }
-@font-face { font-family: Font2Regular; src: url("assets/TT-Livret-Display-Regular_69f1fec867b3a2.71178416.ttf") format("truetype"); font-style: normal; font-display: swap; }
-@font-face { font-family: Font2Medium; src: url("assets/TT-Livret-Display-Medium_69f1fec867f924.40865583.ttf") format("truetype"); font-style: normal; font-display: swap; }
-@font-face { font-family: Font2SemiBold; src: url("assets/TT-LIVRET-DISPLAY-MEDIUM_0_69f1fadde500c6.61045879.ttf") format("truetype"); font-style: normal; font-display: swap; }
-@font-face { font-family: Font2Bold; src: url("assets/TT-LIVRET-DISPLAY-MEDIUM_0_69f1fadde500c6.61045879.ttf") format("truetype"); font-style: normal; font-display: swap; }
-
-@font-face { font-family: "TT Livret Display"; src: url("assets/TT-Livret-Display-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: "TT Livret Display"; src: url("assets/TT-Livret-Display-Light-Italic.ttf") format("truetype"); font-weight: 300; font-style: italic; font-display: swap; }
-@font-face { font-family: "TT Livret Display"; src: url("assets/TT-Livret-Display-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face {
+	font-family: FontRegular;
+	src: url("../couturebook-assets/Inter-Regular_6b0d56a1edbdb4.38172899.ttf")
+		format("truetype");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: FontLight;
+	src: url("../couturebook-assets/Inter-Regular_6b0d56a1edbdb4.38172899.ttf")
+		format("truetype");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: OpenSansRegular;
+	src: url("../couturebook-assets/Inter-Regular_6b0d56a1edbdb4.38172899.ttf")
+		format("truetype");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: OpenSansLight;
+	src: url("../couturebook-assets/Inter-Regular_6b0d56a1edbdb4.38172899.ttf")
+		format("truetype");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: FontMedium;
+	src: url("../couturebook-assets/Inter-Medium_6b0d56a1edf531.84243808.ttf")
+		format("truetype");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: FontSemiBold;
+	src: url("../couturebook-assets/Inter-Bold_6b0d56a1ee2579.10006591.ttf")
+		format("truetype");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: OpenSansSemiBold;
+	src: url("../couturebook-assets/Inter-Bold_6b0d56a1ee2579.10006591.ttf")
+		format("truetype");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: FontBold;
+	src: url("../couturebook-assets/Inter-Bold_6b0d56a1ee2579.10006591.ttf")
+		format("truetype");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: OpenSansBold;
+	src: url("../couturebook-assets/Inter-Bold_6b0d56a1ee2579.10006591.ttf")
+		format("truetype");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: Font2Regular;
+	src: url("../couturebook-assets/TT-Livret-Display-Regular_6b0d57ad857d99.43823833.ttf")
+		format("truetype");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: Font2Medium;
+	src: url("../couturebook-assets/TT-Livret-Display-Medium_6b0d57ad8595c5.44491538.ttf")
+		format("truetype");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: Font2SemiBold;
+	src: url("../couturebook-assets/TT-LIVRET-DISPLAY-MEDIUM_0_69f1fadde500c6.61045879.ttf")
+		format("truetype");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: Font2Bold;
+	src: url("../couturebook-assets/TT-LIVRET-DISPLAY-MEDIUM_0_69f1fadde500c6.61045879.ttf")
+		format("truetype");
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: "TT Livret Display";
+	src: url("assets/TT-Livret-Display-Light.ttf") format("truetype");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: "TT Livret Display";
+	src: url("assets/TT-Livret-Display-Light-Italic.ttf") format("truetype");
+	font-weight: 300;
+	font-style: italic;
+	font-display: swap;
+}
+@font-face {
+	font-family: "TT Livret Display";
+	src: url("assets/TT-Livret-Display-Italic.ttf") format("truetype");
+	font-weight: 400;
+	font-style: italic;
+	font-display: swap;
+}

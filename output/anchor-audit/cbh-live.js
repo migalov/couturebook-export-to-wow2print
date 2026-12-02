@@ -5,7 +5,10 @@
 	const backdrop = document.querySelector('.cbh-backdrop');
 	const nav = header.querySelector('.cbh-nav');
 	const toggles = [...header.querySelectorAll('.cbh-expand')];
-	const main = document.querySelector('.main') || document.querySelector('main');
+	// The CMS may nest the header inside .main: never make our own ancestor inert.
+	const background = [...document.querySelectorAll('main, .main, .content-html-source, .cb-footer')]
+		.filter(element => !element.contains(header));
+	const previousInert = new Map();
 	const account = header.querySelector('.cbh-account');
 	const closeAccount = (restoreFocus = false) => {
 		if (!account?.open) return false;
@@ -100,6 +103,8 @@
 				if (desktopPreheaderHover.matches && event.pointerType === 'mouse') details.open = false;
 			});
 			details.querySelector('summary').addEventListener('click', event => {
+				// Linked headings keep their normal navigation, just like on the site.
+				if (event.target.closest('a[href]')) return;
 				if (desktopPreheaderHover.matches && event.detail > 0 && event.pointerType !== 'touch') event.preventDefault();
 			});
 			details.addEventListener('toggle', () => {
@@ -174,7 +179,11 @@
 		backdrop.hidden = !open;
 		if (open && !wasOpen) { previousOverflow = document.body.style.overflow; document.body.style.overflow = 'hidden'; }
 		else if (!open && wasOpen) document.body.style.overflow = previousOverflow;
-		if (main) main.inert = open;
+		for (const element of background) {
+			if (open && !wasOpen) previousInert.set(element, element.inert);
+			element.inert = open || (previousInert.get(element) ?? false);
+		}
+		if (!open) previousInert.clear();
 		if (preheader) preheader.inert = open;
 		nav.inert = !open && innerWidth <= 1100;
 		if (open && !wasOpen) header.querySelector('.cbh-menu-close').focus({preventScroll: true});
@@ -234,9 +243,14 @@
 	});
 	const mobileDock = document.querySelector('.cbh-mobile-dock');
 	const onScroll = () => {
-		header.classList.toggle('is-solid', scrollY > 24 || !document.getElementById('cb-hero-main'));
-		mobileDock?.classList.toggle('is-hero-top', !drawer && Boolean(document.getElementById('cb-hero-main')) && scrollY <= 0);
+		const hasHomeHero = document.documentElement.hasAttribute('data-cbh-home') || Boolean(document.getElementById('cb-hero-main'));
+		header.classList.toggle('is-home', hasHomeHero);
+		header.classList.toggle('is-solid', scrollY > 24 || !hasHomeHero);
+		mobileDock?.classList.toggle('is-hero-top', !drawer && hasHomeHero && scrollY <= 0);
+		document.documentElement.setAttribute('data-cbh-ready', '');
 	};
+	// The CMS embeds this script before the page's hero markup.
+	document.addEventListener('DOMContentLoaded', onScroll);
 	addEventListener('pageshow', onScroll);
 	addEventListener('scroll', onScroll, { passive: true }); onScroll();
 	const breakpoint = matchMedia('(max-width: 1100px)');
@@ -249,3 +263,60 @@
 		scrollTo({top: 0, behavior: 'instant'});
 	});
 })();
+
+(() => {
+	const header = document.querySelector('[data-cbh]');
+	const dock = document.querySelector('.cbh-mobile-dock');
+	if (!header) return;
+	const root = document.documentElement;
+	root.setAttribute('data-cbh-site', '');
+	const preheader = header.querySelector('.cbh-preheader');
+	let initialAnchorSettled = false;
+	let userNavigated = false;
+	for (const event of ['pointerdown', 'keydown', 'wheel', 'touchstart']) {
+		addEventListener(event, () => { userNavigated = true; }, {once: true, passive: true});
+	}
+	const settleInitialAnchor = () => {
+		if (initialAnchorSettled || userNavigated || !location.hash || location.hash === '#') return;
+		let target;
+		try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); }
+		catch { return; }
+		if (!target) return;
+		initialAnchorSettled = true;
+		// Reapply a deep link after fonts/images finish changing header geometry.
+		const previous = root.style.scrollBehavior;
+		root.style.scrollBehavior = 'auto';
+		target.scrollIntoView({block: 'start', behavior: 'instant'});
+		root.style.scrollBehavior = previous;
+	};
+	const updateGeometry = () => {
+		const height = Math.ceil(header.getBoundingClientRect().height);
+		const dockHeight = dock && getComputedStyle(dock).display !== 'none' ? Math.ceil(dock.getBoundingClientRect().height) : 0;
+		const preheaderHeight = preheader ? Math.ceil(preheader.getBoundingClientRect().height) : 0;
+		for (const [property, value] of [['--cbh-header-height', height], ['--cbh-dock-height', dockHeight], ['--cbh-preheader-height', preheaderHeight]]) {
+			const size = `${value}px`;
+			if (root.style.getPropertyValue(property) !== size) root.style.setProperty(property, size);
+		}
+	};
+	const observer = new ResizeObserver(updateGeometry);
+	observer.observe(header);
+	if (dock) observer.observe(dock);
+	addEventListener('resize', updateGeometry, {passive: true});
+	addEventListener('pageshow', updateGeometry);
+	const loaded = document.readyState === 'complete' ? Promise.resolve() : new Promise(resolve => addEventListener('load', resolve, {once: true}));
+	Promise.all([document.fonts.ready, loaded]).then(() => {
+		updateGeometry();
+		requestAnimationFrame(settleInitialAnchor);
+	});
+	updateGeometry();
+	// Release the background before the browser follows an in-page menu link.
+	header.addEventListener('click', event => {
+		const link = event.target.closest('a[href]');
+		if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+		const url = new URL(link.href, location.href);
+		if (url.origin === location.origin && url.pathname === location.pathname && url.search === location.search && url.hash && header.classList.contains('is-drawer')) {
+			header.querySelector('.cbh-menu-close').click();
+		}
+	});
+})();
+

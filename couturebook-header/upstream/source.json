@@ -1,0 +1,15 @@
+{
+  "page": "https://couturebook.ru/empty",
+  "files": [
+    {
+      "url": "https://couturebook.ru/js/cbh.min.js?v=5",
+      "file": "cbh.min.js",
+      "sha256": "6cd3d2f8cc2e9d5e9601aa146172b8e94bafc4c6fb9d5307af53804c2cd094f9"
+    },
+    {
+      "url": "https://couturebook.ru/css/cbh.min.css?v=5",
+      "file": "cbh.min.css",
+      "sha256": "39322f35cc9789861a3ee4afb9a4bea9a7e323ae5c8fe053557930856303ca40"
+    }
+  ]
+}

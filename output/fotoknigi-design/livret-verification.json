@@ -1,0 +1,83 @@
+{
+  "desktop": {
+    "#cb-catalog-title": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "300",
+      "loaded": true
+    },
+    ".cb-collection__title": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "300",
+      "loaded": true
+    },
+    ".cb-collection__price": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "400",
+      "loaded": true
+    },
+    ".widget-products .category-title": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "300",
+      "loaded": true
+    },
+    ".widget-products .price": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "400",
+      "loaded": true
+    },
+    ".widget-products .product-min-price-container > .text-3": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "400",
+      "loaded": true
+    },
+    ".cb-catalog-promo h2": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "300",
+      "loaded": true
+    }
+  },
+  "mobile": {
+    "#cb-catalog-title": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "300",
+      "loaded": true
+    },
+    ".cb-collection__title": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "300",
+      "loaded": true
+    },
+    ".cb-collection__price": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "400",
+      "loaded": true
+    },
+    ".widget-products .category-title": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "300",
+      "loaded": true
+    },
+    ".widget-products .price": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "400",
+      "loaded": true
+    },
+    ".widget-products .product-min-price-container > .text-3": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "400",
+      "loaded": true
+    },
+    ".cb-catalog-promo h2": {
+      "family": "\"TT Livret Display\", sans-serif",
+      "weight": "300",
+      "loaded": true
+    }
+  },
+  "rubleFamily": "\"TT Livret Display\", sans-serif",
+  "ruble": {
+    "content": "\"₽\"",
+    "family": "\"TT Livret Display\", sans-serif",
+    "size": "16px",
+    "priceSize": "16px"
+  }
+}

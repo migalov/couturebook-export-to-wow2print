@@ -1,0 +1,185 @@
+{
+  "checkedAt": "2026-12-02T08:35:05.387Z",
+  "results": [
+    {
+      "url": "https://couturebook.ru/forher#personal-edition",
+      "width": 1440,
+      "state": "complete",
+      "headerBottom": 192,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": 192.671875,
+      "headingBottom": 236.671875,
+      "selected": "cat-67",
+      "scrollY": 2120,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "direct"
+    },
+    {
+      "url": "https://couturebook.ru/forher#personal-edition",
+      "width": 1440,
+      "state": "complete",
+      "headerBottom": 192,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": 192.671875,
+      "headingBottom": 236.671875,
+      "selected": "cat-67",
+      "scrollY": 2120,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#for-self",
+      "width": 1440,
+      "state": "complete",
+      "headerBottom": 192,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": 113.671875,
+      "headingBottom": 157.671875,
+      "selected": "cat-67",
+      "scrollY": 2199,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#for-daughters-girlfriends",
+      "width": 1440,
+      "state": "complete",
+      "headerBottom": 192,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": 113.671875,
+      "headingBottom": 157.671875,
+      "selected": "cat-70",
+      "scrollY": 2199,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#for-woman-you-love",
+      "width": 1440,
+      "state": "complete",
+      "headerBottom": 192,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": 113.671875,
+      "headingBottom": 157.671875,
+      "selected": "cat-68",
+      "scrollY": 2199,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#for-mother-granny",
+      "width": 1440,
+      "state": "complete",
+      "headerBottom": 192,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": 113.671875,
+      "headingBottom": 157.671875,
+      "selected": "cat-69",
+      "scrollY": 2199,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#personal-edition",
+      "width": 390,
+      "state": "complete",
+      "headerBottom": 112,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": 242.234375,
+      "headingBottom": 336.921875,
+      "selected": "cat-69",
+      "scrollY": 3046,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "direct"
+    },
+    {
+      "url": "https://couturebook.ru/forher#personal-edition",
+      "width": 390,
+      "state": "complete",
+      "headerBottom": 112,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": 112.234375,
+      "headingBottom": 206.921875,
+      "selected": "cat-69",
+      "scrollY": 3176,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#for-self",
+      "width": 390,
+      "state": "complete",
+      "headerBottom": 112,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": -11.765625,
+      "headingBottom": 82.921875,
+      "selected": "cat-67",
+      "scrollY": 3300,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#for-daughters-girlfriends",
+      "width": 390,
+      "state": "complete",
+      "headerBottom": 112,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": -11.765625,
+      "headingBottom": 82.921875,
+      "selected": "cat-70",
+      "scrollY": 3300,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#for-woman-you-love",
+      "width": 390,
+      "state": "complete",
+      "headerBottom": 112,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": -11.765625,
+      "headingBottom": 82.921875,
+      "selected": "cat-68",
+      "scrollY": 3300,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    },
+    {
+      "url": "https://couturebook.ru/forher#for-mother-granny",
+      "width": 390,
+      "state": "complete",
+      "headerBottom": 112,
+      "heading": "Личные издания, где воспоминания становятся подарком",
+      "headingTop": -11.765625,
+      "headingBottom": 82.921875,
+      "selected": "cat-69",
+      "scrollY": 3300,
+      "scripts": [
+        "https://couturebook.ru/js/cbh.min.js?v=6"
+      ],
+      "mode": "click"
+    }
+  ]
+}

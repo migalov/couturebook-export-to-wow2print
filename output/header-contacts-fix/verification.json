@@ -1,0 +1,26 @@
+{
+  "testedBundles": [
+    "cbh.min.js",
+    "cbh.min.css"
+  ],
+  "cityRemoved": true,
+  "selectableContacts": true,
+  "clickAndKeyboard": true,
+  "popoverStaysOpen": true,
+  "clipboardValues": [
+    "+74952150418",
+    "support@couturebook.ru"
+  ],
+  "clipboardDeniedFallback": true,
+  "manualCopyFallback": true,
+  "mobileCopy": true,
+  "widths": [
+    360,
+    390,
+    768,
+    1100,
+    1440,
+    1920
+  ],
+  "pageErrors": []
+}

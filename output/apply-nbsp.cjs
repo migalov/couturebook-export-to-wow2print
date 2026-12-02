@@ -104,7 +104,9 @@ let changed = 0;
 for (const file of files) {
   const filename = path.join(root, file);
   const before = fs.readFileSync(filename, 'utf8');
-  const after = file.endsWith('.js') ? transform('<script>' + before + '</script>').slice(8, -9) : transform(before);
+  const jsonOpen = '<script type="application/json">';
+  const after = file.endsWith('.json') ? transform(jsonOpen + before + '</script>').slice(jsonOpen.length, -9)
+    : file.endsWith('.js') ? transform('<script>' + before + '</script>').slice(8, -9) : transform(before);
   if (after === before) continue;
   const comparable = value => (yoToE ? value.replace(/\u0451/g, 'е').replace(/\u0401/g, 'Е') : value).replace(/[\s\u2060]/g, '').replace(/\u2011/g, '-');
   if (comparable(before) !== comparable(after)) throw new Error('Unexpected text edit: ' + file);

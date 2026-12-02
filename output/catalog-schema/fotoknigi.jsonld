@@ -1,0 +1,2063 @@
+{
+	"@context": "https://schema.org",
+	"@type": "CollectionPage",
+	"@id": "https://couturebook.ru/fotoknigi#webpage",
+	"url": "https://couturebook.ru/fotoknigi",
+	"name": "Фотокниги",
+	"inLanguage": "ru-RU",
+	"mainEntity": {
+		"@type": "ItemList",
+		"@id": "https://couturebook.ru/fotoknigi#products",
+		"name": "Каталог фотокниг",
+		"numberOfItems": 54,
+		"itemListElement": [
+			{
+				"@type": "ListItem",
+				"position": 1,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/status-tisnenie-7#product",
+					"url": "https://couturebook.ru/produkciya/status-tisnenie-7",
+					"name": "Фотокнига Status «Юбилей» в твердой обложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/8260771056afeb9ad79ae68.11931598.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/9422311946b055751e4fe12.73789231.jpg"
+					],
+					"description": "25х25, 22,5х30 см I от 20 до 50 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Доступные форматы",
+							"value": [
+								"25×25 см",
+								"22,5×30 см"
+							]
+						},
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 20,
+							"maxValue": 50
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/status-tisnenie-7",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7900
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 2,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/status-tisnenie-6#product",
+					"url": "https://couturebook.ru/produkciya/status-tisnenie-6",
+					"name": "Фотокнига Status «Счастье» в твердой обложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/19261751256b0557f9acc129.54222067.jpg"
+					],
+					"description": "25х25, 22,5х30 см I от 20 до 50 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Доступные форматы",
+							"value": [
+								"25×25 см",
+								"22,5×30 см"
+							]
+						},
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 20,
+							"maxValue": 50
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/status-tisnenie-6",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7900
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 3,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/status-tisnenie-5#product",
+					"url": "https://couturebook.ru/produkciya/status-tisnenie-5",
+					"name": "Фотокнига Status «Семья» в твердой обложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/20279584276b05582c3d0837.36868794.jpg"
+					],
+					"description": "25х25, 22,5х30 см I от 20 до 50 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Доступные форматы",
+							"value": [
+								"25×25 см",
+								"22,5×30 см"
+							]
+						},
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 20,
+							"maxValue": 50
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/status-tisnenie-5",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7900
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 4,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/status-tisnenie-4#product",
+					"url": "https://couturebook.ru/produkciya/status-tisnenie-4",
+					"name": "Фотокнига Status «Свадьба» в твердой обложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/12541746326afeb974163d96.12008371.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/5249008806b055866a873a3.33140122.jpg"
+					],
+					"description": "25х25, 22,5х30 см I от 20 до 50 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Доступные форматы",
+							"value": [
+								"25×25 см",
+								"22,5×30 см"
+							]
+						},
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 20,
+							"maxValue": 50
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/status-tisnenie-4",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7900
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 5,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/status-tisnenie-3#product",
+					"url": "https://couturebook.ru/produkciya/status-tisnenie-3",
+					"name": "Фотокнига Status «Летопись» в твердой обложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/2797050766b055981b831c9.36238580.jpg"
+					],
+					"description": "25х25, 22,5х30 см I от 20 до 50 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Доступные форматы",
+							"value": [
+								"25×25 см",
+								"22,5×30 см"
+							]
+						},
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 20,
+							"maxValue": 50
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/status-tisnenie-3",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7900
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 6,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/status-tisnenie-1#product",
+					"url": "https://couturebook.ru/produkciya/status-tisnenie-1",
+					"name": "Фотокнига Status Wedding в твердой обложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/1781571276afeb9b8309400.05614301.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/7151403066b0556f6e0fe20.36504319.jpg"
+					],
+					"description": "25х25, 22,5х30 см I от 20 до 50 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Доступные форматы",
+							"value": [
+								"25×25 см",
+								"22,5×30 см"
+							]
+						},
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 20,
+							"maxValue": 50
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/status-tisnenie-1",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7900
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 7,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-4#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-4",
+					"name": "Фотокнига «Акценты» в твердой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/53398831569b930abbb0e63.39219286.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-4",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 4990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 8,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-lifestyle-bg#product",
+					"url": "https://couturebook.ru/produkciya/kshs-lifestyle-bg",
+					"name": "Фотокнига Lifestyle Burgundy в мягкой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/151971814969f88a34bae241.56976237.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/7267617906800d328536ea5.13682971.webp"
+					],
+					"description": "22х28 см I 64 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 64
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-lifestyle-bg",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 3990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 9,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-2#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-2",
+					"name": "Фотокнига «Без границ» в твердой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/210222690969c283871dfbe1.27794138.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-2",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 4990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 10,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-honeymoon#product",
+					"url": "https://couturebook.ru/produkciya/kshs-honeymoon",
+					"name": "Фотокнига Gloss Honeymoon в мягкой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/96898748569ce47ccb7ac05.32719375.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/3591177586800d266df84f5.45541107.webp"
+					],
+					"description": "22х28 см I 48 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 48
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-honeymoon",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 2990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 11,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-8#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-8",
+					"name": "Фотокнига «Ничего лишнего» в твердой фотообложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/65076875169b9311731cd23.91062112.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-8",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 6990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 12,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-5#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-5",
+					"name": "Фотокнига «Фактура и форма» в твердой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/199816472269b930c04e6f06.64471055.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-5",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 4990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 13,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb5#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb5",
+					"name": "Фотокнига «Детская» в твердой тканевой обложке с тиснением по центру",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/212411151669ccdeb8b9de42.57179846.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb5",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 6990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 14,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/heritage-1#product",
+					"url": "https://couturebook.ru/produkciya/heritage-1",
+					"name": "Фотокнига Burgundi в твердой обложке с паспарту",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/10464688569ce43d7d36c24.23877319.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/16770252016826f58c92e479.98018982.jpg"
+					],
+					"description": "21х30 см I 22 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "21×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 22
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/heritage-1",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 24990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 15,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-travel#product",
+					"url": "https://couturebook.ru/produkciya/kshs-travel",
+					"name": "Фотокнига Travel Magazine в мягкой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/19784321769ce47b79c98e4.30238253.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/12572018766800d1da26b2d8.80530379.jpg"
+					],
+					"description": "22х28 см I 48 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 48
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-travel",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 2990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 16,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-tree#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-tree",
+					"name": "Фотокнига Древо в твердой тканевой обложке и сливере с вашим фото",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/148076834369c689ba3beba1.99338174.jpg"
+					],
+					"description": "22,5х30 см I 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-tree",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 10990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 17,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-6#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-6",
+					"name": "Фотокнига «Здесь‑и‑сейчас» в твердой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/95909603769b930da0090d8.50355100.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-6",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 4990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 18,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb3#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb3",
+					"name": "Фотокнига Love в твердой жемчужной обложке с тиснением внизу",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/25481193769ccdf8a0b4e48.00734682.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb3",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 6990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 19,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/premium-simple-stories#product",
+					"url": "https://couturebook.ru/produkciya/premium-simple-stories",
+					"name": "Фотокнига Simple Stories в твердой бежевой тканевой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/148634109369ce487861e3d8.89313486.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/2618475256800c4d4dbc7b3.82026084.webp"
+					],
+					"description": "22,5х30 см I 80 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 80
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/premium-simple-stories",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 20,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/premium-stories-about-us#product",
+					"url": "https://couturebook.ru/produkciya/premium-stories-about-us",
+					"name": "Фотокнига Stories About Us в твердой серой тканевой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/168599730869ce62c36f0478.25863941.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/10099572856980a9582b20e8.24071793.jpg"
+					],
+					"description": "22,5х30 см I 80 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 80
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/premium-stories-about-us",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 21,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/premium-our-wedding-biege#product",
+					"url": "https://couturebook.ru/produkciya/premium-our-wedding-biege",
+					"name": "Фотокнига Our Wedding Biege в твердой жемчужной обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/2314081269ce48507b1147.86189259.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/18499632836800c5a8128403.31336018.webp"
+					],
+					"description": "22,5х30 см I 80 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 80
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/premium-our-wedding-biege",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 22,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-woman#product",
+					"url": "https://couturebook.ru/produkciya/kshs-woman",
+					"name": "Фотокнига Gloss Woman в мягкой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/203844212469ce478a705f53.59682780.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/6686632706800d33f5ef9e0.32257379.webp"
+					],
+					"description": "22х28 см I 48 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 48
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-woman",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 2990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 23,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-365#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-365",
+					"name": "Фотокнига 365 в твердой тканевой обложке и сливере с вашим фото",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/51823218169c689b0dfb399.61818639.jpg"
+					],
+					"description": "22,5х30 см I 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-365",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 10990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 24,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/premium-happy-days#product",
+					"url": "https://couturebook.ru/produkciya/premium-happy-days",
+					"name": "Фотокнига Happy days в твердой зеленой тканевой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/84467312069ce4825930af7.50088306.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/95569926800c48672d6f3.28433198.webp"
+					],
+					"description": "22,5х30 см I 80 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 80
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/premium-happy-days",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 25,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/premium-love-in#product",
+					"url": "https://couturebook.ru/produkciya/premium-love-in",
+					"name": "Фотокнига Love in... в твердой небесной тканевой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/23064235169ce483cc853e8.14747189.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/18072747036800c4a76988d3.18659556.webp"
+					],
+					"description": "22,5х30 см I 80 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 80
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/premium-love-in",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 7990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 26,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb4#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb4",
+					"name": "Фотокнига «Линии жизни» в твердой тканевой обложке с тиснением по центру",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/139184006569ccdfcb56cb41.87272354.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb4",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 6990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 27,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/heritage-5#product",
+					"url": "https://couturebook.ru/produkciya/heritage-5",
+					"name": "Фотокнига Nature Grey в твердой льняной обложке с паспарту",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/159743437169ce441c2fc071.34599199.jpg"
+					],
+					"description": "25х35 см I 22 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "25×35 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 22
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/heritage-5",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 29990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 28,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-lf#product",
+					"url": "https://couturebook.ru/produkciya/kshs-lf",
+					"name": "Фотокнига Zinbook Life in Focus в мягкой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/129903343969f88a8e3669e6.27227271.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/1885359046800d237b2f8e9.17053677.webp"
+					],
+					"description": "15,5х22 см I 28 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "15,5×22 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 28
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-lf",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 1690
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 29,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-mf#product",
+					"url": "https://couturebook.ru/produkciya/kshs-mf",
+					"name": "Фотокнига Zinbook Moments in Focus в мягкой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/77896408269f88a9b4e8733.46463716.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/3872826836800d311c1ee56.35313008.webp"
+					],
+					"description": "15,5х22 см I 28 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "15,5×22 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 28
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-mf",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 1690
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 30,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/heritage-4#product",
+					"url": "https://couturebook.ru/produkciya/heritage-4",
+					"name": "Фотокнига Nature Warm в твердой льняной обложке с паспарту",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/94761615569ce449c090f18.69179629.jpg"
+					],
+					"description": "25х35 см I 22 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "25×35 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 22
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/heritage-4",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 29990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 31,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb1#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb1",
+					"name": "Фотокнига «Свадебная» в твердой жемчужной обложке с тиснением по центру",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/93758858069ccdf1ae86e33.41090698.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb1",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 6990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 32,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/fotokniga-arhivnaya-cbk#product",
+					"url": "https://couturebook.ru/produkciya/fotokniga-arhivnaya-cbk",
+					"name": "Фотокнига Семейный архив",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/52609444967efe3f0bd9a48.78389147.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/120474217767efe3f27425d4.38938241.jpg"
+					],
+					"description": "Фотокнига FlexBind",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Тип фотокниги",
+							"value": "Фотокнига FlexBind"
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/fotokniga-arhivnaya-cbk",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 9200
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 33,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-lifestyle-red#product",
+					"url": "https://couturebook.ru/produkciya/kshs-lifestyle-red",
+					"name": "Фотокнига Lifestyle RED в мягкой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/87310044169f88a4322b3b3.51793710.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/18966184386996d23ae523d4.77133772.jpg"
+					],
+					"description": "22х28 см I 64 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 64
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-lifestyle-red",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 3990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 34,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb2#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb2",
+					"name": "Фотокнига «Про двоих» в твердой жемчужной обложке с тиснением сверху",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/118217921069ccdf73b4fc03.07469569.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb2",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 6990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 35,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-tf#product",
+					"url": "https://couturebook.ru/produkciya/kshs-tf",
+					"name": "Фотокнига Zinbook Travel in Focus в мягкой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/190421708169f88ab3aebc18.15482019.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/5114531686800d1ac4c1bf2.53792993.webp"
+					],
+					"description": "15,5х22 см I 28 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "15,5×22 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 28
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-tf",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 1690
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 36,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-lifestyle-dg#product",
+					"url": "https://couturebook.ru/produkciya/kshs-lifestyle-dg",
+					"name": "Фотокнига Lifestyle Graphite в мягкой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/181953378869f88a5608e4b8.01694616.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/11877697156800d3a6655ee7.07665488.webp"
+					],
+					"description": "22х28 см I 64 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 64
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-lifestyle-dg",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 3990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 37,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/heritage-3#product",
+					"url": "https://couturebook.ru/produkciya/heritage-3",
+					"name": "Фотокнига Graphite в твердой обложке с паспарту",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/8548847786aed9edb9af9f7.22242748.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/21180206986aed9eece247d0.84108533.jpg"
+					],
+					"description": "21х30 см I 22 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "21×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 22
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/heritage-3",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 24990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 38,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-9#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-9",
+					"name": "Фотокнига «Внутри света» в твердой фотообложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/37009847069b93129bcd563.98804786.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-9",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 6990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 39,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/heritage-2#product",
+					"url": "https://couturebook.ru/produkciya/heritage-2",
+					"name": "Фотокнига Mocha Mousse в твердой обложке с паспарту",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/12399288716aed9ed2e89226.47472372.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/3678071496aed9efbdcc937.80091140.jpg"
+					],
+					"description": "21х30 см I 22 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "21×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 22
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/heritage-2",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 24990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 40,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-lifestyle-tp#product",
+					"url": "https://couturebook.ru/produkciya/kshs-lifestyle-tp",
+					"name": "Фотокнига Lifestyle Taupe в мягкой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/121163709469f88a632646b8.68054208.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/17167166486800d3605a52d4.89610858.webp"
+					],
+					"description": "22х28 см I 64 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 64
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-lifestyle-tp",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 3990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 41,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-lifestyle-sky#product",
+					"url": "https://couturebook.ru/produkciya/kshs-lifestyle-sky",
+					"name": "Фотокнига Lifestyle Azuro в мягкой обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/47980764869f88a6f0d9330.04942184.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/1760202276800d3753a6e48.10412056.webp"
+					],
+					"description": "22х28 см I 64 страницы",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 64
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-lifestyle-sky",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 3990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 42,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-7#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-7",
+					"name": "Фотокнига «Простое и настоящее» в твердой фотообложке с тиснением",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/125578806969b93101bc4a13.26569987.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-7",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 6990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 43,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-1#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-1",
+					"name": "Фотокнига «Точка притяжения» в твердой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/157357131669b93016439cb5.99139969.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-1",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 4990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 44,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-wedding#product",
+					"url": "https://couturebook.ru/produkciya/kshs-wedding",
+					"name": "Фотокнига Gloss Wedding в мягкой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/25913686569ce479e641384.57419527.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/740830526800d2de5b6ff1.85157295.webp"
+					],
+					"description": "22х28 I 48 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22×28",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 48
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-wedding",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 2990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 45,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-mini-3#product",
+					"url": "https://couturebook.ru/produkciya/cbk-mini-3",
+					"name": "Фотокнига «Меньше – лучше» в твердой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/193272241669b930925f04c7.87763069.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-mini-3",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 4990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 46,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/premium-our-wedding-white#product",
+					"url": "https://couturebook.ru/produkciya/premium-our-wedding-white",
+					"name": "Фотокнига Our Wedding White в твердой жемчужной обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/2717721569ce488b964b56.55151829.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/27364089568020bcd30c258.29380752.webp"
+					],
+					"description": "22,5х30 см I 80 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 80
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/premium-our-wedding-white",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 47,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/kshs-hf#product",
+					"url": "https://couturebook.ru/produkciya/kshs-hf",
+					"name": "Фотокнига Zinbook Happy Focus в мягкой фотообложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/30726973269f88af20ffb33.24693347.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/16894597556800d2ac578706.77503498.webp"
+					],
+					"description": "15,5х22 см I 28 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "15,5×22 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 28
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/kshs-hf",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 1690
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 48,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/premium-our-wedding-silver#product",
+					"url": "https://couturebook.ru/produkciya/premium-our-wedding-silver",
+					"name": "Фотокнига Our Wedding Silver в твердой жемчужной обложке",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/17348057969ce4864869142.25477413.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/16686811616800c84153acc4.05086766.webp"
+					],
+					"description": "22,5х30 см I 80 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"value": 80
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/premium-our-wedding-silver",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8990
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 49,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb6s#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb6s",
+					"name": "Фотокнига «Оттенки любви» с суперобложкой",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/73795218369fc779bda4364.79309354.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/176859915869fc77e2bea555.04174609.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb6s",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8490
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 50,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb7s#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb7s",
+					"name": "Фотокнига «Оттенки детства» с суперобложкой",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/18636536169fc77a419d0d2.39874858.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/44438121369fc77df9357b1.92656490.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb7s",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8490
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 51,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb8s#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb8s",
+					"name": "Фотокнига «Оттенки истории» с суперобложкой",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/6266074269fc77a8b6b408.11287959.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/69627170069fc77d9cd54b1.02832694.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb8s",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8490
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 52,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb9s#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb9s",
+					"name": "Фотокнига «Оттенки путешествий» с суперобложкой",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/149267646369fc77ac0505b3.61603261.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/74351601969fc77d4cfff93.92902132.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb9s",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8490
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 53,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb10s#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb10s",
+					"name": "Фотокнига «Оттенки семьи» с суперобложкой",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/190066215569fc77af90e213.32056406.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/187584641569fc77c9344e74.77867592.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb10s",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8490
+						}
+					}
+				}
+			},
+			{
+				"@type": "ListItem",
+				"position": 54,
+				"item": {
+					"@type": "Product",
+					"@id": "https://couturebook.ru/produkciya/cbk-classic-emb11s#product",
+					"url": "https://couturebook.ru/produkciya/cbk-classic-emb11s",
+					"name": "Фотокнига «Оттенки грез» с суперобложкой",
+					"image": [
+						"https://static0.wow2print.com/storage/1619/store/product/43816767969fc77b2bc9a78.78284863.jpg",
+						"https://static0.wow2print.com/storage/1619/store/product/17266853269fc77cdcc5014.95543657.jpg"
+					],
+					"description": "22,5х30 см I от 40 до 120 страниц",
+					"category": "Фотокниги",
+					"brand": {
+						"@type": "Brand",
+						"name": "COUTURE BOOK"
+					},
+					"size": "22,5×30 см",
+					"additionalProperty": [
+						{
+							"@type": "PropertyValue",
+							"name": "Количество страниц",
+							"minValue": 40,
+							"maxValue": 120
+						}
+					],
+					"offers": {
+						"@type": "Offer",
+						"url": "https://couturebook.ru/produkciya/cbk-classic-emb11s",
+						"priceSpecification": {
+							"@type": "PriceSpecification",
+							"priceCurrency": "RUB",
+							"minPrice": 8490
+						}
+					}
+				}
+			}
+		]
+	}
+}

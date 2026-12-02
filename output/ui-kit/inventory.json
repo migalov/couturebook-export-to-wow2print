@@ -1,0 +1,65 @@
+{
+  "primary": "project",
+  "supplements": [
+    "styles.pdf",
+    "blocks.pdf"
+  ],
+  "styles": [
+    "pages/index.html (inline snapshot → ui-kit-project.css)",
+    "home.css",
+    "home-shared.css",
+    "home-sections.css",
+    "fotoknigi.css"
+  ],
+  "components": [
+    {
+      "name": "product cards",
+      "source": "pages/index.html",
+      "count": 4
+    },
+    {
+      "name": "collection banner",
+      "source": "pages/index.html"
+    },
+    {
+      "name": "selection",
+      "source": "pages/index.html",
+      "groups": 20
+    },
+    {
+      "name": "events",
+      "source": "pages/index.html",
+      "variants": "blocks.pdf"
+    },
+    {
+      "name": "quote",
+      "source": "pages/index.html",
+      "variants": "blocks.pdf"
+    },
+    {
+      "name": "steps",
+      "source": "pages/index.html"
+    },
+    {
+      "name": "review",
+      "source": "pages/index.html"
+    },
+    {
+      "name": "icons",
+      "source": "pages/index.html",
+      "count": 5
+    },
+    {
+      "name": "catalog controls",
+      "source": "fotoknigi.css"
+    },
+    {
+      "name": "quantity, outline button, info panel",
+      "source": "styles.pdf"
+    },
+    {
+      "name": "hero text block",
+      "source": "blocks.pdf"
+    }
+  ]
+}

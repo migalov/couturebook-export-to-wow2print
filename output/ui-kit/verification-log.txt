@@ -1,0 +1,311 @@
+{
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "h1": 1,
+      "icons": 5,
+      "lightFonts": [
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        }
+      ],
+      "brokenVisibleImages": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "icons": 5,
+      "lightFonts": [
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        }
+      ],
+      "brokenVisibleImages": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "icons": 5,
+      "lightFonts": [
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        }
+      ],
+      "brokenVisibleImages": []
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "icons": 5,
+      "lightFonts": [
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        }
+      ],
+      "brokenVisibleImages": []
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "icons": 5,
+      "lightFonts": [
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        },
+        {
+          "family": "\"TT Livret Display\", Georgia, serif",
+          "weight": "300"
+        }
+      ],
+      "brokenVisibleImages": []
+    }
+  ],
+  "interactions": {
+    "selections": 20,
+    "keyboard": true,
+    "grayColors": [
+      "rgb(242, 243, 243)",
+      "rgb(242, 243, 243)",
+      "rgb(242, 243, 243)"
+    ],
+    "quantity": true,
+    "form": true,
+    "copy": true,
+    "catalogControls": true
+  },
+  "errors": [],
+  "localFailures": [],
+  "images": {
+    "count": 85,
+    "broken": []
+  },
+  "lightFontAudit": [],
+  "duplicateIds": [],
+  "stableBuild": true
+}

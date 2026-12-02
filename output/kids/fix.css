@@ -1,0 +1,10 @@
+@media (min-width: 768px) {
+	html[data-cbh-site] .content-grid > .cb-banner-type-4:first-child > .cb-banner-type-4-wrap[data-astro-cid-h5wpsbx7] {
+		height: var(--cbh-hero-height);
+		min-height: 0;
+		grid-template-rows: minmax(0, 1fr);
+	}
+	html[data-cbh-site] .content-grid > .cb-banner-type-4:first-child > .cb-banner-type-4-wrap[data-astro-cid-h5wpsbx7] > .cb-cell-bg {
+		min-height: 0;
+	}
+}

@@ -1,0 +1,10 @@
+<script>
+	(() => {
+		if (location.pathname.replace(/\/+$/, '') !== '/fotoknigi') return;
+		for (const link of document.querySelectorAll('link[rel~="stylesheet"][href]')) {
+			if (new URL(link.href, location.href).pathname === '/css/catalog-page.css') {
+				link.disabled = true;
+			}
+		}
+	})();
+</script>

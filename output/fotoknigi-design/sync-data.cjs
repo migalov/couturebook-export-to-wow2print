@@ -1,0 +1,10 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const root=path.resolve(__dirname,'../..');
+const metadata=JSON.parse(fs.readFileSync(path.join(root,'fotoknigi-collections.json'),'utf8'));
+const file=path.join(root,'pages/fotoknigi.html');
+const source=fs.readFileSync(file,'utf8');
+const embedded=JSON.stringify(metadata,null,'\t').replace(/</g,'\\u003c');
+const next=source.replace(/(<script type="application\/json" id="cb-catalog-metadata">)[\s\S]*?(<\/script>)/,(_,a,b)=>a+'\n'+embedded.split('\n').map(l=>'\t\t'+l).join('\n')+'\n\t'+b);
+if(next!==source)fs.writeFileSync(file,next);
+console.log('Catalog JSON synchronized.');

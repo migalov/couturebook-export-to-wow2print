@@ -1,0 +1,164 @@
+{
+  "cards": 60,
+  "groups": [
+    {
+      "name": "Коллекции фотокниг",
+      "options": [
+        {
+          "tag": "legkaya-light",
+          "label": "Легкая | Light"
+        },
+        {
+          "tag": "premium-premium",
+          "label": "Премиум | Premium"
+        },
+        {
+          "tag": "nasledie-heritage",
+          "label": "Наследие | Heritage"
+        },
+        {
+          "tag": "klassika-classic",
+          "label": "Классика | Classic"
+        },
+        {
+          "tag": "status-status",
+          "label": "Статус | Status"
+        },
+        {
+          "tag": "minimalizm-minimalism",
+          "label": "Минимализм | Minimalism"
+        }
+      ]
+    },
+    {
+      "name": "События и темы",
+      "options": [
+        {
+          "tag": "puteshestviya",
+          "label": "Путешествия"
+        },
+        {
+          "tag": "pro-lyubov",
+          "label": "Про любовь"
+        },
+        {
+          "tag": "beremennost",
+          "label": "Беременность"
+        },
+        {
+          "tag": "svad-ba",
+          "label": "Свадьба"
+        },
+        {
+          "tag": "sem-ya",
+          "label": "Семья"
+        },
+        {
+          "tag": "detstvo",
+          "label": "Детство"
+        },
+        {
+          "tag": "arhiv",
+          "label": "Архив"
+        }
+      ]
+    },
+    {
+      "name": "Переплет",
+      "options": [
+        {
+          "tag": "myagkiy",
+          "label": "Мягкий"
+        },
+        {
+          "tag": "tverdyy",
+          "label": "Твердый"
+        }
+      ]
+    },
+    {
+      "name": "Страницы",
+      "options": [
+        {
+          "tag": "tonkie-kshs",
+          "label": "Тонкие (КШС)"
+        },
+        {
+          "tag": "tonkie-kleevoy-unq",
+          "label": "Тонкие (Клеевой UNQ)"
+        },
+        {
+          "tag": "tverdye-s-paspartu",
+          "label": "Твердые с паспарту"
+        },
+        {
+          "tag": "s-paspartu",
+          "label": "С паспарту"
+        },
+        {
+          "tag": "layflat",
+          "label": "LayFlat"
+        }
+      ]
+    },
+    {
+      "name": "Предложения",
+      "options": [
+        {
+          "tag": "novinka",
+          "label": "Новинка"
+        }
+      ]
+    },
+    {
+      "name": "Обложка",
+      "options": [
+        {
+          "tag": "v-isk-kozhe-s-tisneniem",
+          "label": "В иск.коже с тиснением"
+        },
+        {
+          "tag": "myagkaya-fotooblozhka",
+          "label": "Мягкая фотообложка"
+        },
+        {
+          "tag": "myagkaya-s-tisneniem",
+          "label": "Мягкая с тиснением"
+        },
+        {
+          "tag": "fotooblozhka-s-tisneniem",
+          "label": "Фотообложка с тиснением"
+        },
+        {
+          "tag": "v-tkani-s-tisneniem",
+          "label": "В ткани с тиснением"
+        },
+        {
+          "tag": "v-tkani-s-superoblozhkoy",
+          "label": "В ткани с суперобложкой"
+        },
+        {
+          "tag": "v-tkani-so-sliverom",
+          "label": "В ткани со сливером"
+        },
+        {
+          "tag": "v-isk-kozhe-s-bol-shim-foto",
+          "label": "В иск.коже с большим фото"
+        },
+        {
+          "tag": "v-tkani-s-bol-shim-foto",
+          "label": "В ткани с большим фото"
+        },
+        {
+          "tag": "v-tkani-s-tisneniem-i-foto",
+          "label": "В ткани с тиснением и фото"
+        }
+      ]
+    }
+  ],
+  "next": [
+    "STYLE",
+    "STYLE",
+    "SCRIPT"
+  ]
+}

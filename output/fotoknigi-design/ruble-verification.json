@@ -1,0 +1,16 @@
+{
+  "desktop": {
+    "content": "\"₽\"",
+    "family": "\"TT Livret Display\", sans-serif",
+    "size": "16px",
+    "priceSize": "16px",
+    "html": "<span class=\"w2p-icon-currency-rub2 currency-icon-type-2 d-inline\"></span>"
+  },
+  "mobile": {
+    "content": "\"₽\"",
+    "family": "\"TT Livret Display\", sans-serif",
+    "size": "15px",
+    "priceSize": "15px",
+    "html": "<span class=\"w2p-icon-currency-rub2 currency-icon-type-2 d-inline\"></span>"
+  }
+}

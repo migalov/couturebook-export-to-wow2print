@@ -1,0 +1,1 @@
+const fs=require('node:fs');const file='fotoknigi-assets/snapshot.js';let s=fs.readFileSync(file,'utf8').replace("url.searchParams.get('tags').split(';')", "url.searchParams.getAll('tags').at(-1).split(';')");fs.writeFileSync(file,s);

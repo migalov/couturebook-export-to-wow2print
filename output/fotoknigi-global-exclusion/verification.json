@@ -1,0 +1,53 @@
+{
+  "network": "mocked with captured live markup and current JS/CSS",
+  "results": [
+    {
+      "pathname": "/fotoknigi",
+      "disabled": true,
+      "clones": 0,
+      "originalCards": 60,
+      "rowDisplay": "block",
+      "originalInlineDisplay": ""
+    },
+    {
+      "pathname": "/fotoknigi/",
+      "disabled": true,
+      "clones": 0,
+      "originalCards": 60,
+      "rowDisplay": "block",
+      "originalInlineDisplay": ""
+    },
+    {
+      "pathname": "/fotoknigi?tags=eksklyuziv",
+      "disabled": true,
+      "clones": 0,
+      "originalCards": 60,
+      "rowDisplay": "block",
+      "originalInlineDisplay": ""
+    },
+    {
+      "pathname": "/kollekciya-light",
+      "disabled": false,
+      "clones": 60,
+      "originalCards": 60,
+      "rowDisplay": "none",
+      "originalInlineDisplay": "none"
+    },
+    {
+      "pathname": "/kollekcii",
+      "disabled": false,
+      "clones": 60,
+      "originalCards": 60,
+      "rowDisplay": "none",
+      "originalInlineDisplay": "none"
+    },
+    {
+      "pathname": "/fotoknigi-other",
+      "disabled": false,
+      "clones": 60,
+      "originalCards": 60,
+      "rowDisplay": "none",
+      "originalInlineDisplay": "none"
+    }
+  ]
+}

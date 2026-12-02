@@ -1,0 +1,27 @@
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+const {chromium}=require('C:/Users/m.muniagiseni/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+(async()=>{
+ const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+ const page=await browser.newPage({viewport:{width:1440,height:1000}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('file:///C:/Projects/refactoring/couturebook/fotoknigi.html',{waitUntil:'networkidle'});
+ await page.screenshot({path:'output/fotoknigi-import/desktop.png',fullPage:true});
+ const initial=await page.evaluate(()=>({cards:document.querySelectorAll('.cb-product-card').length,filters:document.querySelectorAll('.cb-filter-checkbox input').length,images:[...document.querySelectorAll('.cb-product-card img')].filter(i=>!i.complete||!i.naturalWidth).map(i=>i.src),width:document.documentElement.scrollWidth,editorial:document.querySelector('.fotoknigi-editorial')?.textContent.trim().slice(0,200),h1:document.querySelector('h1')?.textContent}));
+ await page.locator('.cb-filter-checkbox input[value="legkaya-light"]').check();
+ await page.waitForTimeout(500);
+ const light=await page.locator('.cb-product-card').count();
+ await page.locator('.cb-filter-checkbox input[value="puteshestviya"]').check();
+ await page.waitForTimeout(500);
+ const combined=await page.locator('.cb-product-card').count();
+ await page.locator('.cb-filter-checkbox input[value="legkaya-light"]').uncheck();
+ await page.locator('.cb-filter-checkbox input[value="puteshestviya"]').uncheck();
+ await page.waitForTimeout(500);
+ const reset=await page.locator('.cb-product-card').count();
+ await page.setViewportSize({width:390,height:844});
+ await page.screenshot({path:'output/fotoknigi-import/mobile.png',fullPage:true});
+ const mobile=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth,cards:document.querySelectorAll('.cb-product-card').length}));
+ const result={initial,light,combined,reset,mobile,errors}; console.log(JSON.stringify(result,null,2));fs.writeFileSync('output/fotoknigi-import/verification.json',JSON.stringify(result,null,2));
+ await browser.close();
+ assert.equal(initial.cards,54);assert.equal(initial.filters,28);assert.equal(light,13);assert.equal(combined,7);assert.equal(reset,54);assert.equal(errors.length,0);assert.equal(initial.images.length,0);assert.equal(mobile.width,mobile.viewport);
+})().catch(e=>{console.error(e);process.exitCode=1});

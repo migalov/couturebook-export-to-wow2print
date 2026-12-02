@@ -1,0 +1,1 @@
+const fs=require('node:fs');const file='output/fotoknigi-design/verify.cjs';let s=fs.readFileSync(file,'utf8').replace("page.getByRole('button',{name:'Я согласен',exact:false}).click()", "page.getByRole('button',{name:/я\\s+согласен/i}).click({timeout:1500})");fs.writeFileSync(file,s);

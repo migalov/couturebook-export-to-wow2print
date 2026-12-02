@@ -1,0 +1,80 @@
+.cb-banner-catalog[data-astro-cid-g57ifmwc] {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    aspect-ratio: 2.275/1;
+    transition: ease 0.4s;
+  }
+  @media (max-width: 767.99px) {
+    .cb-banner-catalog[data-astro-cid-g57ifmwc] {
+      background-image: none !important;
+    }
+  }
+  .cb-banner-catalog[data-astro-cid-g57ifmwc] h2[data-astro-cid-g57ifmwc] {
+    font-family: Inter, sans-serif;
+    font-weight: 200;
+    color: #fff;
+    opacity: 0;
+    pointer-events: none;
+    padding: 0 2em;
+    font-size: clamp(1.75rem, 0.5265rem + 2.0202vw, 2.25rem);
+    text-align: center;
+    margin: 0;
+  }
+  .cb-banner-catalog[data-astro-cid-g57ifmwc] p[data-astro-cid-g57ifmwc] {
+    font-family: var(--font-unique);
+    font-size: clamp(1rem, 0.9648rem + 0.1502vw, 1.1rem);
+    font-weight: 300;
+    color: #fff;
+    opacity: 0;
+    text-align: center;
+    margin: 0.5em 0;
+  }
+  .cb-banner-catalog[data-astro-cid-g57ifmwc]
+    :is(.cb-full-sharow-background)[data-astro-cid-g57ifmwc] {
+    transition: ease 0.4s;
+  }
+  .cb-banner-catalog[data-astro-cid-g57ifmwc]:hover
+    > .cb-full-sharow-background[data-astro-cid-g57ifmwc] {
+    background: #00000080;
+  }
+  .cb-banner-catalog[data-astro-cid-g57ifmwc]:hover
+    :is(h2, p)[data-astro-cid-g57ifmwc] {
+    opacity: 1;
+    pointer-events: inherit;
+  }
+  .cb-banner-catalog[data-astro-cid-g57ifmwc] img[data-astro-cid-g57ifmwc] {
+    width: 100%;
+  }
+  @media (min-width: 768px) {
+    .cb-banner-catalog[data-astro-cid-g57ifmwc]
+      img[data-astro-cid-g57ifmwc] {
+      display: none;
+    }
+  }
+  .cb-full-sharow-background[data-astro-cid-g57ifmwc] {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0000;
+  }
+
+  .cb-ideas-grid {
+  	display: flex;
+    flex-direction: column;
+    row-gap: 2rem
+  }
+  .heading-line {
+  	margin-top: 0;
+  }

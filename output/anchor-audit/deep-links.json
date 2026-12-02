@@ -1,0 +1,80 @@
+[
+  {
+    "url": "https://couturebook.ru/#home-selection",
+    "width": 1440,
+    "state": "complete",
+    "exists": true,
+    "tag": "<section class=\"hm-section hm-inner hm-selection\" id=\"home-selection\">\n\t\t\t<div class=\"hm-heading\">\n\t\t\t\t<p class=\"hm-kicker\">Широкий выбор</p>\n\t\t\t\t<h2>Каждой <em>истории</em> своя фотокнига</h2>\n\t\t\t</div>\n\t\t\t<div class=\"hm-tabs\" role=\"tablist\" aria-la",
+    "top": 192.015625,
+    "margin": "192px",
+    "headerBottom": 192,
+    "heading": "Фотокниги как искусство",
+    "headingTop": -3080.609375,
+    "headingBottom": -3039.21875
+  },
+  {
+    "url": "https://couturebook.ru/about_project/pro-photographer#questionnaire",
+    "width": 1440,
+    "state": "complete",
+    "exists": true,
+    "tag": "<a name=\"questionnaire\"></a>",
+    "top": 0.296875,
+    "margin": "0px",
+    "headerBottom": 192,
+    "heading": "Вступите в COUTURE CLUB",
+    "headingTop": 282.265625,
+    "headingBottom": 324.5
+  },
+  {
+    "url": "https://couturebook.ru/connoisseurs#value",
+    "width": 1440,
+    "state": "complete",
+    "exists": true,
+    "tag": "<a name=\"value\"></a>",
+    "top": 0,
+    "margin": "0px",
+    "headerBottom": 192,
+    "heading": "Каждая фотокнига — новая глава вашей жизни",
+    "headingTop": 260.84375,
+    "headingBottom": 345.3125
+  },
+  {
+    "url": "https://couturebook.ru/#home-selection",
+    "width": 390,
+    "state": "complete",
+    "exists": true,
+    "tag": "<section class=\"hm-section hm-inner hm-selection\" id=\"home-selection\">\n\t\t\t<div class=\"hm-heading\">\n\t\t\t\t<p class=\"hm-kicker\">Широкий выбор</p>\n\t\t\t\t<h2>Каждой <em>истории</em> своя фотокнига</h2>\n\t\t\t</div>\n\t\t\t<div class=\"hm-tabs\" role=\"tablist\" aria-la",
+    "top": 112.15625,
+    "margin": "112px",
+    "headerBottom": 112,
+    "heading": "Фотокниги как искусство",
+    "headingTop": -4202.21875,
+    "headingBottom": -4171.984375
+  },
+  {
+    "url": "https://couturebook.ru/about_project/pro-photographer#questionnaire",
+    "width": 390,
+    "state": "complete",
+    "exists": true,
+    "tag": "<a name=\"questionnaire\"></a>",
+    "top": 0.28125,
+    "margin": "0px",
+    "headerBottom": 112,
+    "heading": "Вступите в COUTURE CLUB",
+    "headingTop": 180.390625,
+    "headingBottom": 210.6875
+  },
+  {
+    "url": "https://couturebook.ru/connoisseurs#value",
+    "width": 390,
+    "state": "complete",
+    "exists": true,
+    "tag": "<a name=\"value\"></a>",
+    "top": -0.5,
+    "margin": "0px",
+    "headerBottom": 112,
+    "heading": "Каждая фотокнига — новая глава вашей жизни",
+    "headingTop": 164.46875,
+    "headingBottom": 225.0625
+  }
+]

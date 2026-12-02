@@ -1,0 +1,16 @@
+const fs=require('node:fs');const assert=require('node:assert/strict');
+const original=fs.readFileSync('output/fotoknigi-global-exclusion/catalog-page.original.js','utf8');
+const needle='window.addEventListener("DOMContentLoaded", () => {';
+assert(original.includes(needle),'Review the current adapter initialization.');
+const guard="\n    if (location.pathname.replace(/\\/+$/, '') === '/fotoknigi') return;";
+const patched=original.replace(needle,needle+guard);
+fs.writeFileSync('output/fotoknigi-global-exclusion/catalog-page.js',patched);
+assert.equal(patched.replace(guard,''),original,'Other adapter code changed');
+fs.copyFileSync('output/fotoknigi-global-exclusion/catalog-page.original.js','fotoknigi-assets/couturebook.ru/js/catalog-page.js');
+const packageFile='output/fotoknigi-design/package.cjs';let s=fs.readFileSync(packageFile,'utf8');
+s=s.replace("needle+'\\n    if (document.querySelector(\".cb-catalog-intro\")) return;'", "needle+\"\\n    if (location.pathname.replace(/\\\\/+$/, '') === '/fotoknigi') return;\"");
+assert(s.includes("=== '/fotoknigi') return;"),'Package guard replacement missing');
+s += "\nfs.copyFileSync('output/fotoknigi-global-exclusion/exclude-catalog-css.html', 'output/fotoknigi-design/exclude-catalog-css.html');\n";
+fs.writeFileSync(packageFile,s);
+const readme='fotoknigi-readme.md';s=fs.readFileSync(readme,'utf8');s=s.replace("if (document.querySelector('.cb-catalog-intro')) return;", "if (location.pathname.replace(/\\/+$/, '') === '/fotoknigi') return;");s=s.replace('должен пропускать страницу с\u00a0новым оформлением','должен пропускать адрес `/fotoknigi` независимо от\u00a0наличия нового оформления');s=s.replace('только там, где\u00a0добавлен новый заголовок','только на\u00a0странице `/fotoknigi`');s+='\nПервый этап установки: поместите содержимое `exclude-catalog-css.html` внутрь общего `<head>` после подключения `/css/catalog-page.css`. Вставка отключает этот stylesheet только для\u00a0`/fotoknigi` (включая завершающий слеш и\u00a0параметры запроса). Страницы коллекций сохраняют исходные подключения и\u00a0поведение. Сам CSS менять не\u00a0нужно.\n';fs.writeFileSync(readme,s);
+console.log('Prepared path-only JS guard and page-specific stylesheet disabling.');

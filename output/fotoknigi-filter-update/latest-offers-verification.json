@@ -1,0 +1,14 @@
+{
+  "total": 60,
+  "tags": 32,
+  "offers": [
+    "eksklyuziv",
+    "novinka"
+  ],
+  "exclusive": 9,
+  "exclusiveWithNew": 7,
+  "new": 28,
+  "reset": true,
+  "mobile": true,
+  "errors": []
+}

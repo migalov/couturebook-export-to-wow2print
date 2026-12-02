@@ -1,0 +1,43 @@
+{
+  "originalSourcePreserved": true,
+  "originalCardNodesRetainedDuringSort": true,
+  "clonedCards": 0,
+  "cards": 60,
+  "collections": 6,
+  "light": 13,
+  "lightTravel": 7,
+  "exclusiveCollectionSwitch": true,
+  "emptyState": true,
+  "queryRestore": true,
+  "browserBack": true,
+  "unknownProductFallback": true,
+  "noJavaScriptFallback": true,
+  "sizes": [
+    {
+      "viewport": 1440,
+      "width": 1440,
+      "columns": 4
+    },
+    {
+      "viewport": 1024,
+      "width": 1024,
+      "columns": 3
+    },
+    {
+      "viewport": 768,
+      "width": 768,
+      "columns": 3
+    },
+    {
+      "viewport": 390,
+      "width": 390,
+      "columns": 2
+    },
+    {
+      "viewport": 320,
+      "width": 320,
+      "columns": 2
+    }
+  ],
+  "errors": []
+}

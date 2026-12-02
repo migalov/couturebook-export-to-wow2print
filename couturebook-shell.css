@@ -50,6 +50,11 @@
 	flex-shrink: 0;
 }
 
+/* The current header supplies the pin inside the CMS-compatible city widget. */
+.cbh .cb-city-trigger::before {
+	display: none;
+}
+
 .cb-city-menu-item {
 	display: none !important;
 }

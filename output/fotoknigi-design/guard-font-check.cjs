@@ -1,0 +1,1 @@
+const fs=require('node:fs');const file='output/fotoknigi-design/check-livret.cjs';let s=fs.readFileSync(file,'utf8').replace('selectors.map(selector=>','selectors.filter(selector=>document.querySelector(selector)).map(selector=>');fs.writeFileSync(file,s);

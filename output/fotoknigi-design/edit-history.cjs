@@ -1,0 +1,1 @@
+const fs=require('node:fs');let s=fs.readFileSync('output/fotoknigi-design/history.cjs','utf8');s=s.replace("await p.waitForTimeout(1000);console.log('back'", "await p.waitForTimeout(5000);console.log(await p.title(),(await p.content()).slice(0,250));console.log('back'");fs.writeFileSync('output/fotoknigi-design/history.cjs',s);

@@ -1,0 +1,342 @@
+{
+	"collections": [
+		{
+			"tag": "legkaya-light",
+			"name": "Легкая",
+			"english": "Light",
+			"description": "Мягкие журналы и зинбуки с фотоокном, 28⁠–⁠64 страницы"
+		},
+		{
+			"tag": "minimalizm-minimalism",
+			"name": "Минимализм",
+			"english": "Minimalism",
+			"description": "Фотообложка, формат 22,5×30 см, от 40 до 120 страниц"
+		},
+		{
+			"tag": "klassika-classic",
+			"name": "Классика",
+			"english": "Classic",
+			"description": "Ткань и жемчужный лен с тиснением, сливер или суперобложка"
+		},
+		{
+			"tag": "premium-premium",
+			"name": "Премиум",
+			"english": "Premium",
+			"description": "Тканевая обложка с фотоокном и шубер, 80 страниц"
+		},
+		{
+			"tag": "nasledie-heritage",
+			"name": "Наследие",
+			"english": "Heritage",
+			"description": "Составная обложка, страницы с паспарту"
+		},
+		{
+			"tag": "status-status",
+			"name": "Статус",
+			"english": "Status",
+			"description": "Твердая обложка с тиснением"
+		}
+	],
+	"products": {
+		"/produkciya/status-tisnenie-7": {
+			"collection": "status-status",
+			"shortTitle": "Status «Юбилей»",
+			"description": "Фотокнига в твердой обложке с тиснением"
+		},
+		"/produkciya/status-tisnenie-6": {
+			"collection": "status-status",
+			"shortTitle": "Status «Счастье»",
+			"description": "Фотокнига в твердой обложке с тиснением"
+		},
+		"/produkciya/status-tisnenie-5": {
+			"collection": "status-status",
+			"shortTitle": "Status «Семья»",
+			"description": "Фотокнига в твердой обложке с тиснением"
+		},
+		"/produkciya/status-tisnenie-4": {
+			"collection": "status-status",
+			"shortTitle": "Status «Свадьба»",
+			"description": "Фотокнига в твердой обложке с тиснением"
+		},
+		"/produkciya/status-tisnenie-3": {
+			"collection": "status-status",
+			"shortTitle": "Status «Летопись»",
+			"description": "Фотокнига в твердой обложке с тиснением"
+		},
+		"/produkciya/status-tisnenie-1": {
+			"collection": "status-status",
+			"shortTitle": "Status Wedding",
+			"description": "Фотокнига в твердой обложке с тиснением"
+		},
+		"/produkciya/cbk-mini-4": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Акценты»",
+			"description": "Фотокнига в твердой фотообложке"
+		},
+		"/produkciya/kshs-lifestyle-bg": {
+			"collection": "legkaya-light",
+			"shortTitle": "Lifestyle Burgundy",
+			"description": "Фотокнига в мягкой обложке"
+		},
+		"/produkciya/cbk-mini-2": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Без границ»",
+			"description": "Фотокнига в твердой фотообложке"
+		},
+		"/produkciya/kshs-honeymoon": {
+			"collection": "legkaya-light",
+			"shortTitle": "Gloss Honeymoon",
+			"description": "Фотокнига в мягкой фотообложке"
+		},
+		"/produkciya/cbk-mini-8": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Ничего лишнего»",
+			"description": "Фотокнига в твердой фотообложке с тиснением"
+		},
+		"/produkciya/cbk-mini-5": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Фактура и форма»",
+			"description": "Фотокнига в твердой фотообложке"
+		},
+		"/produkciya/cbk-classic-emb5": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Детская»",
+			"description": "Фотокнига в твердой тканевой обложке с тиснением по центру"
+		},
+		"/produkciya/heritage-1": {
+			"collection": "nasledie-heritage",
+			"shortTitle": "Burgundi",
+			"description": "Фотокнига в твердой обложке с паспарту"
+		},
+		"/produkciya/kshs-travel": {
+			"collection": "legkaya-light",
+			"shortTitle": "Travel Magazine",
+			"description": "Фотокнига в мягкой фотообложке"
+		},
+		"/produkciya/cbk-classic-tree": {
+			"collection": "klassika-classic",
+			"shortTitle": "Древо",
+			"description": "Фотокнига в твердой тканевой обложке и сливере с вашим фото"
+		},
+		"/produkciya/cbk-mini-6": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Здесь‑и‑сейчас»",
+			"description": "Фотокнига в твердой фотообложке"
+		},
+		"/produkciya/cbk-classic-emb3": {
+			"collection": "klassika-classic",
+			"shortTitle": "Love",
+			"description": "Фотокнига в твердой жемчужной обложке с тиснением внизу"
+		},
+		"/produkciya/premium-simple-stories": {
+			"collection": "premium-premium",
+			"shortTitle": "Simple Stories",
+			"description": "Фотокнига в твердой бежевой тканевой обложке"
+		},
+		"/produkciya/premium-stories-about-us": {
+			"collection": "premium-premium",
+			"shortTitle": "Stories About Us",
+			"description": "Фотокнига в твердой серой тканевой обложке"
+		},
+		"/produkciya/premium-our-wedding-biege": {
+			"collection": "premium-premium",
+			"shortTitle": "Our Wedding Biege",
+			"description": "Фотокнига в твердой жемчужной обложке"
+		},
+		"/produkciya/kshs-woman": {
+			"collection": "legkaya-light",
+			"shortTitle": "Gloss Woman",
+			"description": "Фотокнига в мягкой фотообложке"
+		},
+		"/produkciya/cbk-classic-365": {
+			"collection": "klassika-classic",
+			"shortTitle": "365",
+			"description": "Фотокнига в твердой тканевой обложке и сливере с вашим фото"
+		},
+		"/produkciya/premium-happy-days": {
+			"collection": "premium-premium",
+			"shortTitle": "Happy days",
+			"description": "Фотокнига в твердой зеленой тканевой обложке"
+		},
+		"/produkciya/premium-love-in": {
+			"collection": "premium-premium",
+			"shortTitle": "Love in...",
+			"description": "Фотокнига в твердой небесной тканевой обложке"
+		},
+		"/produkciya/cbk-classic-emb4": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Линии жизни»",
+			"description": "Фотокнига в твердой тканевой обложке с тиснением по центру"
+		},
+		"/produkciya/heritage-5": {
+			"collection": "nasledie-heritage",
+			"shortTitle": "Nature Grey",
+			"description": "Фотокнига в твердой льняной обложке с паспарту"
+		},
+		"/produkciya/kshs-lf": {
+			"collection": "legkaya-light",
+			"shortTitle": "Zinbook Life in Focus",
+			"description": "Фотокнига в мягкой фотообложке"
+		},
+		"/produkciya/kshs-mf": {
+			"collection": "legkaya-light",
+			"shortTitle": "Zinbook Moments in Focus",
+			"description": "Фотокнига в мягкой фотообложке"
+		},
+		"/produkciya/heritage-4": {
+			"collection": "nasledie-heritage",
+			"shortTitle": "Nature Warm",
+			"description": "Фотокнига в твердой льняной обложке с паспарту"
+		},
+		"/produkciya/cbk-classic-emb1": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Свадебная»",
+			"description": "Фотокнига в твердой жемчужной обложке с тиснением по центру"
+		},
+		"/produkciya/fotokniga-arhivnaya-cbk": {
+			"collection": "",
+			"shortTitle": "Семейный архив",
+			"description": ""
+		},
+		"/produkciya/kshs-lifestyle-red": {
+			"collection": "legkaya-light",
+			"shortTitle": "Lifestyle RED",
+			"description": "Фотокнига в мягкой обложке"
+		},
+		"/produkciya/cbk-classic-emb2": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Про двоих»",
+			"description": "Фотокнига в твердой жемчужной обложке с тиснением сверху"
+		},
+		"/produkciya/kshs-tf": {
+			"collection": "legkaya-light",
+			"shortTitle": "Zinbook Travel in Focus",
+			"description": "Фотокнига в мягкой фотообложке"
+		},
+		"/produkciya/kshs-lifestyle-dg": {
+			"collection": "legkaya-light",
+			"shortTitle": "Lifestyle Graphite",
+			"description": "Фотокнига в мягкой обложке"
+		},
+		"/produkciya/heritage-3": {
+			"collection": "nasledie-heritage",
+			"shortTitle": "Graphite",
+			"description": "Фотокнига в твердой обложке с паспарту"
+		},
+		"/produkciya/cbk-mini-9": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Внутри света»",
+			"description": "Фотокнига в твердой фотообложке с тиснением"
+		},
+		"/produkciya/heritage-2": {
+			"collection": "nasledie-heritage",
+			"shortTitle": "Mocha Mousse",
+			"description": "Фотокнига в твердой обложке с паспарту"
+		},
+		"/produkciya/kshs-lifestyle-tp": {
+			"collection": "legkaya-light",
+			"shortTitle": "Lifestyle Taupe",
+			"description": "Фотокнига в мягкой обложке"
+		},
+		"/produkciya/kshs-lifestyle-sky": {
+			"collection": "legkaya-light",
+			"shortTitle": "Lifestyle Azuro",
+			"description": "Фотокнига в мягкой обложке"
+		},
+		"/produkciya/cbk-mini-7": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Простое и настоящее»",
+			"description": "Фотокнига в твердой фотообложке с тиснением"
+		},
+		"/produkciya/cbk-mini-1": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Точка притяжения»",
+			"description": "Фотокнига в твердой фотообложке"
+		},
+		"/produkciya/kshs-wedding": {
+			"collection": "legkaya-light",
+			"shortTitle": "Gloss Wedding",
+			"description": "Фотокнига в мягкой фотообложке"
+		},
+		"/produkciya/cbk-mini-3": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Меньше – лучше»",
+			"description": "Фотокнига в твердой фотообложке"
+		},
+		"/produkciya/premium-our-wedding-white": {
+			"collection": "premium-premium",
+			"shortTitle": "Our Wedding White",
+			"description": "Фотокнига в твердой жемчужной обложке"
+		},
+		"/produkciya/kshs-hf": {
+			"collection": "legkaya-light",
+			"shortTitle": "Zinbook Happy Focus",
+			"description": "Фотокнига в мягкой фотообложке"
+		},
+		"/produkciya/premium-our-wedding-silver": {
+			"collection": "premium-premium",
+			"shortTitle": "Our Wedding Silver",
+			"description": "Фотокнига в твердой жемчужной обложке"
+		},
+		"/produkciya/cbk-classic-emb6s": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Оттенки любви»",
+			"description": "Фотокнига с суперобложкой"
+		},
+		"/produkciya/cbk-classic-emb7s": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Оттенки детства»",
+			"description": "Фотокнига с суперобложкой"
+		},
+		"/produkciya/cbk-classic-emb8s": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Оттенки истории»",
+			"description": "Фотокнига с суперобложкой"
+		},
+		"/produkciya/cbk-classic-emb9s": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Оттенки путешествий»",
+			"description": "Фотокнига с суперобложкой"
+		},
+		"/produkciya/cbk-classic-emb10s": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Оттенки семьи»",
+			"description": "Фотокнига с суперобложкой"
+		},
+		"/produkciya/cbk-classic-emb11s": {
+			"collection": "klassika-classic",
+			"shortTitle": "«Оттенки грез»",
+			"description": "Фотокнига с суперобложкой"
+		},
+		"/produkciya/status-combi-01": {
+			"collection": "status-status",
+			"shortTitle": "Status Orange / «Апельсин»",
+			"description": "Фотокнига в твердой составной обложке с большим фото"
+		},
+		"/produkciya/status-combi-05": {
+			"collection": "status-status",
+			"shortTitle": "Saffron / «Шафран»",
+			"description": "Фотокнига в твердой составной обложке с большим фото"
+		},
+		"/produkciya/status-combi-06": {
+			"collection": "status-status",
+			"shortTitle": "Status Noir / «Глубокий черный»",
+			"description": "Фотокнига в твердой составной обложке с большим фото"
+		},
+		"/produkciya/status-combi-04": {
+			"collection": "status-status",
+			"shortTitle": "Status Tomato / «Томато»",
+			"description": "Фотокнига в твердой составной обложке с большим фото"
+		},
+		"/produkciya/status-combi-03": {
+			"collection": "status-status",
+			"shortTitle": "Almond / «Миндаль»",
+			"description": "Фотокнига в твердой составной обложке с большим фото"
+		},
+		"/produkciya/status-combi-02": {
+			"collection": "status-status",
+			"shortTitle": "Status Azure / «Лазурный",
+			"description": "Фотокнига в твердой составной обложке с большим фото"
+		}
+	}
+}
