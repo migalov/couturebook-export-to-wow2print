@@ -79,6 +79,10 @@
 			intro.querySelector('.cb-theme-list').append(chip);
 		});
 		const dropdowns = [];
+		const allDropdowns = () => [...intro.querySelectorAll('.cb-filter-dropdown')];
+		function registerDropdown(details) {
+			details.addEventListener('toggle', () => { if (details.open) allDropdowns().forEach(other => { if (other !== details) other.open = false; }); });
+		}
 		groups.slice(2).forEach(group => {
 			if (group.inputs.length === 1) {
 				const input = group.inputs[0];
@@ -96,12 +100,12 @@
 				label.append(checkbox, node('span', '', labelFor(input))); panel.append(label);
 			});
 			details.append(summary, panel);
-			details.addEventListener('toggle', () => { if (details.open) dropdowns.forEach(other => { if (other !== details) other.open = false; }); });
+			registerDropdown(details);
 			intro.querySelector('.cb-parameter-list').append(details);
 			dropdowns.push(details);
 		});
-		document.addEventListener('click', event => { if (!event.target.closest('.cb-filter-dropdown') && !nativeFilters.contains(event.target)) dropdowns.forEach(d => d.open = false); });
-		document.addEventListener('keydown', event => { if (event.key === 'Escape') dropdowns.forEach(d => { if (d.open) { d.open = false; d.querySelector('summary').focus(); } }); });
+		document.addEventListener('click', event => { if (!event.target.closest('.cb-filter-dropdown') && !nativeFilters.contains(event.target)) allDropdowns().forEach(d => d.open = false); });
+		document.addEventListener('keydown', event => { if (event.key === 'Escape') allDropdowns().forEach(d => { if (d.open) { d.open = false; d.querySelector('summary').focus(); } }); });
 		function sync() {
 			const active = selected();
 			intro.querySelectorAll('[data-filter-tag]').forEach(control => control.setAttribute('aria-pressed', String(active.has(control.dataset.filterTag))));
@@ -123,6 +127,40 @@
 			if (active.size) selection.append(button('cb-filter-reset', 'Сбросить все', () => applySelection(new Set())));
 		}
 		const sort = intro.querySelector('select');
+		const sortDropdown = node('details', 'cb-filter-dropdown cb-sort-dropdown');
+		const sortSummary = node('summary');
+		const sortLabel = node('span', 'cb-sort-label', 'Сортировка:');
+		const sortValue = node('span', 'cb-sort-value', sort.selectedOptions[0].textContent);
+		sortSummary.append(sortLabel, sortValue);
+		const sortPanel = node('div', 'cb-filter-dropdown__panel cb-sort-panel');
+		sortPanel.setAttribute('role', 'group');
+		sortPanel.setAttribute('aria-label', 'Сортировка книг');
+		[...sort.options].forEach(option => {
+			const label = node('label', 'cb-filter-option cb-sort-option');
+			const radio = document.createElement('input');
+			radio.type = 'radio'; radio.name = 'cb-catalog-sort'; radio.value = option.value; radio.checked = option.selected;
+			radio.addEventListener('change', () => {
+				if (!radio.checked) return;
+				sort.value = radio.value;
+				sort.dispatchEvent(new Event('change', {bubbles: true}));
+			});
+			// Arrow keys retain focus in the native radio group; pointer selection closes it.
+			label.addEventListener('click', event => {
+				if (event.detail) { sortDropdown.open = false; sortSummary.focus({preventScroll: true}); }
+			});
+			label.append(radio, node('span', '', option.textContent)); sortPanel.append(label);
+		});
+		sortDropdown.append(sortSummary, sortPanel);
+		registerDropdown(sortDropdown);
+		function fitSortPanel() {
+			if (!sortDropdown.open) return;
+			const bottomSpace = window.innerWidth <= 700 ? 80 : 20;
+			sortPanel.style.maxHeight = Math.max(132, window.innerHeight - sortSummary.getBoundingClientRect().bottom - bottomSpace - 6) + 'px';
+		}
+		sortDropdown.addEventListener('toggle', fitSortPanel);
+		window.addEventListener('resize', fitSortPanel);
+		sort.closest('.cb-catalog-sort').hidden = true;
+		sort.closest('.cb-catalog-sort').after(sortDropdown);
 		function enhance() {
 			const cards = nativeCards();
 			cards.forEach((card, index) => {
@@ -142,10 +180,19 @@
 				if (price?.firstChild?.nodeType === 3) price.firstChild.textContent = price.firstChild.textContent.replace(/\.00\b/, '');
 			});
 			const mode = sort.value;
+			const groupFor = card => {
+				const meta = metadata.products?.[pathFor(card)];
+				return mode === 'collection' ? collectionByTag.get(meta?.collection)?.name : meta?.binding;
+			};
 			const ordered = [...cards].sort((a, b) => {
 				if (mode === 'price-asc') return priceFor(a) - priceFor(b);
 				if (mode === 'price-desc') return priceFor(b) - priceFor(a);
 				if (mode === 'name') return a.querySelector('.category-title').textContent.localeCompare(b.querySelector('.category-title').textContent, 'ru');
+				if (mode === 'collection' || mode === 'binding') {
+					const first = groupFor(a), second = groupFor(b);
+					const comparison = first && second ? first.localeCompare(second, 'ru') : Number(!first) - Number(!second);
+					if (comparison) return comparison;
+				}
 				return Number(a.dataset.catalogOrder) - Number(b.dataset.catalogOrder);
 			});
 			ordered.forEach((card, index) => card.style.order = index * 2);
@@ -169,7 +216,11 @@
 			if (!scheduled) { scheduled = true; queueMicrotask(() => { scheduled = false; enhance(); }); }
 		}).observe(catalog, {childList:true, subtree:true});
 		nativeFilters.addEventListener('change', () => queueMicrotask(sync));
-		sort.addEventListener('change', enhance);
+		sort.addEventListener('change', () => {
+			sortValue.textContent = sort.selectedOptions[0].textContent;
+			sortPanel.querySelectorAll('input').forEach(input => input.checked = input.value === sort.value);
+			enhance();
+		});
 		if (window.jQuery) {
 			let pending;
 			const isCatalog = settings => {
