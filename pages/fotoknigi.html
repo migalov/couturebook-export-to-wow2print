@@ -4,13 +4,25 @@
 	<script src="catalog-assets/code.jquery.com/jquery-3.6.0.min.js"></script>
 	<section class="cb-catalog-intro" aria-labelledby="cb-catalog-title" hidden>
 		<p class="cb-catalog-eyebrow">Каталог Couture Book</p>
-		<h1 id="cb-catalog-title">Фотокниги<br />с вашим дизайном</h1>
+		<div class="cb-catalog-heading">
+			<h1 id="cb-catalog-title">Все фотокниги</h1>
+			<p class="cb-catalog-mobile-copy">Готовые дизайны обложек — от легких журналов до изданий с паспарту. Выберите книгу, соберите ее в редакторе из своих фото, а мы напечатаем и доставим.</p>
+		</div>
+		<p class="cb-catalog-mobile-stats" aria-label="О каталоге"></p>
+		<div class="cb-collections-heading">
+			<h2>Коллекции</h2>
+			<span aria-hidden="true">свайп<span class="cb-swipe-arrow"></span></span>
+		</div>
 		<div class="cb-collection-list" role="group" aria-label="Коллекции фотокниг"></div>
+	</section>
+	<div class="cb-catalog-controls" hidden>
+		<div class="cb-catalog-mobile-actions"></div>
 		<div class="cb-catalog-toolbar">
 			<div class="cb-theme-list" role="group" aria-label="События и темы"></div>
 			<label class="cb-catalog-sort">Сортировка:
 				<select aria-label="Сортировка книг">
 					<option value="recommended">рекомендуемые</option>
+					<option value="newest">сначала новинки</option>
 					<option value="price-asc">сначала дешевле</option>
 					<option value="price-desc">сначала дороже</option>
 					<option value="name">по названию</option>
@@ -19,6 +31,8 @@
 				</select>
 			</label>
 		</div>
+	</div>
+	<div class="cb-catalog-meta" hidden>
 		<div class="cb-catalog-parameters">
 			<span class="cb-catalog-eyebrow">Параметры</span>
 			<div class="cb-parameter-list"></div>
@@ -26,9 +40,71 @@
 		<div class="cb-catalog-selection" aria-label="Выбранные параметры"></div>
 		<p class="cb-catalog-count" role="status" aria-live="polite" aria-atomic="true"></p>
 		<p class="cb-catalog-error" role="alert" hidden>Не удалось обновить каталог. Попробуйте выбрать параметры еще раз.</p>
-	</section>
+	</div>
 	<script type="application/json" id="cb-catalog-metadata">
 		{
+			"recommendedOrder": [
+				"/produkciya/status-combi-01",
+				"/produkciya/status-combi-05",
+				"/produkciya/status-combi-06",
+				"/produkciya/status-combi-04",
+				"/produkciya/status-combi-03",
+				"/produkciya/status-tisnenie-1",
+				"/produkciya/status-tisnenie-3",
+				"/produkciya/status-tisnenie-7",
+				"/produkciya/status-tisnenie-6",
+				"/produkciya/status-tisnenie-5",
+				"/produkciya/status-tisnenie-4",
+				"/produkciya/status-combi-02",
+				"/produkciya/cbk-mini-4",
+				"/produkciya/cbk-mini-2",
+				"/produkciya/cbk-mini-8",
+				"/produkciya/kshs-lifestyle-bg",
+				"/produkciya/kshs-honeymoon",
+				"/produkciya/heritage-1",
+				"/produkciya/cbk-classic-emb5",
+				"/produkciya/cbk-mini-5",
+				"/produkciya/kshs-travel",
+				"/produkciya/cbk-classic-emb3",
+				"/produkciya/cbk-mini-6",
+				"/produkciya/cbk-classic-tree",
+				"/produkciya/premium-stories-about-us",
+				"/produkciya/premium-our-wedding-biege",
+				"/produkciya/premium-simple-stories",
+				"/produkciya/kshs-woman",
+				"/produkciya/cbk-classic-365",
+				"/produkciya/premium-love-in",
+				"/produkciya/cbk-classic-emb4",
+				"/produkciya/premium-happy-days",
+				"/produkciya/heritage-5",
+				"/produkciya/kshs-lf",
+				"/produkciya/kshs-mf",
+				"/produkciya/fotokniga-arhivnaya-cbk",
+				"/produkciya/cbk-classic-emb1",
+				"/produkciya/heritage-4",
+				"/produkciya/kshs-lifestyle-red",
+				"/produkciya/cbk-classic-emb2",
+				"/produkciya/kshs-tf",
+				"/produkciya/kshs-lifestyle-dg",
+				"/produkciya/heritage-3",
+				"/produkciya/cbk-mini-9",
+				"/produkciya/heritage-2",
+				"/produkciya/kshs-lifestyle-tp",
+				"/produkciya/kshs-lifestyle-sky",
+				"/produkciya/cbk-mini-7",
+				"/produkciya/cbk-mini-1",
+				"/produkciya/kshs-wedding",
+				"/produkciya/cbk-mini-3",
+				"/produkciya/premium-our-wedding-white",
+				"/produkciya/kshs-hf",
+				"/produkciya/premium-our-wedding-silver",
+				"/produkciya/cbk-classic-emb6s",
+				"/produkciya/cbk-classic-emb7s",
+				"/produkciya/cbk-classic-emb8s",
+				"/produkciya/cbk-classic-emb9s",
+				"/produkciya/cbk-classic-emb10s",
+				"/produkciya/cbk-classic-emb11s"
+			],
 			"collections": [
 				{
 					"tag": "legkaya-light",
@@ -70,31 +146,31 @@
 			"products": {
 				"/produkciya/status-tisnenie-7": {
 					"collection": "status-status",
-					"shortTitle": "Status «Юбилей»",
+					"shortTitle": "Status Юбилей",
 					"description": "Фотокнига в твердой обложке с тиснением",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-tisnenie-6": {
 					"collection": "status-status",
-					"shortTitle": "Status «Счастье»",
+					"shortTitle": "Status Счастье",
 					"description": "Фотокнига в твердой обложке с тиснением",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-tisnenie-5": {
 					"collection": "status-status",
-					"shortTitle": "Status «Семья»",
+					"shortTitle": "Status Семья",
 					"description": "Фотокнига в твердой обложке с тиснением",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-tisnenie-4": {
 					"collection": "status-status",
-					"shortTitle": "Status «Свадьба»",
+					"shortTitle": "Status Свадьба",
 					"description": "Фотокнига в твердой обложке с тиснением",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-tisnenie-3": {
 					"collection": "status-status",
-					"shortTitle": "Status «Летопись»",
+					"shortTitle": "Status Летопись",
 					"description": "Фотокнига в твердой обложке с тиснением",
 					"binding": "Твердый"
 				},
@@ -106,7 +182,7 @@
 				},
 				"/produkciya/cbk-mini-4": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Акценты»",
+					"shortTitle": "Акценты",
 					"description": "Фотокнига в твердой фотообложке",
 					"binding": "Твердый"
 				},
@@ -118,7 +194,7 @@
 				},
 				"/produkciya/cbk-mini-2": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Без границ»",
+					"shortTitle": "Без границ",
 					"description": "Фотокнига в твердой фотообложке",
 					"binding": "Твердый"
 				},
@@ -130,19 +206,19 @@
 				},
 				"/produkciya/cbk-mini-8": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Ничего лишнего»",
+					"shortTitle": "Ничего лишнего",
 					"description": "Фотокнига в твердой фотообложке с тиснением",
 					"binding": "Твердый"
 				},
 				"/produkciya/cbk-mini-5": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Фактура и форма»",
+					"shortTitle": "Фактура и форма",
 					"description": "Фотокнига в твердой фотообложке",
 					"binding": "Твердый"
 				},
 				"/produkciya/cbk-classic-emb5": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Детская»",
+					"shortTitle": "Детская",
 					"description": "Фотокнига в твердой тканевой обложке с тиснением по центру",
 					"binding": "Твердый"
 				},
@@ -166,7 +242,7 @@
 				},
 				"/produkciya/cbk-mini-6": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Здесь‑и‑сейчас»",
+					"shortTitle": "Здесь‑и‑сейчас",
 					"description": "Фотокнига в твердой фотообложке",
 					"binding": "Твердый"
 				},
@@ -220,7 +296,7 @@
 				},
 				"/produkciya/cbk-classic-emb4": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Линии жизни»",
+					"shortTitle": "Линии жизни",
 					"description": "Фотокнига в твердой тканевой обложке с тиснением по центру",
 					"binding": "Твердый"
 				},
@@ -250,7 +326,7 @@
 				},
 				"/produkciya/cbk-classic-emb1": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Свадебная»",
+					"shortTitle": "Свадебная",
 					"description": "Фотокнига в твердой жемчужной обложке с тиснением по центру",
 					"binding": "Твердый"
 				},
@@ -268,7 +344,7 @@
 				},
 				"/produkciya/cbk-classic-emb2": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Про двоих»",
+					"shortTitle": "Про двоих",
 					"description": "Фотокнига в твердой жемчужной обложке с тиснением сверху",
 					"binding": "Твердый"
 				},
@@ -292,7 +368,7 @@
 				},
 				"/produkciya/cbk-mini-9": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Внутри света»",
+					"shortTitle": "Внутри света",
 					"description": "Фотокнига в твердой фотообложке с тиснением",
 					"binding": "Твердый"
 				},
@@ -316,13 +392,13 @@
 				},
 				"/produkciya/cbk-mini-7": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Простое и настоящее»",
+					"shortTitle": "Простое и настоящее",
 					"description": "Фотокнига в твердой фотообложке с тиснением",
 					"binding": "Твердый"
 				},
 				"/produkciya/cbk-mini-1": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Точка притяжения»",
+					"shortTitle": "Точка притяжения",
 					"description": "Фотокнига в твердой фотообложке",
 					"binding": "Твердый"
 				},
@@ -334,7 +410,7 @@
 				},
 				"/produkciya/cbk-mini-3": {
 					"collection": "minimalizm-minimalism",
-					"shortTitle": "«Меньше – лучше»",
+					"shortTitle": "Меньше – лучше",
 					"description": "Фотокнига в твердой фотообложке",
 					"binding": "Твердый"
 				},
@@ -358,73 +434,73 @@
 				},
 				"/produkciya/cbk-classic-emb6s": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Оттенки любви»",
+					"shortTitle": "Оттенки любви",
 					"description": "Фотокнига с суперобложкой",
 					"binding": "Твердый"
 				},
 				"/produkciya/cbk-classic-emb7s": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Оттенки детства»",
+					"shortTitle": "Оттенки детства",
 					"description": "Фотокнига с суперобложкой",
 					"binding": "Твердый"
 				},
 				"/produkciya/cbk-classic-emb8s": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Оттенки истории»",
+					"shortTitle": "Оттенки истории",
 					"description": "Фотокнига с суперобложкой",
 					"binding": "Твердый"
 				},
 				"/produkciya/cbk-classic-emb9s": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Оттенки путешествий»",
+					"shortTitle": "Оттенки путешествий",
 					"description": "Фотокнига с суперобложкой",
 					"binding": "Твердый"
 				},
 				"/produkciya/cbk-classic-emb10s": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Оттенки семьи»",
+					"shortTitle": "Оттенки семьи",
 					"description": "Фотокнига с суперобложкой",
 					"binding": "Твердый"
 				},
 				"/produkciya/cbk-classic-emb11s": {
 					"collection": "klassika-classic",
-					"shortTitle": "«Оттенки грез»",
+					"shortTitle": "Оттенки грез",
 					"description": "Фотокнига с суперобложкой",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-combi-01": {
 					"collection": "status-status",
-					"shortTitle": "Status Orange / «Апельсин»",
+					"shortTitle": "Status Orange | Апельсин",
 					"description": "Фотокнига в твердой составной обложке с большим фото",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-combi-05": {
 					"collection": "status-status",
-					"shortTitle": "Saffron / «Шафран»",
+					"shortTitle": "Saffron | Шафран",
 					"description": "Фотокнига в твердой составной обложке с большим фото",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-combi-06": {
 					"collection": "status-status",
-					"shortTitle": "Status Noir / «Глубокий черный»",
+					"shortTitle": "Status Noir | Глубокий черный",
 					"description": "Фотокнига в твердой составной обложке с большим фото",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-combi-04": {
 					"collection": "status-status",
-					"shortTitle": "Status Tomato / «Томато»",
+					"shortTitle": "Status Tomato | Томато",
 					"description": "Фотокнига в твердой составной обложке с большим фото",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-combi-03": {
 					"collection": "status-status",
-					"shortTitle": "Almond / «Миндаль»",
+					"shortTitle": "Almond | Миндаль",
 					"description": "Фотокнига в твердой составной обложке с большим фото",
 					"binding": "Твердый"
 				},
 				"/produkciya/status-combi-02": {
 					"collection": "status-status",
-					"shortTitle": "Status Azure / «Лазурный",
+					"shortTitle": "Status Azure | Лазурный",
 					"description": "Фотокнига в твердой составной обложке с большим фото",
 					"binding": "Твердый"
 				}
@@ -700,7 +776,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-combi-01" id="/produkciya/status-combi-01">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Orange / «Апельсин» в твердой составной обложке с большим фото" title="Фотокнига Status Orange / «Апельсин» в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/19160569566b055d0375aab2.39968106.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Orange | Апельсин в твердой составной обложке с большим фото" title="Фотокнига Status Orange | Апельсин в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/19160569566b055d0375aab2.39968106.jpg" />
 										</div>
 									</a>
 	
@@ -711,8 +787,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/5190794446b055d05618639.93694525.jpg";
-										    imgElement.alt = "Фотокнига Status Orange / «Апельсин» в твердой составной обложке с большим фото";
-										    imgElement.title = "Фотокнига Status Orange / «Апельсин» в твердой составной обложке с большим фото";
+										    imgElement.alt = "Фотокнига Status Orange | Апельсин в твердой составной обложке с большим фото";
+										    imgElement.title = "Фотокнига Status Orange | Апельсин в твердой составной обложке с большим фото";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-combi-01').querySelector('div').appendChild(imgElement);
@@ -731,7 +807,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-combi-01" class="category-title text-3 text-gray-900">
-											Фотокнига Status Orange / «Апельсин» в твердой составной обложке с большим фото
+											Фотокнига Status Orange | Апельсин в твердой составной обложке с большим фото
 										</a>
 									</div>
 								</div>
@@ -759,7 +835,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-combi-05" id="/produkciya/status-combi-05">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Saffron / «Шафран» в твердой составной обложке с большим фото" title="Фотокнига Saffron / «Шафран» в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Saffron | Шафран в твердой составной обложке с большим фото" title="Фотокнига Saffron | Шафран в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" />
 										</div>
 									</a>
 	
@@ -770,8 +846,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/8620245936b055c9d8bd000.10634318.jpg";
-										    imgElement.alt = "Фотокнига Saffron / «Шафран» в твердой составной обложке с большим фото";
-										    imgElement.title = "Фотокнига Saffron / «Шафран» в твердой составной обложке с большим фото";
+										    imgElement.alt = "Фотокнига Saffron | Шафран в твердой составной обложке с большим фото";
+										    imgElement.title = "Фотокнига Saffron | Шафран в твердой составной обложке с большим фото";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-combi-05').querySelector('div').appendChild(imgElement);
@@ -790,7 +866,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-combi-05" class="category-title text-3 text-gray-900">
-											Фотокнига Saffron / «Шафран» в твердой составной обложке с большим фото
+											Фотокнига Saffron | Шафран в твердой составной обложке с большим фото
 										</a>
 									</div>
 								</div>
@@ -818,7 +894,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-combi-06" id="/produkciya/status-combi-06">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Noir / «Глубокий черный» в твердой составной обложке с большим фото" title="Фотокнига Status Noir / «Глубокий черный» в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/21209638356b055d1aa31d52.68851086.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Noir | Глубокий черный в твердой составной обложке с большим фото" title="Фотокнига Status Noir | Глубокий черный в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/21209638356b055d1aa31d52.68851086.jpg" />
 										</div>
 									</a>
 	
@@ -829,8 +905,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/9022666846b055d1c202496.98033656.jpg";
-										    imgElement.alt = "Фотокнига Status Noir / «Глубокий черный» в твердой составной обложке с большим фото";
-										    imgElement.title = "Фотокнига Status Noir / «Глубокий черный» в твердой составной обложке с большим фото";
+										    imgElement.alt = "Фотокнига Status Noir | Глубокий черный в твердой составной обложке с большим фото";
+										    imgElement.title = "Фотокнига Status Noir | Глубокий черный в твердой составной обложке с большим фото";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-combi-06').querySelector('div').appendChild(imgElement);
@@ -849,7 +925,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-combi-06" class="category-title text-3 text-gray-900">
-											Фотокнига Status Noir / «Глубокий черный» в твердой составной обложке с большим фото
+											Фотокнига Status Noir | Глубокий черный в твердой составной обложке с большим фото
 										</a>
 									</div>
 								</div>
@@ -877,7 +953,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-combi-04" id="/produkciya/status-combi-04">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Tomato / «Томато» в твердой составной обложке с большим фото" title="Фотокнига Status Tomato / «Томато» в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Tomato | Томато в твердой составной обложке с большим фото" title="Фотокнига Status Tomato | Томато в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" />
 										</div>
 									</a>
 	
@@ -888,8 +964,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/3845114356b055cb773d570.94881394.jpg";
-										    imgElement.alt = "Фотокнига Status Tomato / «Томато» в твердой составной обложке с большим фото";
-										    imgElement.title = "Фотокнига Status Tomato / «Томато» в твердой составной обложке с большим фото";
+										    imgElement.alt = "Фотокнига Status Tomato | Томато в твердой составной обложке с большим фото";
+										    imgElement.title = "Фотокнига Status Tomato | Томато в твердой составной обложке с большим фото";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-combi-04').querySelector('div').appendChild(imgElement);
@@ -908,7 +984,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-combi-04" class="category-title text-3 text-gray-900">
-											Фотокнига Status Tomato / «Томато» в твердой составной обложке с большим фото
+											Фотокнига Status Tomato | Томато в твердой составной обложке с большим фото
 										</a>
 									</div>
 								</div>
@@ -936,7 +1012,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-combi-03" id="/produkciya/status-combi-03">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Almond / «Миндаль» в твердой составной обложке с большим фото" title="Фотокнига Almond / «Миндаль» в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Almond | Миндаль в твердой составной обложке с большим фото" title="Фотокнига Almond | Миндаль в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" />
 										</div>
 									</a>
 	
@@ -947,8 +1023,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/2753984076b055cd6eb8886.82175543.jpg";
-										    imgElement.alt = "Фотокнига Almond / «Миндаль» в твердой составной обложке с большим фото";
-										    imgElement.title = "Фотокнига Almond / «Миндаль» в твердой составной обложке с большим фото";
+										    imgElement.alt = "Фотокнига Almond | Миндаль в твердой составной обложке с большим фото";
+										    imgElement.title = "Фотокнига Almond | Миндаль в твердой составной обложке с большим фото";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-combi-03').querySelector('div').appendChild(imgElement);
@@ -967,7 +1043,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-combi-03" class="category-title text-3 text-gray-900">
-											Фотокнига Almond / «Миндаль» в твердой составной обложке с большим фото
+											Фотокнига Almond | Миндаль в твердой составной обложке с большим фото
 										</a>
 									</div>
 								</div>
@@ -1054,7 +1130,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-tisnenie-3" id="/produkciya/status-tisnenie-3">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status «Летопись» в твердой обложке с тиснением" title="Фотокнига Status «Летопись» в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Летопись в твердой обложке с тиснением" title="Фотокнига Status Летопись в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg" />
 										</div>
 									</a>
 	
@@ -1065,8 +1141,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/2797050766b055981b831c9.36238580.jpg";
-										    imgElement.alt = "Фотокнига Status «Летопись» в твердой обложке с тиснением";
-										    imgElement.title = "Фотокнига Status «Летопись» в твердой обложке с тиснением";
+										    imgElement.alt = "Фотокнига Status Летопись в твердой обложке с тиснением";
+										    imgElement.title = "Фотокнига Status Летопись в твердой обложке с тиснением";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-tisnenie-3').querySelector('div').appendChild(imgElement);
@@ -1085,7 +1161,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-tisnenie-3" class="category-title text-3 text-gray-900">
-											Фотокнига Status «Летопись» в твердой обложке с тиснением
+											Фотокнига Status Летопись в твердой обложке с тиснением
 										</a>
 									</div>
 								</div>
@@ -1113,7 +1189,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-tisnenie-7" id="/produkciya/status-tisnenie-7">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status «Юбилей» в твердой обложке с тиснением" title="Фотокнига Status «Юбилей» в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/8260771056afeb9ad79ae68.11931598.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Юбилей в твердой обложке с тиснением" title="Фотокнига Status Юбилей в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/8260771056afeb9ad79ae68.11931598.jpg" />
 										</div>
 									</a>
 	
@@ -1124,8 +1200,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/9422311946b055751e4fe12.73789231.jpg";
-										    imgElement.alt = "Фотокнига Status «Юбилей» в твердой обложке с тиснением";
-										    imgElement.title = "Фотокнига Status «Юбилей» в твердой обложке с тиснением";
+										    imgElement.alt = "Фотокнига Status Юбилей в твердой обложке с тиснением";
+										    imgElement.title = "Фотокнига Status Юбилей в твердой обложке с тиснением";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-tisnenie-7').querySelector('div').appendChild(imgElement);
@@ -1144,7 +1220,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-tisnenie-7" class="category-title text-3 text-gray-900">
-											Фотокнига Status «Юбилей» в твердой обложке с тиснением
+											Фотокнига Status Юбилей в твердой обложке с тиснением
 										</a>
 									</div>
 								</div>
@@ -1172,7 +1248,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-tisnenie-6" id="/produkciya/status-tisnenie-6">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status «Счастье» в твердой обложке с тиснением" title="Фотокнига Status «Счастье» в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Счастье в твердой обложке с тиснением" title="Фотокнига Status Счастье в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" />
 										</div>
 									</a>
 	
@@ -1183,8 +1259,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/19261751256b0557f9acc129.54222067.jpg";
-										    imgElement.alt = "Фотокнига Status «Счастье» в твердой обложке с тиснением";
-										    imgElement.title = "Фотокнига Status «Счастье» в твердой обложке с тиснением";
+										    imgElement.alt = "Фотокнига Status Счастье в твердой обложке с тиснением";
+										    imgElement.title = "Фотокнига Status Счастье в твердой обложке с тиснением";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-tisnenie-6').querySelector('div').appendChild(imgElement);
@@ -1203,7 +1279,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-tisnenie-6" class="category-title text-3 text-gray-900">
-											Фотокнига Status «Счастье» в твердой обложке с тиснением
+											Фотокнига Status Счастье в твердой обложке с тиснением
 										</a>
 									</div>
 								</div>
@@ -1231,7 +1307,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-tisnenie-5" id="/produkciya/status-tisnenie-5">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status «Семья» в твердой обложке с тиснением" title="Фотокнига Status «Семья» в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Семья в твердой обложке с тиснением" title="Фотокнига Status Семья в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg" />
 										</div>
 									</a>
 	
@@ -1242,8 +1318,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/20279584276b05582c3d0837.36868794.jpg";
-										    imgElement.alt = "Фотокнига Status «Семья» в твердой обложке с тиснением";
-										    imgElement.title = "Фотокнига Status «Семья» в твердой обложке с тиснением";
+										    imgElement.alt = "Фотокнига Status Семья в твердой обложке с тиснением";
+										    imgElement.title = "Фотокнига Status Семья в твердой обложке с тиснением";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-tisnenie-5').querySelector('div').appendChild(imgElement);
@@ -1262,7 +1338,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-tisnenie-5" class="category-title text-3 text-gray-900">
-											Фотокнига Status «Семья» в твердой обложке с тиснением
+											Фотокнига Status Семья в твердой обложке с тиснением
 										</a>
 									</div>
 								</div>
@@ -1290,7 +1366,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-tisnenie-4" id="/produkciya/status-tisnenie-4">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status «Свадьба» в твердой обложке с тиснением" title="Фотокнига Status «Свадьба» в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/12541746326afeb974163d96.12008371.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Свадьба в твердой обложке с тиснением" title="Фотокнига Status Свадьба в твердой обложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/12541746326afeb974163d96.12008371.jpg" />
 										</div>
 									</a>
 	
@@ -1301,8 +1377,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/5249008806b055866a873a3.33140122.jpg";
-										    imgElement.alt = "Фотокнига Status «Свадьба» в твердой обложке с тиснением";
-										    imgElement.title = "Фотокнига Status «Свадьба» в твердой обложке с тиснением";
+										    imgElement.alt = "Фотокнига Status Свадьба в твердой обложке с тиснением";
+										    imgElement.title = "Фотокнига Status Свадьба в твердой обложке с тиснением";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-tisnenie-4').querySelector('div').appendChild(imgElement);
@@ -1321,7 +1397,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-tisnenie-4" class="category-title text-3 text-gray-900">
-											Фотокнига Status «Свадьба» в твердой обложке с тиснением
+											Фотокнига Status Свадьба в твердой обложке с тиснением
 										</a>
 									</div>
 								</div>
@@ -1349,7 +1425,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/status-combi-02" id="/produkciya/status-combi-02">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Azure / «Лазурный в твердой составной обложке с большим фото" title="Фотокнига Status Azure / «Лазурный в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Status Azure | Лазурный в твердой составной обложке с большим фото" title="Фотокнига Status Azure | Лазурный в твердой составной обложке с большим фото" src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" />
 										</div>
 									</a>
 	
@@ -1360,8 +1436,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/16793303906b055cee274e62.16416780.jpg";
-										    imgElement.alt = "Фотокнига Status Azure / «Лазурный в твердой составной обложке с большим фото";
-										    imgElement.title = "Фотокнига Status Azure / «Лазурный в твердой составной обложке с большим фото";
+										    imgElement.alt = "Фотокнига Status Azure | Лазурный в твердой составной обложке с большим фото";
+										    imgElement.title = "Фотокнига Status Azure | Лазурный в твердой составной обложке с большим фото";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/status-combi-02').querySelector('div').appendChild(imgElement);
@@ -1380,7 +1456,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/status-combi-02" class="category-title text-3 text-gray-900">
-											Фотокнига Status Azure / «Лазурный в твердой составной обложке с большим фото
+											Фотокнига Status Azure | Лазурный в твердой составной обложке с большим фото
 										</a>
 									</div>
 								</div>
@@ -1408,7 +1484,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-4" id="/produkciya/cbk-mini-4">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Акценты» &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига «Акценты» &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/53398831569b930abbb0e63.39219286.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Акценты &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига Акценты &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/53398831569b930abbb0e63.39219286.jpg" />
 										</div>
 									</a>
 	
@@ -1424,7 +1500,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-4" class="category-title text-3 text-gray-900">
-											Фотокнига «Акценты» <br />в&nbsp;твердой фотообложке
+											Фотокнига Акценты <br />в&nbsp;твердой фотообложке
 										</a>
 									</div>
 								</div>
@@ -1452,7 +1528,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-2" id="/produkciya/cbk-mini-2">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Без границ» &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига «Без границ» &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/210222690969c283871dfbe1.27794138.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Без границ &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига Без границ &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/210222690969c283871dfbe1.27794138.jpg" />
 										</div>
 									</a>
 	
@@ -1468,7 +1544,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-2" class="category-title text-3 text-gray-900">
-											Фотокнига «Без границ» <br />в&nbsp;твердой фотообложке
+											Фотокнига Без границ <br />в&nbsp;твердой фотообложке
 										</a>
 									</div>
 								</div>
@@ -1496,7 +1572,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-8" id="/produkciya/cbk-mini-8">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Ничего лишнего» &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" title="Фотокнига «Ничего лишнего» &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/65076875169b9311731cd23.91062112.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Ничего лишнего &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" title="Фотокнига Ничего лишнего &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/65076875169b9311731cd23.91062112.jpg" />
 										</div>
 									</a>
 	
@@ -1512,7 +1588,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-8" class="category-title text-3 text-gray-900">
-											Фотокнига «Ничего лишнего» <br />в&nbsp;твердой фотообложке с тиснением
+											Фотокнига Ничего лишнего <br />в&nbsp;твердой фотообложке с тиснением
 										</a>
 									</div>
 								</div>
@@ -1705,7 +1781,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb5" id="/produkciya/cbk-classic-emb5">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Детская» &lt;br /&gt;в твердой тканевой обложке с тиснением по центру" title="Фотокнига «Детская» &lt;br /&gt;в твердой тканевой обложке с тиснением по центру" src="https://static0.wow2print.com/storage/1619/store/product/212411151669ccdeb8b9de42.57179846.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Детская &lt;br /&gt;в твердой тканевой обложке с тиснением по центру" title="Фотокнига Детская &lt;br /&gt;в твердой тканевой обложке с тиснением по центру" src="https://static0.wow2print.com/storage/1619/store/product/212411151669ccdeb8b9de42.57179846.jpg" />
 										</div>
 									</a>
 	
@@ -1721,7 +1797,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb5" class="category-title text-3 text-gray-900">
-											Фотокнига «Детская» <br />в твердой тканевой обложке с тиснением по центру
+											Фотокнига Детская <br />в твердой тканевой обложке с тиснением по центру
 										</a>
 									</div>
 								</div>
@@ -1749,7 +1825,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-5" id="/produkciya/cbk-mini-5">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Фактура и форма» &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига «Фактура и форма» &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/199816472269b930c04e6f06.64471055.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Фактура и форма &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига Фактура и форма &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/199816472269b930c04e6f06.64471055.jpg" />
 										</div>
 									</a>
 	
@@ -1765,7 +1841,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-5" class="category-title text-3 text-gray-900">
-											Фотокнига «Фактура и форма» <br />в&nbsp;твердой фотообложке
+											Фотокнига Фактура и форма <br />в&nbsp;твердой фотообложке
 										</a>
 									</div>
 								</div>
@@ -1892,7 +1968,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-6" id="/produkciya/cbk-mini-6">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Здесь‑и‑сейчас» &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига «Здесь‑и‑сейчас» &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/95909603769b930da0090d8.50355100.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Здесь‑и‑сейчас &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига Здесь‑и‑сейчас &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/95909603769b930da0090d8.50355100.jpg" />
 										</div>
 									</a>
 	
@@ -1908,7 +1984,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-6" class="category-title text-3 text-gray-900">
-											Фотокнига «Здесь‑и‑сейчас» <br />в&nbsp;твердой фотообложке
+											Фотокнига Здесь‑и‑сейчас <br />в&nbsp;твердой фотообложке
 										</a>
 									</div>
 								</div>
@@ -2293,7 +2369,7 @@
 									<ul class="product-tags"></ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb4" id="/produkciya/cbk-classic-emb4">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Линии жизни» &lt;br /&gt;в твердой тканевой обложке с тиснением по центру" title="Фотокнига «Линии жизни» &lt;br /&gt;в твердой тканевой обложке с тиснением по центру" src="https://static0.wow2print.com/storage/1619/store/product/139184006569ccdfcb56cb41.87272354.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Линии жизни &lt;br /&gt;в твердой тканевой обложке с тиснением по центру" title="Фотокнига Линии жизни &lt;br /&gt;в твердой тканевой обложке с тиснением по центру" src="https://static0.wow2print.com/storage/1619/store/product/139184006569ccdfcb56cb41.87272354.jpg" />
 										</div>
 									</a>
 	
@@ -2309,7 +2385,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb4" class="category-title text-3 text-gray-900">
-											Фотокнига «Линии жизни» <br />в твердой тканевой обложке с тиснением по центру
+											Фотокнига Линии жизни <br />в твердой тканевой обложке с тиснением по центру
 										</a>
 									</div>
 								</div>
@@ -2597,7 +2673,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb1" id="/produkciya/cbk-classic-emb1">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Свадебная» в твердой жемчужной обложке с тиснением по центру" title="Фотокнига «Свадебная» в твердой жемчужной обложке с тиснением по центру" src="https://static0.wow2print.com/storage/1619/store/product/93758858069ccdf1ae86e33.41090698.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Свадебная в твердой жемчужной обложке с тиснением по центру" title="Фотокнига Свадебная в твердой жемчужной обложке с тиснением по центру" src="https://static0.wow2print.com/storage/1619/store/product/93758858069ccdf1ae86e33.41090698.jpg" />
 										</div>
 									</a>
 	
@@ -2613,7 +2689,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb1" class="category-title text-3 text-gray-900">
-											Фотокнига «Свадебная» в твердой жемчужной обложке с тиснением по центру
+											Фотокнига Свадебная в твердой жемчужной обложке с тиснением по центру
 										</a>
 									</div>
 								</div>
@@ -2738,7 +2814,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb2" id="/produkciya/cbk-classic-emb2">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Про двоих» &lt;br /&gt;в твердой жемчужной обложке с тиснением сверху" title="Фотокнига «Про двоих» &lt;br /&gt;в твердой жемчужной обложке с тиснением сверху" src="https://static0.wow2print.com/storage/1619/store/product/118217921069ccdf73b4fc03.07469569.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Про двоих &lt;br /&gt;в твердой жемчужной обложке с тиснением сверху" title="Фотокнига Про двоих &lt;br /&gt;в твердой жемчужной обложке с тиснением сверху" src="https://static0.wow2print.com/storage/1619/store/product/118217921069ccdf73b4fc03.07469569.jpg" />
 										</div>
 									</a>
 	
@@ -2754,7 +2830,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb2" class="category-title text-3 text-gray-900">
-											Фотокнига «Про двоих» <br />в твердой жемчужной обложке с тиснением сверху
+											Фотокнига Про двоих <br />в твердой жемчужной обложке с тиснением сверху
 										</a>
 									</div>
 								</div>
@@ -2947,7 +3023,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-9" id="/produkciya/cbk-mini-9">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Внутри света» &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" title="Фотокнига «Внутри света» &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/37009847069b93129bcd563.98804786.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Внутри света &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" title="Фотокнига Внутри света &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/37009847069b93129bcd563.98804786.jpg" />
 										</div>
 									</a>
 	
@@ -2963,7 +3039,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-9" class="category-title text-3 text-gray-900">
-											Фотокнига «Внутри света» <br />в&nbsp;твердой фотообложке с тиснением
+											Фотокнига Внутри света <br />в&nbsp;твердой фотообложке с тиснением
 										</a>
 									</div>
 								</div>
@@ -3156,7 +3232,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-7" id="/produkciya/cbk-mini-7">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Простое и настоящее» &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" title="Фотокнига «Простое и настоящее» &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/125578806969b93101bc4a13.26569987.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Простое и настоящее &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" title="Фотокнига Простое и настоящее &lt;br /&gt;в&nbsp;твердой фотообложке с тиснением" src="https://static0.wow2print.com/storage/1619/store/product/125578806969b93101bc4a13.26569987.jpg" />
 										</div>
 									</a>
 	
@@ -3172,7 +3248,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-7" class="category-title text-3 text-gray-900">
-											Фотокнига «Простое и настоящее» <br />в&nbsp;твердой фотообложке с тиснением
+											Фотокнига Простое и настоящее <br />в&nbsp;твердой фотообложке с тиснением
 										</a>
 									</div>
 								</div>
@@ -3200,7 +3276,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-1" id="/produkciya/cbk-mini-1">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Точка притяжения» &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига «Точка притяжения» &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/157357131669b93016439cb5.99139969.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Точка притяжения &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига Точка притяжения &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/157357131669b93016439cb5.99139969.jpg" />
 										</div>
 									</a>
 	
@@ -3216,7 +3292,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-1" class="category-title text-3 text-gray-900">
-											Фотокнига «Точка притяжения» <br />в&nbsp;твердой фотообложке
+											Фотокнига Точка притяжения <br />в&nbsp;твердой фотообложке
 										</a>
 									</div>
 								</div>
@@ -3299,7 +3375,7 @@
 									</ul>
 									<a href="https://couturebook.ru/produkciya/cbk-mini-3" id="/produkciya/cbk-mini-3">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Меньше – лучше» &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига «Меньше – лучше» &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/193272241669b930925f04c7.87763069.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Меньше – лучше &lt;br /&gt;в&nbsp;твердой фотообложке" title="Фотокнига Меньше – лучше &lt;br /&gt;в&nbsp;твердой фотообложке" src="https://static0.wow2print.com/storage/1619/store/product/193272241669b930925f04c7.87763069.jpg" />
 										</div>
 									</a>
 	
@@ -3315,7 +3391,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-mini-3" class="category-title text-3 text-gray-900">
-											Фотокнига «Меньше – лучше» <br />в&nbsp;твердой фотообложке
+											Фотокнига Меньше – лучше <br />в&nbsp;твердой фотообложке
 										</a>
 									</div>
 								</div>
@@ -3506,7 +3582,7 @@
 									<ul class="product-tags"></ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb6s" id="/produkciya/cbk-classic-emb6s">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Оттенки любви» &lt;br /&gt;с суперобложкой" title="Фотокнига «Оттенки любви» &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/73795218369fc779bda4364.79309354.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Оттенки любви &lt;br /&gt;с суперобложкой" title="Фотокнига Оттенки любви &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/73795218369fc779bda4364.79309354.jpg" />
 										</div>
 									</a>
 	
@@ -3517,8 +3593,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/176859915869fc77e2bea555.04174609.jpg";
-										    imgElement.alt = "Фотокнига «Оттенки любви» &lt;br /&gt;с суперобложкой";
-										    imgElement.title = "Фотокнига «Оттенки любви» &lt;br /&gt;с суперобложкой";
+										    imgElement.alt = "Фотокнига Оттенки любви &lt;br /&gt;с суперобложкой";
+										    imgElement.title = "Фотокнига Оттенки любви &lt;br /&gt;с суперобложкой";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/cbk-classic-emb6s').querySelector('div').appendChild(imgElement);
@@ -3537,7 +3613,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb6s" class="category-title text-3 text-gray-900">
-											Фотокнига «Оттенки любви» <br />с суперобложкой
+											Фотокнига Оттенки любви <br />с суперобложкой
 										</a>
 									</div>
 								</div>
@@ -3563,7 +3639,7 @@
 									<ul class="product-tags"></ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb7s" id="/produkciya/cbk-classic-emb7s">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Оттенки детства» &lt;br /&gt;с суперобложкой" title="Фотокнига «Оттенки детства» &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/18636536169fc77a419d0d2.39874858.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Оттенки детства &lt;br /&gt;с суперобложкой" title="Фотокнига Оттенки детства &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/18636536169fc77a419d0d2.39874858.jpg" />
 										</div>
 									</a>
 	
@@ -3574,8 +3650,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/44438121369fc77df9357b1.92656490.jpg";
-										    imgElement.alt = "Фотокнига «Оттенки детства» &lt;br /&gt;с суперобложкой";
-										    imgElement.title = "Фотокнига «Оттенки детства» &lt;br /&gt;с суперобложкой";
+										    imgElement.alt = "Фотокнига Оттенки детства &lt;br /&gt;с суперобложкой";
+										    imgElement.title = "Фотокнига Оттенки детства &lt;br /&gt;с суперобложкой";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/cbk-classic-emb7s').querySelector('div').appendChild(imgElement);
@@ -3594,7 +3670,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb7s" class="category-title text-3 text-gray-900">
-											Фотокнига «Оттенки детства» <br />с суперобложкой
+											Фотокнига Оттенки детства <br />с суперобложкой
 										</a>
 									</div>
 								</div>
@@ -3620,7 +3696,7 @@
 									<ul class="product-tags"></ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb8s" id="/produkciya/cbk-classic-emb8s">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Оттенки истории» &lt;br /&gt;с суперобложкой" title="Фотокнига «Оттенки истории» &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/6266074269fc77a8b6b408.11287959.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Оттенки истории &lt;br /&gt;с суперобложкой" title="Фотокнига Оттенки истории &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/6266074269fc77a8b6b408.11287959.jpg" />
 										</div>
 									</a>
 	
@@ -3631,8 +3707,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/69627170069fc77d9cd54b1.02832694.jpg";
-										    imgElement.alt = "Фотокнига «Оттенки истории» &lt;br /&gt;с суперобложкой";
-										    imgElement.title = "Фотокнига «Оттенки истории» &lt;br /&gt;с суперобложкой";
+										    imgElement.alt = "Фотокнига Оттенки истории &lt;br /&gt;с суперобложкой";
+										    imgElement.title = "Фотокнига Оттенки истории &lt;br /&gt;с суперобложкой";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/cbk-classic-emb8s').querySelector('div').appendChild(imgElement);
@@ -3651,7 +3727,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb8s" class="category-title text-3 text-gray-900">
-											Фотокнига «Оттенки истории» <br />с суперобложкой
+											Фотокнига Оттенки истории <br />с суперобложкой
 										</a>
 									</div>
 								</div>
@@ -3677,7 +3753,7 @@
 									<ul class="product-tags"></ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb9s" id="/produkciya/cbk-classic-emb9s">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Оттенки путешествий» &lt;br /&gt;с суперобложкой" title="Фотокнига «Оттенки путешествий» &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/149267646369fc77ac0505b3.61603261.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Оттенки путешествий &lt;br /&gt;с суперобложкой" title="Фотокнига Оттенки путешествий &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/149267646369fc77ac0505b3.61603261.jpg" />
 										</div>
 									</a>
 	
@@ -3688,8 +3764,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/74351601969fc77d4cfff93.92902132.jpg";
-										    imgElement.alt = "Фотокнига «Оттенки путешествий» &lt;br /&gt;с суперобложкой";
-										    imgElement.title = "Фотокнига «Оттенки путешествий» &lt;br /&gt;с суперобложкой";
+										    imgElement.alt = "Фотокнига Оттенки путешествий &lt;br /&gt;с суперобложкой";
+										    imgElement.title = "Фотокнига Оттенки путешествий &lt;br /&gt;с суперобложкой";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/cbk-classic-emb9s').querySelector('div').appendChild(imgElement);
@@ -3708,7 +3784,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb9s" class="category-title text-3 text-gray-900">
-											Фотокнига «Оттенки путешествий» <br />с суперобложкой
+											Фотокнига Оттенки путешествий <br />с суперобложкой
 										</a>
 									</div>
 								</div>
@@ -3734,7 +3810,7 @@
 									<ul class="product-tags"></ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb10s" id="/produkciya/cbk-classic-emb10s">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Оттенки семьи» &lt;br /&gt;с суперобложкой" title="Фотокнига «Оттенки семьи» &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/190066215569fc77af90e213.32056406.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Оттенки семьи &lt;br /&gt;с суперобложкой" title="Фотокнига Оттенки семьи &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/190066215569fc77af90e213.32056406.jpg" />
 										</div>
 									</a>
 	
@@ -3745,8 +3821,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/187584641569fc77c9344e74.77867592.jpg";
-										    imgElement.alt = "Фотокнига «Оттенки семьи» &lt;br /&gt;с суперобложкой";
-										    imgElement.title = "Фотокнига «Оттенки семьи» &lt;br /&gt;с суперобложкой";
+										    imgElement.alt = "Фотокнига Оттенки семьи &lt;br /&gt;с суперобложкой";
+										    imgElement.title = "Фотокнига Оттенки семьи &lt;br /&gt;с суперобложкой";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/cbk-classic-emb10s').querySelector('div').appendChild(imgElement);
@@ -3765,7 +3841,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb10s" class="category-title text-3 text-gray-900">
-											Фотокнига «Оттенки семьи» <br />с суперобложкой
+											Фотокнига Оттенки семьи <br />с суперобложкой
 										</a>
 									</div>
 								</div>
@@ -3791,7 +3867,7 @@
 									<ul class="product-tags"></ul>
 									<a href="https://couturebook.ru/produkciya/cbk-classic-emb11s" id="/produkciya/cbk-classic-emb11s">
 										<div class="position-relative h-auto card-image mb-2">
-											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига «Оттенки грез» &lt;br /&gt;с суперобложкой" title="Фотокнига «Оттенки грез» &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/43816767969fc77b2bc9a78.78284863.jpg" />
+											<img class="slider__product_block-image preview-image w-100 h-100" alt="Фотокнига Оттенки грез &lt;br /&gt;с суперобложкой" title="Фотокнига Оттенки грез &lt;br /&gt;с суперобложкой" src="https://static0.wow2print.com/storage/1619/store/product/43816767969fc77b2bc9a78.78284863.jpg" />
 										</div>
 									</a>
 	
@@ -3802,8 +3878,8 @@
 										    // Устанавливаем классы и стили
 										    imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';
 										    imgElement.src = "https://static0.wow2print.com/storage/1619/store/product/17266853269fc77cdcc5014.95543657.jpg";
-										    imgElement.alt = "Фотокнига «Оттенки грез» &lt;br /&gt;с суперобложкой";
-										    imgElement.title = "Фотокнига «Оттенки грез» &lt;br /&gt;с суперобложкой";
+										    imgElement.alt = "Фотокнига Оттенки грез &lt;br /&gt;с суперобложкой";
+										    imgElement.title = "Фотокнига Оттенки грез &lt;br /&gt;с суперобложкой";
 	
 										    // Добавляем элемент на страницу
 										    document.getElementById('/produkciya/cbk-classic-emb11s').querySelector('div').appendChild(imgElement);
@@ -3822,7 +3898,7 @@
 									</style>
 									<div>
 										<a href="https://couturebook.ru/produkciya/cbk-classic-emb11s" class="category-title text-3 text-gray-900">
-											Фотокнига «Оттенки грез» <br />с суперобложкой
+											Фотокнига Оттенки грез <br />с суперобложкой
 										</a>
 									</div>
 								</div>
