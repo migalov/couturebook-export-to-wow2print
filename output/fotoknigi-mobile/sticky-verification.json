@@ -1,0 +1,86 @@
+{
+  "positions": [
+    {
+      "width": 390,
+      "y": 1000,
+      "headerBottom": 112,
+      "top": 112,
+      "bottom": 225.1875,
+      "position": "sticky"
+    },
+    {
+      "width": 390,
+      "y": 1800,
+      "headerBottom": 112,
+      "top": 112,
+      "bottom": 225.1875,
+      "position": "sticky"
+    },
+    {
+      "width": 390,
+      "y": 2700,
+      "headerBottom": 112,
+      "top": 112,
+      "bottom": 225.1875,
+      "position": "sticky"
+    },
+    {
+      "width": 320,
+      "y": 1000,
+      "headerBottom": 112,
+      "top": 112,
+      "bottom": 225.1875,
+      "position": "sticky"
+    },
+    {
+      "width": 320,
+      "y": 1800,
+      "headerBottom": 112,
+      "top": 112,
+      "bottom": 225.1875,
+      "position": "sticky"
+    },
+    {
+      "width": 320,
+      "y": 2700,
+      "headerBottom": 112,
+      "top": 112,
+      "bottom": 225.1875,
+      "position": "sticky"
+    },
+    {
+      "width": 700,
+      "y": 1000,
+      "headerBottom": 120,
+      "top": 120,
+      "bottom": 233.1875,
+      "position": "sticky"
+    },
+    {
+      "width": 700,
+      "y": 1800,
+      "headerBottom": 120,
+      "top": 120,
+      "bottom": 233.1875,
+      "position": "sticky"
+    },
+    {
+      "width": 700,
+      "y": 2700,
+      "headerBottom": 120,
+      "top": 120,
+      "bottom": 233.1875,
+      "position": "sticky"
+    }
+  ],
+  "dynamicHeader": {
+    "headerBottom": 140,
+    "top": 140,
+    "bottom": 253.1875,
+    "position": "sticky"
+  },
+  "filter": true,
+  "sort": true,
+  "desktop": true,
+  "errors": []
+}

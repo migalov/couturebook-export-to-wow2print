@@ -104,14 +104,14 @@
 }
 @font-face {
 	font-family: "TT Livret Display";
-	src: url("assets/TT-Livret-Display-Light.ttf") format("truetype");
+	src: url("../couturebook-assets/TT-Livret-Display-Light.woff2") format("woff2"), url("assets/TT-Livret-Display-Light.ttf") format("truetype");
 	font-weight: 300;
 	font-style: normal;
 	font-display: swap;
 }
 @font-face {
 	font-family: "TT Livret Display";
-	src: url("assets/TT-Livret-Display-Light-Italic.ttf") format("truetype");
+	src: url("../couturebook-assets/TT-Livret-Display-Light-Italic.woff2") format("woff2"), url("assets/TT-Livret-Display-Light-Italic.ttf") format("truetype");
 	font-weight: 300;
 	font-style: italic;
 	font-display: swap;

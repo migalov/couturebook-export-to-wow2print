@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "variant": "configured",
+      "cards": 60,
+      "order": true,
+      "errors": []
+    },
+    {
+      "variant": "custom",
+      "cards": 60,
+      "order": true,
+      "errors": []
+    },
+    {
+      "variant": "missing",
+      "cards": 60,
+      "order": true,
+      "errors": []
+    },
+    {
+      "variant": "invalid",
+      "cards": 60,
+      "order": true,
+      "errors": []
+    }
+  ],
+  "otherSorts": true,
+  "filtering": true,
+  "mobileFirst12": true,
+  "duplicates": true,
+  "unknownPaths": true
+}

@@ -1,0 +1,42 @@
+{
+  "reports": [
+    {
+      "case": "defaults",
+      "desktop": true,
+      "mobile": true,
+      "errors": []
+    },
+    {
+      "case": "missing",
+      "desktop": true,
+      "mobile": true,
+      "errors": []
+    },
+    {
+      "case": "custom",
+      "desktop": true,
+      "mobile": true,
+      "errors": []
+    },
+    {
+      "case": "partial",
+      "desktop": true,
+      "mobile": true,
+      "errors": []
+    },
+    {
+      "case": "invalid",
+      "desktop": true,
+      "mobile": true,
+      "errors": []
+    },
+    {
+      "case": "later",
+      "desktop": true,
+      "mobile": true,
+      "errors": []
+    }
+  ],
+  "laterPromoWaitsForMore": true,
+  "sortAndFilterVisibility": true
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "variant": "desktop-source",
+    "cards": 60,
+    "mobileVisible": 12,
+    "groups": 6,
+    "filters": true,
+    "empty": true,
+    "reset": true,
+    "sort": true,
+    "showMore": true,
+    "keyboard": true,
+    "widths": [
+      320,
+      390,
+      700,
+      1440
+    ],
+    "errors": []
+  },
+  {
+    "variant": "mobile-source",
+    "cards": 60,
+    "mobileVisible": 12,
+    "groups": 6,
+    "filters": true,
+    "empty": true,
+    "reset": true,
+    "sort": true,
+    "showMore": true,
+    "keyboard": true,
+    "widths": [
+      320,
+      390,
+      700,
+      1440
+    ],
+    "errors": []
+  }
+]

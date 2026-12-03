@@ -1,0 +1,48 @@
+{
+  "report": [
+    {
+      "width": 1920,
+      "left": 277.5,
+      "right": 1642.5,
+      "aligned": true
+    },
+    {
+      "width": 1440,
+      "left": 37.5,
+      "right": 1402.5,
+      "aligned": true
+    },
+    {
+      "width": 1280,
+      "left": 10,
+      "right": 1270,
+      "aligned": true
+    },
+    {
+      "width": 1024,
+      "left": 16,
+      "right": 1008,
+      "aligned": true
+    },
+    {
+      "width": 768,
+      "left": 16,
+      "right": 752,
+      "aligned": true
+    },
+    {
+      "width": 390,
+      "left": 16,
+      "right": 374,
+      "aligned": true
+    },
+    {
+      "width": 320,
+      "left": 16,
+      "right": 304,
+      "aligned": true
+    }
+  ],
+  "sticky": true,
+  "errors": []
+}

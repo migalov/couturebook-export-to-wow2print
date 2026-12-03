@@ -12,6 +12,7 @@
 		try { metadata = JSON.parse(document.querySelector('#cb-catalog-metadata').textContent); }
 		catch (error) { console.warn('Catalog metadata unavailable', error); return; }
 		const promotions = [...root.querySelectorAll('[data-catalog-promo]')];
+		const defaultPromoPositions = {gift: {desktop: 6, mobile: 4}, service: {desktop: 14, mobile: 9}};
 		const collections = metadata.collections || [];
 		const collectionByTag = new Map(collections.map(c => [c.tag, c]));
 		const recommendedOrder = new Map();
@@ -364,9 +365,17 @@
 			moreBooks.hidden = !mobile.matches || !remaining;
 			moreBooks.textContent = 'Показать еще ' + remaining;
 			const items = catalog.querySelector('.widget-products__items');
-			promotions.forEach((promo, index) => {
-				promo.hidden = selected().size > 0 || mode !== 'recommended' || cards.length < 14;
-				promo.style.order = mobile.matches ? (index === 0 ? 7 : 17) : (index === 0 ? 11 : 27);
+			promotions.forEach(promo => {
+				const device = mobile.matches ? 'mobile' : 'desktop';
+				const key = promo.dataset.catalogPromo;
+				// Positions count product cards only; null or invalid values keep the previous layout.
+				const configured = metadata.promoPositions?.[key]?.[device];
+				const after = Number.isSafeInteger(configured) && configured >= 0
+					? Math.min(configured, cards.length)
+					: (defaultPromoPositions[key]?.[device] ?? cards.length);
+				const visibleCards = mobile.matches ? Math.min(cards.length, visibleLimit) : cards.length;
+				promo.hidden = selected().size > 0 || mode !== 'recommended' || cards.length < 14 || after > visibleCards;
+				promo.style.order = after * 2 - 1;
 				if (items && promo.parentElement !== items) items.append(promo);
 			});
 			catalog.querySelector('[data-catalog-empty]')?.remove();

@@ -1,0 +1,122 @@
+[
+  {
+    "width": 1440,
+    "family": "\"TT Livret Display\", sans-serif",
+    "weight": "300",
+    "loaded": true,
+    "faces": [
+      {
+        "style": "normal",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "style": "italic",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "style": "normal",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "style": "italic",
+        "status": "loaded",
+        "display": "swap"
+      }
+    ],
+    "requests": [
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Light.woff2",
+        "start": 21,
+        "end": 491,
+        "duration": 469
+      },
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Regular_6b0d57ad857d99.43823833.ttf",
+        "start": 138,
+        "end": 1225,
+        "duration": 1088
+      },
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Regular.ttf",
+        "start": 138,
+        "end": 1226,
+        "duration": 1088
+      },
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Light-Italic.woff2",
+        "start": 139,
+        "end": 710,
+        "duration": 570
+      },
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Medium.ttf",
+        "start": 140,
+        "end": 1224,
+        "duration": 1084
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "family": "\"TT Livret Display\", sans-serif",
+    "weight": "300",
+    "loaded": true,
+    "faces": [
+      {
+        "style": "normal",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "style": "italic",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "style": "normal",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "style": "italic",
+        "status": "loaded",
+        "display": "swap"
+      }
+    ],
+    "requests": [
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Light.woff2",
+        "start": 15,
+        "end": 496,
+        "duration": 481
+      },
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Regular_6b0d57ad857d99.43823833.ttf",
+        "start": 92,
+        "end": 1170,
+        "duration": 1078
+      },
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Regular.ttf",
+        "start": 92,
+        "end": 1171,
+        "duration": 1080
+      },
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Light-Italic.woff2",
+        "start": 93,
+        "end": 668,
+        "duration": 575
+      },
+      {
+        "url": "http://preview.test/couturebook-assets/TT-Livret-Display-Medium.ttf",
+        "start": 93,
+        "end": 1172,
+        "duration": 1079
+      }
+    ]
+  }
+]
