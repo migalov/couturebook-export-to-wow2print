@@ -1,5 +1,6 @@
 /* Existing CMS markup: .cookie-container > .container > .row. */
-.cookie-container[hidden] { display: none !important; }
+.cookie-container[hidden],
+html[data-cb-cookie-consent="accepted"] .cookie-container { display: none !important; }
 
 .cookie-container {
   box-sizing: border-box;

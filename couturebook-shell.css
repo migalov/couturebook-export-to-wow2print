@@ -200,7 +200,8 @@
 }
 
 /* Existing CMS markup: .cookie-container > .container > .row. */
-.cookie-container[hidden] {
+.cookie-container[hidden],
+html[data-cb-cookie-consent="accepted"] .cookie-container {
 	display: none !important;
 }
 

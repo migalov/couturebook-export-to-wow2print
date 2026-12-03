@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Коллекции фотокниг",
+    "options": [
+      [
+        "legkaya-light",
+        "Легкая | Light"
+      ],
+      [
+        "premium-premium",
+        "Премиум | Premium"
+      ],
+      [
+        "nasledie-heritage",
+        "Наследие | Heritage"
+      ],
+      [
+        "klassika-classic",
+        "Классика | Classic"
+      ],
+      [
+        "status-status",
+        "Статус | Status"
+      ],
+      [
+        "minimalizm-minimalism",
+        "Минимализм | Minimalism"
+      ]
+    ]
+  },
+  {
+    "name": "События и темы",
+    "options": [
+      [
+        "puteshestviya",
+        "Путешествия"
+      ],
+      [
+        "pro-lyubov",
+        "Про любовь"
+      ],
+      [
+        "beremennost",
+        "Беременность"
+      ],
+      [
+        "svad-ba",
+        "Свадьба"
+      ],
+      [
+        "sem-ya",
+        "Семья"
+      ],
+      [
+        "detstvo",
+        "Детство"
+      ],
+      [
+        "arhiv",
+        "Архив"
+      ]
+    ]
+  },
+  {
+    "name": "Переплет",
+    "options": [
+      [
+        "myagkiy",
+        "Мягкий"
+      ],
+      [
+        "tverdyy",
+        "Твердый"
+      ]
+    ]
+  },
+  {
+    "name": "Страницы",
+    "options": [
+      [
+        "tonkie-kshs",
+        "Тонкие (КШС)"
+      ],
+      [
+        "tonkie-kleevoy-unq",
+        "Тонкие (Клеевой UNQ)"
+      ],
+      [
+        "tverdye-s-paspartu",
+        "Твердые с паспарту"
+      ],
+      [
+        "s-paspartu",
+        "С паспарту"
+      ],
+      [
+        "layflat",
+        "LayFlat"
+      ]
+    ]
+  },
+  {
+    "name": "Предложения",
+    "options": [
+      [
+        "novinka",
+        "Новинка"
+      ]
+    ]
+  },
+  {
+    "name": "Обложка",
+    "options": [
+      [
+        "isk-kozha-s-tisneniem",
+        "Иск.кожа с тиснением"
+      ],
+      [
+        "myagkaya-fotooblozhka",
+        "Мягкая фотообложка"
+      ],
+      [
+        "myagkaya-s-tisneniem",
+        "Мягкая с тиснением"
+      ],
+      [
+        "fotooblozhka-s-tisneniem",
+        "Фотообложка с тиснением"
+      ],
+      [
+        "tkan-s-tisneniem",
+        "Ткань с тиснением"
+      ],
+      [
+        "tkan-s-superoblozhkoy",
+        "Ткань с суперобложкой"
+      ],
+      [
+        "tkan-so-sliverom",
+        "Ткань со сливером"
+      ],
+      [
+        "isk-kozha-s-bol-shim-foto",
+        "Иск.кожа с большим фото"
+      ],
+      [
+        "tkan-s-bol-shim-foto",
+        "Ткань с большим фото"
+      ],
+      [
+        "tkan-s-tisneniem-i-foto",
+        "Ткань с тиснением и фото"
+      ]
+    ]
+  }
+]

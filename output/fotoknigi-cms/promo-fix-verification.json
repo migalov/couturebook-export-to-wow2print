@@ -1,0 +1,52 @@
+[
+  {
+    "mode": "mobile",
+    "initial": [
+      {
+        "key": "gift",
+        "parent": "widget-products__items",
+        "display": "flex",
+        "bg": "rgb(171, 147, 113)",
+        "order": 7,
+        "width": 358,
+        "scoped": true
+      },
+      {
+        "key": "service",
+        "parent": "widget-products__items",
+        "display": "flex",
+        "bg": "rgb(215, 216, 217)",
+        "order": 17,
+        "width": 358,
+        "scoped": true
+      }
+    ],
+    "ajaxReset": true,
+    "errors": []
+  },
+  {
+    "mode": "desktop",
+    "initial": [
+      {
+        "key": "gift",
+        "parent": "widget-products__items",
+        "display": "flex",
+        "bg": "rgb(171, 147, 113)",
+        "order": 11,
+        "width": 326.25,
+        "scoped": true
+      },
+      {
+        "key": "service",
+        "parent": "widget-products__items",
+        "display": "flex",
+        "bg": "rgb(215, 216, 217)",
+        "order": 27,
+        "width": 326.25,
+        "scoped": true
+      }
+    ],
+    "ajaxReset": false,
+    "errors": []
+  }
+]

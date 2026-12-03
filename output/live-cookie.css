@@ -1,0 +1,86 @@
+/* Existing CMS markup: .cookie-container > .container > .row. */
+.cookie-container[hidden] { display: none !important; }
+
+.cookie-container {
+  box-sizing: border-box;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 20px;
+  z-index: 10000;
+  padding: 0 120px 0 20px !important;
+  color: #1a202c;
+  font: 14px/1.5 FontRegular, sans-serif;
+}
+
+.cookie-container > .container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px !important;
+  border-radius: 4px !important;
+  background: #fff;
+  box-shadow: 0 4px 18px #0003 !important;
+}
+
+.cookie-container > .container > .row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+}
+
+.cookie-container > .container > .row > div {
+  min-width: 0;
+  max-width: none;
+  width: auto;
+  margin: 0 !important;
+  padding: 0;
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+
+.cookie-container > .container > .row > div:first-child { flex: 1 1 0%; }
+.cookie-container > .container > .row > div:last-child { flex: 0 0 180px; }
+.cookie-container a { color: inherit; font: inherit; text-decoration: underline; }
+
+.cookie-container .agree-button {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 24px !important;
+  border: 0;
+  border-radius: 0 !important;
+  background: #ab9371 !important;
+  color: #fff;
+  font: inherit;
+  text-transform: uppercase;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: filter 160ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cookie-container .agree-button:not(:disabled):hover { filter: brightness(.94); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cookie-container .agree-button { transition: none; }
+}
+
+.cookie-container :is(a, button):focus-visible {
+  outline: 2px solid #231f20;
+  outline-offset: 3px;
+}
+
+@media (max-width: 767.99px) {
+  .cookie-container { padding: 0 12px !important; font-family: Inter, sans-serif; font-size: 11px; }
+  .cookie-container > .container > .row > div,
+  .cookie-container a,
+  .cookie-container .agree-button { font-family: Inter, sans-serif !important; }
+  .cookie-container > .container { padding: 16px !important; }
+  .cookie-container > .container > .row { flex-direction: column; align-items: stretch; gap: 12px; }
+  .cookie-container > .container > .row > div { flex: 0 1 auto !important; width: 100%; }
+}

@@ -1,0 +1,68 @@
+const { chromium } = require('C:/Users/user/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const os = require('node:os');
+const { once } = require('node:events');
+
+(async () => {
+	const root = await fs.mkdtemp(path.join(os.tmpdir(), 'widget-admin-browser-'));
+	const { adminServer } = await import('../widget-admin/server.mjs');
+	await fs.mkdir(path.join(root, 'widgets'));
+	const server = adminServer({ root });
+	server.listen(0, '127.0.0.1'); await once(server, 'listening');
+	const projectServer = adminServer();
+	projectServer.listen(0, '127.0.0.1'); await once(projectServer, 'listening');
+	const browser = await chromium.launch({ executablePath: 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', headless: true });
+	try {
+		const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+		const errors = [];
+		page.on('pageerror', error => errors.push(error.message));
+		await page.goto(`http://127.0.0.1:${projectServer.address().port}`);
+		await page.locator('#name').waitFor({ state: 'visible' });
+		await page.waitForFunction(() => document.getElementById('html').value.length > 0);
+		await page.frameLocator('#preview').locator('.cb-service-team').waitFor({ state: 'visible' });
+		await fs.mkdir('output/widget-admin', { recursive: true });
+		await page.screenshot({ path: 'output/widget-admin/desktop.png', fullPage: true });
+		await page.setViewportSize({ width: 390, height: 900 });
+		await page.locator('#preview').scrollIntoViewIfNeeded();
+		await page.frameLocator('#preview').locator('.cb-service-team').waitFor({ state: 'visible' });
+		await page.frameLocator('#preview').locator('body').evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+		await page.screenshot({ path: 'output/widget-admin/mobile.png', fullPage: true });
+		assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 390);
+		await page.goto(`http://127.0.0.1:${server.address().port}`);
+		await page.locator('#save').waitFor({ state: 'visible' });
+		await page.waitForFunction(() => !document.getElementById('save').disabled);
+		await page.locator('#name').fill('Проверка виджета');
+		await page.locator('#html').fill('<button id="demo">Click</button>');
+		await page.locator('#css').fill('#demo { color: rgb(255, 0, 0); }');
+		await page.locator('#js').fill('document.getElementById("demo").textContent = "Works";');
+		await page.locator('#refresh').click();
+		await page.frameLocator('#preview').locator('#demo').waitFor();
+		assert.equal(await page.frameLocator('#preview').locator('#demo').textContent(), 'Works');
+		assert.equal(await page.frameLocator('#preview').locator('#demo').evaluate(node => getComputedStyle(node).color), 'rgb(255, 0, 0)');
+		assert.equal(await page.frameLocator('#preview').locator('body').evaluate(() => { try { return !!parent.document; } catch { return false; } }), false);
+		await page.locator('#save').click();
+		await page.waitForFunction(() => document.getElementById('history').querySelectorAll('.version-row').length === 1 && !document.getElementById('save').disabled);
+		const first = await page.locator('#embed').inputValue();
+		await page.locator('#save').click();
+		await page.waitForFunction(() => document.getElementById('history').querySelectorAll('.version-row').length === 2 && !document.getElementById('save').disabled);
+		const second = await page.locator('#embed').inputValue();
+		assert.notEqual(first, second);
+		await page.reload();
+		await page.waitForFunction(() => document.getElementById('html').value.length > 0 && !document.getElementById('save').disabled);
+		assert.equal(await page.locator('#js').inputValue(), 'document.getElementById("demo").textContent = "Works";');
+		await page.locator('#history button').last().click();
+		await page.waitForFunction(() => document.getElementById('state').textContent === 'Есть изменения');
+		assert.equal(await page.locator('#embed').inputValue(), second);
+		await page.locator('#save').click();
+		await page.waitForFunction(() => document.querySelectorAll('.version-row').length === 3 && !document.getElementById('save').disabled);
+		assert.deepEqual(errors, []);
+		console.log('PASS: desktop/mobile, no overflow, preview CSS/JS, sandbox, create, repeat save, reload, history.');
+	} finally {
+		await browser.close();
+		server.closeAllConnections(); await new Promise(resolve => server.close(resolve));
+		projectServer.closeAllConnections(); await new Promise(resolve => projectServer.close(resolve));
+		await fs.rm(root, { recursive: true, force: true });
+	}
+})().catch(error => { console.error(error); process.exitCode = 1; });

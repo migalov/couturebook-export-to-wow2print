@@ -1,0 +1,57 @@
+{
+  "singleNativeH1": true,
+  "originalCards": true,
+  "nativeBannersRetained": true,
+  "liveAjax": [
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=legkaya-light%3B",
+      "status": 200
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=legkaya-light%3Bputeshestviya%3B",
+      "status": 200
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=",
+      "status": 200
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=tkan-s-tisneniem%3B",
+      "status": 200
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=",
+      "status": 200
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=layflat%3B",
+      "status": 200
+    },
+    {
+      "url": "https://couturebook.ru/fotoknigi?tags=",
+      "status": 200
+    }
+  ],
+  "dimensions": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "grid": "326.25px 326.25px 326.25px 326.25px"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "grid": "169px 169px"
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "grid": "136px 136px"
+    }
+  ],
+  "catalogErrors": [],
+  "blockedThirdPartyErrors": [
+    "VK is not defined",
+    "window.popupForSubscriptionsForm is not a function"
+  ]
+}

@@ -1,0 +1,1999 @@
+{
+  "liveGroups": [
+    {
+      "name": "Коллекции фотокниг",
+      "options": [
+        {
+          "tag": "legkaya-light",
+          "label": "Легкая | Light"
+        },
+        {
+          "tag": "premium-premium",
+          "label": "Премиум | Premium"
+        },
+        {
+          "tag": "nasledie-heritage",
+          "label": "Наследие | Heritage"
+        },
+        {
+          "tag": "klassika-classic",
+          "label": "Классика | Classic"
+        },
+        {
+          "tag": "status-status",
+          "label": "Статус | Status"
+        },
+        {
+          "tag": "minimalizm-minimalism",
+          "label": "Минимализм | Minimalism"
+        }
+      ]
+    },
+    {
+      "name": "События и темы",
+      "options": [
+        {
+          "tag": "puteshestviya",
+          "label": "Путешествия"
+        },
+        {
+          "tag": "pro-lyubov",
+          "label": "Про любовь"
+        },
+        {
+          "tag": "beremennost",
+          "label": "Беременность"
+        },
+        {
+          "tag": "svad-ba",
+          "label": "Свадьба"
+        },
+        {
+          "tag": "sem-ya",
+          "label": "Семья"
+        },
+        {
+          "tag": "detstvo",
+          "label": "Детство"
+        },
+        {
+          "tag": "arhiv",
+          "label": "Архив"
+        }
+      ]
+    },
+    {
+      "name": "Переплет",
+      "options": [
+        {
+          "tag": "myagkiy",
+          "label": "Мягкий"
+        },
+        {
+          "tag": "tverdyy",
+          "label": "Твердый"
+        }
+      ]
+    },
+    {
+      "name": "Страницы",
+      "options": [
+        {
+          "tag": "tonkie-kshs",
+          "label": "Тонкие (КШС)"
+        },
+        {
+          "tag": "tonkie-kleevoy-unq",
+          "label": "Тонкие (Клеевой UNQ)"
+        },
+        {
+          "tag": "tverdye-s-paspartu",
+          "label": "Твердые с паспарту"
+        },
+        {
+          "tag": "s-paspartu",
+          "label": "С паспарту"
+        },
+        {
+          "tag": "layflat",
+          "label": "LayFlat"
+        }
+      ]
+    },
+    {
+      "name": "Предложения",
+      "options": [
+        {
+          "tag": "novinka",
+          "label": "Новинка"
+        }
+      ]
+    },
+    {
+      "name": "Обложка",
+      "options": [
+        {
+          "tag": "isk-kozha-s-tisneniem",
+          "label": "Иск.кожа с тиснением"
+        },
+        {
+          "tag": "myagkaya-fotooblozhka",
+          "label": "Мягкая фотообложка"
+        },
+        {
+          "tag": "myagkaya-s-tisneniem",
+          "label": "Мягкая с тиснением"
+        },
+        {
+          "tag": "fotooblozhka-s-tisneniem",
+          "label": "Фотообложка с тиснением"
+        },
+        {
+          "tag": "tkan-s-tisneniem",
+          "label": "Ткань с тиснением"
+        },
+        {
+          "tag": "tkan-s-superoblozhkoy",
+          "label": "Ткань с суперобложкой"
+        },
+        {
+          "tag": "tkan-so-sliverom",
+          "label": "Ткань со сливером"
+        },
+        {
+          "tag": "isk-kozha-s-bol-shim-foto",
+          "label": "Иск.кожа с большим фото"
+        },
+        {
+          "tag": "tkan-s-bol-shim-foto",
+          "label": "Ткань с большим фото"
+        },
+        {
+          "tag": "tkan-s-tisneniem-i-foto",
+          "label": "Ткань с тиснением и фото"
+        }
+      ]
+    }
+  ],
+  "localGroups": [
+    {
+      "name": "Коллекции фотокниг",
+      "options": [
+        {
+          "tag": "legkaya-light",
+          "label": "Легкая | Light"
+        },
+        {
+          "tag": "premium-premium",
+          "label": "Премиум | Premium"
+        },
+        {
+          "tag": "nasledie-heritage",
+          "label": "Наследие | Heritage"
+        },
+        {
+          "tag": "klassika-classic",
+          "label": "Классика | Classic"
+        },
+        {
+          "tag": "status-status",
+          "label": "Статус | Status"
+        },
+        {
+          "tag": "minimalizm-minimalism",
+          "label": "Минимализм | Minimalism"
+        }
+      ]
+    },
+    {
+      "name": "События и темы",
+      "options": [
+        {
+          "tag": "puteshestviya",
+          "label": "Путешествия"
+        },
+        {
+          "tag": "pro-lyubov",
+          "label": "Про любовь"
+        },
+        {
+          "tag": "beremennost",
+          "label": "Беременность"
+        },
+        {
+          "tag": "svad-ba",
+          "label": "Свадьба"
+        },
+        {
+          "tag": "sem-ya",
+          "label": "Семья"
+        },
+        {
+          "tag": "detstvo",
+          "label": "Детство"
+        },
+        {
+          "tag": "arhiv",
+          "label": "Архив"
+        }
+      ]
+    },
+    {
+      "name": "Переплет",
+      "options": [
+        {
+          "tag": "myagkiy",
+          "label": "Мягкий"
+        },
+        {
+          "tag": "tverdyy",
+          "label": "Твердый"
+        }
+      ]
+    },
+    {
+      "name": "Страницы",
+      "options": [
+        {
+          "tag": "tonkie-kshs",
+          "label": "Тонкие (КШС)"
+        },
+        {
+          "tag": "tonkie-kleevoy-unq",
+          "label": "Тонкие (Клеевой UNQ)"
+        },
+        {
+          "tag": "tverdye-s-paspartu",
+          "label": "Твердые с паспарту"
+        },
+        {
+          "tag": "s-paspartu",
+          "label": "С паспарту"
+        },
+        {
+          "tag": "layflat",
+          "label": "LayFlat"
+        }
+      ]
+    },
+    {
+      "name": "Предложения",
+      "options": [
+        {
+          "tag": "novinka",
+          "label": "Новинка"
+        }
+      ]
+    },
+    {
+      "name": "Обложка",
+      "options": [
+        {
+          "tag": "v-isk-kozhe-s-tisneniem",
+          "label": "В иск.коже с тиснением"
+        },
+        {
+          "tag": "myagkaya-fotooblozhka",
+          "label": "Мягкая фотообложка"
+        },
+        {
+          "tag": "myagkaya-s-tisneniem",
+          "label": "Мягкая с тиснением"
+        },
+        {
+          "tag": "fotooblozhka-s-tisneniem",
+          "label": "Фотообложка с тиснением"
+        },
+        {
+          "tag": "v-tkani-s-tisneniem",
+          "label": "В ткани с тиснением"
+        },
+        {
+          "tag": "v-tkani-s-superoblozhkoy",
+          "label": "В ткани с суперобложкой"
+        },
+        {
+          "tag": "v-tkani-so-sliverom",
+          "label": "В ткани со сливером"
+        },
+        {
+          "tag": "v-isk-kozhe-s-bol-shim-foto",
+          "label": "В иск.коже с большим фото"
+        },
+        {
+          "tag": "v-tkani-s-bol-shim-foto",
+          "label": "В ткани с большим фото"
+        },
+        {
+          "tag": "v-tkani-s-tisneniem-i-foto",
+          "label": "В ткани с тиснением и фото"
+        }
+      ]
+    }
+  ],
+  "removedTags": [
+    "v-isk-kozhe-s-bol-shim-foto",
+    "v-isk-kozhe-s-tisneniem",
+    "v-tkani-s-bol-shim-foto",
+    "v-tkani-s-superoblozhkoy",
+    "v-tkani-s-tisneniem",
+    "v-tkani-s-tisneniem-i-foto",
+    "v-tkani-so-sliverom"
+  ],
+  "addedTags": [
+    "isk-kozha-s-bol-shim-foto",
+    "isk-kozha-s-tisneniem",
+    "tkan-s-bol-shim-foto",
+    "tkan-s-superoblozhkoy",
+    "tkan-s-tisneniem",
+    "tkan-s-tisneniem-i-foto",
+    "tkan-so-sliverom"
+  ],
+  "membershipChanges": {},
+  "cards": {
+    "live": 60,
+    "local": 60,
+    "added": [],
+    "removed": [],
+    "sameDOMStructure": true,
+    "contentChanges": [
+      {
+        "path": "/produkciya/cbk-classic-emb7s",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Оттенки детства с суперобложкой",
+            "Фотокнига «Оттенки детства» с суперобложкой"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-combi-06",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Noir | Глубокий черный в твердой составной обложке с большим фото",
+            "Фотокнига Status Noir / «Глубокий черный» в твердой составной обложке с большим фото"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb10s",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Оттенки семьи с суперобложкой",
+            "Фотокнига «Оттенки семьи» с суперобложкой"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-tree",
+        "changes": {
+          ".price": [
+            "16 490.00",
+            "10 990.00"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb6s",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Оттенки любви с суперобложкой",
+            "Фотокнига «Оттенки любви» с суперобложкой"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb8s",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Оттенки истории с суперобложкой",
+            "Фотокнига «Оттенки истории» с суперобложкой"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-tisnenie-7",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Юбилей в твердой обложке с тиснением",
+            "Фотокнига Status «Юбилей» в твердой обложке с тиснением"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb4",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Линии жизни в твердой тканевой обложке с тиснением по центру",
+            "Фотокнига «Линии жизни» в твердой тканевой обложке с тиснением по центру"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-combi-05",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Saffron | Шафран в твердой составной обложке с большим фото",
+            "Фотокнига Saffron / «Шафран» в твердой составной обложке с большим фото"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-combi-02",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Azure | Лазурный в твердой составной обложке с большим фото",
+            "Фотокнига Status Azure / «Лазурный в твердой составной обложке с большим фото"
+          ],
+          ".price": [
+            "8 300.00",
+            "7 400.00"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-tisnenie-4",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Свадьба в твердой обложке с тиснением",
+            "Фотокнига Status «Свадьба» в твердой обложке с тиснением"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb9s",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Оттенки путешествий с суперобложкой",
+            "Фотокнига «Оттенки путешествий» с суперобложкой"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-combi-03",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Almond | Миндаль в твердой составной обложке с большим фото",
+            "Фотокнига Almond / «Миндаль» в твердой составной обложке с большим фото"
+          ],
+          ".price": [
+            "8 300.00",
+            "7 400.00"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-tisnenie-6",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Счастье в твердой обложке с тиснением",
+            "Фотокнига Status «Счастье» в твердой обложке с тиснением"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-8",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Ничего лишнего в твердой фотообложке с тиснением",
+            "Фотокнига «Ничего лишнего» в твердой фотообложке с тиснением"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb2",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Про двоих в твердой жемчужной обложке с тиснением сверху",
+            "Фотокнига «Про двоих» в твердой жемчужной обложке с тиснением сверху"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb1",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Свадебная в твердой жемчужной обложке с тиснением по центру",
+            "Фотокнига «Свадебная» в твердой жемчужной обложке с тиснением по центру"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-6",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Здесь‑и‑сейчас в твердой фотообложке",
+            "Фотокнига «Здесь-и-сейчас» в твердой фотообложке"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-4",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Акценты в твердой фотообложке",
+            "Фотокнига «Акценты» в твердой фотообложке"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-7",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Простое и настоящее в твердой фотообложке с тиснением",
+            "Фотокнига «Простое и настоящее» в твердой фотообложке с тиснением"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-tisnenie-5",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Семья в твердой обложке с тиснением",
+            "Фотокнига Status «Семья» в твердой обложке с тиснением"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb11s",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Оттенки грез с суперобложкой",
+            "Фотокнига «Оттенки грез» с суперобложкой"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-classic-emb5",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Детская в твердой тканевой обложке с тиснением по центру",
+            "Фотокнига «Детская» в твердой тканевой обложке с тиснением по центру"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-5",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Фактура и форма в твердой фотообложке",
+            "Фотокнига «Фактура и форма» в твердой фотообложке"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-combi-01",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Orange | Апельсин в твердой составной обложке с большим фото",
+            "Фотокнига Status Orange / «Апельсин» в твердой составной обложке с большим фото"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-3",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Меньше – лучше в твердой фотообложке",
+            "Фотокнига «Меньше – лучше» в твердой фотообложке"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-combi-04",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Tomato | Томато в твердой составной обложке с большим фото",
+            "Фотокнига Status Tomato / «Томато» в твердой составной обложке с большим фото"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-2",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Без границ в твердой фотообложке",
+            "Фотокнига «Без границ» в твердой фотообложке"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/status-tisnenie-3",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Status Летопись в твердой обложке с тиснением",
+            "Фотокнига Status «Летопись» в твердой обложке с тиснением"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-9",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Внутри света в твердой фотообложке с тиснением",
+            "Фотокнига «Внутри света» в твердой фотообложке с тиснением"
+          ]
+        }
+      },
+      {
+        "path": "/produkciya/cbk-mini-1",
+        "changes": {
+          ".category-title": [
+            "Фотокнига Точка притяжения в твердой фотообложке",
+            "Фотокнига «Точка притяжения» в твердой фотообложке"
+          ]
+        }
+      }
+    ]
+  },
+  "nativeHandlerSameIgnoringWhitespace": false,
+  "h1": {
+    "live": [
+      "Все фотокниги"
+    ],
+    "local": [
+      "Все фотокниги"
+    ]
+  },
+  "responses": {
+    "legkaya-light": {
+      "status": 200,
+      "count": 13,
+      "paths": [
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-woman",
+        "/produkciya/kshs-wedding",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/kshs-travel",
+        "/produkciya/kshs-hf",
+        "/produkciya/kshs-tf",
+        "/produkciya/kshs-mf",
+        "/produkciya/kshs-lf",
+        "/produkciya/kshs-lifestyle-red"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "premium-premium": {
+      "status": 200,
+      "count": 7,
+      "paths": [
+        "/produkciya/premium-happy-days",
+        "/produkciya/premium-love-in",
+        "/produkciya/premium-our-wedding-biege",
+        "/produkciya/premium-our-wedding-white",
+        "/produkciya/premium-our-wedding-silver",
+        "/produkciya/premium-simple-stories",
+        "/produkciya/premium-stories-about-us"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "nasledie-heritage": {
+      "status": 200,
+      "count": 5,
+      "paths": [
+        "/produkciya/heritage-1",
+        "/produkciya/heritage-3",
+        "/produkciya/heritage-2",
+        "/produkciya/heritage-4",
+        "/produkciya/heritage-5"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "klassika-classic": {
+      "status": 200,
+      "count": 13,
+      "paths": [
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/cbk-classic-emb6s",
+        "/produkciya/cbk-classic-emb7s",
+        "/produkciya/cbk-classic-emb8s",
+        "/produkciya/cbk-classic-emb9s",
+        "/produkciya/cbk-classic-emb10s",
+        "/produkciya/cbk-classic-emb11s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "status-status": {
+      "status": 200,
+      "count": 12,
+      "paths": [
+        "/produkciya/status-tisnenie-1",
+        "/produkciya/status-tisnenie-3",
+        "/produkciya/status-tisnenie-4",
+        "/produkciya/status-tisnenie-5",
+        "/produkciya/status-tisnenie-6",
+        "/produkciya/status-tisnenie-7",
+        "/produkciya/status-combi-01",
+        "/produkciya/status-combi-02",
+        "/produkciya/status-combi-03",
+        "/produkciya/status-combi-04",
+        "/produkciya/status-combi-05",
+        "/produkciya/status-combi-06"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "minimalizm-minimalism": {
+      "status": 200,
+      "count": 9,
+      "paths": [
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/cbk-mini-4",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/cbk-mini-6",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-mini-9"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "puteshestviya": {
+      "status": 200,
+      "count": 16,
+      "paths": [
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/kshs-travel",
+        "/produkciya/kshs-tf",
+        "/produkciya/premium-happy-days",
+        "/produkciya/premium-simple-stories",
+        "/produkciya/premium-stories-about-us",
+        "/produkciya/cbk-mini-4",
+        "/produkciya/cbk-mini-6",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-classic-emb8s",
+        "/produkciya/cbk-classic-emb9s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "pro-lyubov": {
+      "status": 200,
+      "count": 15,
+      "paths": [
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-hf",
+        "/produkciya/kshs-mf",
+        "/produkciya/kshs-lf",
+        "/produkciya/heritage-1",
+        "/produkciya/heritage-2",
+        "/produkciya/premium-our-wedding-biege",
+        "/produkciya/kshs-lifestyle-red",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-classic-emb6s",
+        "/produkciya/cbk-classic-emb8s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "beremennost": {
+      "status": 200,
+      "count": 12,
+      "paths": [
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-woman",
+        "/produkciya/kshs-wedding",
+        "/produkciya/kshs-hf",
+        "/produkciya/kshs-tf",
+        "/produkciya/kshs-mf",
+        "/produkciya/kshs-lf",
+        "/produkciya/premium-love-in",
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-7"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "svad-ba": {
+      "status": 200,
+      "count": 16,
+      "paths": [
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-wedding",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/heritage-1",
+        "/produkciya/heritage-2",
+        "/produkciya/premium-our-wedding-biege",
+        "/produkciya/premium-our-wedding-white",
+        "/produkciya/premium-our-wedding-silver",
+        "/produkciya/kshs-lifestyle-red",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/cbk-mini-9",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "sem-ya": {
+      "status": 200,
+      "count": 19,
+      "paths": [
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-hf",
+        "/produkciya/kshs-mf",
+        "/produkciya/kshs-lf",
+        "/produkciya/heritage-4",
+        "/produkciya/heritage-5",
+        "/produkciya/premium-stories-about-us",
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/cbk-classic-emb8s",
+        "/produkciya/cbk-classic-emb10s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "detstvo": {
+      "status": 200,
+      "count": 9,
+      "paths": [
+        "/produkciya/heritage-3",
+        "/produkciya/premium-simple-stories",
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/cbk-classic-emb7s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "arhiv": {
+      "status": 200,
+      "count": 10,
+      "paths": [
+        "/produkciya/fotokniga-arhivnaya-cbk",
+        "/produkciya/heritage-4",
+        "/produkciya/heritage-5",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/cbk-classic-emb7s",
+        "/produkciya/cbk-classic-emb10s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "myagkiy": {
+      "status": 200,
+      "count": 12,
+      "paths": [
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-woman",
+        "/produkciya/kshs-wedding",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/kshs-travel",
+        "/produkciya/kshs-hf",
+        "/produkciya/kshs-tf",
+        "/produkciya/kshs-mf",
+        "/produkciya/kshs-lf",
+        "/produkciya/kshs-lifestyle-red"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tverdyy": {
+      "status": 200,
+      "count": 42,
+      "paths": [
+        "/produkciya/fotokniga-arhivnaya-cbk",
+        "/produkciya/heritage-3",
+        "/produkciya/heritage-2",
+        "/produkciya/heritage-4",
+        "/produkciya/heritage-5",
+        "/produkciya/premium-happy-days",
+        "/produkciya/premium-love-in",
+        "/produkciya/premium-our-wedding-biege",
+        "/produkciya/premium-our-wedding-white",
+        "/produkciya/premium-our-wedding-silver",
+        "/produkciya/premium-simple-stories",
+        "/produkciya/premium-stories-about-us",
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/cbk-mini-4",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/cbk-mini-6",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-mini-9",
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/cbk-classic-emb6s",
+        "/produkciya/cbk-classic-emb7s",
+        "/produkciya/cbk-classic-emb8s",
+        "/produkciya/cbk-classic-emb9s",
+        "/produkciya/cbk-classic-emb10s",
+        "/produkciya/cbk-classic-emb11s",
+        "/produkciya/status-tisnenie-1",
+        "/produkciya/status-tisnenie-3",
+        "/produkciya/status-tisnenie-4",
+        "/produkciya/status-tisnenie-5",
+        "/produkciya/status-tisnenie-6",
+        "/produkciya/status-tisnenie-7",
+        "/produkciya/status-combi-03",
+        "/produkciya/status-combi-04",
+        "/produkciya/status-combi-05"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tonkie-kshs": {
+      "status": 200,
+      "count": 35,
+      "paths": [
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-woman",
+        "/produkciya/kshs-wedding",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/kshs-travel",
+        "/produkciya/kshs-hf",
+        "/produkciya/kshs-tf",
+        "/produkciya/kshs-mf",
+        "/produkciya/kshs-lf",
+        "/produkciya/kshs-lifestyle-red",
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/cbk-mini-4",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/cbk-mini-6",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-mini-9",
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/cbk-classic-emb6s",
+        "/produkciya/cbk-classic-emb7s",
+        "/produkciya/cbk-classic-emb8s",
+        "/produkciya/cbk-classic-emb9s",
+        "/produkciya/cbk-classic-emb10s",
+        "/produkciya/cbk-classic-emb11s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tonkie-kleevoy-unq": {
+      "status": 200,
+      "count": 7,
+      "paths": [
+        "/produkciya/premium-happy-days",
+        "/produkciya/premium-love-in",
+        "/produkciya/premium-our-wedding-biege",
+        "/produkciya/premium-our-wedding-white",
+        "/produkciya/premium-our-wedding-silver",
+        "/produkciya/premium-simple-stories",
+        "/produkciya/premium-stories-about-us"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tverdye-s-paspartu": {
+      "status": 200,
+      "count": 5,
+      "paths": [
+        "/produkciya/heritage-1",
+        "/produkciya/heritage-3",
+        "/produkciya/heritage-2",
+        "/produkciya/heritage-4",
+        "/produkciya/heritage-5"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "s-paspartu": {
+      "status": 200,
+      "count": 5,
+      "paths": [
+        "/produkciya/heritage-1",
+        "/produkciya/heritage-3",
+        "/produkciya/heritage-2",
+        "/produkciya/heritage-4",
+        "/produkciya/heritage-5"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "layflat": {
+      "status": 200,
+      "count": 0,
+      "paths": [],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "text-2",
+            "text-gray-700"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": false
+    },
+    "novinka": {
+      "status": 200,
+      "count": 28,
+      "paths": [
+        "/produkciya/kshs-lifestyle-red",
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/cbk-mini-4",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/cbk-mini-6",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-mini-9",
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/status-tisnenie-1",
+        "/produkciya/status-tisnenie-3",
+        "/produkciya/status-tisnenie-4",
+        "/produkciya/status-tisnenie-5",
+        "/produkciya/status-tisnenie-6",
+        "/produkciya/status-tisnenie-7",
+        "/produkciya/status-combi-01",
+        "/produkciya/status-combi-02",
+        "/produkciya/status-combi-03",
+        "/produkciya/status-combi-04",
+        "/produkciya/status-combi-05",
+        "/produkciya/status-combi-06"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "isk-kozha-s-tisneniem": {
+      "status": 200,
+      "count": 6,
+      "paths": [
+        "/produkciya/status-tisnenie-1",
+        "/produkciya/status-tisnenie-3",
+        "/produkciya/status-tisnenie-4",
+        "/produkciya/status-tisnenie-5",
+        "/produkciya/status-tisnenie-6",
+        "/produkciya/status-tisnenie-7"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "myagkaya-fotooblozhka": {
+      "status": 200,
+      "count": 8,
+      "paths": [
+        "/produkciya/kshs-woman",
+        "/produkciya/kshs-wedding",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/kshs-travel",
+        "/produkciya/kshs-hf",
+        "/produkciya/kshs-tf",
+        "/produkciya/kshs-mf",
+        "/produkciya/kshs-lf"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "myagkaya-s-tisneniem": {
+      "status": 200,
+      "count": 5,
+      "paths": [
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-lifestyle-red"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "fotooblozhka-s-tisneniem": {
+      "status": 200,
+      "count": 3,
+      "paths": [
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-mini-9"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tkan-s-tisneniem": {
+      "status": 200,
+      "count": 8,
+      "paths": [
+        "/produkciya/fotokniga-arhivnaya-cbk",
+        "/produkciya/heritage-4",
+        "/produkciya/heritage-5",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/cbk-classic-emb5"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tkan-s-superoblozhkoy": {
+      "status": 200,
+      "count": 6,
+      "paths": [
+        "/produkciya/cbk-classic-emb6s",
+        "/produkciya/cbk-classic-emb7s",
+        "/produkciya/cbk-classic-emb8s",
+        "/produkciya/cbk-classic-emb9s",
+        "/produkciya/cbk-classic-emb10s",
+        "/produkciya/cbk-classic-emb11s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tkan-so-sliverom": {
+      "status": 200,
+      "count": 2,
+      "paths": [
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "isk-kozha-s-bol-shim-foto": {
+      "status": 200,
+      "count": 6,
+      "paths": [
+        "/produkciya/status-combi-01",
+        "/produkciya/status-combi-02",
+        "/produkciya/status-combi-03",
+        "/produkciya/status-combi-04",
+        "/produkciya/status-combi-05",
+        "/produkciya/status-combi-06"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tkan-s-bol-shim-foto": {
+      "status": 200,
+      "count": 3,
+      "paths": [
+        "/produkciya/heritage-1",
+        "/produkciya/heritage-3",
+        "/produkciya/heritage-2"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "tkan-s-tisneniem-i-foto": {
+      "status": 200,
+      "count": 7,
+      "paths": [
+        "/produkciya/premium-happy-days",
+        "/produkciya/premium-love-in",
+        "/produkciya/premium-our-wedding-biege",
+        "/produkciya/premium-our-wedding-white",
+        "/produkciya/premium-our-wedding-silver",
+        "/produkciya/premium-simple-stories",
+        "/produkciya/premium-stories-about-us"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "v-isk-kozhe-s-bol-shim-foto": {
+      "status": 404,
+      "count": 0,
+      "paths": [],
+      "root": [],
+      "fullPage": false,
+      "grid": false
+    },
+    "v-isk-kozhe-s-tisneniem": {
+      "status": 404,
+      "count": 0,
+      "paths": [],
+      "root": [],
+      "fullPage": false,
+      "grid": false
+    },
+    "v-tkani-s-bol-shim-foto": {
+      "status": 404,
+      "count": 0,
+      "paths": [],
+      "root": [],
+      "fullPage": false,
+      "grid": false
+    },
+    "v-tkani-s-superoblozhkoy": {
+      "status": 404,
+      "count": 0,
+      "paths": [],
+      "root": [],
+      "fullPage": false,
+      "grid": false
+    },
+    "v-tkani-s-tisneniem": {
+      "status": 404,
+      "count": 0,
+      "paths": [],
+      "root": [],
+      "fullPage": false,
+      "grid": false
+    },
+    "v-tkani-s-tisneniem-i-foto": {
+      "status": 404,
+      "count": 0,
+      "paths": [],
+      "root": [],
+      "fullPage": false,
+      "grid": false
+    },
+    "v-tkani-so-sliverom": {
+      "status": 404,
+      "count": 0,
+      "paths": [],
+      "root": [],
+      "fullPage": false,
+      "grid": false
+    },
+    "": {
+      "status": 200,
+      "count": 60,
+      "paths": [
+        "/produkciya/status-combi-01",
+        "/produkciya/status-combi-05",
+        "/produkciya/status-combi-06",
+        "/produkciya/status-combi-04",
+        "/produkciya/status-combi-03",
+        "/produkciya/status-tisnenie-1",
+        "/produkciya/status-tisnenie-3",
+        "/produkciya/status-tisnenie-7",
+        "/produkciya/status-tisnenie-6",
+        "/produkciya/status-tisnenie-5",
+        "/produkciya/status-tisnenie-4",
+        "/produkciya/status-combi-02",
+        "/produkciya/cbk-mini-4",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/heritage-1",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/kshs-travel",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-mini-6",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/premium-stories-about-us",
+        "/produkciya/premium-our-wedding-biege",
+        "/produkciya/premium-simple-stories",
+        "/produkciya/kshs-woman",
+        "/produkciya/cbk-classic-365",
+        "/produkciya/premium-love-in",
+        "/produkciya/cbk-classic-emb4",
+        "/produkciya/premium-happy-days",
+        "/produkciya/heritage-5",
+        "/produkciya/kshs-lf",
+        "/produkciya/kshs-mf",
+        "/produkciya/fotokniga-arhivnaya-cbk",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/heritage-4",
+        "/produkciya/kshs-lifestyle-red",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/kshs-tf",
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/heritage-3",
+        "/produkciya/cbk-mini-9",
+        "/produkciya/heritage-2",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-1",
+        "/produkciya/kshs-wedding",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/premium-our-wedding-white",
+        "/produkciya/kshs-hf",
+        "/produkciya/premium-our-wedding-silver",
+        "/produkciya/cbk-classic-emb6s",
+        "/produkciya/cbk-classic-emb7s",
+        "/produkciya/cbk-classic-emb8s",
+        "/produkciya/cbk-classic-emb9s",
+        "/produkciya/cbk-classic-emb10s",
+        "/produkciya/cbk-classic-emb11s"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "legkaya-light;puteshestviya;": {
+      "status": 200,
+      "count": 7,
+      "paths": [
+        "/produkciya/kshs-lifestyle-dg",
+        "/produkciya/kshs-lifestyle-bg",
+        "/produkciya/kshs-lifestyle-tp",
+        "/produkciya/kshs-lifestyle-sky",
+        "/produkciya/kshs-honeymoon",
+        "/produkciya/kshs-travel",
+        "/produkciya/kshs-tf"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    },
+    "legkaya-light;premium-premium;": {
+      "status": 200,
+      "count": 0,
+      "paths": [],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "text-2",
+            "text-gray-700"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": false
+    },
+    "myagkiy;tverdyy;": {
+      "status": 200,
+      "count": 0,
+      "paths": [],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "text-2",
+            "text-gray-700"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": false
+    },
+    "layflat;novinka;": {
+      "status": 200,
+      "count": 28,
+      "paths": [
+        "/produkciya/kshs-lifestyle-red",
+        "/produkciya/cbk-mini-1",
+        "/produkciya/cbk-mini-2",
+        "/produkciya/cbk-mini-3",
+        "/produkciya/cbk-mini-4",
+        "/produkciya/cbk-mini-5",
+        "/produkciya/cbk-mini-6",
+        "/produkciya/cbk-mini-7",
+        "/produkciya/cbk-mini-8",
+        "/produkciya/cbk-mini-9",
+        "/produkciya/cbk-classic-365",
+        "/produkciya/cbk-classic-tree",
+        "/produkciya/cbk-classic-emb1",
+        "/produkciya/cbk-classic-emb2",
+        "/produkciya/cbk-classic-emb3",
+        "/produkciya/cbk-classic-emb5",
+        "/produkciya/status-tisnenie-1",
+        "/produkciya/status-tisnenie-3",
+        "/produkciya/status-tisnenie-4",
+        "/produkciya/status-tisnenie-5",
+        "/produkciya/status-tisnenie-6",
+        "/produkciya/status-tisnenie-7",
+        "/produkciya/status-combi-01",
+        "/produkciya/status-combi-02",
+        "/produkciya/status-combi-03",
+        "/produkciya/status-combi-04",
+        "/produkciya/status-combi-05",
+        "/produkciya/status-combi-06"
+      ],
+      "root": [
+        [
+          "script",
+          null
+        ],
+        [
+          "div",
+          [
+            "widget-products__items"
+          ]
+        ],
+        [
+          "style",
+          null
+        ]
+      ],
+      "fullPage": false,
+      "grid": true
+    }
+  }
+}

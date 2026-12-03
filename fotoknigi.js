@@ -11,7 +11,9 @@
 		let metadata;
 		try { metadata = JSON.parse(document.querySelector('#cb-catalog-metadata').textContent); }
 		catch (error) { console.warn('Catalog metadata unavailable', error); return; }
-		const promotions = [...root.querySelectorAll('[data-catalog-promo]')];
+		// The mobile CMS renders FOOT outside .main; discover promos before
+		// moving them into the catalog, where the scoped styles apply.
+		const promotions = [...document.querySelectorAll('.cb-catalog-promotions [data-catalog-promo]')];
 		const defaultPromoPositions = {gift: {desktop: 6, mobile: 4}, service: {desktop: 14, mobile: 9}};
 		const collections = metadata.collections || [];
 		const collectionByTag = new Map(collections.map(c => [c.tag, c]));
@@ -392,7 +394,11 @@
 			});
 			catalog.querySelector('[data-catalog-empty]')?.remove();
 			if (!cards.length) {
-				const existingMessage = catalog.querySelector('.widget-products__items > p');
+				const existingMessage = catalog.querySelector('.widget-products__items > p, :scope > .text-2.text-gray-700');
+				if (existingMessage) {
+					existingMessage.classList.add('cb-catalog-empty');
+					existingMessage.textContent = humanText(existingMessage.textContent);
+				}
 				if (!existingMessage) { const empty = node('p', 'cb-catalog-empty', 'По выбранным параметрам книги не найдены. Измените фильтры или сбросьте их.'); empty.dataset.catalogEmpty = ''; catalog.append(empty); }
 			}
 			root.querySelector('.cb-catalog-count').textContent = cards.length + '\u00a0' + (cards.length % 10 === 1 && cards.length % 100 !== 11 ? 'книга' : [2,3,4].includes(cards.length % 10) && ![12,13,14].includes(cards.length % 100) ? 'книги' : 'книг');

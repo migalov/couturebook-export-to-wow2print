@@ -1,0 +1,28 @@
+<script>
+
+    function reloadPage() {
+        let html = document.getElementsByTagName('html');
+        for (let i = 0; i < html.length; i++) {
+            html = html[i];
+            if (html) break;
+        }
+        if (!html.hasAttribute('lang')) {
+            location.reload();
+        }
+    }
+    reloadPage();
+
+</script>
+    <div class="text-2 text-gray-700">Ни один товар не удовлетворяет условиям</div>
+
+<style>
+    .preview-image {
+        padding-top: 0;
+        object-fit: cover;
+        object-position: center;
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 100%;
+    }
+
+</style>

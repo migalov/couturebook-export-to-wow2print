@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Виджеты — Couture Book</title>
+		<link rel="stylesheet" href="/couturebook-assets/fonts.css">
+		<link rel="stylesheet" href="/style.css">
+		<script defer src="/app.js"></script>
+	</head>
+	<body>
+		<header class="app-header">
+			<a class="brand" href="/">Couture Book <span>Виджеты</span></a>
+			<span class="local-label">Локальная админка</span>
+		</header>
+		<div class="workspace">
+			<aside class="sidebar" aria-label="Библиотека виджетов">
+				<div class="sidebar-heading"><h1>Виджеты</h1><button id="new" type="button">Создать</button></div>
+				<label class="search-label" for="search">Поиск по названию</label>
+				<input id="search" type="search" placeholder="Найти виджет">
+				<nav id="widgets" aria-label="Список виджетов"></nav>
+				<p class="sidebar-note">HTML, CSS и JS в одном месте. Каждое сохранение создает отдельную версию.</p>
+			</aside>
+			<main>
+				<form id="editor">
+					<div class="toolbar">
+						<div class="widget-identity"><label for="name">Название виджета</label><input id="name" required maxlength="200" placeholder="Новый виджет"><span id="identity">Новый виджет</span></div>
+						<div class="save-group"><span id="state">Загрузка…</span><button id="save" class="primary" type="submit" disabled>Сохранить версию</button></div>
+					</div>
+					<p id="message" role="status" aria-live="polite"></p>
+					<div class="editor-layout">
+						<section class="code-panel" aria-label="Редакторы кода">
+							<div class="section-bar"><h2>Код виджета</h2><span>Ctrl / ⌘ + S</span></div>
+							<div class="code-field"><label for="html">HTML <span>Разметка</span></label><textarea id="html" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="HTML виджета"></textarea></div>
+							<div class="code-field"><label for="css">CSS <span>Стили</span></label><textarea id="css" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="CSS виджета"></textarea></div>
+							<div class="code-field"><label for="js">JS <span>Поведение</span></label><textarea id="js" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="JavaScript виджета"></textarea></div>
+						</section>
+						<section class="preview-panel" aria-labelledby="preview-title">
+							<div class="section-bar"><h2 id="preview-title">Предпросмотр</h2><button id="refresh" type="button">Обновить</button></div>
+							<div class="preview-tools"><label for="width">Ширина</label><select id="width"><option value="100%">По ширине окна</option><option value="390px">390 px</option><option value="768px">768 px</option><option value="1440px">1440 px</option></select><span>Несохраненный код</span></div>
+							<div class="preview-stage"><iframe id="preview" title="Предпросмотр виджета" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div>
+							<p class="preview-note">Нажмите «Обновить», чтобы выполнить текущий код. Стили сайта в предпросмотр не входят.</p>
+						</section>
+					</div>
+				</form>
+				<section class="publication" aria-labelledby="publication-title">
+					<div class="section-bar"><h2 id="publication-title">Подключение версии</h2><button id="copy" type="button" disabled>Скопировать код</button></div>
+					<p id="publish-note">Сохраните виджет, чтобы получить файлы с хешами и код подключения.</p>
+					<div id="assets"></div>
+					<textarea id="embed" aria-label="Код подключения виджета" readonly spellcheck="false" hidden></textarea>
+				</section>
+				<section class="history" aria-labelledby="history-title">
+					<div class="section-bar"><h2 id="history-title">История версий</h2><span>Старые файлы сохраняются</span></div>
+					<div id="history"><p>Пока нет сохраненных версий.</p></div>
+				</section>
+			</main>
+		</div>
+	</body>
+</html>

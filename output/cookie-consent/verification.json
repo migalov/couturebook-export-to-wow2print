@@ -1,0 +1,32 @@
+[
+  {
+    "name": "baseline-mobile",
+    "sampledFrames": 28,
+    "visibleFrames": 28,
+    "pass": true
+  },
+  {
+    "name": "accepted-mobile",
+    "sampledFrames": 30,
+    "visibleFrames": 0,
+    "pass": true
+  },
+  {
+    "name": "accepted-desktop",
+    "sampledFrames": 2,
+    "visibleFrames": 0,
+    "pass": true
+  },
+  {
+    "name": "fresh-mobile",
+    "sampledFrames": 36,
+    "visibleFrames": 36,
+    "pass": true
+  },
+  {
+    "name": "blocked-cookies",
+    "sampledFrames": 8,
+    "visibleFrames": 8,
+    "pass": true
+  }
+]

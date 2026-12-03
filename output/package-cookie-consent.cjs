@@ -1,0 +1,10 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const out = path.join(root, 'output/cookie-consent');
+fs.mkdirSync(out, { recursive: true });
+const script = fs.readFileSync(path.join(root, 'couturebook-cookie.js'), 'utf8').trim();
+if (/<\/script/i.test(script)) throw new Error('Unsafe inline script terminator');
+const html = '<style>\n\thtml[data-cb-cookie-consent="accepted"] .cookie-container { display: none !important; }\n</style>\n<script>\n' + script + '\n</script>\n';
+fs.writeFileSync(path.join(out, 'head-cookie-consent.html'), html);
+console.log('Prepared output/cookie-consent/head-cookie-consent.html');

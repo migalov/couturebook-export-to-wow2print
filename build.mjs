@@ -2,6 +2,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { watch } from 'node:fs';
 import { dirname, basename, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readWidget } from './widget-admin/store.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 
@@ -73,17 +74,20 @@ async function expandWidgets(source) {
       if (error.code === 'ENOENT') return [];
       throw error;
     });
-    if (!files.includes('index.html')) continue;
+    if (!files.includes('index.html') && !files.includes('manifest.json')) continue;
+    const saved = files.includes('manifest.json') ? await readWidget(root, hash) : null;
+    const cssPath = saved ? saved.assets.css : dir + '/style.css';
+    const jsPath = saved ? saved.assets.js : dir + '/script.js';
     html += source.slice(offset, match.index);
-    if (files.includes('style.css') && !styles.has(hash)) {
-      html += indent + '<link rel="stylesheet" href="' + dir + '/style.css">\n';
+    if ((saved || files.includes('style.css')) && !styles.has(hash)) {
+      html += indent + '<link rel="stylesheet" href="' + cssPath + '">\n';
       styles.add(hash);
     }
-    let fragment = await readFile(join(root, dir, 'index.html'), 'utf8');
+    let fragment = saved ? saved.html : await readFile(join(root, dir, 'index.html'), 'utf8');
     // Standalone widgets can also open directly. Embed their body and resolve
     // widget-local image filenames against the generated page.
     if (/^<!doctype html>/i.test(fragment)) {
-      const body = fragment.match(/<body>\s*\n([\s\S]*?)\n<\/body>/i);
+      const body = fragment.match(/<body>\s*\n([\s\S]*?)\n<\/body>/i) || fragment.match(/<body\b[^>]*>([\s\S]*?)<\/body\s*>/i);
       if (!body) throw new Error('Missing widget body: ' + dir);
       fragment = body[1].replace(/^\t/gm, '').replace(
         /\b(src|srcset)="\.\/([^"\s/,]+)"/g,
@@ -91,8 +95,8 @@ async function expandWidgets(source) {
       );
     }
     html += fragment.trimEnd().split(/\r?\n/).map(line => indent + line).join('\n');
-    if (files.includes('script.js') && !scripts.has(hash)) {
-      html += '\n' + indent + '<script defer src="' + dir + '/script.js"></script>';
+    if ((saved || files.includes('script.js')) && !scripts.has(hash)) {
+      html += '\n' + indent + '<script defer src="' + jsPath + '"></script>';
       scripts.add(hash);
     }
     offset = match.index + match[0].length;
