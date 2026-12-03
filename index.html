@@ -51,7 +51,7 @@
 			:root {
 				--color-white: #fff;
 				--color-black: #231f20;
-				--color-brown: #ab9371;
+				--color-brown: var(--color-bronze);
 				--color-gray-4: #f2f3f3;
 				--color-gray-5: #848381;
 				--global-gap: clamp(1rem, 0.8494rem + 0.6426vw, 1.5rem);
@@ -1717,7 +1717,7 @@
 						/* Home page, based on the supplied desktop and 390 px layouts. */
 						.container-breadcrumb{display:none!important}
 						.page-full-container:has(.cb-home){width:100%;max-width:none;padding:0;margin:0}
-						.cb-home{--hm-gold:#ab9371;--hm-muted:#848381;--hm-paper:#f2f2f2;--hm-ink:#231f20;--hm-gap:24px;color:var(--hm-ink);background:#fff;font:16px/1.55 FontRegular,Arial,sans-serif;text-align:left}
+						.cb-home{--hm-gold:var(--color-bronze);--hm-muted:#848381;--hm-paper:#f2f2f2;--hm-ink:#231f20;--hm-gap:24px;color:var(--hm-ink);background:#fff;font:16px/1.55 FontRegular,Arial,sans-serif;text-align:left}
 						.cb-home *{box-sizing:border-box}
 						.cb-home :where(h1,h2,h3,p,figure,blockquote,ol,ul){margin:0;padding:0}
 						.cb-home :where(h1,h2,h3){font-weight:400;line-height:1.15;color:inherit}
@@ -2332,7 +2332,7 @@
 						.cb-home .hm-community-module [aria-labelledby="ny-social-title"] .ny-kicker{color:#98825f}
 						.cb-home .hm-community-module .ny-community{width:100%;margin-bottom:90px}
 						.cb-home .hm-seasonal .ny-social a{font-size:0}
-						.cb-home .hm-service.hm-team-module .team>div{background:var(--color-bronze,#ab9371);color:#fff}
+						.cb-home .hm-service.hm-team-module .team>div{background:var(--color-bronze,var(--color-bronze));color:#fff}
 						.cb-home .hm-service.hm-team-module .team :is(h2,p,.over){color:#fff}
 						.cb-home .hm-service.hm-team-module .team img{filter:none}
 						.cb-home .hm-service.hm-team-module{padding-bottom:0}
@@ -2399,8 +2399,8 @@
 							white-space:nowrap;
 						}
 						.cb-home .hm-occasions button[aria-pressed="true"]{
-							border-color:var(--color-bronze,#ab9371);
-							background:var(--color-bronze,#ab9371);
+							border-color:var(--color-bronze,var(--color-bronze));
+							background:var(--color-bronze,var(--color-bronze));
 							color:#fff;
 						}
 						.cb-home :is(.hm-paths,.hm-start) .hm-steps h3{font-family:Inter,FontRegular,Arial,sans-serif!important;font-weight:400}

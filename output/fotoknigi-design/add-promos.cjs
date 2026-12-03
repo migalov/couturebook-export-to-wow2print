@@ -2,7 +2,7 @@ const fs=require('node:fs');let s=fs.readFileSync('pages/fotoknigi.html','utf8')
 \t\t<article class="cb-catalog-promo cb-catalog-promo--gift" data-catalog-promo="gift">
 \t\t\t<p class="cb-catalog-eyebrow">Подарочный сертификат</p>
 \t\t\t<h2>Нет времени,<br />но нужен <em>подарок?</em></h2>
-\t\t\t<p>Вручите сертификат сейчас — книгу соберете, когда будет удобно.</p>
+\t\t\t<p>Вручите сертификат сейчас — книгу соберете, когда будет удобно</p>
 \t\t\t<a href="https://couturebook.ru/sertificat">Оформить сертификат</a>
 \t\t</article>
 \t\t<article class="cb-catalog-promo cb-catalog-promo--service" data-catalog-promo="service">

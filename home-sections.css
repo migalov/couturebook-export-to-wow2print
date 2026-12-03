@@ -50,7 +50,7 @@
 .cb-home .hm-community-module{background:transparent}
 .cb-home .hm-community-module .ny-community{width:100%;margin-bottom:90px}
 .cb-home .hm-seasonal .ny-social a{font-size:0}
-.cb-home .hm-service.hm-team-module .team>div{background:var(--color-bronze,#ab9371);color:#fff}
+.cb-home .hm-service.hm-team-module .team>div{background:var(--color-bronze,var(--color-bronze));color:#fff}
 .cb-home .hm-service.hm-team-module .team :is(h2,p,.over){color:#fff}
 .cb-home .hm-service.hm-team-module .team img{filter:none}
 .cb-home .hm-service.hm-team-module{padding-bottom:0}
@@ -119,8 +119,8 @@
  white-space:nowrap;
 }
 .cb-home .hm-occasions button[aria-pressed="true"]{
- border-color:var(--color-bronze,#ab9371);
- background:var(--color-bronze,#ab9371);
+ border-color:var(--color-bronze,var(--color-bronze));
+ background:var(--color-bronze,var(--color-bronze));
  color:#fff;
 }
 .cb-home :is(.hm-paths,.hm-start) .hm-steps h3{font-family:Inter,FontRegular,Arial,sans-serif!important;font-weight:400}

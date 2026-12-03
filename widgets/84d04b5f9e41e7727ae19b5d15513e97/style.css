@@ -52,7 +52,7 @@
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	color: var(--color-bronze, #ab9371);
+	color: var(--color-bronze, var(--color-bronze));
 	gap: 12px;
 	margin: 0 0 20px;
 	font-size: 12px;

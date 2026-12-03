@@ -15,6 +15,12 @@
 		const defaultPromoPositions = {gift: {desktop: 6, mobile: 4}, service: {desktop: 14, mobile: 9}};
 		const collections = metadata.collections || [];
 		const collectionByTag = new Map(collections.map(c => [c.tag, c]));
+		const normalizeTitle = text => text.toLowerCase().replace(/\u0451/g, 'е')
+			.replace(/[\u2010\u2011]/g, '-').replace(/\s+/g, ' ').trim();
+		const recommendedTitles = Array.isArray(metadata.recommendedTitles)
+			? metadata.recommendedTitles.filter(title => typeof title === 'string').map(normalizeTitle).filter(Boolean)
+			: null;
+		// Keep URL-based configuration working when title rules are absent.
 		const recommendedOrder = new Map();
 		if (Array.isArray(metadata.recommendedOrder)) {
 			metadata.recommendedOrder.forEach(path => {
@@ -39,6 +45,12 @@
 		const parameterGroups = groups.filter(group => group !== collectionGroup && group !== themeGroup);
 		const nativeCards = () => [...catalog.querySelectorAll('.category-block')];
 		const pathFor = card => new URL(card.querySelector('.category-title').getAttribute('href'), location.href).pathname;
+		const recommendationFor = card => {
+			if (!recommendedTitles) return recommendedOrder.get(pathFor(card)) ?? Infinity;
+			const title = normalizeTitle(card.querySelector('.category-title').textContent);
+			const index = recommendedTitles.findIndex(part => title.includes(part));
+			return index < 0 ? Infinity : index;
+		};
 		const priceFor = card => Number((card.querySelector('.price')?.textContent || '').replace(/[^\d.,]/g, '').replace(',', '.'));
 		const inventory = nativeCards().map(card => ({path: pathFor(card), price: priceFor(card)}));
 		const mobile = window.matchMedia('(max-width: 700px)');
@@ -338,8 +350,8 @@
 			};
 			const ordered = [...cards].sort((a, b) => {
 				if (mode === 'recommended') {
-					const first = recommendedOrder.get(pathFor(a)) ?? Infinity;
-					const second = recommendedOrder.get(pathFor(b)) ?? Infinity;
+					const first = recommendationFor(a);
+					const second = recommendationFor(b);
 					if (first !== second) return first - second;
 				}
 				if (mode === 'newest') {

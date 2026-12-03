@@ -563,7 +563,7 @@
 .home-hero .home-hero__copy--gift .home-hero__button {
 	min-height: 64px;
 	padding: 18px 26px;
-	background: #ab9371;
+	background: var(--color-bronze);
 	color: #fff;
 	font-size: 18px;
 	letter-spacing: .04em;
@@ -609,7 +609,7 @@
 	height: 100%;
 	color: #fff;
 	text-decoration: none;
-	background: #ab9371;
+	background: var(--color-bronze);
 }
 #cb-hero-main .home-hero__campaign--minimalism { background: #900600; }
 #cb-hero-main .home-hero__edition .home-hero__copy {

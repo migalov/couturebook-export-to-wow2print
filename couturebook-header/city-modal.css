@@ -10,7 +10,7 @@
 .cbh-city-modal-close span:last-child { transform: translate(-50%,-50%) rotate(-45deg); }
 .modal-change-city-location .cbh-city-search-label { display: block; margin: 0 0 8px; font: 400 13px/1.5 FontRegular, sans-serif; }
 .modal-change-city-location .city-search-field { display: block; width: 100%; height: 48px; margin: 0; padding: 12px 14px; border: 1px solid #d7d8d9; border-radius: 0; outline: none; background: #fff; color: #231f20; box-shadow: none; font: 400 16px/1.5 FontRegular, sans-serif; transition: border-color 150ms ease-out; }
-.modal-change-city-location .city-search-field:focus { border-color: #ab9371; outline: 1px solid #ab9371; outline-offset: 0; box-shadow: none; }
+.modal-change-city-location .city-search-field:focus { border-color: var(--color-bronze); outline: 1px solid var(--color-bronze); outline-offset: 0; box-shadow: none; }
 .modal-change-city-location .city-search-field::placeholder { color: #848381; opacity: 1; }
 .modal-change-city-location .form-text { display: block; margin: 10px 0 0; color: #848381 !important; font: 400 12px/1.6 FontRegular, sans-serif; }
 .modal-change-city-location .form-text span { font: inherit !important; }
@@ -21,7 +21,7 @@
 .modal-change-city-location .city-search-result { position: static; width: 100%; height: auto; max-height: min(36dvh,280px); overflow-y: auto; overscroll-behavior: contain; margin-top: 16px; padding: 4px; border: 1px solid #e9e7e5; border-radius: 0; background: white; box-shadow: none; scrollbar-width: thin; }
 .modal-change-city-location .city-search-result:empty { display: none; }
 .modal-change-city-location .cbh-city-search-status { margin: 16px 0 0; color: #848381; font: 400 13px/1.6 FontRegular, sans-serif; }
-.modal-change-city-location :is(.select-city,.cbh-city-modal-close):focus-visible { outline: 2px solid #ab9371; outline-offset: -2px; }
+.modal-change-city-location :is(.select-city,.cbh-city-modal-close):focus-visible { outline: 2px solid var(--color-bronze); outline-offset: -2px; }
 /* Standalone demonstration only; the site's Bootstrap controls the real modal. */
 .modal-change-city-location[data-cbh-city-preview] { position: fixed; z-index: 10000; inset: 0; display: block; width: 100%; height: 100dvh; overflow-y: auto; padding: 0 !important; background: #0006; }
 .modal-change-city-location[data-cbh-city-preview].show .modal-dialog { transform: none; }

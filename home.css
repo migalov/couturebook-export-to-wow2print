@@ -1,7 +1,7 @@
 /* Home page, based on the supplied desktop and 390 px layouts. */
 .container-breadcrumb{display:none!important}
 .page-full-container:has(.cb-home){width:100%;max-width:none;padding:0;margin:0}
-.cb-home{--hm-gold:#ab9371;--hm-muted:#848381;--hm-paper:#f2f2f2;--hm-ink:#231f20;--hm-gap:24px;color:var(--hm-ink);background:#fff;font:16px/1.55 FontRegular,Arial,sans-serif;text-align:left}
+.cb-home{--hm-gold:var(--color-bronze);--hm-muted:#848381;--hm-paper:#f2f2f2;--hm-ink:#231f20;--hm-gap:24px;color:var(--hm-ink);background:#fff;font:16px/1.55 FontRegular,Arial,sans-serif;text-align:left}
 .cb-home *{box-sizing:border-box}
 .cb-home :where(h1,h2,h3,p,figure,blockquote,ol,ul){margin:0;padding:0}
 .cb-home :where(h1,h2,h3){font-weight:400;line-height:1.15;color:inherit}

@@ -1,4 +1,4 @@
-.cb-hero-export{--hm-gold:#ab9371;--hm-muted:#848381;--hm-paper:#f2f2f2;--hm-ink:#231f20;--hm-gap:24px;color:var(--hm-ink);background:#fff;font:16px/1.55 FontRegular,Arial,sans-serif;text-align:left}
+.cb-hero-export{--hm-gold:var(--color-bronze);--hm-muted:#848381;--hm-paper:#f2f2f2;--hm-ink:#231f20;--hm-gap:24px;color:var(--hm-ink);background:#fff;font:16px/1.55 FontRegular,Arial,sans-serif;text-align:left}
 .cb-hero-export *{box-sizing:border-box}
 .cb-hero-export :where(h1,h2,h3,p,figure,blockquote,ol,ul){margin:0;padding:0}
 .cb-hero-export :where(h1,h2,h3){font-weight:400;line-height:1.15;color:inherit}
@@ -575,7 +575,7 @@
 .home-hero .home-hero__copy--gift .home-hero__button {
 	min-height: 64px;
 	padding: 18px 26px;
-	background: #ab9371;
+	background: var(--color-bronze);
 	color: #fff;
 	font-size: 18px;
 	letter-spacing: .04em;
@@ -621,7 +621,7 @@
 	height: 100%;
 	color: #fff;
 	text-decoration: none;
-	background: #ab9371;
+	background: var(--color-bronze);
 }
 #cb-hero-main .home-hero__campaign--minimalism { background: #900600; }
 #cb-hero-main .home-hero__edition .home-hero__copy {

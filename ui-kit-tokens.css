@@ -2,7 +2,7 @@
 .cb-ui-kit {
 	--font-unique: "TT Livret Display", Georgia, serif;
 	--font-default: Inter, FontRegular, Arial, sans-serif;
-	--color-bronze: #ab9371;
+	--color-bronze: var(--color-bronze);
 	--color-bronze-dark: #98825f;
 	--uk-ink: var(--color-black, #231f20);
 	--uk-muted: var(--color-gray-5, #848381);

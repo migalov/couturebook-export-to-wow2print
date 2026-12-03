@@ -1,6 +1,6 @@
 .cb-wedding-selection.cb-wedding-selection {
 	--font-unique: "TT Livret Display", Georgia, serif;
-	--cb-ws-gold: #ab9371;
+	--cb-ws-gold: var(--color-bronze);
 	--cb-ws-ink: #231f20;
 	--cb-ws-muted: #848381;
 	--cb-ws-unit: 14px;

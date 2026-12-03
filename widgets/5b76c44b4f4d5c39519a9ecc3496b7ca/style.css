@@ -22,7 +22,7 @@
 	justify-content: center;
 	min-width: 0;
 	padding: 32px 16px 40px;
-	background: var(--color-bronze, #ab9371);
+	background: var(--color-bronze, var(--color-bronze));
 	color: #fff;
 	text-align: center;
 }

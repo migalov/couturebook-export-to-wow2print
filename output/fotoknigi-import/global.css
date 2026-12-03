@@ -7,7 +7,7 @@
   --color-crown-blue: #474b68;
   --color-mocha-mous-shade: #dac5b7;
   --color-vapor-blue: #c6c6c6;
-  --color-bronze: #ab9371;
+  --color-bronze: var(--color-bronze);
   --color-bronze-dark: #98825f;
   --color-white: #ffffff;
   --color-bright-white: #eef3fa;
