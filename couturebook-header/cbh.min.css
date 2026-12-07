@@ -11,3 +11,9 @@
 		min-height: 0;
 	}
 }
+
+@media (600px < width <= 1100px) {
+	html:has([data-cbh]), html[data-cbh-site] { --cbh-header-height: 120px; }
+	.cbh-top { height: 80px; }
+	.cbh-mobile-dock .cbh-dock-home { display: none; }
+}
