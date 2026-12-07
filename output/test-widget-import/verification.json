@@ -1,0 +1,631 @@
+{
+  "dom": {
+    "same": true,
+    "elements": 813,
+    "differences": []
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "widgets": 2,
+      "tabs": 9,
+      "products": 39,
+      "images": [
+        {
+          "src": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/53398831569b930abbb0e63.39219286.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/19784321769ce47b79c98e4.30238253.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/12572018766800d1da26b2d8.80530379.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/95909603769b930da0090d8.50355100.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "data": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "data": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/203844212469ce478a705f53.59682780.jpg",
+          "data": "test-widget-assets/203844212469ce478a705f53.59682780.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/6686632706800d33f5ef9e0.32257379.webp",
+          "data": "test-widget-assets/6686632706800d33f5ef9e0.32257379.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/23064235169ce483cc853e8.14747189.jpg",
+          "data": "test-widget-assets/23064235169ce483cc853e8.14747189.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18072747036800c4a76988d3.18659556.webp",
+          "data": "test-widget-assets/18072747036800c4a76988d3.18659556.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/129903343969f88a8e3669e6.27227271.jpg",
+          "data": "test-widget-assets/129903343969f88a8e3669e6.27227271.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/1885359046800d237b2f8e9.17053677.webp",
+          "data": "test-widget-assets/1885359046800d237b2f8e9.17053677.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/210222690969c283871dfbe1.27794138.jpg",
+          "data": "test-widget-assets/210222690969c283871dfbe1.27794138.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/10464688569ce43d7d36c24.23877319.jpg",
+          "data": "test-widget-assets/10464688569ce43d7d36c24.23877319.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/16770252016826f58c92e479.98018982.jpg",
+          "data": "test-widget-assets/16770252016826f58c92e479.98018982.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/148076834369c689ba3beba1.99338174.jpg",
+          "data": "test-widget-assets/148076834369c689ba3beba1.99338174.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/168599730869ce62c36f0478.25863941.jpg",
+          "data": "test-widget-assets/168599730869ce62c36f0478.25863941.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/10099572856980a9582b20e8.24071793.jpg",
+          "data": "test-widget-assets/10099572856980a9582b20e8.24071793.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "data": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "data": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/148634109369ce487861e3d8.89313486.jpg",
+          "data": "test-widget-assets/148634109369ce487861e3d8.89313486.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/2618475256800c4d4dbc7b3.82026084.webp",
+          "data": "test-widget-assets/2618475256800c4d4dbc7b3.82026084.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/51823218169c689b0dfb399.61818639.jpg",
+          "data": "test-widget-assets/51823218169c689b0dfb399.61818639.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/2314081269ce48507b1147.86189259.jpg",
+          "data": "test-widget-assets/2314081269ce48507b1147.86189259.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18499632836800c5a8128403.31336018.webp",
+          "data": "test-widget-assets/18499632836800c5a8128403.31336018.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/23064235169ce483cc853e8.14747189.jpg",
+          "data": "test-widget-assets/23064235169ce483cc853e8.14747189.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18072747036800c4a76988d3.18659556.webp",
+          "data": "test-widget-assets/18072747036800c4a76988d3.18659556.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/17843201496981db674e0410.21678995.webp",
+          "data": "test-widget-assets/17843201496981db674e0410.21678995.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/12660933266981db6a8b2ac0.92108934.webp",
+          "data": "test-widget-assets/12660933266981db6a8b2ac0.92108934.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/12399288716aed9ed2e89226.47472372.jpg",
+          "data": "test-widget-assets/12399288716aed9ed2e89226.47472372.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/3678071496aed9efbdcc937.80091140.jpg",
+          "data": "test-widget-assets/3678071496aed9efbdcc937.80091140.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "data": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "data": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/96898748569ce47ccb7ac05.32719375.jpg",
+          "data": "test-widget-assets/96898748569ce47ccb7ac05.32719375.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/3591177586800d266df84f5.45541107.webp",
+          "data": "test-widget-assets/3591177586800d266df84f5.45541107.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "data": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/168599730869ce62c36f0478.25863941.jpg",
+          "data": "test-widget-assets/168599730869ce62c36f0478.25863941.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/10099572856980a9582b20e8.24071793.jpg",
+          "data": "test-widget-assets/10099572856980a9582b20e8.24071793.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/84467312069ce4825930af7.50088306.jpg",
+          "data": "test-widget-assets/84467312069ce4825930af7.50088306.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/95569926800c48672d6f3.28433198.webp",
+          "data": "test-widget-assets/95569926800c48672d6f3.28433198.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/93758858069ccdf1ae86e33.41090698.jpg",
+          "data": "test-widget-assets/93758858069ccdf1ae86e33.41090698.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/94761615569ce449c090f18.69179629.jpg",
+          "data": "test-widget-assets/94761615569ce449c090f18.69179629.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/87310044169f88a4322b3b3.51793710.jpg",
+          "data": "test-widget-assets/87310044169f88a4322b3b3.51793710.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18966184386996d23ae523d4.77133772.jpg",
+          "data": "test-widget-assets/18966184386996d23ae523d4.77133772.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "data": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "data": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "data": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/203844212469ce478a705f53.59682780.jpg",
+          "data": "test-widget-assets/203844212469ce478a705f53.59682780.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/6686632706800d33f5ef9e0.32257379.webp",
+          "data": "test-widget-assets/6686632706800d33f5ef9e0.32257379.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/157357131669b93016439cb5.99139969.jpg",
+          "data": "test-widget-assets/157357131669b93016439cb5.99139969.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18636536169fc77a419d0d2.39874858.jpg",
+          "data": "test-widget-assets/18636536169fc77a419d0d2.39874858.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/44438121369fc77df9357b1.92656490.jpg",
+          "data": "test-widget-assets/44438121369fc77df9357b1.92656490.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "data": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/148634109369ce487861e3d8.89313486.jpg",
+          "data": "test-widget-assets/148634109369ce487861e3d8.89313486.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/2618475256800c4d4dbc7b3.82026084.webp",
+          "data": "test-widget-assets/2618475256800c4d4dbc7b3.82026084.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/51823218169c689b0dfb399.61818639.jpg",
+          "data": "test-widget-assets/51823218169c689b0dfb399.61818639.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/23493421969284f7b6eab21.69285963.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/120340982369284c5d20ab33.83806603.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/175325644767efdff6e929c1.83386844.jpg",
+          "data": null,
+          "loaded": true
+        }
+      ],
+      "height": 13285,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "scroll": 1000,
+      "widgets": 2,
+      "tabs": 9,
+      "products": 39,
+      "images": [
+        {
+          "src": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/53398831569b930abbb0e63.39219286.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/19784321769ce47b79c98e4.30238253.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/12572018766800d1da26b2d8.80530379.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/95909603769b930da0090d8.50355100.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "data": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "data": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/203844212469ce478a705f53.59682780.jpg",
+          "data": "test-widget-assets/203844212469ce478a705f53.59682780.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/6686632706800d33f5ef9e0.32257379.webp",
+          "data": "test-widget-assets/6686632706800d33f5ef9e0.32257379.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/23064235169ce483cc853e8.14747189.jpg",
+          "data": "test-widget-assets/23064235169ce483cc853e8.14747189.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18072747036800c4a76988d3.18659556.webp",
+          "data": "test-widget-assets/18072747036800c4a76988d3.18659556.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/129903343969f88a8e3669e6.27227271.jpg",
+          "data": "test-widget-assets/129903343969f88a8e3669e6.27227271.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/1885359046800d237b2f8e9.17053677.webp",
+          "data": "test-widget-assets/1885359046800d237b2f8e9.17053677.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/210222690969c283871dfbe1.27794138.jpg",
+          "data": "test-widget-assets/210222690969c283871dfbe1.27794138.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/10464688569ce43d7d36c24.23877319.jpg",
+          "data": "test-widget-assets/10464688569ce43d7d36c24.23877319.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/16770252016826f58c92e479.98018982.jpg",
+          "data": "test-widget-assets/16770252016826f58c92e479.98018982.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/148076834369c689ba3beba1.99338174.jpg",
+          "data": "test-widget-assets/148076834369c689ba3beba1.99338174.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/168599730869ce62c36f0478.25863941.jpg",
+          "data": "test-widget-assets/168599730869ce62c36f0478.25863941.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/10099572856980a9582b20e8.24071793.jpg",
+          "data": "test-widget-assets/10099572856980a9582b20e8.24071793.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "data": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "data": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/148634109369ce487861e3d8.89313486.jpg",
+          "data": "test-widget-assets/148634109369ce487861e3d8.89313486.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/2618475256800c4d4dbc7b3.82026084.webp",
+          "data": "test-widget-assets/2618475256800c4d4dbc7b3.82026084.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/51823218169c689b0dfb399.61818639.jpg",
+          "data": "test-widget-assets/51823218169c689b0dfb399.61818639.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/2314081269ce48507b1147.86189259.jpg",
+          "data": "test-widget-assets/2314081269ce48507b1147.86189259.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18499632836800c5a8128403.31336018.webp",
+          "data": "test-widget-assets/18499632836800c5a8128403.31336018.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/23064235169ce483cc853e8.14747189.jpg",
+          "data": "test-widget-assets/23064235169ce483cc853e8.14747189.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18072747036800c4a76988d3.18659556.webp",
+          "data": "test-widget-assets/18072747036800c4a76988d3.18659556.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/17843201496981db674e0410.21678995.webp",
+          "data": "test-widget-assets/17843201496981db674e0410.21678995.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/12660933266981db6a8b2ac0.92108934.webp",
+          "data": "test-widget-assets/12660933266981db6a8b2ac0.92108934.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/12399288716aed9ed2e89226.47472372.jpg",
+          "data": "test-widget-assets/12399288716aed9ed2e89226.47472372.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/3678071496aed9efbdcc937.80091140.jpg",
+          "data": "test-widget-assets/3678071496aed9efbdcc937.80091140.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "data": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "data": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/96898748569ce47ccb7ac05.32719375.jpg",
+          "data": "test-widget-assets/96898748569ce47ccb7ac05.32719375.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/3591177586800d266df84f5.45541107.webp",
+          "data": "test-widget-assets/3591177586800d266df84f5.45541107.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "data": "test-widget-assets/65076875169b9311731cd23.91062112.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/168599730869ce62c36f0478.25863941.jpg",
+          "data": "test-widget-assets/168599730869ce62c36f0478.25863941.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/10099572856980a9582b20e8.24071793.jpg",
+          "data": "test-widget-assets/10099572856980a9582b20e8.24071793.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/84467312069ce4825930af7.50088306.jpg",
+          "data": "test-widget-assets/84467312069ce4825930af7.50088306.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/95569926800c48672d6f3.28433198.webp",
+          "data": "test-widget-assets/95569926800c48672d6f3.28433198.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/93758858069ccdf1ae86e33.41090698.jpg",
+          "data": "test-widget-assets/93758858069ccdf1ae86e33.41090698.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/94761615569ce449c090f18.69179629.jpg",
+          "data": "test-widget-assets/94761615569ce449c090f18.69179629.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/87310044169f88a4322b3b3.51793710.jpg",
+          "data": "test-widget-assets/87310044169f88a4322b3b3.51793710.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18966184386996d23ae523d4.77133772.jpg",
+          "data": "test-widget-assets/18966184386996d23ae523d4.77133772.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "data": "test-widget-assets/151971814969f88a34bae241.56976237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "data": "test-widget-assets/7267617906800d328536ea5.13682971.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "data": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/203844212469ce478a705f53.59682780.jpg",
+          "data": "test-widget-assets/203844212469ce478a705f53.59682780.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/6686632706800d33f5ef9e0.32257379.webp",
+          "data": "test-widget-assets/6686632706800d33f5ef9e0.32257379.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/157357131669b93016439cb5.99139969.jpg",
+          "data": "test-widget-assets/157357131669b93016439cb5.99139969.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/18636536169fc77a419d0d2.39874858.jpg",
+          "data": "test-widget-assets/18636536169fc77a419d0d2.39874858.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/44438121369fc77df9357b1.92656490.jpg",
+          "data": "test-widget-assets/44438121369fc77df9357b1.92656490.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "data": "test-widget-assets/212411151669ccdeb8b9de42.57179846.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/148634109369ce487861e3d8.89313486.jpg",
+          "data": "test-widget-assets/148634109369ce487861e3d8.89313486.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/2618475256800c4d4dbc7b3.82026084.webp",
+          "data": "test-widget-assets/2618475256800c4d4dbc7b3.82026084.webp",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/51823218169c689b0dfb399.61818639.jpg",
+          "data": "test-widget-assets/51823218169c689b0dfb399.61818639.jpg",
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/23493421969284f7b6eab21.69285963.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/120340982369284c5d20ab33.83806603.jpg",
+          "data": null,
+          "loaded": true
+        },
+        {
+          "src": "test-widget-assets/175325644767efdff6e929c1.83386844.jpg",
+          "data": null,
+          "loaded": true
+        }
+      ],
+      "height": 9589,
+      "errors": []
+    }
+  ]
+}

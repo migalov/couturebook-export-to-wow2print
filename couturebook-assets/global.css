@@ -201,6 +201,7 @@ a:after,
   justify-content: flex-start !important;
 }
 .cb-button-link {
+  min-height: 44px;
   display: inline-flex;
   justify-content: center;
   align-items: center;

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "source": "https://couturebook.ru/empty",
+  "headerLinksMatchLive": true,
+  "footerLinksMatchLive": true,
+  "pages": 10,
+  "repeatBuildStable": true,
+  "desktopContacts": true,
+  "mobileMenu": true,
+  "homeMode": true,
+  "externalResourcesDisabledDuringBrowserCheck": true,
+  "errors": [],
+  "typographyScope": "Shared template, CMS header fragment, generated shell and shared dynamic scripts",
+  "typographyPassed": true,
+  "htmlFormattingPassed": true,
+  "existingPageContentSpacingIssues": {
+    "nbsp": [
+      "index.html",
+      "home-hero-widget.html",
+      "new-year.html",
+      "soberem-za-vas.html"
+    ],
+    "dashes": [
+      "new-year.html",
+      "soberem-za-vas.html"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+	"version": "7dd89cc3fb2d0b4c6b538c99e013f7bc",
+	"name": "Рекомендованная продукция",
+	"savedAt": "2026-12-04T11:28:02.603Z",
+	"assets": {
+		"css": "widgets/83bd55528f9c8cbc5cc77300e55a1772/versions/7dd89cc3fb2d0b4c6b538c99e013f7bc/style.ec3d0d79325676a024ea.css",
+		"js": "widgets/83bd55528f9c8cbc5cc77300e55a1772/versions/7dd89cc3fb2d0b4c6b538c99e013f7bc/script.ec3d0d79325676a024ea.js",
+		"html": "widgets/83bd55528f9c8cbc5cc77300e55a1772/versions/7dd89cc3fb2d0b4c6b538c99e013f7bc/widget.html"
+	}
+}

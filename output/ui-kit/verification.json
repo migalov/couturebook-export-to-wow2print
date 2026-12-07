@@ -1,311 +1,848 @@
-{
-  "viewports": [
-    {
-      "width": 320,
-      "scrollWidth": 320,
-      "h1": 1,
-      "icons": 5,
-      "lightFonts": [
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        }
-      ],
-      "brokenVisibleImages": []
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "h1Count": 1,
+    "types": {
+      ".uk-h1": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "36px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-h1-mobile": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "26px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-h3-mobile": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "17px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "16px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price--product": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "24px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price--total": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "29px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-rubric": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "14px",
+        "color": "rgb(152, 130, 95)",
+        "spacing": "2.52px"
+      },
+      ".uk-tag": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "10.5px",
+        "color": "rgb(152, 130, 95)",
+        "spacing": "1.68px"
+      },
+      ".uk-body": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "color": "rgb(132, 131, 129)",
+        "spacing": "normal"
+      },
+      ".uk-description": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "13px",
+        "color": "rgb(132, 131, 129)",
+        "spacing": "normal"
+      },
+      ".uk-button-type": {
+        "family": "Inter, sans-serif",
+        "weight": "500",
+        "size": "12.5px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      }
     },
-    {
-      "width": 390,
-      "scrollWidth": 390,
-      "h1": 1,
-      "icons": 5,
-      "lightFonts": [
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        }
-      ],
-      "brokenVisibleImages": []
-    },
-    {
-      "width": 768,
-      "scrollWidth": 768,
-      "h1": 1,
-      "icons": 5,
-      "lightFonts": [
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        }
-      ],
-      "brokenVisibleImages": []
-    },
-    {
-      "width": 1440,
-      "scrollWidth": 1440,
-      "h1": 1,
-      "icons": 5,
-      "lightFonts": [
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        }
-      ],
-      "brokenVisibleImages": []
-    },
-    {
-      "width": 1920,
-      "scrollWidth": 1920,
-      "h1": 1,
-      "icons": 5,
-      "lightFonts": [
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        },
-        {
-          "family": "\"TT Livret Display\", Georgia, serif",
-          "weight": "300"
-        }
-      ],
-      "brokenVisibleImages": []
-    }
-  ],
-  "interactions": {
-    "selections": 20,
-    "keyboard": true,
-    "grayColors": [
-      "rgb(242, 243, 243)",
-      "rgb(242, 243, 243)",
-      "rgb(242, 243, 243)"
+    "lightFonts": true,
+    "wrongFonts": [],
+    "fontLoaded": true,
+    "colors": [
+      "rgb(152, 130, 95)",
+      "rgb(171, 147, 113)",
+      "rgb(215, 217, 217)",
+      "rgb(242, 242, 243)",
+      "rgb(35, 31, 32)",
+      "rgb(255, 255, 255)",
+      "rgb(132, 131, 129)"
     ],
-    "quantity": true,
-    "form": true,
-    "copy": true,
-    "catalogControls": true
+    "lines": "48px",
+    "rubrics": {
+      "ink": "rgb(35, 31, 32)",
+      "white": "rgb(255, 255, 255)",
+      "background": "rgb(35, 31, 32)",
+      "whiteLine": "rgb(255, 255, 255)"
+    },
+    "forbiddenLetters": false,
+    "quotes": [
+      {
+        "textMatches": true,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(171, 147, 113)",
+        "image": "none",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(255, 255, 255)"
+      },
+      {
+        "textMatches": true,
+        "color": "rgb(35, 31, 32)",
+        "background": "rgb(242, 242, 243)",
+        "image": "none",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(35, 31, 32)"
+      },
+      {
+        "textMatches": true,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(32, 48, 38)",
+        "image": "url(\"http://preview.test/ui-kit-assets/new-year-tartan.jpg\")",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(255, 255, 255)"
+      }
+    ],
+    "fourSteps": [
+      {
+        "text": "Оставьте заявку Имя, телефон и пару слов о книге. Фото можно приложить ссылкой сразу или прислать позже 2 минуты",
+        "x": 48,
+        "y": 4509.421875,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "72px",
+        "columns": 1
+      },
+      {
+        "text": "Обсудите детали со специалистом Тему, коллекцию, формат и пожелания. После этого оплачиваете сборку макета в рабочие дни",
+        "x": 378.25,
+        "y": 4509.421875,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "72px",
+        "columns": 1
+      },
+      {
+        "text": "Утвердите макет Макет придет письмом. Два круга правок включены, на согласование — до 14 дней в среднем до 14 дней",
+        "x": 708.5,
+        "y": 4509.421875,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "72px",
+        "columns": 1
+      },
+      {
+        "text": "Получите фотокнигу Оплачиваете печать в личном кабинете и выбираете доставку по Москве или России от 5 дней",
+        "x": 1038.75,
+        "y": 4509.421875,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "72px",
+        "columns": 1
+      }
+    ],
+    "steps": {
+      "textsMatch": true,
+      "catalogLink": "catalog.html",
+      "backgrounds": [
+        "rgb(242, 242, 242)",
+        "rgb(242, 242, 242)",
+        "rgb(242, 242, 242)"
+      ],
+      "xPositions": [
+        24,
+        484.328125,
+        944.65625
+      ],
+      "yPositions": [
+        2374.671875,
+        2374.671875,
+        2374.671875
+      ],
+      "numbers": [
+        "01",
+        "02",
+        "03"
+      ]
+    },
+    "variants": [
+      {
+        "id": "gray",
+        "links": 0,
+        "background": "rgb(255, 255, 255)",
+        "cards": [
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 48,
+            "y": 2847.921875
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 492.328125,
+            "y": 2847.921875
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 936.65625,
+            "y": 2847.921875
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "gray-links",
+        "links": 3,
+        "background": "rgb(255, 255, 255)",
+        "cards": [
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 48,
+            "y": 3215.796875
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 492.328125,
+            "y": 3215.796875
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 936.65625,
+            "y": 3215.796875
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "white",
+        "links": 0,
+        "background": "rgb(242, 242, 242)",
+        "cards": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 48,
+            "y": 3645.671875
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 492.328125,
+            "y": 3645.671875
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 936.65625,
+            "y": 3645.671875
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "white-links",
+        "links": 3,
+        "background": "rgb(242, 242, 242)",
+        "cards": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 48,
+            "y": 4013.546875
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 492.328125,
+            "y": 4013.546875
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 936.65625,
+            "y": 4013.546875
+          }
+        ],
+        "contentMatches": true
+      }
+    ]
   },
-  "errors": [],
-  "localFailures": [],
-  "images": {
-    "count": 85,
-    "broken": []
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "h1Count": 1,
+    "types": {
+      ".uk-h1": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "26px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-h1-mobile": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "26px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-h3-mobile": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "17px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "16px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price--product": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "24px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price--total": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "29px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-rubric": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "14px",
+        "color": "rgb(152, 130, 95)",
+        "spacing": "2.52px"
+      },
+      ".uk-tag": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "10.5px",
+        "color": "rgb(152, 130, 95)",
+        "spacing": "1.68px"
+      },
+      ".uk-body": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "color": "rgb(132, 131, 129)",
+        "spacing": "normal"
+      },
+      ".uk-description": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "13px",
+        "color": "rgb(132, 131, 129)",
+        "spacing": "normal"
+      },
+      ".uk-button-type": {
+        "family": "Inter, sans-serif",
+        "weight": "500",
+        "size": "12.5px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      }
+    },
+    "lightFonts": true,
+    "wrongFonts": [],
+    "fontLoaded": true,
+    "colors": [
+      "rgb(152, 130, 95)",
+      "rgb(171, 147, 113)",
+      "rgb(215, 217, 217)",
+      "rgb(242, 242, 243)",
+      "rgb(35, 31, 32)",
+      "rgb(255, 255, 255)",
+      "rgb(132, 131, 129)"
+    ],
+    "lines": "48px",
+    "rubrics": {
+      "ink": "rgb(35, 31, 32)",
+      "white": "rgb(255, 255, 255)",
+      "background": "rgb(35, 31, 32)",
+      "whiteLine": "rgb(255, 255, 255)"
+    },
+    "forbiddenLetters": false,
+    "quotes": [
+      {
+        "textMatches": true,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(171, 147, 113)",
+        "image": "none",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(255, 255, 255)"
+      },
+      {
+        "textMatches": true,
+        "color": "rgb(35, 31, 32)",
+        "background": "rgb(242, 242, 243)",
+        "image": "none",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(35, 31, 32)"
+      },
+      {
+        "textMatches": true,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(32, 48, 38)",
+        "image": "url(\"http://preview.test/ui-kit-assets/new-year-tartan.jpg\")",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(255, 255, 255)"
+      }
+    ],
+    "fourSteps": [
+      {
+        "text": "Оставьте заявку Имя, телефон и пару слов о книге. Фото можно приложить ссылкой сразу или прислать позже 2 минуты",
+        "x": 36,
+        "y": 7352.890625,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "64px",
+        "columns": 2
+      },
+      {
+        "text": "Обсудите детали со специалистом Тему, коллекцию, формат и пожелания. После этого оплачиваете сборку макета в рабочие дни",
+        "x": 36,
+        "y": 7586.640625,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "64px",
+        "columns": 2
+      },
+      {
+        "text": "Утвердите макет Макет придет письмом. Два круга правок включены, на согласование — до 14 дней в среднем до 14 дней",
+        "x": 36,
+        "y": 7846.390625,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "64px",
+        "columns": 2
+      },
+      {
+        "text": "Получите фотокнигу Оплачиваете печать в личном кабинете и выбираете доставку по Москве или России от 5 дней",
+        "x": 36,
+        "y": 8080.140625,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "64px",
+        "columns": 2
+      }
+    ],
+    "steps": {
+      "textsMatch": true,
+      "catalogLink": "catalog.html",
+      "backgrounds": [
+        "rgb(242, 242, 242)",
+        "rgb(242, 242, 242)",
+        "rgb(242, 242, 242)"
+      ],
+      "xPositions": [
+        20,
+        20,
+        20
+      ],
+      "yPositions": [
+        3309.40625,
+        3487.203125,
+        3705.296875
+      ],
+      "numbers": [
+        "01",
+        "02",
+        "03"
+      ]
+    },
+    "variants": [
+      {
+        "id": "gray",
+        "links": 0,
+        "background": "rgb(255, 255, 255)",
+        "cards": [
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 4183.640625
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 4361.4375
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 4578.234375
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "gray-links",
+        "links": 3,
+        "background": "rgb(255, 255, 255)",
+        "cards": [
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 4878.40625
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 5102.703125
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 5366
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "white",
+        "links": 0,
+        "background": "rgb(242, 242, 242)",
+        "cards": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 5712.671875
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 5890.46875
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 6107.265625
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "white-links",
+        "links": 3,
+        "background": "rgb(242, 242, 242)",
+        "cards": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 6407.4375
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 6631.734375
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 6895.03125
+          }
+        ],
+        "contentMatches": true
+      }
+    ]
   },
-  "lightFontAudit": [],
-  "duplicateIds": [],
-  "stableBuild": true
-}
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "h1Count": 1,
+    "types": {
+      ".uk-h1": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "26px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-h1-mobile": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "26px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-h3-mobile": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "17px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "16px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price--product": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "24px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-price--total": {
+        "family": "\"TT Livret Display\", serif",
+        "weight": "300",
+        "size": "29px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      },
+      ".uk-rubric": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "14px",
+        "color": "rgb(152, 130, 95)",
+        "spacing": "2.52px"
+      },
+      ".uk-tag": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "10.5px",
+        "color": "rgb(152, 130, 95)",
+        "spacing": "1.68px"
+      },
+      ".uk-body": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "color": "rgb(132, 131, 129)",
+        "spacing": "normal"
+      },
+      ".uk-description": {
+        "family": "Inter, sans-serif",
+        "weight": "400",
+        "size": "13px",
+        "color": "rgb(132, 131, 129)",
+        "spacing": "normal"
+      },
+      ".uk-button-type": {
+        "family": "Inter, sans-serif",
+        "weight": "500",
+        "size": "12.5px",
+        "color": "rgb(35, 31, 32)",
+        "spacing": "normal"
+      }
+    },
+    "lightFonts": true,
+    "wrongFonts": [],
+    "fontLoaded": true,
+    "colors": [
+      "rgb(152, 130, 95)",
+      "rgb(171, 147, 113)",
+      "rgb(215, 217, 217)",
+      "rgb(242, 242, 243)",
+      "rgb(35, 31, 32)",
+      "rgb(255, 255, 255)",
+      "rgb(132, 131, 129)"
+    ],
+    "lines": "48px",
+    "rubrics": {
+      "ink": "rgb(35, 31, 32)",
+      "white": "rgb(255, 255, 255)",
+      "background": "rgb(35, 31, 32)",
+      "whiteLine": "rgb(255, 255, 255)"
+    },
+    "forbiddenLetters": false,
+    "quotes": [
+      {
+        "textMatches": true,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(171, 147, 113)",
+        "image": "none",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(255, 255, 255)"
+      },
+      {
+        "textMatches": true,
+        "color": "rgb(35, 31, 32)",
+        "background": "rgb(242, 242, 243)",
+        "image": "none",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(35, 31, 32)"
+      },
+      {
+        "textMatches": true,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(32, 48, 38)",
+        "image": "url(\"http://preview.test/ui-kit-assets/new-year-tartan.jpg\")",
+        "font": "\"TT Livret Display\", serif",
+        "rubric": "rgb(255, 255, 255)"
+      }
+    ],
+    "fourSteps": [
+      {
+        "text": "Оставьте заявку Имя, телефон и пару слов о книге. Фото можно приложить ссылкой сразу или прислать позже 2 минуты",
+        "x": 36,
+        "y": 8061.40625,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "64px",
+        "columns": 2
+      },
+      {
+        "text": "Обсудите детали со специалистом Тему, коллекцию, формат и пожелания. После этого оплачиваете сборку макета в рабочие дни",
+        "x": 36,
+        "y": 8390.15625,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "64px",
+        "columns": 2
+      },
+      {
+        "text": "Утвердите макет Макет придет письмом. Два круга правок включены, на согласование — до 14 дней в среднем до 14 дней",
+        "x": 36,
+        "y": 8763.65625,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "64px",
+        "columns": 2
+      },
+      {
+        "text": "Получите фотокнигу Оплачиваете печать в личном кабинете и выбираете доставку по Москве или России от 5 дней",
+        "x": 36,
+        "y": 9065.15625,
+        "numberFont": "\"TT Livret Display\", serif",
+        "numberSize": "64px",
+        "columns": 2
+      }
+    ],
+    "steps": {
+      "textsMatch": true,
+      "catalogLink": "catalog.html",
+      "backgrounds": [
+        "rgb(242, 242, 242)",
+        "rgb(242, 242, 242)",
+        "rgb(242, 242, 242)"
+      ],
+      "xPositions": [
+        20,
+        20,
+        20
+      ],
+      "yPositions": [
+        3680.9375,
+        3879.53125,
+        4117.125
+      ],
+      "numbers": [
+        "01",
+        "02",
+        "03"
+      ]
+    },
+    "variants": [
+      {
+        "id": "gray",
+        "links": 0,
+        "background": "rgb(255, 255, 255)",
+        "cards": [
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 4658.15625
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 4855.453125
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 5091.75
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "gray-links",
+        "links": 3,
+        "background": "rgb(255, 255, 255)",
+        "cards": [
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 5411.421875
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 5655.21875
+          },
+          {
+            "background": "rgb(242, 242, 242)",
+            "x": 36,
+            "y": 5938.015625
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "white",
+        "links": 0,
+        "background": "rgb(242, 242, 242)",
+        "cards": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 6304.1875
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 6501.484375
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 6737.78125
+          }
+        ],
+        "contentMatches": true
+      },
+      {
+        "id": "white-links",
+        "links": 3,
+        "background": "rgb(242, 242, 242)",
+        "cards": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 7057.453125
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 7301.25
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "x": 36,
+            "y": 7584.046875
+          }
+        ],
+        "contentMatches": true
+      }
+    ]
+  }
+]

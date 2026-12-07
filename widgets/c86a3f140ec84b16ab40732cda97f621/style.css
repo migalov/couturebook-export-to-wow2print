@@ -1,0 +1,108 @@
+.cb-community {
+	--cb-community-title: Inter, Arial, sans-serif;
+	--cb-community-sans: FontRegular, Arial, sans-serif;
+	width: 100%;
+	margin: 0 0 clamp(64px, calc(52px + 3.125vw), 96px);
+	padding: 0;
+	background: transparent;
+	color: #252321;
+	font: 400 16px/1.55 var(--cb-community-sans);
+	text-align: left;
+}
+.cb-community, .cb-community * { box-sizing: border-box; }
+.cb-community :is(h2, p, form) { margin: 0; padding: 0; }
+.cb-community .cb-community__grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: clamp(14px, 1.25vw, 24px);
+	width: 100%;
+}
+.cb-community .cb-community__card {
+	min-width: 0;
+	padding: clamp(35px, 3.4vw, 65px) clamp(18px, 1.75vw, 34px);
+	background: #fff;
+	color: #252321;
+	text-align: center;
+}
+.cb-community .cb-community__card h2 {
+	color: inherit;
+	font: 300 clamp(24px, 1.5vw, 30px)/1.24 var(--cb-community-title) !important;
+	letter-spacing: -.018em;
+	text-wrap: balance;
+}
+.cb-community .cb-community__card h2 + p { max-width: 600px; margin: 42px auto 0; }
+.cb-community .cb-community__kicker {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: clamp(12px, 1.8vw, 36px);
+	margin: 0 0 clamp(20px, 1.55vw, 30px);
+	color: #98825f;
+	font: 500 clamp(10px, .73vw, 14px)/1.45 var(--cb-community-sans);
+	letter-spacing: .17em;
+	text-transform: uppercase;
+}
+.cb-community .cb-community__kicker::before, .cb-community .cb-community__kicker::after {
+	content: "";
+	flex: 0 0 auto;
+	width: clamp(19px, 2.55vw, 49px);
+	height: 1px;
+	background: currentColor;
+	opacity: .45;
+}
+.cb-community .cb-community__social { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; }
+.cb-community .cb-community__social a { display: grid; place-items: center; width: 44px; height: 44px; font-size: 0; }
+.cb-community .cb-community__social a:hover { opacity: .7; }
+.cb-community .cb-community__social img { display: block; width: 24px; height: 24px; max-width: 100%; }
+.cb-community .cb-community__card--subscribe { background: #ac9574; color: #fff; }
+.cb-community .cb-community__card--subscribe .cb-community__kicker { color: inherit; }
+.cb-community .cb-community__row { display: grid; grid-template-columns: 1fr auto; gap: 14px; margin-top: 36px; }
+.cb-community .cb-community__email {
+	width: 100%;
+	min-width: 0;
+	min-height: 50px;
+	margin: 0;
+	padding: 12px 15px;
+	border: 1px solid transparent;
+	border-radius: 0;
+	background: #fff;
+	color: #252321;
+	font: 400 15px/1.4 var(--cb-community-sans);
+	box-shadow: none;
+}
+.cb-community .cb-community__email::placeholder { color: #6b6763; opacity: 1; }
+.cb-community .cb-community__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 52px;
+	margin: 0;
+	padding: 16px 26px;
+	border: 1px solid transparent;
+	border-radius: 0;
+	background: #262220;
+	color: #fff;
+	font: 400 clamp(13px, .9vw, 17px)/1.25 var(--cb-community-sans);
+	text-transform: uppercase;
+	text-align: center;
+	letter-spacing: .025em;
+	white-space: normal;
+	cursor: pointer;
+}
+.cb-community .cb-community__button:hover:not(:disabled) { filter: brightness(.94); }
+.cb-community .cb-community__button:disabled { opacity: .75; cursor: wait; }
+.cb-community .cb-community__status { margin-top: 12px; font-size: 14px; line-height: 1.5; }
+.cb-community .cb-community__status:empty { display: none; }
+.cb-community .cb-community__privacy { margin: 22px 0 10px; font-size: 13px; }
+.cb-community .cb-community__privacy a { color: inherit; font: inherit; text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
+.cb-community :is(a, button, input):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.cb-community .cb-community__email:focus { outline: 2px solid #860808; outline-offset: 1px; }
+.cb-community ::selection { background: #860808; color: #fff; }
+@media (max-width: 767px) {
+	.cb-community { font-size: 15px; }
+	.cb-community .cb-community__grid { grid-template-columns: minmax(0, 1fr); gap: 16px 0; }
+	.cb-community .cb-community__card h2 + p { margin-top: 24px; }
+	.cb-community .cb-community__row { grid-template-columns: minmax(0, 1fr); margin-top: 22px; }
+	.cb-community .cb-community__email { font-size: 16px; }
+	.cb-community .cb-community__button { min-height: 56px; }
+}

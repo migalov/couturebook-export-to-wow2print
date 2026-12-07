@@ -17,6 +17,12 @@ export function contentRange(html) {
     const classes = tag.match(/\bclass\s*=\s*(?:"([^"]*)"|'([^']*)')/i);
     const isContent = !closing && classes && (classes[1] ?? classes[2]).split(/\s+/).includes('content-html-source');
     if (isContent) {
+      // Imported CMS pages contain nested HEAD/FOOT content containers.
+      // Keep those intact inside the single outer page source.
+      if (start !== undefined && end === undefined) {
+        depth += 1;
+        continue;
+      }
       if (start !== undefined) throw new Error('Нужен ровно один блок content-html-source.');
       start = token.index;
       depth = 1;
@@ -107,7 +113,18 @@ async function expandWidgets(source) {
 export async function build(selected = []) {
   const template = await readFile(join(root, 'empty.html'), 'utf8');
   const settings = JSON.parse(await readFile(join(root, 'pages.json'), 'utf8'));
-  const sources = (await readdir(join(root, 'pages'))).filter(name => name.endsWith('.html')).sort();
+  const sourcePaths = new Map();
+  for (const dir of ['pages', 'pages/collections']) {
+    const files = await readdir(join(root, dir)).catch(error => {
+      if (error.code === 'ENOENT' && dir === 'pages/collections') return [];
+      throw error;
+    });
+    for (const name of files.filter(name => name.endsWith('.html')).sort()) {
+      if (sourcePaths.has(name)) throw new Error(`Повтор имени исходника: ${name}`);
+      sourcePaths.set(name, join(root, dir, name));
+    }
+  }
+  const sources = [...sourcePaths.keys()].sort();
   const names = selected.length ? selected.map(name => basename(name)) : sources;
   if (!names.length) throw new Error('В pages/ нет HTML-страниц.');
   // Validate every selected page before replacing any generated files.
@@ -115,7 +132,7 @@ export async function build(selected = []) {
   for (const name of names) {
     if (!sources.includes(name) || !settings[name]) throw new Error(`Нет исходника или настроек для ${name}.`);
     if (name === 'empty.html') throw new Error('Имя empty.html зарезервировано для шаблона.');
-    const source = await readFile(join(root, 'pages', name), 'utf8');
+    const source = await readFile(sourcePaths.get(name), 'utf8');
     results.push([name, render(template, await expandWidgets(source), settings[name])]);
   }
   for (const [name, html] of results) {
@@ -165,7 +182,7 @@ export async function watchPages(selected = []) {
       }
       if (!filename || ['empty.html', 'pages.json'].includes(String(filename))) schedule();
     }));
-    watchers.push(watch(join(root, 'pages'), (_, filename) => {
+    watchers.push(watch(join(root, 'pages'), { recursive: true }, (_, filename) => {
       if (!filename || String(filename).endsWith('.html')) schedule();
     }));
   } catch (error) {
@@ -176,7 +193,7 @@ export async function watchPages(selected = []) {
     console.error(`Ошибка наблюдения: ${error.message}`);
   }));
   await rebuild();
-  console.log('Автосборка включена: pages/*.html, pages.json, empty.html, build.mjs. Остановка: Ctrl+C.');
+  console.log('Автосборка включена: pages/*.html, pages/collections/*.html, pages.json, empty.html, build.mjs. Остановка: Ctrl+C.');
   return {
     async close() {
       closed = true;

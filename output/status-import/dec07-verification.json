@@ -1,0 +1,10 @@
+{
+  "source": "pages/collections/status.html",
+  "output": "status.html",
+  "nativeHTMLMatchesRemote": true,
+  "nativeSha256": "bfeb550dc492a060aa930d6f54b3b3b7ba00c17480822754cdce4221bfdfa13d",
+  "manualProductsPreserved": 80,
+  "manualJSONRemoved": true,
+  "mainCatalogJSONPreserved": true,
+  "h1Count": 1
+}

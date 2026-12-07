@@ -1,0 +1,1262 @@
+[
+  {
+    "width": 1440,
+    "html": "<div class=\"hm-seasonal hm-community-module\">\n\t\t\t\t\t<div class=\"ny-community ny-wrap\">\n\t\t\t\t\t\t<section class=\"ny-community-card\" aria-labelledby=\"ny-social-title\">\n\t\t\t\t\t\t\t<p class=\"ny-kicker\">Начните сейчас</p>\n\t\t\t\t\t\t\t<h2 id=\"ny-social-title\">Будьте в&nbsp;курсе трендов и&nbsp;событий</h2>\n\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\tЖдем вас в&nbsp;соцсетях: обзоры фотокниг, свежие коллекции, лучшие предложения от&nbsp;COUTURE BOOK\n\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t<div class=\"ny-social\">\n\t\t\t\t\t\t\t\t<a href=\"https://max.ru/id00131\"><img src=\"https://static0.wow2print.com/storage/1619/content/image/18576696536af728866cfcb2.06827421.svg\" width=\"24\" height=\"24\" alt=\"Max\" loading=\"lazy\" decoding=\"async\"></a>\n\t\t\t\t\t\t\t\t<a href=\"https://vk.com/couturebook\"><img src=\"https://static0.wow2print.com/storage/1619/content/image/12942391486af72888b92002.62783633.svg\" width=\"24\" height=\"24\" alt=\"ВКонтакте\" loading=\"lazy\" decoding=\"async\"></a>\n\t\t\t\t\t\t\t\t<a href=\"https://t.me/couturebooktg\"><img src=\"https://static0.wow2print.com/storage/1619/content/image/12839267246af72888697e30.16692063.svg\" width=\"24\" height=\"24\" alt=\"Telegram\" loading=\"lazy\" decoding=\"async\"></a>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</section>\n\t\t\t\t\t\t<section class=\"ny-community-card ny-community-card--subscribe\" aria-labelledby=\"ny-subscribe-title\">\n\t\t\t\t\t\t\t<p class=\"ny-kicker\">Подписка на&nbsp;рассылку</p>\n\t\t\t\t\t\t\t<h2 id=\"ny-subscribe-title\">5% на&nbsp;ваш первый фотопродукт</h2>\n\t\t\t\t\t\t\t<p>Подпишитесь на&nbsp;полезную рассылку. Начните создавать с&nbsp;привилегиями COUTURE BOOK</p>\n\t\t\t\t\t\t\t<form method=\"post\" action=\"https://h.integrations-hub.ru/wh/38/1lfvk4c/5dYMPKMhehSJQ50yJSAvElI7oeDcnM68UyJEpNMFFKA/\" data-ny-form=\"newsletter\" id=\"home-subscribe\">\n\t\t\t\t\t\t\t\t<div class=\"ny-subscribe-row\">\n\t\t\t\t\t\t\t\t\t<input class=\"ny-email\" type=\"email\" name=\"email\" autocomplete=\"email\" placeholder=\"ivanov@example.com\" aria-label=\"Электронная почта для&nbsp;подписки\" required=\"\" id=\"home-email\" style=\"\">\n\t\t\t\t\t\t\t\t\t<button class=\"ny-button ny-button--dark\" type=\"submit\">Подписаться</button>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<p class=\"ny-form-status hm-form-status\" role=\"status\" data-ny-status=\"\"></p>\n\t\t\t\t\t\t\t\t<p class=\"ny-privacy\">\n\t\t\t\t\t\t\t\t\tНажимая на&nbsp;кнопку «Подписаться», вы&nbsp;соглашаетесь с&nbsp;нашей\n\t\t\t\t\t\t\t\t\t<a href=\"https://couturebook.ru/agreement\">политикой&nbsp;конфиденциальности</a>\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</form>\n\t\t\t\t\t\t</section>\n\t\t\t\t\t</div>\n\t\t\t\t</div>",
+    "elements": [
+      {
+        "tag": "DIV",
+        "cls": "hm-seasonal hm-community-module",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "1392px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 1392,
+          "height": 396.9375
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "ny-community ny-wrap",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 96px",
+          "gap": "18px",
+          "gridTemplateColumns": "687px 687px",
+          "width": "1392px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 1392,
+          "height": 396.9375
+        }
+      },
+      {
+        "tag": "SECTION",
+        "cls": "ny-community-card",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "padding": "48.96px 25.2px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "687px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 687,
+          "height": 396.9375
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "ny-kicker",
+        "text": "Начните сейчас",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "10.512px",
+          "fontWeight": "500",
+          "lineHeight": "15.2424px",
+          "letterSpacing": "1.78704px",
+          "color": "rgb(152, 130, 95)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 22.32px",
+          "gap": "25.92px",
+          "gridTemplateColumns": "none",
+          "width": "636.625px",
+          "minHeight": "0px",
+          "border": "0px none rgb(152, 130, 95)",
+          "textTransform": "uppercase"
+        },
+        "rect": {
+          "width": 636.625,
+          "height": 15.234375
+        }
+      },
+      {
+        "tag": "H2",
+        "cls": "",
+        "text": "Будьте в курсе трендов и событий",
+        "style": {
+          "fontFamily": "Inter, Arial, sans-serif",
+          "fontSize": "24px",
+          "fontWeight": "300",
+          "lineHeight": "29.76px",
+          "letterSpacing": "-0.432px",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "636.625px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 636.625,
+          "height": 29.75
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "text": "Ждем вас в соцсетях: обзоры фотокниг, свежие коллекции, лучшие предложения от COUTURE BOOK",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "42px 18.3125px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "600px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 600,
+          "height": 49.59375
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "ny-social",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "22px 0px 0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "width": "636.625px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 636.625,
+          "height": 44
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "44px",
+          "width": "44px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "24px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "44px",
+          "width": "44px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "24px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "44px",
+          "width": "44px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "24px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      {
+        "tag": "SECTION",
+        "cls": "ny-community-card ny-community-card--subscribe",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(172, 149, 116)",
+          "padding": "48.96px 25.2px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "687px",
+          "minHeight": "auto",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 687,
+          "height": 396.9375
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "ny-kicker",
+        "text": "Подписка на рассылку",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "10.512px",
+          "fontWeight": "500",
+          "lineHeight": "15.2424px",
+          "letterSpacing": "1.78704px",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 22.32px",
+          "gap": "25.92px",
+          "gridTemplateColumns": "none",
+          "width": "636.625px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "uppercase"
+        },
+        "rect": {
+          "width": 636.625,
+          "height": 15.234375
+        }
+      },
+      {
+        "tag": "H2",
+        "cls": "",
+        "text": "5% на ваш первый фотопродукт",
+        "style": {
+          "fontFamily": "Inter, Arial, sans-serif",
+          "fontSize": "24px",
+          "fontWeight": "300",
+          "lineHeight": "29.76px",
+          "letterSpacing": "-0.432px",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "636.625px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 636.625,
+          "height": 29.75
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "text": "Подпишитесь на полезную рассылку. Начните создавать с привилегиями COUTURE BOOK",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "42px 18.3125px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "600px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 600,
+          "height": 49.59375
+        }
+      },
+      {
+        "tag": "FORM",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "636.625px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 636.625,
+          "height": 94.140625
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "ny-subscribe-row",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24.8px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "36px 0px 0px",
+          "gap": "14px",
+          "gridTemplateColumns": "464.688px 157.938px",
+          "width": "636.625px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 636.625,
+          "height": 52
+        }
+      },
+      {
+        "tag": "INPUT",
+        "cls": "ny-email",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "21px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "padding": "12px 15px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "464.688px",
+          "minHeight": "50px",
+          "border": "1px solid rgba(0, 0, 0, 0)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 464.6875,
+          "height": 52
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "ny-button ny-button--dark",
+        "text": "Подписаться",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "16.25px",
+          "letterSpacing": "0.325px",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(38, 34, 32)",
+          "padding": "16px 26px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "157.938px",
+          "minHeight": "52px",
+          "border": "1px solid rgba(0, 0, 0, 0)",
+          "textTransform": "uppercase"
+        },
+        "rect": {
+          "width": 157.9375,
+          "height": 52
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "ny-form-status hm-form-status",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "21px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "12px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "auto",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "ny-privacy",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "20.15px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "22px 0px 10px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "636.625px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 636.625,
+          "height": 20.140625
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "политикой конфиденциальности",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "20.15px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "auto",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 207.953125,
+          "height": 16
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "html": "<div class=\"hm-seasonal hm-community-module\">\n\t\t\t\t\t<div class=\"ny-community ny-wrap\">\n\t\t\t\t\t\t<section class=\"ny-community-card\" aria-labelledby=\"ny-social-title\">\n\t\t\t\t\t\t\t<p class=\"ny-kicker\">Начните сейчас</p>\n\t\t\t\t\t\t\t<h2 id=\"ny-social-title\">Будьте в&nbsp;курсе трендов и&nbsp;событий</h2>\n\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\tЖдем вас в&nbsp;соцсетях: обзоры фотокниг, свежие коллекции, лучшие предложения от&nbsp;COUTURE BOOK\n\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t<div class=\"ny-social\">\n\t\t\t\t\t\t\t\t<a href=\"https://max.ru/id00131\"><img src=\"https://static0.wow2print.com/storage/1619/content/image/18576696536af728866cfcb2.06827421.svg\" width=\"24\" height=\"24\" alt=\"Max\" loading=\"lazy\" decoding=\"async\"></a>\n\t\t\t\t\t\t\t\t<a href=\"https://vk.com/couturebook\"><img src=\"https://static0.wow2print.com/storage/1619/content/image/12942391486af72888b92002.62783633.svg\" width=\"24\" height=\"24\" alt=\"ВКонтакте\" loading=\"lazy\" decoding=\"async\"></a>\n\t\t\t\t\t\t\t\t<a href=\"https://t.me/couturebooktg\"><img src=\"https://static0.wow2print.com/storage/1619/content/image/12839267246af72888697e30.16692063.svg\" width=\"24\" height=\"24\" alt=\"Telegram\" loading=\"lazy\" decoding=\"async\"></a>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</section>\n\t\t\t\t\t\t<section class=\"ny-community-card ny-community-card--subscribe\" aria-labelledby=\"ny-subscribe-title\">\n\t\t\t\t\t\t\t<p class=\"ny-kicker\">Подписка на&nbsp;рассылку</p>\n\t\t\t\t\t\t\t<h2 id=\"ny-subscribe-title\">5% на&nbsp;ваш первый фотопродукт</h2>\n\t\t\t\t\t\t\t<p>Подпишитесь на&nbsp;полезную рассылку. Начните создавать с&nbsp;привилегиями COUTURE BOOK</p>\n\t\t\t\t\t\t\t<form method=\"post\" action=\"https://h.integrations-hub.ru/wh/38/1lfvk4c/5dYMPKMhehSJQ50yJSAvElI7oeDcnM68UyJEpNMFFKA/\" data-ny-form=\"newsletter\" id=\"home-subscribe\">\n\t\t\t\t\t\t\t\t<div class=\"ny-subscribe-row\">\n\t\t\t\t\t\t\t\t\t<input class=\"ny-email\" type=\"email\" name=\"email\" autocomplete=\"email\" placeholder=\"ivanov@example.com\" aria-label=\"Электронная почта для&nbsp;подписки\" required=\"\" id=\"home-email\" style=\"\">\n\t\t\t\t\t\t\t\t\t<button class=\"ny-button ny-button--dark\" type=\"submit\">Подписаться</button>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<p class=\"ny-form-status hm-form-status\" role=\"status\" data-ny-status=\"\"></p>\n\t\t\t\t\t\t\t\t<p class=\"ny-privacy\">\n\t\t\t\t\t\t\t\t\tНажимая на&nbsp;кнопку «Подписаться», вы&nbsp;соглашаетесь с&nbsp;нашей\n\t\t\t\t\t\t\t\t\t<a href=\"https://couturebook.ru/agreement\">политикой&nbsp;конфиденциальности</a>\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</form>\n\t\t\t\t\t\t</section>\n\t\t\t\t\t</div>\n\t\t\t\t</div>",
+    "elements": [
+      {
+        "tag": "DIV",
+        "cls": "hm-seasonal hm-community-module",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "358px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 358,
+          "height": 831.921875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "ny-community ny-wrap",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 64.1875px",
+          "gap": "16px 0px",
+          "gridTemplateColumns": "358px",
+          "width": "358px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 358,
+          "height": 831.921875
+        }
+      },
+      {
+        "tag": "SECTION",
+        "cls": "ny-community-card",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "padding": "35px 18px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "358px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 358,
+          "height": 323.75
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "ny-kicker",
+        "text": "Начните сейчас",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "10px",
+          "fontWeight": "500",
+          "lineHeight": "14.5px",
+          "letterSpacing": "1.7px",
+          "color": "rgb(152, 130, 95)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 20px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(152, 130, 95)",
+          "textTransform": "uppercase"
+        },
+        "rect": {
+          "width": 322,
+          "height": 14.5
+        }
+      },
+      {
+        "tag": "H2",
+        "cls": "",
+        "text": "Будьте в курсе трендов и событий",
+        "style": {
+          "fontFamily": "Inter, Arial, sans-serif",
+          "fontSize": "24px",
+          "fontWeight": "300",
+          "lineHeight": "29.76px",
+          "letterSpacing": "-0.432px",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 59.5
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "text": "Ждем вас в соцсетях: обзоры фотокниг, свежие коллекции, лучшие предложения от COUTURE BOOK",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "24px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 69.75
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "ny-social",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "22px 0px 0px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 44
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "44px",
+          "width": "44px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "24px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "44px",
+          "width": "44px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "24px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "44px",
+          "width": "44px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "0px",
+          "fontWeight": "400",
+          "lineHeight": "0px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "24px",
+          "minHeight": "auto",
+          "border": "0px none rgb(37, 35, 33)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 24,
+          "height": 24
+        }
+      },
+      {
+        "tag": "SECTION",
+        "cls": "ny-community-card ny-community-card--subscribe",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(172, 149, 116)",
+          "padding": "35px 18px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "358px",
+          "minHeight": "auto",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 358,
+          "height": 492.171875
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "ny-kicker",
+        "text": "Подписка на рассылку",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "10px",
+          "fontWeight": "500",
+          "lineHeight": "14.5px",
+          "letterSpacing": "1.7px",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 20px",
+          "gap": "12px",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "uppercase"
+        },
+        "rect": {
+          "width": 322,
+          "height": 14.5
+        }
+      },
+      {
+        "tag": "H2",
+        "cls": "",
+        "text": "5% на ваш первый фотопродукт",
+        "style": {
+          "fontFamily": "Inter, Arial, sans-serif",
+          "fontSize": "24px",
+          "fontWeight": "300",
+          "lineHeight": "29.76px",
+          "letterSpacing": "-0.432px",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 59.5
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "text": "Подпишитесь на полезную рассылку. Начните создавать с привилегиями COUTURE BOOK",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "24px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 69.75
+        }
+      },
+      {
+        "tag": "FORM",
+        "cls": "",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 202.421875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "ny-subscribe-row",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "23.25px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "22px 0px 0px",
+          "gap": "14px",
+          "gridTemplateColumns": "322px",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 120
+        }
+      },
+      {
+        "tag": "INPUT",
+        "cls": "ny-email",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "22.4px",
+          "letterSpacing": "normal",
+          "color": "rgb(37, 35, 33)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "padding": "12px 15px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "50px",
+          "border": "1px solid rgba(0, 0, 0, 0)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 50
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "ny-button ny-button--dark",
+        "text": "Подписаться",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "16.25px",
+          "letterSpacing": "0.325px",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(38, 34, 32)",
+          "padding": "16px 26px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "56px",
+          "border": "1px solid rgba(0, 0, 0, 0)",
+          "textTransform": "uppercase"
+        },
+        "rect": {
+          "width": 322,
+          "height": 56
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "ny-form-status hm-form-status",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "21px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "12px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "auto",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "ny-privacy",
+        "text": "",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "20.15px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "22px 0px 10px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "322px",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 322,
+          "height": 60.421875
+        }
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "политикой конфиденциальности",
+        "style": {
+          "fontFamily": "FontRegular, Arial, sans-serif",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "20.15px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "width": "auto",
+          "minHeight": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "textTransform": "none"
+        },
+        "rect": {
+          "width": 207.953125,
+          "height": 16
+        }
+      }
+    ]
+  }
+]

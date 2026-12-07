@@ -1,0 +1,10 @@
+{
+	"version": "249803b3efd59dfd6a3d73519c803f85",
+	"name": "Сообщество и рассылка Couture Book",
+	"savedAt": "2026-12-04T09:16:05.930Z",
+	"assets": {
+		"css": "widgets/fd3eb6b0988042e44bb608725c44b501/versions/249803b3efd59dfd6a3d73519c803f85/style.cd0980060112ac17b311.css",
+		"js": "widgets/fd3eb6b0988042e44bb608725c44b501/versions/249803b3efd59dfd6a3d73519c803f85/script.26dd3250455dafaab3f7.js",
+		"html": "widgets/fd3eb6b0988042e44bb608725c44b501/versions/249803b3efd59dfd6a3d73519c803f85/widget.html"
+	}
+}

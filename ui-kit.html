@@ -16,7 +16,6 @@
 		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet" />
 		<link fetchpriority="high" href="https://couturebook.ru/css/header.css" rel="stylesheet" />
 		<link fetchpriority="high" href="https://couturebook.ru/splide.min.css" rel="stylesheet" />
-		<link fetchpriority="high" href="https://couturebook.ru/css/catalog-page.css" rel="stylesheet" />
 		<link href="couturebook-assets/icomoon.css" rel="stylesheet" type="text/css" />
 		<link href="https://couturebook.ru/css/5.1.5.82/a48e1781180064f8322ef18e7ff3ce46.css" rel="stylesheet" type="text/css" />
 		<style>
@@ -55,7 +54,7 @@
 			:root {
 				--color-white: #fff;
 				--color-black: #231f20;
-				--color-brown: var(--color-bronze);
+				--color-brown: #ab9371;
 				--color-gray-4: #f2f3f3;
 				--color-gray-5: #848381;
 				--global-gap: clamp(1rem, 0.8494rem + 0.6426vw, 1.5rem);
@@ -1193,7 +1192,7 @@
 		  ]
 		}
 		</script>
-		<meta name="description" content="Библиотека интерфейса Couture Book: стили, компоненты и фирменные блоки.">
+		<meta name="description" content="Типографика и цвета Couture Book.">
 		<meta name="robots" content="noindex, nofollow">
 	</head>
 	<body>
@@ -1201,12 +1200,6 @@
 		<header class="cbh" data-cbh>
 			<div class="cbh-preheader">
 				<div class="cbh-preheader-left">
-					<div class="cbh-city">
-						<div class="change-city-location cb-city-trigger" role="button" tabindex="0" aria-label="Выбрать город" aria-haspopup="dialog" aria-controls="cb-city-dialog">
-							<i class="w2p-icon-pin2 w2p-size-20" aria-hidden="true"></i>
-							<span class="city-location-name" title="">Выбрать город</span>
-						</div>
-					</div>
 					<details class="cbh-precontacts">
 						<summary aria-label="Телефон поддержки">
 							<svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -1263,6 +1256,7 @@
 							<a href="https://couturebook.ru/report-defect">Если вы столкнулись с браком</a>
 							<a href="https://couturebook.ru/fotokniga-za-vas">Поможем собрать фотокнигу</a>
 							<a href="https://couturebook.ru/prepletnie/cover_material">Материалы для обложек книг</a>
+							<a href="https://couturebook.ru/how-to-store-photobooks">Как хранить фотокниги</a>
 							<a href="https://couturebook.ru/book-construction">Как устроены книги</a>
 							<a href="https://couturebook.ru/kak-zagruzit-foto-v-oblachnyy-servis-yandeks-disk">Как загрузить фото на Яндекс.Диск</a>
 						</div>
@@ -1401,10 +1395,10 @@
 									<p>Идеи фотокниг</p>
 									<ul>
 										<li><a href="https://couturebook.ru/happy-new-year">Новый год</a></li>
-										<li><a href="https://couturebook.ru/boot-of-travel">Путешествия</a></li>
-										<li><a href="https://couturebook.ru/family-book">Семья</a></li>
+										<li><a href="https://couturebook.ru/travel">Путешествия</a></li>
+										<li><a href="https://couturebook.ru/family">Семья</a></li>
 										<li><a href="https://couturebook.ru/forher">Для нее</a></li>
-										<li><a href="https://couturebook.ru/lovestorybook">Про любовь</a></li>
+										<li><a href="https://couturebook.ru/love">Про любовь</a></li>
 										<li><a href="https://couturebook.ru/svadba">Свадьба</a></li>
 										<li><a href="https://couturebook.ru/pregnancy">Беременность</a></li>
 										<li><a href="https://couturebook.ru/kids">Детство</a></li>
@@ -1414,7 +1408,6 @@
 								<div class="cbh-group">
 									<p>Коллекции</p>
 									<ul>
-										<li><a href="https://couturebook.ru/kollekcii">Коллекции</a></li>
 										<li><a href="https://couturebook.ru/heritage-collection">Коллекция Heritage</a></li>
 										<li><a href="https://couturebook.ru/kollekciya-klassika">Коллекция Classic</a></li>
 										<li><a href="https://couturebook.ru/kollekciya-light">Коллекция Light</a></li>
@@ -1563,6 +1556,7 @@
 										<li><a href="https://couturebook.ru/fotokniga-za-vas">Поможем собрать фотокнигу</a></li>
 										<li><a href="https://couturebook.ru/prepletnie/cover_material">Материалы для обложек книг</a></li>
 										<li><a href="https://couturebook.ru/book-construction">Как устроены книги</a></li>
+										<li><a href="https://couturebook.ru/how-to-store-photobooks">Как устроены книги</a></li>
 										<li>
 											<a href="https://couturebook.ru/kak-zagruzit-foto-v-oblachnyy-servis-yandeks-disk">Как загрузить фото на Яндекс.Диск</a>
 										</li>
@@ -1717,1401 +1711,355 @@
 			</div>
 
 			<div class="container page-full-container">
-				<div class="content-html-source cb-ui-kit">
-					<link rel="stylesheet" href="ui-kit-tokens.css" />
-					<link rel="stylesheet" href="home.css" />
-					<link rel="stylesheet" href="home-shared.css" />
-					<link rel="stylesheet" href="home-sections.css" />
-					<link rel="stylesheet" href="ui-kit-project.css" />
-					<link rel="stylesheet" href="fotoknigi.css" />
-					<link rel="stylesheet" href="ui-kit.css" />
-					<script src="ui-kit.js" defer></script>
-					<div class="uk-wrap">
-						<header class="uk-intro">
-							<p class="uk-eyebrow">COUTURE BOOK / Библиотека интерфейса</p>
-							<h1>UI‑kit</h1>
-							<p class="uk-lead">Все, из чего складывается<br /><em>наша история.</em></p>
-							<p class="uk-intro-note">
-								Компоненты готовых страниц, единые стили и дополнения из макетов. Живые примеры с исходным HTML.
-							</p>
-							<div class="uk-legend"><span>Из проекта</span><span>Дополнено из PDF</span></div>
-						</header>
+				<div class="content-html-source uk-page">
+					<link rel="stylesheet" href="ui-kit-tokens.css">
+					<link rel="stylesheet" href="ui-kit.css">
+					<link rel="stylesheet" href="ui-kit-native-cards.css">
+					<script src="ui-kit-native-cards.js" defer></script>
+					<header class="uk-header">
+						<h1 class="uk-title">UI‑kit Couture Book</h1>
 						<nav class="uk-nav" aria-label="Разделы UI‑kit">
-							<a href="#colors">Цвета</a>
-							<a href="#type">Типографика</a>
-							<a href="#layout">Сетка</a>
-							<a href="#buttons">Кнопки</a>
-							<a href="#cards">Карточки</a>
-							<a href="#filters">Фильтры</a>
-							<a href="#forms">Формы</a>
-							<a href="#icons">Иконки</a>
-							<a href="#blocks">Блоки</a>
-							<a href="#patterns">Паттерны</a>
-							<a href="#sources">Источники</a>
+							<a href="#uk-typography">Типографика</a>
+							<a href="#uk-colors">Цвета</a>
+							<a href="#uk-steps">Блоки с числами</a>
+							<a href="#uk-step-variants">Варианты блоков</a>
+							<a href="#uk-four-steps">Четыре шага</a>
+							<a href="#uk-quotes">Цитата</a>
+							<a href="#uk-native-cards">Карточка продукта</a>
 						</nav>
-						<section class="uk-section" id="colors">
-							<header class="uk-section-head">
-								<span class="uk-number">01</span>
-								<div>
-									<h2>Цвета</h2>
-									<p class="uk-source">
-										Проект: <code>empty.html</code>, <code>home.css</code> · Дополнение: <code>styles.pdf</code>
-									</p>
-								</div>
-							</header>
-							<div class="uk-palette">
-								<article class="uk-swatch">
-									<div style="background:#AB9371" aria-hidden="true"></div>
-									<h3>Бронза</h3>
-									<code>#AB9371</code><code>--color-bronze</code>
-									<p>Кнопки, акцентные фоны</p>
-								</article>
-								<article class="uk-swatch">
-									<div style="background:#98825F" aria-hidden="true"></div>
-									<h3>Темная бронза</h3>
-									<code>#98825F</code><code>--color-bronze-dark</code>
-									<p>Рубрики, иконки, подписи</p>
-								</article>
-								<article class="uk-swatch">
-									<div style="background:#231F20" aria-hidden="true"></div>
-									<h3>Чернильный</h3>
-									<code>#231F20</code><code>--color-black</code>
-									<p>Заголовки, темные кнопки</p>
-								</article>
-								<article class="uk-swatch">
-									<div style="background:#848381" aria-hidden="true"></div>
-									<h3>Текст</h3>
-									<code>#848381</code><code>--color-gray-5</code>
-									<p>Второстепенные тексты</p>
-								</article>
-								<article class="uk-swatch">
-									<div style="background:#D7D8D9" aria-hidden="true"></div>
-									<h3>Серый</h3>
-									<code>#D7D8D9</code><code>--color-gray-3</code>
-									<p>Плашки и разделители</p>
-								</article>
-								<article class="uk-swatch">
-									<div style="background:#F2F3F3" aria-hidden="true"></div>
-									<h3>Фоновый</h3>
-									<code>#F2F3F3</code><code>--color-gray-4</code>
-									<p>Фон карточек и секций</p>
-								</article>
-								<article class="uk-swatch">
-									<div style="background:#FFFFFF" aria-hidden="true"></div>
-									<h3>Белый</h3>
-									<code>#FFFFFF</code><code>--color-white</code>
-									<p>Карточки и белые секции</p>
-								</article>
+					</header>
+					<section class="uk-section" id="uk-typography" aria-labelledby="uk-type-title">
+						<h2 id="uk-type-title">Типографика</h2>
+						<dl class="uk-type-list">
+							<div class="uk-type-row">
+								<dt>H1 с акцентом курсивом · TT Livret Display Light, 36 px; на мобильном 26 px</dt>
+								<dd class="uk-h1">Фотокниги как <em>искусство</em></dd>
 							</div>
-							<p class="uk-note">
-								Белый текст на бронзе используется в существующих компонентах. Для мелких подписей на белом фоне предусмотрена
-								темная бронза; параметры контраста унаследованы от проекта.
-							</p>
-						</section>
-						<section class="uk-section" id="type">
-							<header class="uk-section-head">
-								<span class="uk-number">02</span>
-								<div>
-									<h2>Типографика</h2>
-									<p class="uk-source">
-										Проект: локальные файлы Livret и Inter, главная и каталог · Размеры дополнительных образцов:
-										<code>styles.pdf</code>
-									</p>
-								</div>
-							</header>
-							<div class="uk-type-list">
-								<div>
-									<p class="uk-label">TT Livret Display · Light 300 / Italic</p>
-									<p class="uk-display">Фотокниги как <em>искусство</em></p>
-								</div>
-								<div>
-									<p class="uk-label">Livret · 36 / 26 px</p>
-									<h3 class="uk-type-heading">Каждой истории своя фотокнига</h3>
-								</div>
-								<div>
-									<p class="uk-label">Livret · 26 px / название карточки</p>
-									<p class="uk-type-card">Lifestyle Burgundy</p>
-								</div>
-								<div>
-									<p class="uk-label">Livret · 18 px / цена</p>
-									<p class="uk-type-price">от 3 990 ₽</p>
-								</div>
-								<div>
-									<p class="uk-label">Inter · 12 px / рубрика</p>
-									<p class="uk-type-kicker">Клиенты выбирают</p>
-								</div>
-								<div>
-									<p class="uk-label">Inter · 16 px / основной текст</p>
-									<p class="uk-type-body">Ваши снимки, бережно оформленные в стильную книгу</p>
-								</div>
-								<div>
-									<p class="uk-label">Inter · 13 px / описание</p>
-									<p class="uk-type-caption">Фотокнига в мягкой фотообложке</p>
-								</div>
+							<div class="uk-type-row">
+								<dt>H1 мобильный, название в карточке · TT Livret Display Light, 26 px</dt>
+								<dd class="uk-h1-mobile">Lifestyle Burgundy</dd>
 							</div>
-							<p class="uk-note">
-								При весе 300 используется <code>var(--font-unique)</code>, Livret. Все новые подписи и тексты проходят
-								типографическую проверку проекта.
-							</p>
-						</section>
-						<section class="uk-section" id="layout">
-							<header class="uk-section-head">
-								<span class="uk-number">03</span>
-								<div>
-									<h2>Сетка и ритм</h2>
-									<p class="uk-source">
-										Проект: <code>home.css</code>, <code>home-sections.css</code> · Дополнительные ориентиры:
-										<code>styles.pdf</code>
-									</p>
-								</div>
-							</header>
-							<div class="uk-layout-grid">
-								<div>
-									<p class="uk-label">Десктоп</p>
-									<p class="uk-big-value">1620 <small>px</small></p>
-									<p>Максимальная ширина контента. Четыре товарные карточки, интервал 24 px, секции 96 px.</p>
-								</div>
-								<div>
-									<p class="uk-label">Мобильная версия</p>
-									<p class="uk-big-value">16 <small>px</small></p>
-									<p>Поля страницы. Две карточки в строке, интервал 16 px. Секции от 56 px.</p>
-								</div>
-								<div>
-									<p class="uk-label">Макет PDF / 1920 px</p>
-									<p class="uk-big-value">150 <small>px</small></p>
-									<p>Поля при ширине контента 1620 px. Заголовок → контент: 48 px. Две части белой секции: 120 px.</p>
-								</div>
+							<div class="uk-type-row">
+								<dt>H3 мобильной карточки · TT Livret Display Light, 17 px</dt>
+								<dd class="uk-h3-mobile">Graphite</dd>
 							</div>
-							<div class="uk-rhythm" aria-label="Шкала отступов">
-								<div><span style="width:8px"></span><code>8 px</code></div>
-								<div><span style="width:16px"></span><code>16 px</code></div>
-								<div><span style="width:24px"></span><code>24 px</code></div>
-								<div><span style="width:48px"></span><code>48 px</code></div>
-								<div><span style="width:56px"></span><code>56 px</code></div>
-								<div><span style="width:96px"></span><code>96 px</code></div>
-								<div><span style="width:120px"></span><code>120 px</code></div>
+							<div class="uk-type-row">
+								<dt>Цена · TT Livret Display Light: 16 px в карточке, 24 px в шапке товара, 29 px в «Итого»</dt>
+								<dd class="uk-prices">
+									<span class="uk-price-example"><span class="uk-price">от 3 990 ₽</span><span class="uk-caption">Карточка · 16 px</span></span>
+									<span class="uk-price-example"><span class="uk-price uk-price--product">от 3 990 ₽</span><span class="uk-caption">Товар · 24 px</span></span>
+									<span class="uk-price-example"><span class="uk-price uk-price--total">3 990 ₽</span><span class="uk-caption">Итого · 29 px</span></span>
+								</dd>
 							</div>
-						</section>
-						<div class="cb-home" id="kit-home">
-							<section class="uk-section" id="buttons">
-								<header class="uk-section-head">
-									<span class="uk-number">04</span>
-									<div>
-										<h2>Кнопки и ссылки</h2>
-										<p class="uk-source">
-											Проект: <code>.hm-button</code>, <code>.hm-small-link</code> · PDF: темная и контурная кнопки, счетчик
-										</p>
-									</div>
-								</header>
-								<div class="uk-button-row">
-									<a class="hm-button" href="fotoknigi.html">Собрать фотокнигу</a><a class="uk-button uk-button--ink" href="soberem-za-vas.html">Соберем за вас</a><a class="uk-button uk-button--outline" href="fotoknigi.html">Смотреть каталог</a>
-								</div>
-								<p class="uk-note">
-									Наведение, нажатие и фокус доступны в живых примерах. Tab переводит фокус между элементами.
-								</p>
-								<div class="uk-button-row">
-									<button class="uk-button" disabled>Недоступно</button><button class="uk-button uk-button--ink" disabled aria-busy="true">Обработка…</button><a class="hm-small-link" href="fotoknigi.html">Смотреть весь каталог фотокниг →</a>
-								</div>
-								<div class="uk-control-example">
-									<div>
-										<p class="uk-label">Количество / дополнение из styles.pdf</p>
-										<div class="uk-quantity" role="group" aria-label="Количество экземпляров">
-											<button type="button" data-step="-1" aria-label="Уменьшить количество" disabled>−</button><output aria-live="polite">1</output><button type="button" data-step="1" aria-label="Увеличить количество">+</button>
-										</div>
-									</div>
-									<div>
-										<p class="uk-label">Информационная плашка / styles.pdf</p>
-										<p class="uk-info">
-											Жемчужный лен. Переплетный материал с перламутровым покрытием и мелкозернистой текстурой льна.
-										</p>
-									</div>
-								</div>
-								<details class="uk-code">
-									<summary>HTML компонента</summary>
-									<button type="button" class="uk-copy">Копировать HTML</button>
-									<pre><code>&lt;div class="uk-button-row"&gt;&lt;a class="hm-button" href="fotoknigi.html"&gt;Собрать фотокнигу&lt;/a&gt;&lt;a class="uk-button uk-button--ink" href="soberem-za-vas.html"&gt;Соберем за вас&lt;/a&gt;&lt;a class="uk-button uk-button--outline" href="fotoknigi.html"&gt;Смотреть каталог&lt;/a&gt;&lt;/div&gt;&lt;div class="uk-quantity" role="group" aria-label="Количество экземпляров"&gt;&lt;button type="button" data-step="-1" aria-label="Уменьшить количество" disabled&gt;−&lt;/button&gt;&lt;output aria-live="polite"&gt;1&lt;/output&gt;&lt;button type="button" data-step="1" aria-label="Увеличить количество"&gt;+&lt;/button&gt;&lt;/div&gt;</code></pre>
-								</details>
-							</section>
-							<section class="uk-section" id="cards">
-								<header class="uk-section-head">
-									<span class="uk-number">05</span>
-									<div>
-										<h2>Карточки</h2>
-										<p class="uk-source">Из проекта: <code>pages/index.html</code> · Исходные классы и общие CSS</p>
-									</div>
-								</header>
-								<div class="uk-preview">
-									<div class="hm-products">
-										<article class="hm-product" data-product="graphite">
-											<a href="https://couturebook.ru/produkciya/heritage-3" class="hm-product-photo"><img class="" src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/8548847786aed9edb9af9f7.22242748.jpg" alt="Graphite — Фотокнига в твердой обложке с паспарту" loading="lazy" decoding="async" /></a>
-											<p class="hm-product-collection">Наследие · Heritage</p>
-											<h3><a href="https://couturebook.ru/produkciya/heritage-3">Graphite</a></h3>
-											<p class="hm-product-description">Фотокнига в твердой обложке с паспарту<br />21 × 30 см · 22 стр.</p>
-											<p class="hm-price">от 24 990 ₽ <small>или 4 × 6 248 ₽ с Долями</small></p>
-										</article>
-										<article class="hm-product" data-product="365-days">
-											<a href="https://couturebook.ru/kollekciya-klassika" class="hm-product-photo"><img class="" src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/51823218169c689b0dfb399.61818639.jpg" alt="365 Days — Фотокнига в твердой тканевой обложке и сливере с вашим фото" loading="lazy" decoding="async" /></a>
-											<p class="hm-product-collection">Классика · Classic</p>
-											<h3><a href="https://couturebook.ru/kollekciya-klassika">365 Days</a></h3>
-											<p class="hm-product-description">
-												Фотокнига в твердой тканевой обложке и сливере с вашим фото<br />22,5 × 30 см · 120 стр.
-											</p>
-											<p class="hm-price">от 10 990 ₽ <small>или 4 × 2 748 ₽ с Долями</small></p>
-										</article>
-										<article class="hm-product" data-product="happy-days">
-											<a href="https://couturebook.ru/produkciya/premium-happy-days" class="hm-product-photo"><img class="" src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/84467312069ce4825930af7.50088306.jpg" alt="Happy Days — Фотокнига в твердой зеленой тканевой обложке" loading="lazy" decoding="async" /></a>
-											<p class="hm-product-collection">Премиум · Premium</p>
-											<h3><a href="https://couturebook.ru/produkciya/premium-happy-days">Happy Days</a></h3>
-											<p class="hm-product-description">
-												Фотокнига в твердой зеленой тканевой обложке<br />22,5 × 30 см · 80 стр.
-											</p>
-											<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-										</article>
-										<article class="hm-product" data-product="lifestyle-red">
-											<a href="https://couturebook.ru/kollekciya-light" class="hm-product-photo"><img class="" src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/87310044169f88a4322b3b3.51793710.jpg" alt="Lifestyle Red — Фотокнига в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-											<p class="hm-product-collection">Легкая · Light</p>
-											<h3><a href="https://couturebook.ru/kollekciya-light">Lifestyle Red</a></h3>
-											<p class="hm-product-description">Фотокнига в мягкой фотообложке<br />22 × 28 см · 64 стр.</p>
-											<p class="hm-price">от 3 990 ₽ <small>или 4 × 997,5 ₽ с Долями</small></p>
-										</article>
-									</div>
-								</div>
-								<p class="uk-note">
-									Фотография, коллекция, название, описание, цена и оплата частями. Ссылки открывают соответствующие страницы
-									сайта; цены сохранены как образцы текущей верстки.
-								</p>
-								<details class="uk-code">
-									<summary>HTML компонента</summary>
-									<button type="button" class="uk-copy">Копировать HTML</button>
-									<pre><code>&lt;article class="hm-product" data-product="graphite"&gt;
-									&lt;a href="https://couturebook.ru/produkciya/heritage-3" class="hm-product-photo"&gt;&lt;img class="" src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/8548847786aed9edb9af9f7.22242748.jpg" alt="Graphite — Фотокнига в твердой обложке с паспарту" loading="lazy" decoding="async" /&gt;&lt;/a&gt;
-									&lt;p class="hm-product-collection"&gt;Наследие · Heritage&lt;/p&gt;
-									&lt;h3&gt;&lt;a href="https://couturebook.ru/produkciya/heritage-3"&gt;Graphite&lt;/a&gt;&lt;/h3&gt;
-									&lt;p class="hm-product-description"&gt;Фотокнига в твердой обложке с паспарту&lt;br /&gt;21 × 30 см · 22 стр.&lt;/p&gt;
-									&lt;p class="hm-price"&gt;от 24 990 ₽ &lt;small&gt;или 4 × 6 248 ₽ с Долями&lt;/small&gt;&lt;/p&gt;
-								&lt;/article&gt;</code></pre>
-								</details>
-								<div class="uk-collection-example">
-									<div>
-										<a class="hm-collection" href="https://couturebook.ru/heritage-collection"><img class="" src="ui-kit-assets/heritage.webp" alt="Коллекция Наследие | Heritage" loading="lazy" decoding="async" />
-											<div>
-												<h3><em>Коллекция</em> Наследие | Heritage</h3>
-												<p>Для семейной истории и архивных фотографий</p>
-												<span class="hm-collection-price">от 24 990 ₽</span>
-											</div></a>
-									</div>
-									<div>
-										<p class="uk-label">Баннер коллекции</p>
-										<h3 class="uk-type-heading">Изображение и подпись</h3>
-										<p>
-											Название, описание и цена поверх фотографии. Затемнение под текстом сохраняет читаемость. Карточка целиком
-											служит ссылкой.
-										</p>
-										<details class="uk-code">
-											<summary>HTML компонента</summary>
-											<button type="button" class="uk-copy">Копировать HTML</button>
-											<pre><code>&lt;a class="hm-collection" href="https://couturebook.ru/heritage-collection"&gt;&lt;img class="" src="ui-kit-assets/heritage.webp" alt="Коллекция Наследие | Heritage" loading="lazy" decoding="async" /&gt;
-									&lt;div&gt;
-										&lt;h3&gt;&lt;em&gt;Коллекция&lt;/em&gt; Наследие | Heritage&lt;/h3&gt;
-										&lt;p&gt;Для семейной истории и архивных фотографий&lt;/p&gt;
-										&lt;span class="hm-collection-price"&gt;от 24 990 ₽&lt;/span&gt;
-									&lt;/div&gt;&lt;/a&gt;</code></pre>
-										</details>
-									</div>
-								</div>
-							</section>
-							<section class="uk-section" id="filters">
-								<header class="uk-section-head">
-									<span class="uk-number">06</span>
-									<div>
-										<h2>Вкладки и подборки</h2>
-										<p class="uk-source">Из проекта: <code>.hm-selection</code> · Все 20 подборок из главной</p>
-									</div>
-								</header>
-								<section class="hm-section hm-inner hm-selection" id="home-selection">
-									<div class="hm-heading">
-										<p class="hm-kicker">Широкий выбор</p>
-										<h2>Каждой <em>истории</em> своя фотокнига</h2>
-									</div>
-									<div class="hm-tabs" role="tablist" aria-label="Событие">
-										<button type="button" role="tab" id="event-tab-0" aria-selected="true" aria-controls="event-products" tabindex="0" data-tab="0">
-											Свадьба</button><button type="button" role="tab" id="event-tab-1" aria-selected="false" aria-controls="event-products" tabindex="-1" data-tab="1">
-											Семья</button><button type="button" role="tab" id="event-tab-2" aria-selected="false" aria-controls="event-products" tabindex="-1" data-tab="2">
-											Детство</button><button type="button" role="tab" id="event-tab-3" aria-selected="false" aria-controls="event-products" tabindex="-1" data-tab="3">
-											Праздники</button><button type="button" role="tab" id="event-tab-4" aria-selected="false" aria-controls="event-products" tabindex="-1" data-tab="4">
-											Путешествие
-										</button>
-									</div>
-									<div class="hm-occasions" data-occasion-group="0" aria-label="Повод">
-										<button type="button" aria-pressed="true" data-occasion-choice="0">Love story</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="1">Свадьба</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="2">Предложение</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="3">Медовый месяц</button>
-									</div>
-									<div class="hm-occasions" data-occasion-group="1" aria-label="Повод" hidden="">
-										<button type="button" aria-pressed="true" data-occasion-choice="0">Семейная фотосессия</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="1">Семейная встреча</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="2">Итоги года</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="3">Семейный архив</button>
-									</div>
-									<div class="hm-occasions" data-occasion-group="2" aria-label="Повод" hidden="">
-										<button type="button" aria-pressed="true" data-occasion-choice="0">Беременность</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="1">Первый год</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="2">Юность</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="3">Детский сад и школа</button>
-									</div>
-									<div class="hm-occasions" data-occasion-group="3" aria-label="Повод" hidden="">
-										<button type="button" aria-pressed="true" data-occasion-choice="0">Новый год и Рождество</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="1">День рождения</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="2">Для нее (День матери / 8 марта)</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="3">Годовщина</button>
-									</div>
-									<div class="hm-occasions" data-occasion-group="4" aria-label="Повод" hidden="">
-										<button type="button" aria-pressed="true" data-occasion-choice="0">Большое путешествие</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="1">Поездка на море</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="2">Путешествие с друзьями</button>
-										<button type="button" aria-pressed="false" data-occasion-choice="3">Уик‑энд вместе</button>
-									</div>
-									<div id="event-products" role="tabpanel" aria-labelledby="event-tab-0" tabindex="0">
-										<div class="hm-products" data-selection-group="0" data-selection-occasion="0">
-											<article class="hm-product" data-product="kshs-lifestyle-bg">
-												<a href="https://couturebook.ru/produkciya/kshs-lifestyle-bg" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/151971814969f88a34bae241.56976237.jpg" alt="Фотокнига Lifestyle Burgundy в мягкой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-lifestyle-bg">Lifestyle Burgundy</a></h3>
-												<p class="hm-product-description">в мягкой обложке<br />22х28 см · 64 страницы</p>
-												<p class="hm-price">от 3 990 ₽ <small>или 4 × 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-lf">
-												<a href="https://couturebook.ru/produkciya/kshs-lf" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/129903343969f88a8e3669e6.27227271.jpg" alt="Фотокнига Zinbook Life in Focus в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-lf">Zinbook Life in Focus</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />15,5х22 см · 28 страниц</p>
-												<p class="hm-price">от 1 690 ₽ <small>или 4 × 423 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-5">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-5" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/199816472269b930c04e6f06.64471055.jpg" alt="Фотокнига «Фактура и форма» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-5">«Фактура и форма»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb2">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb2" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/118217921069ccdf73b4fc03.07469569.jpg" alt="Фотокнига «Про двоих» в твердой жемчужной обложке с тиснением сверху" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb2">«Про двоих»</a></h3>
-												<p class="hm-product-description">
-													в твердой жемчужной обложке с тиснением сверху<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="0" data-selection-occasion="1" hidden="">
-											<article class="hm-product" data-product="premium-our-wedding-white">
-												<a href="https://couturebook.ru/produkciya/premium-our-wedding-white" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/2717721569ce488b964b56.55151829.jpg" alt="Фотокнига Our Wedding White в твердой жемчужной обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-our-wedding-white">Our Wedding White</a></h3>
-												<p class="hm-product-description">в твердой жемчужной обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 8 990 ₽ <small>или 4 × 2 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-9">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-9" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/37009847069b93129bcd563.98804786.jpg" alt="Фотокнига «Внутри света» в твердой фотообложке с тиснением" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-9">«Внутри света»</a></h3>
-												<p class="hm-product-description">
-													в твердой фотообложке с тиснением<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="heritage-1">
-												<a href="https://couturebook.ru/produkciya/heritage-1" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/10464688569ce43d7d36c24.23877319.jpg" alt="Фотокнига Burgundi в твердой обложке с паспарту" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Наследие · Heritage</p>
-												<h3><a href="https://couturebook.ru/produkciya/heritage-1">Burgundi</a></h3>
-												<p class="hm-product-description">в твердой обложке с паспарту<br />21х30 см · 22 страницы</p>
-												<p class="hm-price">от 24 990 ₽ <small>или 4 × 6 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-wedding">
-												<a href="https://couturebook.ru/produkciya/kshs-wedding" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/25913686569ce479e641384.57419527.jpg" alt="Фотокнига Gloss Wedding в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-wedding">Gloss Wedding</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />22х28 · 48 страниц</p>
-												<p class="hm-price">от 2 990 ₽ <small>или 4 × 748 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="0" data-selection-occasion="2" hidden="">
-											<article class="hm-product" data-product="cbk-classic-emb6s">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb6s" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/73795218369fc779bda4364.79309354.jpg" alt="Фотокнига «Оттенки любви» с суперобложкой" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb6s">«Оттенки любви»</a></h3>
-												<p class="hm-product-description">с суперобложкой<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 8 490 ₽ <small>или 4 × 2 123 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-mf">
-												<a href="https://couturebook.ru/produkciya/kshs-mf" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/77896408269f88a9b4e8733.46463716.jpg" alt="Фотокнига Zinbook Moments in Focus в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-mf">Zinbook Moments in Focus</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />15,5х22 см · 28 страниц</p>
-												<p class="hm-price">от 1 690 ₽ <small>или 4 × 423 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb3">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb3" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/25481193769ccdf8a0b4e48.00734682.jpg" alt="Фотокнига Love в твердой жемчужной обложке с тиснением внизу" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb3">Love</a></h3>
-												<p class="hm-product-description">
-													в твердой жемчужной обложке с тиснением внизу<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-lifestyle-red">
-												<a href="https://couturebook.ru/produkciya/kshs-lifestyle-red" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/87310044169f88a4322b3b3.51793710.jpg" alt="Фотокнига Lifestyle RED в мягкой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-lifestyle-red">Lifestyle RED</a></h3>
-												<p class="hm-product-description">в мягкой обложке<br />22х28 см · 64 страницы</p>
-												<p class="hm-price">от 3 990 ₽ <small>или 4 × 998 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="0" data-selection-occasion="3" hidden="">
-											<article class="hm-product" data-product="kshs-honeymoon">
-												<a href="https://couturebook.ru/produkciya/kshs-honeymoon" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/96898748569ce47ccb7ac05.32719375.jpg" alt="Фотокнига Gloss Honeymoon в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-honeymoon">Gloss Honeymoon</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />22х28 см · 48 страниц</p>
-												<p class="hm-price">от 2 990 ₽ <small>или 4 × 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-lifestyle-sky">
-												<a href="https://couturebook.ru/produkciya/kshs-lifestyle-sky" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/47980764869f88a6f0d9330.04942184.jpg" alt="Фотокнига Lifestyle Azuro в мягкой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-lifestyle-sky">Lifestyle Azuro</a></h3>
-												<p class="hm-product-description">в мягкой обложке<br />22х28 см · 64 страницы</p>
-												<p class="hm-price">от 3 990 ₽ <small>или 4 × 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-3">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-3" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/193272241669b930925f04c7.87763069.jpg" alt="Фотокнига «Меньше – лучше» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-3">«Меньше – лучше»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb8s">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb8s" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/6266074269fc77a8b6b408.11287959.jpg" alt="Фотокнига «Оттенки истории» с суперобложкой" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb8s">«Оттенки истории»</a></h3>
-												<p class="hm-product-description">с суперобложкой<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 8 490 ₽ <small>или 4 × 2 123 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="1" data-selection-occasion="0" hidden="">
-											<article class="hm-product" data-product="cbk-classic-tree">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-tree" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/148076834369c689ba3beba1.99338174.jpg" alt="Фотокнига Древо в твердой тканевой обложке и сливере с вашим фото" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-tree">Древо</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке и сливере с вашим фото<br />22,5х30 см · 120 страниц
-												</p>
-												<p class="hm-price">от 10 990 ₽ <small>или 4 × 2 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-2">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-2" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/210222690969c283871dfbe1.27794138.jpg" alt="Фотокнига «Без границ» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-2">«Без границ»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-lifestyle-tp">
-												<a href="https://couturebook.ru/produkciya/kshs-lifestyle-tp" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/121163709469f88a632646b8.68054208.jpg" alt="Фотокнига Lifestyle Taupe в мягкой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-lifestyle-tp">Lifestyle Taupe</a></h3>
-												<p class="hm-product-description">в мягкой обложке<br />22х28 см · 64 страницы</p>
-												<p class="hm-price">от 3 990 ₽ <small>или 4 × 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="premium-stories-about-us">
-												<a href="https://couturebook.ru/produkciya/premium-stories-about-us" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/168599730869ce62c36f0478.25863941.jpg" alt="Фотокнига Stories About Us в твердой серой тканевой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-stories-about-us">Stories About Us</a></h3>
-												<p class="hm-product-description">в твердой серой тканевой обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="1" data-selection-occasion="1" hidden="">
-											<article class="hm-product" data-product="cbk-classic-emb4">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb4" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/139184006569ccdfcb56cb41.87272354.jpg" alt="Фотокнига «Линии жизни» в твердой тканевой обложке с тиснением по центру" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb4">«Линии жизни»</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке с тиснением по центру<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="heritage-4">
-												<a href="https://couturebook.ru/produkciya/heritage-4" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/94761615569ce449c090f18.69179629.jpg" alt="Фотокнига Nature Warm в твердой льняной обложке с паспарту" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Наследие · Heritage</p>
-												<h3><a href="https://couturebook.ru/produkciya/heritage-4">Nature Warm</a></h3>
-												<p class="hm-product-description">в твердой льняной обложке с паспарту<br />25х35 см · 22 страницы</p>
-												<p class="hm-price">от 29 990 ₽ <small>или 4 × 7 498 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb10s">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb10s" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/190066215569fc77af90e213.32056406.jpg" alt="Фотокнига «Оттенки семьи» с суперобложкой" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb10s">«Оттенки семьи»</a></h3>
-												<p class="hm-product-description">с суперобложкой<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 8 490 ₽ <small>или 4 × 2 123 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-tree">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-tree" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/148076834369c689ba3beba1.99338174.jpg" alt="Фотокнига Древо в твердой тканевой обложке и сливере с вашим фото" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-tree">Древо</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке и сливере с вашим фото<br />22,5х30 см · 120 страниц
-												</p>
-												<p class="hm-price">от 10 990 ₽ <small>или 4 × 2 748 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="1" data-selection-occasion="2" hidden="">
-											<article class="hm-product" data-product="cbk-classic-365">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-365" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/51823218169c689b0dfb399.61818639.jpg" alt="Фотокнига 365 в твердой тканевой обложке и сливере с вашим фото" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-365">365</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке и сливере с вашим фото<br />22,5х30 см · 120 страниц
-												</p>
-												<p class="hm-price">от 10 990 ₽ <small>или 4 × 2 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb4">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb4" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/139184006569ccdfcb56cb41.87272354.jpg" alt="Фотокнига «Линии жизни» в твердой тканевой обложке с тиснением по центру" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb4">«Линии жизни»</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке с тиснением по центру<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="fotokniga-arhivnaya-cbk">
-												<a href="https://couturebook.ru/produkciya/fotokniga-arhivnaya-cbk" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/52609444967efe3f0bd9a48.78389147.jpg" alt="Фотокнига Семейный архив" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Архивная фотокнига</p>
-												<h3><a href="https://couturebook.ru/produkciya/fotokniga-arhivnaya-cbk">Семейный архив</a></h3>
-												<p class="hm-product-description">Фотокнига</p>
-												<p class="hm-price">от 9 200 ₽ <small>или 4 × 2 300 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="heritage-3">
-												<a href="https://couturebook.ru/produkciya/heritage-3" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/8548847786aed9edb9af9f7.22242748.jpg" alt="Фотокнига Graphite в твердой обложке с паспарту" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Наследие · Heritage</p>
-												<h3><a href="https://couturebook.ru/produkciya/heritage-3">Graphite</a></h3>
-												<p class="hm-product-description">в твердой обложке с паспарту<br />21х30 см · 22 страницы</p>
-												<p class="hm-price">от 24 990 ₽ <small>или 4 × 6 248 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="1" data-selection-occasion="3" hidden="">
-											<article class="hm-product" data-product="heritage-5">
-												<a href="https://couturebook.ru/produkciya/heritage-5" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/159743437169ce441c2fc071.34599199.jpg" alt="Фотокнига Nature Grey в твердой льняной обложке с паспарту" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Наследие · Heritage</p>
-												<h3><a href="https://couturebook.ru/produkciya/heritage-5">Nature Grey</a></h3>
-												<p class="hm-product-description">в твердой льняной обложке с паспарту<br />25х35 см · 22 страницы</p>
-												<p class="hm-price">от 29 990 ₽ <small>или 4 × 7 498 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-365">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-365" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/51823218169c689b0dfb399.61818639.jpg" alt="Фотокнига 365 в твердой тканевой обложке и сливере с вашим фото" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-365">365</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке и сливере с вашим фото<br />22,5х30 см · 120 страниц
-												</p>
-												<p class="hm-price">от 10 990 ₽ <small>или 4 × 2 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-tree">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-tree" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/148076834369c689ba3beba1.99338174.jpg" alt="Фотокнига Древо в твердой тканевой обложке и сливере с вашим фото" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-tree">Древо</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке и сливере с вашим фото<br />22,5х30 см · 120 страниц
-												</p>
-												<p class="hm-price">от 10 990 ₽ <small>или 4 × 2 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb4">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb4" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/139184006569ccdfcb56cb41.87272354.jpg" alt="Фотокнига «Линии жизни» в твердой тканевой обложке с тиснением по центру" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb4">«Линии жизни»</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке с тиснением по центру<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="2" data-selection-occasion="0" hidden="">
-											<article class="hm-product" data-product="premium-love-in">
-												<a href="https://couturebook.ru/produkciya/premium-love-in" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/23064235169ce483cc853e8.14747189.jpg" alt="Фотокнига Love in... в твердой небесной тканевой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-love-in">Love in...</a></h3>
-												<p class="hm-product-description">в твердой небесной тканевой обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-lifestyle-bg">
-												<a href="https://couturebook.ru/produkciya/kshs-lifestyle-bg" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/151971814969f88a34bae241.56976237.jpg" alt="Фотокнига Lifestyle Burgundy в мягкой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-lifestyle-bg">Lifestyle Burgundy</a></h3>
-												<p class="hm-product-description">в мягкой обложке<br />22х28 см · 64 страницы</p>
-												<p class="hm-price">от 3 990 ₽ <small>или 4 × 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-woman">
-												<a href="https://couturebook.ru/produkciya/kshs-woman" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/203844212469ce478a705f53.59682780.jpg" alt="Фотокнига Gloss Woman в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-woman">Gloss Woman</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />22х28 см · 48 страниц</p>
-												<p class="hm-price">от 2 990 ₽ <small>или 4 × 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="phys-sertificat-cbk">
-												<a href="https://couturebook.ru/produkciya/phys-sertificat-cbk" class="hm-product-photo"><img src="ui-kit-assets/210284059969eb75d34fff92.61872576.jpg" alt="Подарочный сертификат — физический" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Сертификат</p>
-												<h3>
-													<a href="https://couturebook.ru/produkciya/phys-sertificat-cbk">Подарочный сертификат — физический</a>
-												</h3>
-												<p class="hm-product-description">В конверте из дизайнерской бумаги</p>
-												<p class="hm-price">от 5 350 ₽ <small>или 4 × 1 338 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="2" data-selection-occasion="1" hidden="">
-											<article class="hm-product" data-product="cbk-classic-emb7s">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb7s" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/18636536169fc77a419d0d2.39874858.jpg" alt="Фотокнига «Оттенки детства» с суперобложкой" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb7s">«Оттенки детства»</a></h3>
-												<p class="hm-product-description">с суперобложкой<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 8 490 ₽ <small>или 4 × 2 123 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb5">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb5" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/212411151669ccdeb8b9de42.57179846.jpg" alt="Фотокнига «Детская» в твердой тканевой обложке с тиснением по центру" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb5">«Детская»</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке с тиснением по центру<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="premium-simple-stories">
-												<a href="https://couturebook.ru/produkciya/premium-simple-stories" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/148634109369ce487861e3d8.89313486.jpg" alt="Фотокнига Simple Stories в твердой бежевой тканевой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-simple-stories">Simple Stories</a></h3>
-												<p class="hm-product-description">в твердой бежевой тканевой обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-1">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-1" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/157357131669b93016439cb5.99139969.jpg" alt="Фотокнига «Точка притяжения» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-1">«Точка притяжения»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="2" data-selection-occasion="2" hidden="">
-											<article class="hm-product" data-product="kshs-lifestyle-tp">
-												<a href="https://couturebook.ru/produkciya/kshs-lifestyle-tp" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/121163709469f88a632646b8.68054208.jpg" alt="Фотокнига Lifestyle Taupe в мягкой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-lifestyle-tp">Lifestyle Taupe</a></h3>
-												<p class="hm-product-description">в мягкой обложке<br />22х28 см · 64 страницы</p>
-												<p class="hm-price">от 3 990 ₽ <small>или 4 × 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-4">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-4" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/53398831569b930abbb0e63.39219286.jpg" alt="Фотокнига «Акценты» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-4">«Акценты»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb11s">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb11s" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/43816767969fc77b2bc9a78.78284863.jpg" alt="Фотокнига «Оттенки грез» с суперобложкой" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb11s">«Оттенки грез»</a></h3>
-												<p class="hm-product-description">с суперобложкой<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 8 490 ₽ <small>или 4 × 2 123 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="premium-happy-days">
-												<a href="https://couturebook.ru/produkciya/premium-happy-days" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/84467312069ce4825930af7.50088306.jpg" alt="Фотокнига Happy days в твердой зеленой тканевой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-happy-days">Happy days</a></h3>
-												<p class="hm-product-description">в твердой зеленой тканевой обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="2" data-selection-occasion="3" hidden="">
-											<article class="hm-product" data-product="cbk-mini-8">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-8" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/65076875169b9311731cd23.91062112.jpg" alt="Фотокнига «Ничего лишнего» в твердой фотообложке с тиснением" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-8">«Ничего лишнего»</a></h3>
-												<p class="hm-product-description">
-													в твердой фотообложке с тиснением<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-1">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-1" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/157357131669b93016439cb5.99139969.jpg" alt="Фотокнига «Точка притяжения» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-1">«Точка притяжения»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="premium-simple-stories">
-												<a href="https://couturebook.ru/produkciya/premium-simple-stories" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/148634109369ce487861e3d8.89313486.jpg" alt="Фотокнига Simple Stories в твердой бежевой тканевой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-simple-stories">Simple Stories</a></h3>
-												<p class="hm-product-description">в твердой бежевой тканевой обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-7">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-7" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/125578806969b93101bc4a13.26569987.jpg" alt="Фотокнига «Простое и настоящее» в твердой фотообложке с тиснением" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-7">«Простое и настоящее»</a></h3>
-												<p class="hm-product-description">
-													в твердой фотообложке с тиснением<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="3" data-selection-occasion="0" hidden="">
-											<article class="hm-product" data-product="premium-happy-days">
-												<a href="https://couturebook.ru/produkciya/premium-happy-days" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/84467312069ce4825930af7.50088306.jpg" alt="Фотокнига Happy days в твердой зеленой тканевой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-happy-days">Happy days</a></h3>
-												<p class="hm-product-description">в твердой зеленой тканевой обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="heritage-3">
-												<a href="https://couturebook.ru/produkciya/heritage-3" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/8548847786aed9edb9af9f7.22242748.jpg" alt="Фотокнига Graphite в твердой обложке с паспарту" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Наследие · Heritage</p>
-												<h3><a href="https://couturebook.ru/produkciya/heritage-3">Graphite</a></h3>
-												<p class="hm-product-description">в твердой обложке с паспарту<br />21х30 см · 22 страницы</p>
-												<p class="hm-price">от 24 990 ₽ <small>или 4 × 6 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-365">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-365" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/51823218169c689b0dfb399.61818639.jpg" alt="Фотокнига 365 в твердой тканевой обложке и сливере с вашим фото" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-365">365</a></h3>
-												<p class="hm-product-description">
-													в твердой тканевой обложке и сливере с вашим фото<br />22,5х30 см · 120 страниц
-												</p>
-												<p class="hm-price">от 10 990 ₽ <small>или 4 × 2 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="fotokartochki-s-paspartu-cbk">
-												<a href="https://couturebook.ru/produkciya/fotokartochki-s-paspartu-cbk" class="hm-product-photo"><img src="ui-kit-assets/17843201496981db674e0410.21678995.webp" alt="Комплект фотокарточек с паспарту в упаковке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Фотокарточки</p>
-												<h3>
-													<a href="https://couturebook.ru/produkciya/fotokartochki-s-paspartu-cbk">Комплект фотокарточек с паспарту в упаковке</a>
-												</h3>
-												<p class="hm-product-description">Комплект в упаковке</p>
-												<p class="hm-price">от 7 900 ₽ <small>или 4 × 1 975 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="3" data-selection-occasion="1" hidden="">
-											<article class="hm-product" data-product="cbk-mini-4">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-4" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/53398831569b930abbb0e63.39219286.jpg" alt="Фотокнига «Акценты» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-4">«Акценты»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb7s">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb7s" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/18636536169fc77a419d0d2.39874858.jpg" alt="Фотокнига «Оттенки детства» с суперобложкой" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb7s">«Оттенки детства»</a></h3>
-												<p class="hm-product-description">с суперобложкой<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 8 490 ₽ <small>или 4 × 2 123 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-classic-emb11s">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb11s" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/43816767969fc77b2bc9a78.78284863.jpg" alt="Фотокнига «Оттенки грез» с суперобложкой" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb11s">«Оттенки грез»</a></h3>
-												<p class="hm-product-description">с суперобложкой<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 8 490 ₽ <small>или 4 × 2 123 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="phys-sertificat-cbk">
-												<a href="https://couturebook.ru/produkciya/phys-sertificat-cbk" class="hm-product-photo"><img src="ui-kit-assets/210284059969eb75d34fff92.61872576.jpg" alt="Подарочный сертификат — физический" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Сертификат</p>
-												<h3>
-													<a href="https://couturebook.ru/produkciya/phys-sertificat-cbk">Подарочный сертификат — физический</a>
-												</h3>
-												<p class="hm-product-description">В конверте из дизайнерской бумаги</p>
-												<p class="hm-price">от 5 350 ₽ <small>или 4 × 1 338 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="3" data-selection-occasion="2" hidden="">
-											<article class="hm-product" data-product="heritage-2">
-												<a href="https://couturebook.ru/produkciya/heritage-2" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/12399288716aed9ed2e89226.47472372.jpg" alt="Фотокнига Mocha Mousse в твердой обложке с паспарту" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Наследие · Heritage</p>
-												<h3><a href="https://couturebook.ru/produkciya/heritage-2">Mocha Mousse</a></h3>
-												<p class="hm-product-description">в твердой обложке с паспарту<br />21х30 см · 22 страницы</p>
-												<p class="hm-price">от 24 990 ₽ <small>или 4 × 6 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-woman">
-												<a href="https://couturebook.ru/produkciya/kshs-woman" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/203844212469ce478a705f53.59682780.jpg" alt="Фотокнига Gloss Woman в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-woman">Gloss Woman</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />22х28 см · 48 страниц</p>
-												<p class="hm-price">от 2 990 ₽ <small>или 4 × 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="premium-love-in">
-												<a href="https://couturebook.ru/produkciya/premium-love-in" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/23064235169ce483cc853e8.14747189.jpg" alt="Фотокнига Love in... в твердой небесной тканевой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-love-in">Love in...</a></h3>
-												<p class="hm-product-description">в твердой небесной тканевой обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="fotokartochki-s-paspartu-cbk">
-												<a href="https://couturebook.ru/produkciya/fotokartochki-s-paspartu-cbk" class="hm-product-photo"><img src="ui-kit-assets/17843201496981db674e0410.21678995.webp" alt="Комплект фотокарточек с паспарту в упаковке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Фотокарточки</p>
-												<h3>
-													<a href="https://couturebook.ru/produkciya/fotokartochki-s-paspartu-cbk">Комплект фотокарточек с паспарту в упаковке</a>
-												</h3>
-												<p class="hm-product-description">Комплект в упаковке</p>
-												<p class="hm-price">от 7 900 ₽ <small>или 4 × 1 975 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="3" data-selection-occasion="3" hidden="">
-											<article class="hm-product" data-product="cbk-classic-emb1">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb1" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/93758858069ccdf1ae86e33.41090698.jpg" alt="Фотокнига «Свадебная» в твердой жемчужной обложке с тиснением по центру" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb1">«Свадебная»</a></h3>
-												<p class="hm-product-description">
-													в твердой жемчужной обложке с тиснением по центру<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="heritage-1">
-												<a href="https://couturebook.ru/produkciya/heritage-1" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/10464688569ce43d7d36c24.23877319.jpg" alt="Фотокнига Burgundi в твердой обложке с паспарту" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Наследие · Heritage</p>
-												<h3><a href="https://couturebook.ru/produkciya/heritage-1">Burgundi</a></h3>
-												<p class="hm-product-description">в твердой обложке с паспарту<br />21х30 см · 22 страницы</p>
-												<p class="hm-price">от 24 990 ₽ <small>или 4 × 6 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="premium-our-wedding-biege">
-												<a href="https://couturebook.ru/produkciya/premium-our-wedding-biege" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/2314081269ce48507b1147.86189259.jpg" alt="Фотокнига Our Wedding Biege в твердой жемчужной обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-our-wedding-biege">Our Wedding Biege</a></h3>
-												<p class="hm-product-description">в твердой жемчужной обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 8 990 ₽ <small>или 4 × 2 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="phys-sertificat-cbk">
-												<a href="https://couturebook.ru/produkciya/phys-sertificat-cbk" class="hm-product-photo"><img src="ui-kit-assets/210284059969eb75d34fff92.61872576.jpg" alt="Подарочный сертификат — физический" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Сертификат</p>
-												<h3>
-													<a href="https://couturebook.ru/produkciya/phys-sertificat-cbk">Подарочный сертификат — физический</a>
-												</h3>
-												<p class="hm-product-description">В конверте из дизайнерской бумаги</p>
-												<p class="hm-price">от 5 350 ₽ <small>или 4 × 1 338 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="4" data-selection-occasion="0" hidden="">
-											<article class="hm-product" data-product="cbk-classic-emb9s">
-												<a href="https://couturebook.ru/produkciya/cbk-classic-emb9s" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/149267646369fc77ac0505b3.61603261.jpg" alt="Фотокнига «Оттенки путешествий» с суперобложкой" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Классика · Classic</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-classic-emb9s">«Оттенки путешествий»</a></h3>
-												<p class="hm-product-description">с суперобложкой<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 8 490 ₽ <small>или 4 × 2 123 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-6">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-6" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/95909603769b930da0090d8.50355100.jpg" alt="Фотокнига «Здесь‑и‑сейчас» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-6">«Здесь‑и‑сейчас»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="premium-simple-stories">
-												<a href="https://couturebook.ru/produkciya/premium-simple-stories" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/148634109369ce487861e3d8.89313486.jpg" alt="Фотокнига Simple Stories в твердой бежевой тканевой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Премиум · Premium</p>
-												<h3><a href="https://couturebook.ru/produkciya/premium-simple-stories">Simple Stories</a></h3>
-												<p class="hm-product-description">в твердой бежевой тканевой обложке<br />22,5х30 см · 80 страниц</p>
-												<p class="hm-price">от 7 990 ₽ <small>или 4 × 1 998 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-7">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-7" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/125578806969b93101bc4a13.26569987.jpg" alt="Фотокнига «Простое и настоящее» в твердой фотообложке с тиснением" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-7">«Простое и настоящее»</a></h3>
-												<p class="hm-product-description">
-													в твердой фотообложке с тиснением<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="4" data-selection-occasion="1" hidden="">
-											<article class="hm-product" data-product="cbk-mini-7">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-7" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/125578806969b93101bc4a13.26569987.jpg" alt="Фотокнига «Простое и настоящее» в твердой фотообложке с тиснением" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-7">«Простое и настоящее»</a></h3>
-												<p class="hm-product-description">
-													в твердой фотообложке с тиснением<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-6">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-6" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/95909603769b930da0090d8.50355100.jpg" alt="Фотокнига «Здесь‑и‑сейчас» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-6">«Здесь‑и‑сейчас»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-travel">
-												<a href="https://couturebook.ru/produkciya/kshs-travel" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/19784321769ce47b79c98e4.30238253.jpg" alt="Фотокнига Travel Magazine в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-travel">Travel Magazine</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />22х28 см · 48 страниц</p>
-												<p class="hm-price">от 2 990 ₽ <small>или 4 × 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-lifestyle-sky">
-												<a href="https://couturebook.ru/produkciya/kshs-lifestyle-sky" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/47980764869f88a6f0d9330.04942184.jpg" alt="Фотокнига Lifestyle Azuro в мягкой обложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-lifestyle-sky">Lifestyle Azuro</a></h3>
-												<p class="hm-product-description">в мягкой обложке<br />22х28 см · 64 страницы</p>
-												<p class="hm-price">от 3 990 ₽ <small>или 4 × 998 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="4" data-selection-occasion="2" hidden="">
-											<article class="hm-product" data-product="kshs-travel">
-												<a href="https://couturebook.ru/produkciya/kshs-travel" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/19784321769ce47b79c98e4.30238253.jpg" alt="Фотокнига Travel Magazine в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-travel">Travel Magazine</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />22х28 см · 48 страниц</p>
-												<p class="hm-price">от 2 990 ₽ <small>или 4 × 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-4">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-4" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/53398831569b930abbb0e63.39219286.jpg" alt="Фотокнига «Акценты» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-4">«Акценты»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-tf">
-												<a href="https://couturebook.ru/produkciya/kshs-tf" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/190421708169f88ab3aebc18.15482019.jpg" alt="Фотокнига Zinbook Travel in Focus в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-tf">Zinbook Travel in Focus</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />15,5х22 см · 28 страниц</p>
-												<p class="hm-price">от 1 690 ₽ <small>или 4 × 423 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="phys-sertificat-cbk">
-												<a href="https://couturebook.ru/produkciya/phys-sertificat-cbk" class="hm-product-photo"><img src="ui-kit-assets/210284059969eb75d34fff92.61872576.jpg" alt="Подарочный сертификат — физический" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Сертификат</p>
-												<h3>
-													<a href="https://couturebook.ru/produkciya/phys-sertificat-cbk">Подарочный сертификат — физический</a>
-												</h3>
-												<p class="hm-product-description">В конверте из дизайнерской бумаги</p>
-												<p class="hm-price">от 5 350 ₽ <small>или 4 × 1 338 ₽ с Долями</small></p>
-											</article>
-										</div>
-										<div class="hm-products" data-selection-group="4" data-selection-occasion="3" hidden="">
-											<article class="hm-product" data-product="cbk-mini-6">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-6" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/95909603769b930da0090d8.50355100.jpg" alt="Фотокнига «Здесь‑и‑сейчас» в твердой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-6">«Здесь‑и‑сейчас»</a></h3>
-												<p class="hm-product-description">в твердой фотообложке<br />22,5х30 см · от 40 до 120 страниц</p>
-												<p class="hm-price">от 4 990 ₽ <small>или 4 × 1 248 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-tf">
-												<a href="https://couturebook.ru/produkciya/kshs-tf" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/190421708169f88ab3aebc18.15482019.jpg" alt="Фотокнига Zinbook Travel in Focus в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-tf">Zinbook Travel in Focus</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />15,5х22 см · 28 страниц</p>
-												<p class="hm-price">от 1 690 ₽ <small>или 4 × 423 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="cbk-mini-8">
-												<a href="https://couturebook.ru/produkciya/cbk-mini-8" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/65076875169b9311731cd23.91062112.jpg" alt="Фотокнига «Ничего лишнего» в твердой фотообложке с тиснением" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Минимализм · Minimalism</p>
-												<h3><a href="https://couturebook.ru/produkciya/cbk-mini-8">«Ничего лишнего»</a></h3>
-												<p class="hm-product-description">
-													в твердой фотообложке с тиснением<br />22,5х30 см · от 40 до 120 страниц
-												</p>
-												<p class="hm-price">от 6 990 ₽ <small>или 4 × 1 748 ₽ с Долями</small></p>
-											</article>
-											<article class="hm-product" data-product="kshs-honeymoon">
-												<a href="https://couturebook.ru/produkciya/kshs-honeymoon" class="hm-product-photo"><img src="fotoknigi-assets/static0.wow2print.com/storage/1619/store/product/96898748569ce47ccb7ac05.32719375.jpg" alt="Фотокнига Gloss Honeymoon в мягкой фотообложке" loading="lazy" decoding="async" /></a>
-												<p class="hm-product-collection">Легкая · Light</p>
-												<h3><a href="https://couturebook.ru/produkciya/kshs-honeymoon">Gloss Honeymoon</a></h3>
-												<p class="hm-product-description">в мягкой фотообложке<br />22х28 см · 48 страниц</p>
-												<p class="hm-price">от 2 990 ₽ <small>или 4 × 748 ₽ с Долями</small></p>
-											</article>
-										</div>
-									</div>
-									<a class="hm-text-link" href="catalog.html">Смотреть весь каталог фотокниг <span aria-hidden="true">→</span></a>
-									<p class="hm-sr-only" id="selection-status" role="status"></p>
-								</section>
-								<div class="cb-fotoknigi uk-catalog-controls">
-									<h3 class="uk-type-heading">Элементы каталога</h3>
-									<p class="uk-note">
-										Из fotoknigi.css: тематические фильтры, раскрывающийся список и сортировка. Здесь показаны отдельные
-										элементы управления.
-									</p>
-									<div class="cb-theme-list uk-catalog-chip-demo" role="group" aria-label="Пример фильтра каталога">
-										<button class="cb-filter-chip" type="button" aria-pressed="true">Все темы</button><button class="cb-filter-chip" type="button" aria-pressed="false">Свадьба</button><button class="cb-filter-chip" type="button" aria-pressed="false">Путешествия</button>
-									</div>
-									<div class="uk-catalog-row">
-										<details class="cb-filter-dropdown">
-											<summary>Формат</summary>
-											<div class="cb-filter-dropdown__panel">
-												<label class="cb-filter-option"><input type="checkbox" value="portrait" />Вертикальный</label><label class="cb-filter-option"><input type="checkbox" value="square" />Квадратный</label><label class="cb-filter-option"><input type="checkbox" value="landscape" />Горизонтальный</label>
-											</div>
-										</details>
-										<label class="cb-catalog-sort">Сортировка:<select aria-label="Пример сортировки">
-												<option value="recommended">рекомендуемые</option>
-												<option value="price-asc">сначала дешевле</option>
-												<option value="price-desc">сначала дороже</option>
-											</select></label>
-									</div>
-								</div>
-								<p class="uk-note">
-									Переключайте события и поводы. Клавиши ← / →, Home и End работают во вкладках. Карточки используют исходные
-									данные главной.
-								</p>
-								<details class="uk-code">
-									<summary>HTML компонента</summary>
-									<button type="button" class="uk-copy">Копировать HTML</button>
-									<pre><code>&lt;div class="hm-occasions" aria-label="Повод"&gt;&lt;button type="button" aria-pressed="true"&gt;Love story&lt;/button&gt;&lt;button type="button" aria-pressed="false"&gt;Свадьба&lt;/button&gt;&lt;/div&gt;</code></pre>
-								</details>
-							</section>
-							<section class="uk-section" id="forms">
-								<header class="uk-section-head">
-									<span class="uk-number">07</span>
-									<div>
-										<h2>Поля и состояния</h2>
-										<p class="uk-source">
-											Проект: поле подписки <code>.ny-email</code> · Изолированная демонстрация проверки формы
-										</p>
-									</div>
-								</header>
-								<div class="hm-seasonal uk-form-preview">
-									<form class="uk-demo-form" novalidate>
-										<label for="kit-email">Электронная почта</label>
-										<div class="uk-form-row">
-											<input class="ny-email" id="kit-email" type="email" autocomplete="email" placeholder="ivanov@example.com" aria-describedby="kit-email-hint kit-form-status" required /><button class="uk-button uk-button--ink" type="submit">Подписаться</button>
-										</div>
-										<p id="kit-email-hint" class="uk-note">Демонстрационная форма. Введите адрес, чтобы проверить состояния.</p>
-										<p id="kit-form-status" class="uk-form-status" role="status" aria-live="polite"></p>
-									</form>
-								</div>
-								<div class="uk-field-states">
-									<div>
-										<label for="kit-normal">Обычное поле</label><input id="kit-normal" type="text" placeholder="Ваше имя" />
-									</div>
-									<div>
-										<label for="kit-invalid">Ошибка</label><input id="kit-invalid" type="email" value="ivanov@" aria-invalid="true" aria-describedby="kit-error" />
-										<p id="kit-error" class="uk-error">Укажите полный адрес электронной почты.</p>
-									</div>
-									<div>
-										<label for="kit-disabled">Недоступное поле</label><input id="kit-disabled" type="text" value="Нет данных" disabled />
-									</div>
-								</div>
-								<p class="uk-note">
-									Форма показывает ошибку, ожидание и завершение. Это демонстрационные состояния, данные остаются на странице.
-								</p>
-								<details class="uk-code">
-									<summary>HTML компонента</summary>
-									<button type="button" class="uk-copy">Копировать HTML</button>
-									<pre><code>&lt;form class="uk-demo-form" novalidate&gt;&lt;label for="kit-email"&gt;Электронная почта&lt;/label&gt;&lt;div class="uk-form-row"&gt;&lt;input class="ny-email" id="kit-email" type="email" autocomplete="email" placeholder="ivanov@example.com" aria-describedby="kit-email-hint kit-form-status" required&gt;&lt;button class="uk-button uk-button--ink" type="submit"&gt;Подписаться&lt;/button&gt;&lt;/div&gt;&lt;p id="kit-email-hint" class="uk-note"&gt;Демонстрационная форма. Введите адрес, чтобы проверить состояния.&lt;/p&gt;&lt;p id="kit-form-status" class="uk-form-status" role="status" aria-live="polite"&gt;&lt;/p&gt;&lt;/form&gt;</code></pre>
-								</details>
-							</section>
-							<section class="uk-section" id="icons">
-								<header class="uk-section-head">
-									<span class="uk-number">08</span>
-									<div>
-										<h2>Иконки</h2>
-										<p class="uk-source">Из проекта: SVG преимуществ главной · Шапка и подвал используют собственные иконки</p>
-									</div>
-								</header>
-								<div class="uk-icons">
-									<div>
-										<span aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true">
-												<path d="M3 11 9 4h14l6 7-13 17L3 11Z M3 11h26 M9 4l7 24L23 4 M9 11l7-7 7 7"></path></svg></span><code>SVG 01</code>
-									</div>
-									<div>
-										<span aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true">
-												<circle cx="16" cy="9" r="5"></circle>
-												<path d="M5 28v-3c0-6 5-10 11-10s11 4 11 10v3"></path></svg></span><code>SVG 02</code>
-									</div>
-									<div>
-										<span aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true">
-												<path d="M16 3S6 16 6 21a10 10 0 0 0 20 0C26 16 16 3 16 3Z M10 21a6 6 0 0 0 6 6"></path></svg></span><code>SVG 03</code>
-									</div>
-									<div>
-										<span aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true">
-												<rect x="6" y="14" width="20" height="15" rx="1"></rect>
-												<path d="M10 14V8a6 6 0 0 1 12 0v6 M16 20v4"></path></svg></span><code>SVG 04</code>
-									</div>
-									<div>
-										<span aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true">
-												<rect x="3" y="5" width="26" height="19" rx="1"></rect>
-												<path d="m9 18 5-6 4 3 5-5 M16 24v5 M10 29h12"></path></svg></span><code>SVG 05</code>
-									</div>
-								</div>
-								<p class="uk-note">
-									Линейная графика, цвет темной бронзы, единая толщина штриха. Декоративные SVG скрыты от скринридера; подпись
-									задается у действия.
-								</p>
-								<details class="uk-code">
-									<summary>HTML компонента</summary>
-									<button type="button" class="uk-copy">Копировать HTML</button>
-									<pre><code>&lt;span aria-hidden="true"&gt;&lt;svg viewBox="0 0 32 32" aria-hidden="true"&gt;
-													&lt;path d="M3 11 9 4h14l6 7-13 17L3 11Z M3 11h26 M9 4l7 24L23 4 M9 11l7-7 7 7"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/span&gt;</code></pre>
-								</details>
-							</section>
-							<section class="uk-section" id="blocks">
-								<header class="uk-section-head">
-									<span class="uk-number">09</span>
-									<div>
-										<h2>Фирменные блоки</h2>
-										<p class="uk-source">Разметка событий и цитаты: проект · Фоны и первый экран: <code>blocks.pdf</code></p>
-									</div>
-								</header>
-								<div class="uk-theme-toolbar" role="group" aria-label="Фон блоков">
-									<span>Вариант фона</span><button type="button" data-theme="bronze" aria-pressed="true">Бронза</button><button type="button" data-theme="gray" aria-pressed="false">Серый</button>
-								</div>
-								<div class="uk-themed" data-background="bronze">
-									<p class="uk-label">Первый экран / текстовая часть · дополнение из PDF</p>
-									<div class="uk-hero-copy uk-theme-block">
-										<p class="hm-kicker">Идеи фотокниг для подарка к Новому году</p>
-										<h3>Соберите <em>самые приятные мгновения</em> года<br />в новогоднюю фотокнигу</h3>
-										<p>
-											Путешествия, улыбки близких и маленькие семейные радости.<br />Не оставляйте их в телефоне, создайте
-											воспоминания
-										</p>
-										<div class="uk-button-row">
-											<a class="uk-button uk-button--ink" href="new-year.html">Новогодние идеи</a><a class="uk-button uk-button--ink" href="soberem-za-vas.html">Соберем за вас</a>
-										</div>
-									</div>
-									<p class="uk-label">События года · готовый блок и фон из PDF</p>
-									<div class="hm-seasonal hm-events-module">
-										<section class="ny-events uk-theme-block" id="kit-events">
-											<div class="ny-head">
-												<p class="ny-kicker">Для вашей фотохроники</p>
-												<h2>События <em>года</em></h2>
-												<p class="">
-													Свадьба, первый год малыша, большое путешествие, юбилей — у каждого события своя история. Выберите
-													повод, и мы подскажем, какая фотокнига подойдет
-												</p>
-											</div>
-											<div class="ny-events-grid ny-wrap ny-carousel" tabindex="0" aria-label="События года">
-												<article class="ny-event">
-													<h3>Свадьба</h3>
-													<p>История вашей пары — от первого свидания до медового месяца</p>
-													<ul>
-														<li>
-															<a href="#home-selection" data-event="0" data-occasion="0">Love Story<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="0" data-occasion="1">Свадьба<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="0" data-occasion="2">Предложение руки и сердца<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="0" data-occasion="3">Медовый месяц<span aria-hidden="true">→</span></a>
-														</li>
-													</ul>
-												</article>
-												<article class="ny-event">
-													<h3>Семья</h3>
-													<p>Важные события года, фотосессии, торжественные обеды и встречи всей семьей</p>
-													<ul>
-														<li>
-															<a href="#home-selection" data-event="1" data-occasion="0">Семейная фотосессия<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="1" data-occasion="2">Итоги года<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="1" data-occasion="1">Семейная встреча<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="1" data-occasion="3">Семейный архив<span aria-hidden="true">→</span></a>
-														</li>
-													</ul>
-												</article>
-												<article class="ny-event">
-													<h3>Дети</h3>
-													<p>Год, за который ребенок вырос, — страница за страницей</p>
-													<ul>
-														<li>
-															<a href="#home-selection" data-event="2" data-occasion="0">Беременность<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="2" data-occasion="1">Первый год жизни<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="2" data-occasion="2">Юность<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="2" data-occasion="3">Детский сад и школа<span aria-hidden="true">→</span></a>
-														</li>
-													</ul>
-												</article>
-												<article class="ny-event">
-													<h3>Праздники</h3>
-													<p>Вечера, которые хочется пережить еще раз</p>
-													<ul>
-														<li>
-															<a href="#home-selection" data-event="3" data-occasion="0">Новый год и Рождество<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="3" data-occasion="1">День рождения<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="3" data-occasion="2">Для нее (День матери / 8 марта)<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="3" data-occasion="3">Годовщина<span aria-hidden="true">→</span></a>
-														</li>
-													</ul>
-												</article>
-												<article class="ny-event">
-													<h3>Путешествия</h3>
-													<p>Маршруты года и новые главы жизни</p>
-													<ul>
-														<li>
-															<a href="#home-selection" data-event="4" data-occasion="0">Большое путешествие<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="4" data-occasion="1">Поездка на море<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="4" data-occasion="2">Путешествие с друзьями<span aria-hidden="true">→</span></a>
-														</li>
-														<li>
-															<a href="#home-selection" data-event="4" data-occasion="3">Уик‑энд вместе<span aria-hidden="true">→</span></a>
-														</li>
-													</ul>
-												</article>
-											</div>
-											<div class="ny-carousel-pagination" role="group" aria-label="Категории событий года">
-												<button type="button" aria-label="Свадьба" aria-current="true"></button><button type="button" aria-label="Семья"></button><button type="button" aria-label="Дети"></button><button type="button" aria-label="Праздники"></button><button type="button" aria-label="Путешествия"></button>
-											</div>
-										</section>
-									</div>
-									<p class="uk-label">Цитата · готовый блок и фон из PDF</p>
-									<section class="hm-section hm-manifesto uk-theme-block">
-										<div class="hm-heading">
-											<p class="hm-kicker">Это не просто фотографии</p>
-											<h2>
-												Яркие <em>кадры</em>, текстура бумаги, объем книги.<br />Все что не передать через экран, —
-												<em>ваши истории</em><br />в <em>фотографиях</em>, ожившие в печатном виде
-											</h2>
-										</div>
-									</section>
-								</div>
-								<p class="uk-note">
-									Один переключатель меняет все три блока. На мобильном экране кнопки первого экрана выстраиваются в столбец,
-									события сохраняют горизонтальную прокрутку из проекта.
-								</p>
-								<details class="uk-code">
-									<summary>HTML компонента</summary>
-									<button type="button" class="uk-copy">Копировать HTML</button>
-									<pre><code>&lt;div class="uk-hero-copy uk-theme-block"&gt;&lt;p class="hm-kicker"&gt;Идеи фотокниг для подарка к Новому году&lt;/p&gt;&lt;h3&gt;Соберите &lt;em&gt;самые приятные мгновения&lt;/em&gt; года&lt;br&gt;в новогоднюю фотокнигу&lt;/h3&gt;&lt;p&gt;Путешествия, улыбки близких и маленькие семейные радости.&lt;br&gt;Не оставляйте их в телефоне, создайте воспоминания&lt;/p&gt;&lt;div class="uk-button-row"&gt;&lt;a class="uk-button uk-button--ink" href="new-year.html"&gt;Новогодние идеи&lt;/a&gt;&lt;a class="uk-button uk-button--ink" href="soberem-za-vas.html"&gt;Соберем за вас&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;</code></pre>
-								</details>
-							</section>
-							<section class="uk-section" id="patterns">
-								<header class="uk-section-head">
-									<span class="uk-number">10</span>
-									<div>
-										<h2>Составные паттерны</h2>
-										<p class="uk-source">
-											Из проекта: шаги создания и отзыв · Общая шапка и подвал наследуются из <code>empty.html</code>
-										</p>
-									</div>
-								</header>
-								<div class="hm-start">
-									<ol class="hm-steps">
-										<li>
-											<span>01</span>
-											<h3><a href="catalog.html">Выберите продукт из каталога</a></h3>
-											<p>Зарегистрируйтесь на сайте и перейдите в онлайн‑редактор</p>
-										</li>
-										<li>
-											<span>02</span>
-											<h3>Загрузите фотографии и создайте макет</h3>
-											<p>Создайте в онлайн‑редакторе макет фотокниги. Встроенный ИИ‑помощник поможет расставить файлы</p>
-										</li>
-										<li>
-											<span>03</span>
-											<h3>Доставим лично в руки или до пункта выдачи</h3>
-											<p>При заказе от 6 000 ₽ доставка 0 ₽ до пункта выдачи в Мск и Спб</p>
-										</li>
-									</ol>
-								</div>
-								<div class="hm-service uk-review">
-									<div class="rev-list">
-										<figure class="rv">
-											<div class="rv-st" aria-label="5 из&nbsp;5">★★★★★</div>
-											<blockquote>
-												«Огромное спасибо за&nbsp;прекрасную фотокнигу, спасибо, что&nbsp;взяли в&nbsp;работу срочный заказ,
-												выполнили его раньше срока и&nbsp;по&nbsp;очень приятной стоимости, просто спасли меня! … Фотокнига
-												получилась лучше, чем я ожидала!»
-											</blockquote>
-											<figcaption><span class="text-accent">Женя С</span>Яндекс Карты · 23 августа 2026</figcaption>
-										</figure>
-									</div>
-									<p class="uk-note">Отзыв воспроизведен из готовой главной как пример верстки.</p>
-								</div>
-								<div class="uk-shell-note">
-									<h3>Шапка, подвал и сервисные элементы</h3>
-									<p>
-										На этой странице подключен актуальный общий шаблон: навигация, корзина, подвал и уведомление cookie. Счетчик
-										корзины показывает количество заказов. В шаблоне также предусмотрен виджет геолокации; его видимость
-										определяется текущими настройками шапки.
-									</p>
-								</div>
-								<details class="uk-code">
-									<summary>HTML компонента</summary>
-									<button type="button" class="uk-copy">Копировать HTML</button>
-									<pre><code>&lt;ol class="hm-steps"&gt;
-									&lt;li&gt;
-										&lt;span&gt;01&lt;/span&gt;
-										&lt;h3&gt;&lt;a href="catalog.html"&gt;Выберите продукт из каталога&lt;/a&gt;&lt;/h3&gt;
-										&lt;p&gt;Зарегистрируйтесь на сайте и перейдите в онлайн‑редактор&lt;/p&gt;
-									&lt;/li&gt;
-									&lt;li&gt;
-										&lt;span&gt;02&lt;/span&gt;
-										&lt;h3&gt;Загрузите фотографии и создайте макет&lt;/h3&gt;
-										&lt;p&gt;Создайте в онлайн‑редакторе макет фотокниги. Встроенный ИИ‑помощник поможет расставить файлы&lt;/p&gt;
-									&lt;/li&gt;
-									&lt;li&gt;
-										&lt;span&gt;03&lt;/span&gt;
-										&lt;h3&gt;Доставим лично в руки или до пункта выдачи&lt;/h3&gt;
-										&lt;p&gt;При заказе от 6 000 ₽ доставка 0 ₽ до пункта выдачи в Мск и Спб&lt;/p&gt;
-									&lt;/li&gt;
-								&lt;/ol&gt;</code></pre>
-								</details>
-							</section>
+							<div class="uk-type-row">
+								<dt>Рубрика · Inter 14 px, заглавные, разрядка 18%, bronze dark, линии 48 px по бокам</dt>
+								<dd><span class="uk-rubric">Клиенты выбирают</span></dd>
+							</div>
+							<div class="uk-type-row">
+								<dt>Рубрика · черный текст, линии 48 px по бокам</dt>
+								<dd><span class="uk-rubric uk-rubric--ink">Клиенты выбирают</span></dd>
+							</div>
+							<div class="uk-type-row">
+								<dt>Рубрика · белый текст на темном фоне, линии 48 px по бокам</dt>
+								<dd class="uk-rubric-preview"><span class="uk-rubric uk-rubric--white">Клиенты выбирают</span></dd>
+							</div>
+							<div class="uk-type-row">
+								<dt>Коллекция в карточке / тег · Inter 10.5 px, заглавные, разрядка 16%</dt>
+								<dd class="uk-tag">Легкая · Light</dd>
+							</div>
+							<div class="uk-type-row">
+								<dt>Основной текст · Inter 16 px, #848381</dt>
+								<dd class="uk-body">Ваши снимки, бережно оформленные в стильную книгу</dd>
+							</div>
+							<div class="uk-type-row">
+								<dt>Описание в карточке · Inter 13 px, #848381</dt>
+								<dd class="uk-description">Фотокнига в мягкой обложке</dd>
+							</div>
+							<div class="uk-type-row">
+								<dt>Кнопка · Inter Medium 12.5 px, заглавные</dt>
+								<dd class="uk-button-type">Собрать фотокнигу</dd>
+							</div>
+						</dl>
+					</section>
+					<section class="uk-section" id="uk-colors" aria-labelledby="uk-colors-title">
+						<h2 id="uk-colors-title">Цвета</h2>
+						<div class="uk-colors">
+							<figure class="uk-color">
+								<div class="uk-swatch" style="--swatch: var(--uk-bronze-dark)" aria-hidden="true"></div>
+								<figcaption>Шрифт · bronze dark<code>#98825F</code></figcaption>
+							</figure>
+							<figure class="uk-color">
+								<div class="uk-swatch" style="--swatch: var(--uk-bronze)" aria-hidden="true"></div>
+								<figcaption>Плашки, кнопки · bronze<code>#AB9371</code></figcaption>
+							</figure>
+							<figure class="uk-color">
+								<div class="uk-swatch" style="--swatch: var(--uk-gray)" aria-hidden="true"></div>
+								<figcaption>Плашки · серый<code>#D7D9D9</code></figcaption>
+							</figure>
+							<figure class="uk-color">
+								<div class="uk-swatch uk-swatch--light" style="--swatch: var(--uk-photo)" aria-hidden="true"></div>
+								<figcaption>Фон за картинкой<code>#F2F2F3</code></figcaption>
+							</figure>
+							<figure class="uk-color">
+								<div class="uk-swatch" style="--swatch: var(--uk-ink)" aria-hidden="true"></div>
+								<figcaption>Кнопки, иконки · ink<code>#231F20</code></figcaption>
+							</figure>
+							<figure class="uk-color">
+								<div class="uk-swatch uk-swatch--light" style="--swatch: var(--uk-white)" aria-hidden="true"></div>
+								<figcaption>Карточки, белые секции<code>#FFFFFF</code></figcaption>
+							</figure>
+							<figure class="uk-color">
+								<div class="uk-swatch" style="--swatch: var(--uk-muted)" aria-hidden="true"></div>
+								<figcaption>Второстепенный текст<code>#848381</code></figcaption>
+							</figure>
 						</div>
-						<section class="uk-section" id="sources">
-							<header class="uk-section-head">
-								<span class="uk-number">11</span>
-								<div>
-									<h2>Источники и использование</h2>
-									<p class="uk-source">Основа — готовый интерфейс. Документы — дополнение.</p>
-								</div>
-							</header>
-							<div class="uk-source-grid">
-								<article>
-									<h3>Из проекта</h3>
-									<p>
-										Главная, каталог, страница услуги дизайнера и общий шаблон. Примеры используют актуальный снимок встроенных
-										стилей главной и исходный fotoknigi.css. Структура компонентов сохраняется.
-									</p>
-									<a href="index.html">Главная →</a><a href="fotoknigi.html">Каталог →</a><a href="soberem-za-vas.html">Соберем за вас →</a>
-								</article>
-								<article>
-									<h3>Из styles.pdf</h3>
-									<p>
-										Роли цветов, дополнительные типографические образцы, темная и контурная кнопки, счетчик количества,
-										информационная плашка и ориентиры сетки.
-									</p>
-								</article>
-								<article>
-									<h3>Из blocks.pdf</h3>
-									<p>
-										Бронзовый и серый варианты событий, цитаты и текстовой части первого экрана. Существующая разметка сохранена
-										там, где она уже была в проекте.
-									</p>
-								</article>
+						<ul class="uk-color-rules">
+							<li>Мелкие надписи, рубрики, ссылки и иконки — bronze dark #98825F.</li>
+							<li>Кнопки, бронзовые плашки и фон акцентных блоков — bronze #AB9371; текст на бронзе — белый.</li>
+							<li>Информационные плашки и фон под фото — #F2F2F3; карточки и белые секции — #FFFFFF.</li>
+							<li>Основной текст и темные кнопки — #231F20; второстепенный текст — #848381. Образец основного текста в разделе «Типографика» использует #848381, как в PDF.</li>
+						</ul>
+					</section>
+					<section class="uk-section" id="uk-steps" aria-labelledby="uk-steps-title">
+						<h2 class="uk-steps-title" id="uk-steps-title">Начните <em>создавать</em> с COUTURE BOOK</h2>
+						<ol class="uk-steps">
+							<li>
+								<span class="uk-step-number">01</span>
+								<h3><a href="catalog.html">Выберите продукт из каталога</a></h3>
+								<p>Зарегистрируйтесь на сайте и перейдите в онлайн‑редактор</p>
+							</li>
+							<li>
+								<span class="uk-step-number">02</span>
+								<h3>Загрузите фотографии и создайте макет</h3>
+								<p>Создайте в онлайн‑редакторе макет фотокниги. Встроенный ИИ‑помощник поможет расставить файлы</p>
+							</li>
+							<li>
+								<span class="uk-step-number">03</span>
+								<h3>Доставим лично в руки или до пункта выдачи</h3>
+								<p>При заказе от 6 000 ₽ доставка 0 ₽ до пункта выдачи в Мск и Спб</p>
+							</li>
+						</ol>
+					</section>
+					<section class="uk-section" id="uk-step-variants" aria-labelledby="uk-step-variants-title">
+						<h2 id="uk-step-variants-title">Варианты блоков с числами</h2>
+						<p class="uk-description uk-variant-note">Ссылка под текстом необязательна для каждой карточки в обоих цветовых вариантах.</p>
+						<div class="uk-step-variant" data-variant="gray">
+							<h3 class="uk-variant-title">Серые блоки на белом фоне · без ссылок</h3>
+							<div class="uk-step-surface">
+								<ol class="uk-steps">
+									<li>
+										<span class="uk-step-number">01</span>
+										<h4>Соберем за вас</h4>
+										<p>Пришлите фотографии — дизайнер соберет макет, вам останется утвердить</p>
+									</li>
+									<li>
+										<span class="uk-step-number">02</span>
+										<h4>Создать самостоятельно</h4>
+										<p>Онлайн‑редактор с готовыми модулями: соберите книгу в своем темпе. С ИИ‑помощником в редакторе это стало проще</p>
+									</li>
+									<li>
+										<span class="uk-step-number">03</span>
+										<h4>Подарить сертификат</h4>
+										<p>Пусть близкие сами выберут коллекцию и соберут свою историю</p>
+									</li>
+								</ol>
 							</div>
-							<p class="uk-note">
-								Исходник: <code>pages/ui-kit.html</code>. Общие переменные: <code>ui-kit-tokens.css</code>. Оформление
-								библиотеки и дополнений: <code>ui-kit.css</code>. Поведение демонстраций: <code>ui-kit.js</code>. Для обновления
-								снимков компонентов: <code>node output/ui-kit/prepare.cjs</code>.
-							</p>
-						</section>
-						<p class="uk-end">COUTURE BOOK · Библиотека интерфейса · 2026</p>
-					</div>
+						</div>
+						<div class="uk-step-variant" data-variant="gray-links">
+							<h3 class="uk-variant-title">Серые блоки на белом фоне · со ссылками</h3>
+							<div class="uk-step-surface">
+								<ol class="uk-steps uk-steps--links">
+									<li>
+										<span class="uk-step-number">01</span>
+										<h4>Соберем за вас</h4>
+										<p>Пришлите фотографии — дизайнер соберет макет, вам останется утвердить</p>
+										<a class="uk-step-link" href="soberem-za-vas.html">→ Оформить заявку</a>
+									</li>
+									<li>
+										<span class="uk-step-number">02</span>
+										<h4>Создать самостоятельно</h4>
+										<p>Онлайн‑редактор с готовыми модулями: соберите книгу в своем темпе. С ИИ‑помощником в редакторе это стало проще</p>
+										<a class="uk-step-link" href="/fotoknigi">→ Выбрать фотокнигу</a>
+									</li>
+									<li>
+										<span class="uk-step-number">03</span>
+										<h4>Подарить сертификат</h4>
+										<p>Пусть близкие сами выберут коллекцию и соберут свою историю</p>
+										<a class="uk-step-link" href="https://couturebook.ru/produkciya/el-sertificat-cbk">→ Выбрать сертификат</a>
+									</li>
+								</ol>
+							</div>
+						</div>
+						<div class="uk-step-variant" data-variant="white">
+							<h3 class="uk-variant-title">Белые блоки на сером фоне · без ссылок</h3>
+							<div class="uk-step-surface uk-step-surface--gray">
+								<ol class="uk-steps">
+									<li>
+										<span class="uk-step-number">01</span>
+										<h4>Соберем за вас</h4>
+										<p>Пришлите фотографии — дизайнер соберет макет, вам останется утвердить</p>
+									</li>
+									<li>
+										<span class="uk-step-number">02</span>
+										<h4>Создать самостоятельно</h4>
+										<p>Онлайн‑редактор с готовыми модулями: соберите книгу в своем темпе. С ИИ‑помощником в редакторе это стало проще</p>
+									</li>
+									<li>
+										<span class="uk-step-number">03</span>
+										<h4>Подарить сертификат</h4>
+										<p>Пусть близкие сами выберут коллекцию и соберут свою историю</p>
+									</li>
+								</ol>
+							</div>
+						</div>
+						<div class="uk-step-variant" data-variant="white-links">
+							<h3 class="uk-variant-title">Белые блоки на сером фоне · со ссылками</h3>
+							<div class="uk-step-surface uk-step-surface--gray">
+								<ol class="uk-steps uk-steps--links">
+									<li>
+										<span class="uk-step-number">01</span>
+										<h4>Соберем за вас</h4>
+										<p>Пришлите фотографии — дизайнер соберет макет, вам останется утвердить</p>
+										<a class="uk-step-link" href="soberem-za-vas.html">→ Оформить заявку</a>
+									</li>
+									<li>
+										<span class="uk-step-number">02</span>
+										<h4>Создать самостоятельно</h4>
+										<p>Онлайн‑редактор с готовыми модулями: соберите книгу в своем темпе. С ИИ‑помощником в редакторе это стало проще</p>
+										<a class="uk-step-link" href="/fotoknigi">→ Выбрать фотокнигу</a>
+									</li>
+									<li>
+										<span class="uk-step-number">03</span>
+										<h4>Подарить сертификат</h4>
+										<p>Пусть близкие сами выберут коллекцию и соберут свою историю</p>
+										<a class="uk-step-link" href="https://couturebook.ru/produkciya/el-sertificat-cbk">→ Выбрать сертификат</a>
+									</li>
+								</ol>
+							</div>
+						</div>
+					</section>
+					<section class="uk-section" id="uk-four-steps" aria-labelledby="uk-four-title">
+						<h2 class="uk-steps-title" id="uk-four-title">От заявки до фотокниги — <em>четыре шага</em></h2>
+						<div class="uk-four-surface">
+							<ol class="uk-four-steps">
+								<li>
+									<h3>Оставьте заявку</h3>
+									<p>Имя, телефон и пару слов о книге. Фото можно приложить ссылкой сразу или прислать позже</p>
+									<span class="uk-four-when">2 минуты</span>
+								</li>
+								<li>
+									<h3>Обсудите детали со специалистом</h3>
+									<p>Тему, коллекцию, формат и пожелания. После этого оплачиваете сборку макета</p>
+									<span class="uk-four-when">в рабочие дни</span>
+								</li>
+								<li>
+									<h3>Утвердите макет</h3>
+									<p>Макет придет письмом. Два круга правок включены, на согласование — до 14 дней</p>
+									<span class="uk-four-when">в среднем до 14 дней</span>
+								</li>
+								<li>
+									<h3>Получите фотокнигу</h3>
+									<p>Оплачиваете печать в личном кабинете и выбираете доставку по Москве или России</p>
+									<span class="uk-four-when">от 5 дней</span>
+								</li>
+							</ol>
+						</div>
+					</section>
+					<section class="uk-section" id="uk-quotes" aria-labelledby="uk-quotes-title">
+						<h2 id="uk-quotes-title">Цитата на фирменном фоне</h2>
+						<div class="uk-quote-variant">
+							<h3 class="uk-variant-title">Бронзовая плашка</h3>
+							<figure class="uk-quote uk-quote--bronze">
+								<p class="uk-rubric">Это не просто фотографии</p>
+								<blockquote>
+									<p>Яркие <em>кадры</em>, текстура бумаги, объем книги.<br /> Все что не передать через экран, — <em>ваши истории</em><br /> в <em>фотографиях</em>, ожившие в печатном виде</p>
+								</blockquote>
+							</figure>
+						</div>
+						<div class="uk-quote-variant">
+							<h3 class="uk-variant-title">Серая плашка</h3>
+							<figure class="uk-quote uk-quote--gray">
+								<p class="uk-rubric">Это не просто фотографии</p>
+								<blockquote>
+									<p>Яркие <em>кадры</em>, текстура бумаги, объем книги.<br /> Все что не передать через экран, — <em>ваши истории</em><br /> в <em>фотографиях</em>, ожившие в печатном виде</p>
+								</blockquote>
+							</figure>
+						</div>
+						<div class="uk-quote-variant">
+							<h3 class="uk-variant-title">Новогодняя плашка</h3>
+							<figure class="uk-quote uk-quote--new-year">
+								<p class="uk-rubric">Это не просто фотографии</p>
+								<blockquote>
+									<p>Яркие <em>кадры</em>, текстура бумаги, объем книги.<br /> Все что не передать через экран, — <em>ваши истории</em><br /> в <em>фотографиях</em>, ожившие в печатном виде</p>
+								</blockquote>
+							</figure>
+						</div>
+					</section>
+					<!-- UK_NATIVE_CARDS_START -->
+					<script id="uk-native-card-samples" type="application/json">
+						{"status": "\u003cdiv class=\"widget-products__item category-block d-flex flex-column justify-content-between\">\n                \u003cdiv class=\"widget-products__item-image d-flex flex-column justify-content-between align-content-stretch\">\n                                            \u003cul class=\"product-tags\">\n                                                            \u003cli class=\"product-tag \">\u041d\u043e\u0432\u0438\u043d\u043a\u0430\u003c/li>\n                                                    \u003c/ul>\n                                        \u003ca href=\"/produkciya/status-combi-03\" id=\"/produkciya/status-combi-03\">\n    \u003cdiv class=\"position-relative h-auto card-image mb-2\">\n            \u003cimg class=\"slider__product_block-image preview-image w-100 h-100\"\n                 alt=\"\u0424\u043e\u0442\u043e\u043a\u043d\u0438\u0433\u0430 Almond / \u00ab\u041c\u0438\u043d\u0434\u0430\u043b\u044c\u00bb \u0432 \u0442\u0432\u0435\u0440\u0434\u043e\u0439 \u0441\u043e\u0441\u0442\u0430\u0432\u043d\u043e\u0439 \u043e\u0431\u043b\u043e\u0436\u043a\u0435 \u0441 \u0431\u043e\u043b\u044c\u0448\u0438\u043c \u0444\u043e\u0442\u043e\"\n                 title=\"\u0424\u043e\u0442\u043e\u043a\u043d\u0438\u0433\u0430 Almond / \u00ab\u041c\u0438\u043d\u0434\u0430\u043b\u044c\u00bb \u0432 \u0442\u0432\u0435\u0440\u0434\u043e\u0439 \u0441\u043e\u0441\u0442\u0430\u0432\u043d\u043e\u0439 \u043e\u0431\u043b\u043e\u0436\u043a\u0435 \u0441 \u0431\u043e\u043b\u044c\u0448\u0438\u043c \u0444\u043e\u0442\u043e\"\n                 src=\"https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg\">\n    \u003c/div>\n\u003c/a>\n\n    \u003cscript>\n        if (!('ontouchstart' in window)) {\n            let imgElement = document.createElement('img');\n\n            // \u0423\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u0435\u043c \u043a\u043b\u0430\u0441\u0441\u044b \u0438 \u0441\u0442\u0438\u043b\u0438\n            imgElement.className = 'slider__product_block-image slider__product_block-hover-image preview-image w-100 h-100';\n            imgElement.src = \"https://static0.wow2print.com/storage/1619/store/product/2753984076b055cd6eb8886.82175543.jpg\";\n            imgElement.alt = \"\u0424\u043e\u0442\u043e\u043a\u043d\u0438\u0433\u0430 Almond / \u00ab\u041c\u0438\u043d\u0434\u0430\u043b\u044c\u00bb \u0432 \u0442\u0432\u0435\u0440\u0434\u043e\u0439 \u0441\u043e\u0441\u0442\u0430\u0432\u043d\u043e\u0439 \u043e\u0431\u043b\u043e\u0436\u043a\u0435 \u0441 \u0431\u043e\u043b\u044c\u0448\u0438\u043c \u0444\u043e\u0442\u043e\";\n            imgElement.title = \"\u0424\u043e\u0442\u043e\u043a\u043d\u0438\u0433\u0430 Almond / \u00ab\u041c\u0438\u043d\u0434\u0430\u043b\u044c\u00bb \u0432 \u0442\u0432\u0435\u0440\u0434\u043e\u0439 \u0441\u043e\u0441\u0442\u0430\u0432\u043d\u043e\u0439 \u043e\u0431\u043b\u043e\u0436\u043a\u0435 \u0441 \u0431\u043e\u043b\u044c\u0448\u0438\u043c \u0444\u043e\u0442\u043e\";\n\n            // \u0414\u043e\u0431\u0430\u0432\u043b\u044f\u0435\u043c \u044d\u043b\u0435\u043c\u0435\u043d\u0442 \u043d\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0443\n            document.getElementById('/produkciya/status-combi-03').querySelector('div').appendChild(imgElement);\n        }\n\n    \u003c/script>\n\n\u003cstyle>\n    .preview-image {\n        display: block;\n        padding-top: 0;\n        object-fit: cover;\n        object-position: center;\n        background-repeat: no-repeat;\n        aspect-ratio: 1 / 1;\n    }\n\u003c/style>                    \u003cdiv>\n                        \u003ca href=\"/produkciya/status-combi-03\" class=\"category-title text-3 text-gray-900\">\n                            \u0424\u043e\u0442\u043e\u043a\u043d\u0438\u0433\u0430 Almond / \u00ab\u041c\u0438\u043d\u0434\u0430\u043b\u044c\u00bb \u0432 \u0442\u0432\u0435\u0440\u0434\u043e\u0439 \u0441\u043e\u0441\u0442\u0430\u0432\u043d\u043e\u0439 \u043e\u0431\u043b\u043e\u0436\u043a\u0435 \u0441 \u0431\u043e\u043b\u044c\u0448\u0438\u043c \u0444\u043e\u0442\u043e                        \u003c/a>\n                    \u003c/div>\n                \u003c/div>\n                                \u003cdiv class=\"additional-description-wrapper\">\n                        \u003cdiv class=\"product-min-price-container mb-2 text-gray-700\">\n        \u003cspan class=\"text-3\">\u043e\u0442\u003c/span>\n        \u003cspan class=\"price text-3\">\n            7 400.00&nbsp;\u003cspan class='w2p-icon-currency-rub2 currency-icon-type-2 d-inline'>\u003c/span>        \u003c/span>\n\n                    \u003cspan class=\"quantity\">&nbsp;\u003c/span>\n        \n                    \u003cdiv>\n                \u0418\u0437\u0433\u043e\u0442\u043e\u0432\u0438\u043c: 15 \u0434\u0435\u043a\u0430\u0431\u0440\u044f            \u003c/div>\n            \u003c/div>\n                                            \u003cdiv class=\"additional-description text-gray-900 small-text mb-2\">\n                            25\u044525, 22,5\u044530 \u0441\u043c I \u043e\u0442 20 \u0434\u043e 50 \u0441\u0442\u0440\u0430\u043d\u0438\u0446                        \u003c/div>\n                                    \u003c/div>\n                \u003cdiv class=\"widget-products__button-wrapper\">\n                    \u003ca href=\"/produkciya/status-combi-03\" class=\"btn btn-primary\">\u0417\u0430\u043a\u0430\u0437\u0430\u0442\u044c\u003c/a>\n                \u003c/div>\n            \u003c/div>", "test-catalog": "\u003cdiv class=\"category-block d-flex flex-column justify-content-between\">\n                            \u003ca href=\"/produkciya/cbk-mini-8\">\n                                \u003cdiv class=\"category-block-images mb-2\">\n                                    \u003cimg alt=\"\u0424\u043e\u0442\u043e\u043a\u043d\u0438\u0433\u0430 \u00ab\u041d\u0438\u0447\u0435\u0433\u043e \u043b\u0438\u0448\u043d\u0435\u0433\u043e\u00bb &lt;br /&gt;\u0432\u00a0\u0442\u0432\u0435\u0440\u0434\u043e\u0439 \u0444\u043e\u0442\u043e\u043e\u0431\u043b\u043e\u0436\u043a\u0435 \u0441 \u0442\u0438\u0441\u043d\u0435\u043d\u0438\u0435\u043c\" title=\"\u0424\u043e\u0442\u043e\u043a\u043d\u0438\u0433\u0430 \u00ab\u041d\u0438\u0447\u0435\u0433\u043e \u043b\u0438\u0448\u043d\u0435\u0433\u043e\u00bb &lt;br /&gt;\u0432\u00a0\u0442\u0432\u0435\u0440\u0434\u043e\u0439 \u0444\u043e\u0442\u043e\u043e\u0431\u043b\u043e\u0436\u043a\u0435 \u0441 \u0442\u0438\u0441\u043d\u0435\u043d\u0438\u0435\u043c\" class=\"category-image pt-0 \" loading=\"lazy\" decoding=\"async\" src=\"https://static0.wow2print.com/storage/1619/store/product/65076875169b9311731cd23.91062112.jpg\">\u003c/img>                                                                                                                                                            \u003cdiv class=\"product-tags\">\n                                                                                                    \u003cdiv class=\"product-tag \">\n                                                        \u041d\u043e\u0432\u0438\u043d\u043a\u0430                                                    \u003c/div>\n                                                                                            \u003c/div>\n                                                                                                            \u003c/div>\n                            \u003c/a>\n                            \u003cdiv>\n                                \u003ch3>\n                                    \u003ca href=\"/produkciya/cbk-mini-8\" class=\"category-title text-3 text-gray-900\">\n                                        \u0424\u043e\u0442\u043e\u043a\u043d\u0438\u0433\u0430 \u00ab\u041d\u0438\u0447\u0435\u0433\u043e \u043b\u0438\u0448\u043d\u0435\u0433\u043e\u00bb \u003cbr />\u0432\u00a0\u0442\u0432\u0435\u0440\u0434\u043e\u0439 \u0444\u043e\u0442\u043e\u043e\u0431\u043b\u043e\u0436\u043a\u0435 \u0441 \u0442\u0438\u0441\u043d\u0435\u043d\u0438\u0435\u043c                                    \u003c/a>\n                                \u003c/h3>\n                                                                \u003cdiv class=\"additional-description-wrapper\">\n                                        \u003cdiv class=\"product-min-price-container mb-2 text-gray-700\">\n        \u003cspan class=\"text-3\">\u043e\u0442\u003c/span>\n        \u003cspan class=\"price text-3\">\n            6 990.00&nbsp;\u003cspan class='w2p-icon-currency-rub2 currency-icon-type-2 d-inline'>\u003c/span>        \u003c/span>\n\n                    \u003cspan class=\"quantity\">&nbsp;\u003c/span>\n        \n                    \u003cdiv>\n                \u0418\u0437\u0433\u043e\u0442\u043e\u0432\u0438\u043c: 15 \u0434\u0435\u043a\u0430\u0431\u0440\u044f            \u003c/div>\n            \u003c/div>\n                                                                            \u003cdiv class=\"additional-description text-gray-900 small-text mb-2\">\n                                            22,5\u044530 \u0441\u043c I \u043e\u0442 40 \u0434\u043e 120 \u0441\u0442\u0440\u0430\u043d\u0438\u0446                                        \u003c/div>\n                                                                    \u003c/div>\n                            \u003c/div>\n                        \u003c/div>", "test-recommended": "\u003cdiv class=\"widget-products__item category-block d-flex flex-column justify-content-between\">\n                        \u003cdiv>\n                            \u003cdiv class=\"widget-products__item-image\">\n                                                                    \u003cul class=\"product-tags\">\n                                                                            \u003c/ul>\n                                                                \u003ca href=\"/produkciya/cbk-otkritki-2\" id=\"/produkciya/cbk-otkritki-2\">\n    \u003cdiv class=\"position-relative h-auto card-image mb-2\">\n            \u003cimg class=\"slider__product_block-image preview-image w-100 h-100\"\n                 alt=\"\u0410\u0432\u0442\u043e\u0440\u0441\u043a\u0430\u044f \u043e\u0442\u043a\u0440\u044b\u0442\u043a\u0430 \u2013\u00a0\u0411\u0435\u0440\u0435\u0433\u0438\u043d\u044f\"\n                 title=\"\u0410\u0432\u0442\u043e\u0440\u0441\u043a\u0430\u044f \u043e\u0442\u043a\u0440\u044b\u0442\u043a\u0430 \u2013\u00a0\u0411\u0435\u0440\u0435\u0433\u0438\u043d\u044f\"\n                 src=\"https://static0.wow2print.com/storage/1619/store/product/23493421969284f7b6eab21.69285963.jpg\">\n    \u003c/div>\n\u003c/a>\n\n    \n\n\u003cstyle>\n    .preview-image {\n        display: block;\n        padding-top: 0;\n        object-fit: cover;\n        object-position: center;\n        background-repeat: no-repeat;\n        aspect-ratio: 1 / 1;\n    }\n\u003c/style>                            \u003c/div>\n                            \u003ch3>\n                                \u003ca href=\"/produkciya/cbk-otkritki-2\" class=\"d-inline-block category-title text-3 text-gray-900\">\n                                    \u0410\u0432\u0442\u043e\u0440\u0441\u043a\u0430\u044f \u043e\u0442\u043a\u0440\u044b\u0442\u043a\u0430 \u2013\u00a0\u0411\u0435\u0440\u0435\u0433\u0438\u043d\u044f                                \u003c/a>\n                            \u003c/h3>\n                                                            \u003cdiv class=\"product-min-price-container mb-2 text-gray-700\">\n        \u003cspan class=\"text-3\">\u043e\u0442\u003c/span>\n        \u003cspan class=\"price text-3\">\n            330.00&nbsp;\u003cspan class='w2p-icon-currency-rub2 currency-icon-type-2 d-inline'>\u003c/span>        \u003c/span>\n\n                    \u003cspan class=\"quantity\">&nbsp;\u003c/span>\n        \n                    \u003cdiv>\n                \u0418\u0437\u0433\u043e\u0442\u043e\u0432\u0438\u043c: 5 \u0434\u0435\u043a\u0430\u0431\u0440\u044f            \u003c/div>\n            \u003c/div>\n                        \u003c/div>\n                        \u003cdiv class=\"widget-products__button-wrapper\">\n                            \u003ca href=\"/produkciya/cbk-otkritki-2\" class=\"btn btn-primary\">\u0417\u0430\u043a\u0430\u0437\u0430\u0442\u044c\u003c/a>\n                        \u003c/div>\n                    \u003c/div>"}
+					</script>
+					<script id="uk-native-card-data" type="application/json">
+						{
+							"collections": [
+								{
+									"tag": "minimalizm-minimalism",
+									"name": "Минимализм",
+									"english": "Minimalism",
+									"description": "Фотообложка, формат 22,5×30 см, от 40 до 120 страниц"
+								},
+								{
+									"tag": "status-status",
+									"name": "Статус",
+									"english": "Status",
+									"description": "Твердая обложка с тиснением"
+								}
+							],
+							"products": {
+								"/produkciya/status-combi-03": {
+									"collection": "status-status",
+									"shortTitle": "Almond / «Миндаль»",
+									"description": "Фотокнига в твердой составной обложке с большим фото"
+								},
+								"/produkciya/cbk-mini-8": {
+									"collection": "minimalizm-minimalism",
+									"shortTitle": "«Ничего лишнего»",
+									"description": "Фотокнига в твердой фотообложке с тиснением"
+								},
+								"/produkciya/cbk-otkritki-2": {
+									"shortTitle": "Берегиня",
+									"collectionLabel": "Авторская открытка"
+								}
+							}
+						}
+					</script>
+					<section class="uk-section" id="uk-native-cards" aria-labelledby="uk-native-cards-title">
+						<h2 id="uk-native-cards-title">Карточка продукта</h2>
+						<div class="uk-native-examples">
+							<figure class="uk-native-example">
+								<div class="uk-native-card" data-uk-native-sample="status"></div>
+								<figcaption>
+									Источник: <a href="https://couturebook.ru/status">couturebook.ru/status</a>
+									<span>Каталог коллекции «Статус»</span>
+								</figcaption>
+							</figure>
+							<figure class="uk-native-example">
+								<div class="uk-native-card" data-uk-native-sample="test-catalog"></div>
+								<figcaption>
+									Источник: <a href="https://couturebook.ru/test-widget">couturebook.ru/test‑widget</a>
+									<span>Тематическая подборка · виджет 478</span>
+								</figcaption>
+							</figure>
+							<figure class="uk-native-example">
+								<div class="uk-native-card" data-uk-native-sample="test-recommended"></div>
+								<figcaption>
+									Источник: <a href="https://couturebook.ru/test-widget">couturebook.ru/test‑widget</a>
+									<span>Рекомендованная продукция · виджет 435</span>
+								</figcaption>
+							</figure>
+						</div>
+					</section>
+					<!-- UK_NATIVE_CARDS_END -->
 				</div>
 			</div>
 		</div>
@@ -3149,7 +2097,7 @@
 								<a href="https://couturebook.ru/produkciya/flexbind-promo">Промо‑книга с фотообложкой</a>
 							</li>
 							<li>
-								<a href="https://couturebook.ru/about_project/privat-policy">Политика конфиденциальности</a>
+								<a href="https://couturebook.ru/about_project/privacy-policy">Политика конфиденциальности</a>
 							</li>
 							<li>
 								<a href="https://couturebook.ru/about_project/quality_assurance">Гарантия качества</a>
@@ -3190,6 +2138,8 @@
 							<li><a href="https://couturebook.ru/fotoknigi-dlya-ceniteley-russia">Для ценителей</a></li>
 							<li><a href="https://couturebook.ru/svadebnie-fotoknigi-dlya-ceniteley-russia">Свадьба</a></li>
 							<li><a href="https://couturebook.ru/fotoknigi-puteshestviya-dlya-ceniteley-russia">Путешествия</a></li>
+							<li><a href="https://couturebook.ru/fotoknigi-travel-dlya-fotografov-russia">Для travel и landscape фотографов</a></li>
+							<li><a href="https://couturebook.ru/svadebnie-fotoknigi-dlya-fotografov-russia">Для свадебных фотографов</a></li>
 						</ul>
 					</div>
 				</div>

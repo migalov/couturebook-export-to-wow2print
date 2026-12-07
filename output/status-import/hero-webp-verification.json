@@ -1,0 +1,78 @@
+[
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "current": "https://static0.wow2print.com/storage/1619/content/image/17805741236b12c8c647ae72.35721605.webp",
+    "natural": [
+      1458,
+      1620
+    ],
+    "picture": [
+      720,
+      800
+    ],
+    "gallery": [
+      "https://static0.wow2print.com/storage/1619/content/image/3296916116b12c8c780af97.48630847.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/14544671366b12c8c860a1a0.33002869.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/20552841496b12c8c8c08150.58992662.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/3190263866b12c8c965bdb0.88691720.webp"
+    ]
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "current": "https://static0.wow2print.com/storage/1619/content/image/17805741236b12c8c647ae72.35721605.webp",
+    "natural": [
+      1458,
+      1620
+    ],
+    "picture": [
+      384,
+      427
+    ],
+    "gallery": [
+      "https://static0.wow2print.com/storage/1619/content/image/3296916116b12c8c780af97.48630847.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/14544671366b12c8c860a1a0.33002869.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/20552841496b12c8c8c08150.58992662.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/3190263866b12c8c965bdb0.88691720.webp"
+    ]
+  },
+  {
+    "width": 767,
+    "scroll": 767,
+    "current": "https://static0.wow2print.com/storage/1619/content/image/250898276b12c8c703a9f6.49827723.webp",
+    "natural": [
+      780,
+      926
+    ],
+    "picture": [
+      767,
+      911
+    ],
+    "gallery": [
+      "https://static0.wow2print.com/storage/1619/content/image/3296916116b12c8c780af97.48630847.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/14544671366b12c8c860a1a0.33002869.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/20552841496b12c8c8c08150.58992662.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/3190263866b12c8c965bdb0.88691720.webp"
+    ]
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "current": "https://static0.wow2print.com/storage/1619/content/image/250898276b12c8c703a9f6.49827723.webp",
+    "natural": [
+      780,
+      926
+    ],
+    "picture": [
+      390,
+      463
+    ],
+    "gallery": [
+      "https://static0.wow2print.com/storage/1619/content/image/3296916116b12c8c780af97.48630847.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/14544671366b12c8c860a1a0.33002869.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/20552841496b12c8c8c08150.58992662.webp",
+      "https://static0.wow2print.com/storage/1619/content/image/3190263866b12c8c965bdb0.88691720.webp"
+    ]
+  }
+]

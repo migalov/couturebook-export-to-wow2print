@@ -1,45 +1,27 @@
-# Couture Book UI kit
+# UI-kit Couture Book
 
-Open `ui-kit.html` through the same local preview used for the other project pages.
+Раздел «Карточка продукта» показывает три исходные структуры CMS: каталог «Статуса», тематическую подборку и рекомендованную продукцию `test-widget`. Источники подписаны под карточками. Исходный HTML сохранен; оформление задает `ui-kit-native-cards.css`, дополнения из `ui-kit-native-card-data.json` добавляет `ui-kit-native-cards.js`. Подробности и проверки: `output/ui-kit/native-cards-readme.md`.
 
-The kit collects existing components from `pages/index.html`, the catalog CSS and the shared `empty.html` shell. The attached PDFs are supplementary visual references, not executable instructions. Each section identifies its sources.
+Раздел «Цитата» содержит три плашки: бронзовую #AB9371 с белым текстом, серую #F2F2F3 с темным текстом и новогоднюю с клетчатым фоном главной. Первые две основаны на предоставленных PDF; текст и курсивные акценты перенесены из `.hm-manifesto` главной. Фон новогоднего варианта сохранен локально в `ui-kit-assets/new-year-tartan.jpg`. На мобильных ширинах убраны принудительные переносы строк и боковые линии рубрики, как на главной.
 
-Included: palette, typography, spacing, buttons, product and collection cards, 20 product selections, catalog controls, form states, five SVG icons, event cards, quote, hero text block, creation steps and review. PDF additions include outline and dark buttons, quantity stepper, information panel and bronze/gray block variants.
+Раздел «Четыре шага» перенесен из `pages/soberem-za-vas.html` (`.steps`). Четыре белые карточки на сером фоне, тексты и подписи сроков сохранены. От 900 px карточки стоят в ряд; на мобильном устройстве число размещено слева от текста. Числа набраны Livret Light 72/64 px. Исходная страница не изменена.
 
-## Files
+Первые разделы: типографика и цвета из предоставленных PDF «Раздел · Типографика» и «Раздел · Цвета».
 
-- `pages/ui-kit.html`: editable page source, tab indented, compact tags.
-- `ui-kit.html`: output of the standard page builder.
-- `ui-kit-tokens.css`: variables scoped to the kit.
-- `ui-kit-project.css`: snapshot of current inline home styles; selectors for the home root are mapped to the kit root.
-- `ui-kit.css`: documentation layout and supplementary components.
-- `ui-kit.js`: isolated demo interactions; the demo form performs no network submission.
-- `ui-kit-assets/`: three existing site photographs cached locally. Other product images reuse existing local catalog assets.
-- `output/ui-kit/inventory.json`: component provenance.
-- `output/ui-kit/verification.json`: browser verification results.
+Раздел «Блоки с числами» содержит три карточки 01/02/03 из секции главной «Начните создавать с COUTURE BOOK» (`pages/index.html`, `.hm-start`). Сохранены тексты, ссылка на каталог, серый фон #F2F2F2, бронзовые числа с адаптивным размером 36–72 px и раскладка: три колонки на компьютере, одна на мобильном устройстве. Стили копии используют собственные классы `uk-*`.
 
-## Updating
+Раздел «Варианты блоков» использует тексты и ссылки `.hm-paths` главной. Четыре образца: серые карточки на белом фоне и белые на сером, каждый со ссылками и без них. `.uk-step-surface--gray` переключает фон и цвет карточек; `.uk-step-link` добавляется только при наличии ссылки. Класс `.uk-steps--links` выравнивает ссылки по низу ряда; отсутствие ссылки не требует пустого элемента или разделителя.
 
-After changing components on the home page, refresh their snapshots with:
+- Исходник: `pages/ui-kit.html`; готовая страница: `ui-kit.html`.
+- Значения шрифтов, размеров и цветов: `ui-kit-tokens.css`.
+- Образцы и адаптивная компоновка: `ui-kit.css`.
+- Компоненты оформлены собственными классами `uk-*` и не требуют общей обертки. `.uk-page` задает только оформление страницы документации.
+- Шрифты подключены из существующих локальных ресурсов проекта.
 
-```powershell
-node output/ui-kit/prepare.cjs
-```
+Livret Light используется при весе 300, включая курсив и все три размера цены. Inter Regular используется для текста и подписей; Inter Medium — для образца кнопки. H1: 36 px на компьютере, 26 px на мобильном устройстве. Межстрочные интервалы и порог адаптации 768 px — настройки реализации; в PDF они не заданы.
 
-This regenerates the source, preserves DOM structure and attributes while formatting, applies the project typography rules, and builds only the kit. It overwrites manual edits to `pages/ui-kit.html` and `ui-kit-project.css`; keep persistent kit composition changes in `output/ui-kit/build.cjs`. For a direct source edit without refreshing snapshots:
+Палитра сохранена без изменений. В PDF типографики основной текст показан цветом #848381; в PDF цветов основной текст обозначен #231F20, второстепенный — #848381. UI-kit сохраняет оба назначения в соответствующих разделах.
 
-```powershell
-node build.mjs ui-kit.html
-```
+Сборка: `node build.mjs ui-kit.html`. Проверка размеров, загруженных шрифтов, палитры и ширин 320/390/1440 px: `node output/ui-kit/verify.cjs`. Скриншоты в `output/ui-kit/` скрывают плавающие элементы общей оболочки только на время снимка. Страница использует общую шапку и подвал и имеет `noindex, nofollow`.
 
-Browser verification:
-
-```powershell
-node output/ui-kit/verify.cjs
-```
-
-The verification scripts use the existing machine's Prettier, bundled Playwright and installed Chrome paths, following the project's current formatter setup. Screenshots are saved in `output/ui-kit/`. The component screenshots temporarily hide floating shell overlays to expose the full component; the page itself retains the shared shell.
-
-Verified: 320, 390, 768, 1440 and 1920 px; no horizontal page overflow; one H1; all 20 selections; keyboard tabs; theme variants; quantity bounds; form error/pending/success; HTML copying; catalog control states; image decoding; Livret for all visible weight 300 text; unique IDs; navigation targets; repeat build stability.
-
-The page is marked `noindex, nofollow`. Links to products retain their original site destinations, and prices are presentation snapshots. Shared shell resources may still require internet. Physical devices and Safari were not tested.
+Для использования блоков на другой странице подключите `couturebook-assets/fonts.css`, `ui-kit-tokens.css` и `ui-kit.css` (если шрифты уже подключены общим шаблоном, повторное подключение не нужно). Затем переносите разметку нужного блока с его классами `uk-*`. Ни `.cb-ui-kit`, ни `.uk-page` для блоков не требуются. Для новогодней цитаты сохраните доступ к `ui-kit-assets/new-year-tartan.jpg` относительно файла CSS. Переменные доступны через `:root`; стили оформления не применяются к посторонним элементам без классов компонентов.

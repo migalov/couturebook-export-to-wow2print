@@ -48,6 +48,10 @@ main { padding: 28px 32px 48px; min-width: 0; }
 .widget-identity label { color: var(--muted); font-size: 12px; }
 #name { width: 100%; font-size: 21px; padding: 4px 0; background: transparent; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
 #identity { font: 11px/1.5 ui-monospace, Consolas, monospace; color: var(--muted); overflow-wrap: anywhere; }
+.hash-field { display: grid; gap: 6px; margin-bottom: 16px; }
+.hash-field label { color: var(--muted); font-size: 12px; }
+#id { width: min(390px, 100%); font-family: ui-monospace, Consolas, monospace; }
+#hash-note { max-width: 720px; color: var(--muted); font-size: 12px; }
 .save-group { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
 #state { color: var(--muted); font-size: 12px; }
 #message { min-height: 24px; margin-bottom: 12px; color: #456044; overflow-wrap: anywhere; }
@@ -56,8 +60,12 @@ main { padding: 28px 32px 48px; min-width: 0; }
 .section-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; margin-bottom: 12px; }
 .section-bar > span { color: var(--muted); font-size: 11px; }
 .code-field { background: var(--code); color: #f2f1e9; margin-bottom: 12px; border-radius: 5px; overflow: hidden; }
-.code-field label { display: flex; justify-content: space-between; padding: 10px 14px; font: 12px/1.5 ui-monospace, Consolas, monospace; background: #343a35; }
+.code-heading { display: flex; align-items: center; gap: 12px; padding: 0 6px 0 14px; background: #343a35; }
+.code-field label { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px; font: 12px/1.5 ui-monospace, Consolas, monospace; }
 .code-field label span { color: #c2c9c0; font: 11px/1.6 Inter, sans-serif; }
+.copy-code { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 40px; min-height: 40px; padding: 8px; border-color: transparent; background: transparent; color: #c2c9c0; }
+.copy-code:hover { background: var(--code); border-color: currentColor; color: #f2f1e9; }
+.copy-code:focus-visible { outline-color: #d4b989; outline-offset: -3px; }
 .code-field textarea { display: block; width: 100%; min-height: 160px; height: 180px; resize: vertical; border: 0; border-radius: 0; background: transparent; color: inherit; padding: 14px; font: 12px/1.7 ui-monospace, Consolas, monospace; white-space: pre; overflow-wrap: normal; }
 .code-field textarea:focus-visible { outline-offset: -3px; outline-color: #d4b989; }
 .preview-tools { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 12px; }

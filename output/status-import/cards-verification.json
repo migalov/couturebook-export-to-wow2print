@@ -1,0 +1,48 @@
+[
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "cards": 16,
+    "title": {
+      "font": "\"TT Livret Display\", sans-serif, Georgia, serif",
+      "size": "28.08px",
+      "line": "31.7304px",
+      "color": "rgb(35, 31, 32)"
+    },
+    "description": {
+      "font": "Inter, sans-serif",
+      "size": "13px",
+      "line": "18.85px",
+      "color": "rgb(132, 131, 129)"
+    },
+    "price": {
+      "font": "\"TT Livret Display\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "color": "rgb(35, 31, 32)"
+    }
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "cards": 16,
+    "title": {
+      "font": "\"TT Livret Display\", sans-serif, Georgia, serif",
+      "size": "18px",
+      "line": "21.6px",
+      "color": "rgb(35, 31, 32)"
+    },
+    "description": {
+      "font": "Inter, sans-serif",
+      "size": "12px",
+      "line": "18px",
+      "color": "rgb(132, 131, 129)"
+    },
+    "price": {
+      "font": "\"TT Livret Display\", sans-serif",
+      "size": "15px",
+      "line": "22.5px",
+      "color": "rgb(35, 31, 32)"
+    }
+  }
+]

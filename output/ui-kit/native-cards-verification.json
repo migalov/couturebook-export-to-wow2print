@@ -1,0 +1,246 @@
+[
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "cards": [
+      {
+        "source": "status",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "26px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/status"
+      },
+      {
+        "source": "test-catalog",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "26px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/test-widget"
+      },
+      {
+        "source": "test-recommended",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "26px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/test-widget"
+      }
+    ],
+    "transfer": true
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "cards": [
+      {
+        "source": "status",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "26px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/status"
+      },
+      {
+        "source": "test-catalog",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "26px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/test-widget"
+      },
+      {
+        "source": "test-recommended",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "26px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/test-widget"
+      }
+    ],
+    "transfer": true
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "cards": [
+      {
+        "source": "status",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "17px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/status"
+      },
+      {
+        "source": "test-catalog",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "17px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/test-widget"
+      },
+      {
+        "source": "test-recommended",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "17px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/test-widget"
+      }
+    ],
+    "transfer": true
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "cards": [
+      {
+        "source": "status",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "17px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/status"
+      },
+      {
+        "source": "test-catalog",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "17px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/test-widget"
+      },
+      {
+        "source": "test-recommended",
+        "originalDOMUnchanged": true,
+        "differences": [],
+        "title": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "17px"
+        },
+        "price": {
+          "font": "\"TT Livret Display\", serif",
+          "weight": "300",
+          "size": "16px",
+          "color": "rgb(35, 31, 32)"
+        },
+        "imageSquare": true,
+        "sourceLink": "https://couturebook.ru/test-widget"
+      }
+    ],
+    "transfer": true
+  }
+]

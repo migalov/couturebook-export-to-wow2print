@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "columns": 4,
+      "filter": "none",
+      "first": "/produkciya/status-tisnenie-2",
+      "title": "\"Status Вместе\"",
+      "price": "\"от 7 900 ₽\"",
+      "count": 13
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "columns": 2,
+      "filter": "none",
+      "first": "/produkciya/status-tisnenie-2",
+      "title": "\"Status Вместе\"",
+      "price": "\"от 7 900 ₽\"",
+      "count": 13
+    }
+  ],
+  "catalogDOMUnchanged": true,
+  "jsonAlternativeColumnsPassed": true
+}

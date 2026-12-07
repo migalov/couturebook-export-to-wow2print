@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "nativeCards": 13,
+      "customMainCards": 0,
+      "filters": 6,
+      "h1": [
+        "Статус"
+      ],
+      "broken": []
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "nativeCards": 13,
+      "customMainCards": 0,
+      "filters": 6,
+      "h1": [
+        "Статус"
+      ],
+      "broken": []
+    }
+  ],
+  "errors": []
+}

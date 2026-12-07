@@ -1,0 +1,32 @@
+{
+	"collections": [
+		{
+			"tag": "minimalizm-minimalism",
+			"name": "Минимализм",
+			"english": "Minimalism",
+			"description": "Фотообложка, формат 22,5×30 см, от 40 до 120 страниц"
+		},
+		{
+			"tag": "status-status",
+			"name": "Статус",
+			"english": "Status",
+			"description": "Твердая обложка с тиснением"
+		}
+	],
+	"products": {
+		"/produkciya/status-combi-03": {
+			"collection": "status-status",
+			"shortTitle": "Almond / «Миндаль»",
+			"description": "Фотокнига в твердой составной обложке с большим фото"
+		},
+		"/produkciya/cbk-mini-8": {
+			"collection": "minimalizm-minimalism",
+			"shortTitle": "«Ничего лишнего»",
+			"description": "Фотокнига в твердой фотообложке с тиснением"
+		},
+		"/produkciya/cbk-otkritki-2": {
+			"shortTitle": "Берегиня",
+			"collectionLabel": "Авторская открытка"
+		}
+	}
+}

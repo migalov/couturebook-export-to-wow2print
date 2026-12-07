@@ -49,7 +49,7 @@ export function adminServer({ root = project } = {}) {
 					let input;
 					try { input = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch { return json(400, { error: 'Некорректный JSON.' }); }
 					if (!input || typeof input !== 'object' || Array.isArray(input)) return json(400, { error: 'Некорректные данные виджета.' });
-					const id = create ? randomBytes(16).toString('hex') : match[1];
+					const id = create ? (input.id || randomBytes(16).toString('hex')) : match[1];
 					const commit = queue.then(() => saveWidget(root, id, input, create));
 					queue = commit.catch(() => {});
 					const widget = await commit;

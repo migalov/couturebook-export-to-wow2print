@@ -9,7 +9,7 @@ import { request } from 'node:http';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { adminServer } from './server.mjs';
-import { readWidget, saveWidget, versions } from './store.mjs';
+import { listWidgets, readWidget, saveWidget, versions } from './store.mjs';
 
 const id = 'a'.repeat(32);
 const input = { name: 'Тестовый виджет', html: '<button>Тест</button>', css: 'button { color: red; }', js: 'console.log("test");', expectedVersion: null };
@@ -47,6 +47,54 @@ test('conflicts and invalid data do not replace the current version', async t =>
 	await assert.rejects(readWidget(root, '../private'), { status: 400 });
 	assert.equal((await readWidget(root, id)).version, first.version);
 	assert.equal((await versions(root, id)).length, 1);
+});
+
+test('changing the widget hash replaces the old widget, migrates pages and preserves history and resources', async t => {
+	const root = await fixture(t);
+	const first = await saveWidget(root, id, input);
+	await writeFile(join(root, 'widgets', id, 'photo.svg'), '<svg/>');
+	const target = 'b'.repeat(32);
+	await mkdir(join(root, 'pages'));
+	await writeFile(join(root, 'pages', 'test.html'), `<div data-hash="${id}" class="widget-container"></div>\n<div class="other" data-hash="${id}"></div>`);
+	await assert.rejects(saveWidget(root, id, { ...input, id: '../invalid', expectedVersion: first.version }), { status: 400 });
+	await assert.rejects(saveWidget(root, id, { ...input, id: target, expectedVersion: null }), { status: 409 });
+	const copied = await saveWidget(root, id, { ...input, id: target, expectedVersion: first.version });
+	assert.equal(copied.id, target);
+	assert.ok(copied.assets.css.startsWith(`widgets/${target}/`));
+	assert.equal((await versions(root, target)).length, 2);
+	assert.equal((await readWidget(root, target, first.version)).css, input.css);
+	assert.equal(await readFile(join(root, 'widgets', target, 'photo.svg'), 'utf8'), '<svg/>');
+	await assert.rejects(readWidget(root, id), { code: 'ENOENT' });
+	assert.deepEqual((await listWidgets(root)).map(widget => widget.id), [target]);
+	const historical = await readWidget(root, target, first.version);
+	assert.ok(historical.assets.css.startsWith(`widgets/${target}/`));
+	assert.match(await readFile(join(root, historical.assets.css), 'utf8'), /color: red/);
+	assert.equal(await readFile(join(root, 'pages', 'test.html'), 'utf8'), `<div data-hash="${target}" class="widget-container"></div>\n<div class="other" data-hash="${id}"></div>`);
+	assert.equal((await readWidget(root, target)).version, copied.version);
+});
+
+test('an occupied replacement hash leaves the old widget and page references intact', async t => {
+	const root = await fixture(t);
+	const first = await saveWidget(root, id, input);
+	const target = 'b'.repeat(32);
+	await saveWidget(root, target, input, true);
+	await assert.rejects(saveWidget(root, id, { ...input, id: target, expectedVersion: first.version }), { status: 409 });
+	assert.equal((await readWidget(root, id)).version, first.version);
+	assert.equal((await listWidgets(root)).length, 2);
+});
+
+test('a failed page migration rolls back changed references and keeps the original widget', async t => {
+	const root = await fixture(t);
+	const first = await saveWidget(root, id, input);
+	const target = 'b'.repeat(32);
+	const page = `<div class="widget-container" data-hash="${id}"></div>`;
+	await mkdir(join(root, 'pages'));
+	await writeFile(join(root, 'pages', 'a.html'), page);
+	await mkdir(join(root, 'pages', 'z.html'));
+	await assert.rejects(saveWidget(root, id, { ...input, id: target, expectedVersion: first.version }));
+	assert.equal((await readWidget(root, id)).version, first.version);
+	await assert.rejects(readWidget(root, target), { code: 'ENOENT' });
+	assert.equal(await readFile(join(root, 'pages', 'a.html'), 'utf8'), page);
 });
 
 test('page builder uses current immutable assets and remains deterministic', async t => {
@@ -108,4 +156,14 @@ test('HTTP API imports, creates, saves, serves immutable assets, and blocks fore
 	assert.equal((await fetch(base + '/api/widgets/' + first.id, { method: 'PUT', headers, body: 'null' })).status, 400);
 	assert.equal((await fetch(base + '/widgets/' + first.id + '/manifest.json')).status, 404);
 	assert.equal((await fetch(base + '/widgets/%2e%2e%2fbuild.mjs')).status, 404);
+	const manualId = 'c'.repeat(32);
+	const manual = await fetch(base + '/api/widgets', { method: 'POST', headers, body: JSON.stringify({ ...input, id: manualId }) });
+	assert.equal(manual.status, 201);
+	const custom = await manual.json();
+	assert.equal(custom.id, manualId);
+	assert.equal((await fetch(base + '/api/widgets', { method: 'POST', headers, body: JSON.stringify({ ...input, id: manualId }) })).status, 409);
+	const changed = await fetch(base + '/api/widgets/' + manualId, { method: 'PUT', headers, body: JSON.stringify({ ...input, id: 'd'.repeat(32), expectedVersion: custom.version }) });
+	assert.equal(changed.status, 200);
+	assert.equal((await changed.json()).id, 'd'.repeat(32));
+	assert.equal((await fetch(base + '/api/widgets', { method: 'POST', headers, body: JSON.stringify({ ...input, id: '../invalid' }) })).status, 400);
 });

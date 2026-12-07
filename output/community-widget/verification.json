@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "surface": "standalone",
+      "width": 1440,
+      "overflow": false,
+      "columns": 2,
+      "titleFont": "Inter, Arial, sans-serif",
+      "weight": "300",
+      "fontLoaded": true,
+      "formReady": "true"
+    },
+    {
+      "surface": "standalone",
+      "width": 390,
+      "overflow": false,
+      "columns": 1,
+      "titleFont": "Inter, Arial, sans-serif",
+      "weight": "300",
+      "fontLoaded": true,
+      "formReady": "true"
+    },
+    {
+      "surface": "standalone",
+      "width": 320,
+      "overflow": false,
+      "columns": 1,
+      "titleFont": "Inter, Arial, sans-serif",
+      "weight": "300",
+      "fontLoaded": true,
+      "formReady": "true"
+    },
+    {
+      "surface": "home",
+      "width": 1440,
+      "overflow": false,
+      "columns": 2,
+      "titleFont": "Inter, Arial, sans-serif",
+      "weight": "300",
+      "fontLoaded": true,
+      "formReady": "true"
+    },
+    {
+      "surface": "home",
+      "width": 390,
+      "overflow": false,
+      "columns": 1,
+      "titleFont": "Inter, Arial, sans-serif",
+      "weight": "300",
+      "fontLoaded": true,
+      "formReady": "true"
+    },
+    {
+      "surface": "home",
+      "width": 320,
+      "overflow": false,
+      "columns": 1,
+      "titleFont": "Inter, Arial, sans-serif",
+      "weight": "300",
+      "fontLoaded": true,
+      "formReady": "true"
+    }
+  ],
+  "formStates": [
+    "pending",
+    "duplicate blocked",
+    "success",
+    "error",
+    "independent copies"
+  ],
+  "errors": []
+}

@@ -1,21 +1,23 @@
-/* UI-kit aliases stay scoped; production pages keep their existing variables. */
-.cb-ui-kit {
-	--font-unique: "TT Livret Display", Georgia, serif;
-	--font-default: Inter, FontRegular, Arial, sans-serif;
-	--color-bronze: var(--color-bronze);
-	--color-bronze-dark: #98825f;
-	--uk-ink: var(--color-black, #231f20);
-	--uk-muted: var(--color-gray-5, #848381);
-	--uk-bronze: var(--color-bronze);
-	--uk-bronze-dark: var(--color-bronze-dark);
-	--uk-paper: var(--color-gray-4, #f2f3f3);
-	--uk-line: var(--color-gray-3, #d7d8d9);
-	--uk-white: var(--color-white, #fff);
-	--uk-space-sm: 16px;
-	--uk-space-md: 24px;
-	--uk-space-lg: 48px;
-	--uk-section-space: 96px;
-	--uk-content-max: 1620px;
-	--uk-radius: 0px;
-	--uk-motion: 160ms;
+/* Shared foundations for all uk-* components; no page wrapper required. */
+:root {
+	--uk-bronze-dark: #98825f;
+	--uk-bronze: #ab9371;
+	--uk-gray: #d7d9d9;
+	--uk-photo: #f2f2f3;
+	--uk-ink: #231f20;
+	--uk-muted: #848381;
+	--uk-white: #ffffff;
+	--font-unique: "TT Livret Display", serif;
+	--uk-font-text: "Inter", sans-serif;
+	--uk-h1: 36px;
+	--uk-h1-mobile: 26px;
+	--uk-h3-mobile: 17px;
+	--uk-price-card: 16px;
+	--uk-price-product: 24px;
+	--uk-price-total: 29px;
+	--uk-rubric: 14px;
+	--uk-tag: 10.5px;
+	--uk-body: 16px;
+	--uk-description: 13px;
+	--uk-button: 12.5px;
 }

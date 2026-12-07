@@ -49,11 +49,21 @@
     "heading": "Фотокниги",
     "description": "Персональная фотокнига для дорогих воспоминаний. В каждом издании ‑ мастерство, ручная работа, эстетика. В комплекте – элегантная упаковка для подарка и хранения. Оцените комфорт с COUTURE BOOK: услуга «Соберем за вас»."
   },
+  "status.html": {
+    "title": "Коллекция Статус | Status — Couture Book",
+    "heading": "Статус",
+    "showHeading": false,
+    "description": "Коллекция фотокниг Статус: обложки из экокожи и с фотографией, переплет лэйфлэт. Создайте книгу самостоятельно или доверьте макет специалисту."
+  },
   "ui-kit.html": {
     "title": "UI‑kit — Couture Book",
     "heading": "UI‑kit",
     "showHeading": false,
-    "description": "Библиотека интерфейса Couture Book: стили, компоненты и фирменные блоки.",
+    "description": "Типографика и цвета Couture Book.",
     "robots": "noindex, nofollow"
+  },
+  "test-widget.html": {
+    "title": "test‑widget",
+    "heading": "test‑widget"
   }
 }

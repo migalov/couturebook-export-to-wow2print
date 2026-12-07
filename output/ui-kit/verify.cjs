@@ -1,71 +1,175 @@
-const fs=require('node:fs');
-const http=require('node:http');
-const path=require('node:path');
-const assert=require('node:assert/strict');
-const {execFileSync}=require('node:child_process');
-const {chromium}=require('C:/Users/m.muniagiseni/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
-const root=path.resolve(__dirname,'../..');
-const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.ttf':'font/ttf','.woff2':'font/woff2','.woff':'font/woff','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp','.png':'image/png','.json':'application/json'};
-const server=http.createServer((req,res)=>{
- const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));
- if(!p.startsWith(root+path.sep)){res.writeHead(403);return res.end();}
- fs.readFile(p,(e,data)=>{res.writeHead(e?404:200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});res.end(e?'Missing':data);});
-});
-(async()=>{
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
- const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
- const report={viewports:[],interactions:{},errors:[],localFailures:[]};
- try{
- const page=await browser.newPage({reducedMotion:'reduce'});
- page.on('pageerror',e=>report.errors.push(e.message));
- page.on('response',r=>{if(r.url().includes('127.0.0.1')&&r.status()>=400)report.localFailures.push(r.url());});
- const url='http://127.0.0.1:'+server.address().port+'/ui-kit.html';
- await page.goto(url,{waitUntil:'domcontentloaded'});
- await page.evaluate(()=>document.fonts.ready);
- await page.context().addCookies([{name:'agreeCookie',value:'1',url}]);
- await page.reload({waitUntil:'domcontentloaded'});
- await page.evaluate(()=>document.fonts.ready);
- for(const width of [320,390,768,1440,1920]){
-  await page.setViewportSize({width,height:1000});
-  await page.waitForTimeout(300);
-  const state=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,h1:document.querySelectorAll('h1').length,icons:document.querySelectorAll('.uk-icons svg').length,lightFonts:[...document.querySelectorAll('.cb-ui-kit h1,.uk-display,.hm-product h3,.hm-price')].filter(e=>e.getClientRects().length).slice(0,12).map(e=>({family:getComputedStyle(e).fontFamily,weight:getComputedStyle(e).fontWeight})),brokenVisibleImages:[...document.querySelectorAll('.cb-ui-kit img')].filter(e=>e.getClientRects().length&&e.complete&&!e.naturalWidth).map(e=>e.src)}));
-  report.viewports.push(state);
-  assert(state.scrollWidth<=width,'Horizontal overflow at '+width+': '+state.scrollWidth);
-  assert.equal(state.h1,1);assert.equal(state.icons,5);
-  assert(state.lightFonts.every(x=>x.family.includes('TT Livret Display')),'Livret missing '+JSON.stringify(state.lightFonts));
-  if(width===1440){await page.evaluate(()=>scrollTo(0,0));await page.waitForTimeout(100);await page.screenshot({path:'output/ui-kit/desktop.png'});await page.locator('#cards').scrollIntoViewIfNeeded();await page.locator('#cards img').evaluateAll(imgs=>Promise.all(imgs.map(img=>{img.loading='eager';return img.decode().catch(()=>{});})));await page.locator('#cards').screenshot({path:'output/ui-kit/cards-desktop.png',style:'.cbh,[data-cb-bottom-layer],.b24-widget-button-wrapper{visibility:hidden!important}'});}
-  if(width===390){await page.evaluate(()=>scrollTo(0,0));await page.waitForTimeout(100);await page.screenshot({path:'output/ui-kit/mobile.png'});await page.locator('#blocks').screenshot({path:'output/ui-kit/blocks-mobile.png',style:'.cbh,[data-cb-bottom-layer],.b24-widget-button-wrapper{visibility:hidden!important}'});}
- }
- await page.setViewportSize({width:1440,height:1000});
- for(let t=0;t<5;t++){
-  await page.locator('[data-tab="'+t+'"]').click();
-  for(let o=0;o<4;o++){
-   await page.locator('[data-occasion-group="'+t+'"] [data-occasion-choice="'+o+'"]').click();
-   assert.equal(await page.locator('[data-selection-group]:visible').count(),1);
-   assert.equal(await page.locator('[data-selection-group="'+t+'"][data-selection-occasion="'+o+'"]:visible').count(),1);
-  }
- }
- report.interactions.selections=20;
- await page.locator('[data-tab="0"]').focus();await page.keyboard.press('End');assert.equal(await page.locator('[data-tab="4"]').getAttribute('aria-selected'),'true');
- await page.keyboard.press('Home');assert.equal(await page.locator('[data-tab="0"]').getAttribute('aria-selected'),'true');report.interactions.keyboard=true;
- await page.locator('[data-theme="gray"]').click();assert.equal(await page.locator('.uk-themed').getAttribute('data-background'),'gray');
- report.interactions.grayColors=await page.locator('.uk-theme-block').evaluateAll(nodes=>nodes.map(e=>getComputedStyle(e).backgroundColor));
- await page.locator('[data-theme="bronze"]').click();
- await page.locator('[data-step="1"]').click();assert.equal(await page.locator('.uk-quantity output').textContent(),'2');
- await page.locator('[data-step="-1"]').click();assert(await page.locator('[data-step="-1"]').isDisabled());report.interactions.quantity=true;
- const submit=page.locator('.uk-demo-form button');await submit.click();assert.equal(await page.locator('#kit-email').getAttribute('aria-invalid'),'true');
- await page.locator('#kit-email').fill('kit@example.com');await submit.click();assert.equal(await page.locator('.uk-demo-form').getAttribute('aria-busy'),'true');await page.waitForTimeout(850);assert.equal(await page.locator('#kit-form-status').getAttribute('data-state'),'success');report.interactions.form=true;
- const details=page.locator('.uk-code').first();await details.locator('summary').click();await details.locator('.uk-copy').click();await page.waitForTimeout(250);assert(/скопирован|выделен/.test(await details.locator('button').textContent()));report.interactions.copy=true;
- await page.locator('.uk-catalog-chip-demo button').nth(1).click();assert.equal(await page.locator('.uk-catalog-chip-demo [aria-pressed="true"]').textContent(),'Свадьба');
- await page.locator('.uk-catalog-row summary').click();await page.locator('.uk-catalog-row input[value="square"]').check();assert(await page.locator('.uk-catalog-row input[value="square"]').isChecked());
- await page.locator('.uk-catalog-row select').selectOption('price-asc');assert.equal(await page.locator('.uk-catalog-row select').inputValue(),'price-asc');report.interactions.catalogControls=true;
- report.images=await page.locator('.cb-ui-kit img').evaluateAll(async imgs=>{await Promise.all(imgs.map(img=>{img.loading='eager';return img.decode().catch(()=>{});}));return {count:imgs.length,broken:imgs.filter(img=>!img.naturalWidth).map(img=>img.src)};});assert.deepEqual(report.images.broken,[]);
- report.lightFontAudit=await page.evaluate(()=>[...document.querySelectorAll('.cb-ui-kit *')].filter(el=>el.getClientRects().length&&getComputedStyle(el).fontWeight==='300'&&!getComputedStyle(el).fontFamily.includes('TT Livret Display')).map(el=>el.tagName+'.'+el.className));assert.deepEqual(report.lightFontAudit,[]);
- const ids=await page.evaluate(()=>{const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);return ids.filter((id,i)=>ids.indexOf(id)!==i);});assert.deepEqual(ids,[]);report.duplicateIds=ids;
- const missing=await page.evaluate(()=>[...document.querySelectorAll('.uk-nav a')].filter(a=>!document.querySelector(a.getAttribute('href'))).map(a=>a.href));assert.deepEqual(missing,[]);
- assert.equal(report.errors.length,0,report.errors.join('\n'));assert.equal(report.localFailures.length,0,report.localFailures.join('\n'));
- const before=fs.readFileSync('ui-kit.html','utf8');execFileSync(process.execPath,['build.mjs','ui-kit.html']);assert.equal(fs.readFileSync('ui-kit.html','utf8'),before);report.stableBuild=true;
- fs.writeFileSync('output/ui-kit/verification.json',JSON.stringify(report,null,2));
- console.log(JSON.stringify(report,null,2));
- } finally {await browser.close();await new Promise(r=>server.close(r));}
-})().catch(e=>{console.error(e);server.close();process.exitCode=1;});
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const { chromium } = require('C:/Users/user/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const root = path.resolve(__dirname, '../..');
+(async () => {
+	const browser = await chromium.launch({ executablePath: 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', headless: true });
+	const results = [];
+	try {
+		for (const width of [1440, 390, 320]) {
+			const page = await browser.newPage({ viewport: { width, height: 1000 } });
+			await page.route('**/*', route => {
+				const url = new URL(route.request().url());
+				if (url.hostname !== 'preview.test') return route.abort();
+				const file = path.resolve(root, '.' + decodeURIComponent(url.pathname));
+				if (!file.startsWith(root + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) return route.fulfill({ status: 404, body: '' });
+				const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.woff2': 'font/woff2', '.ttf': 'font/ttf' }[path.extname(file)] || 'application/octet-stream';
+				return route.fulfill({ body: fs.readFileSync(file), contentType: mime });
+			});
+			await page.goto('http://preview.test/ui-kit.html');
+			await page.evaluate(() => document.fonts.ready);
+			const state = await page.evaluate(homeSource => {
+				const kit = document.querySelector('.uk-page');
+				const source = new DOMParser().parseFromString(homeSource, 'text/html');
+				const normalize = el => {
+					const copy = el.cloneNode(true);
+					for (const br of copy.querySelectorAll('br')) br.replaceWith(' ');
+					return copy.textContent.replace(/\s+/gu, ' ').trim();
+				};
+				const cards = [...kit.querySelectorAll('#uk-steps .uk-steps li')];
+				const originalCards = [...source.querySelectorAll('.hm-start .hm-steps li')];
+				const inspect = selector => {
+					const s = getComputedStyle(kit.querySelector(selector));
+					return { family: s.fontFamily, weight: s.fontWeight, size: s.fontSize, color: s.color, spacing: s.letterSpacing };
+				};
+				return {
+					width: innerWidth, scrollWidth: document.documentElement.scrollWidth,
+					h1Count: document.querySelectorAll('h1').length,
+					types: Object.fromEntries(['.uk-h1', '.uk-h1-mobile', '.uk-h3-mobile', '.uk-price', '.uk-price--product', '.uk-price--total', '.uk-rubric', '.uk-tag', '.uk-body', '.uk-description', '.uk-button-type'].map(s => [s, inspect(s)])),
+					lightFonts: [...kit.querySelectorAll('*')].filter(e => getComputedStyle(e).fontWeight === '300').every(e => getComputedStyle(e).fontFamily.includes('TT Livret Display')),
+					wrongFonts: [...kit.querySelectorAll('*')].filter(e => getComputedStyle(e).fontWeight === '300' && !getComputedStyle(e).fontFamily.includes('TT Livret Display')).map(e => ({ tag: e.tagName, class: e.className, family: getComputedStyle(e).fontFamily })),
+					fontLoaded: document.fonts.check('300 36px "TT Livret Display"') && document.fonts.check('italic 300 36px "TT Livret Display"') && document.fonts.check('400 16px Inter') && document.fonts.check('500 12.5px Inter'),
+					colors: [...kit.querySelectorAll('.uk-swatch')].map(e => getComputedStyle(e).backgroundColor),
+					lines: getComputedStyle(kit.querySelector('.uk-rubric'), '::before').width,
+					rubrics: {
+						ink: inspect('.uk-rubric--ink').color,
+						white: inspect('.uk-rubric--white').color,
+						background: getComputedStyle(kit.querySelector('.uk-rubric-preview')).backgroundColor,
+						whiteLine: getComputedStyle(kit.querySelector('.uk-rubric--white'), '::before').backgroundColor,
+					},
+					forbiddenLetters: /[\u0451\u0401]/u.test(kit.textContent),
+					quotes: [...kit.querySelectorAll('.uk-quote')].map(el => ({
+						textMatches: normalize(el.querySelector('blockquote')) === normalize(source.querySelector('.hm-manifesto h2')),
+						color: getComputedStyle(el).color,
+						background: getComputedStyle(el).backgroundColor,
+						image: getComputedStyle(el).backgroundImage,
+						font: getComputedStyle(el.querySelector('blockquote p')).fontFamily,
+						rubric: getComputedStyle(el.querySelector('.uk-rubric')).color,
+					})),
+					fourSteps: [...kit.querySelectorAll('.uk-four-steps li')].map(el => ({
+						text: normalize(el),
+						x: el.getBoundingClientRect().x, y: el.getBoundingClientRect().y,
+						numberFont: getComputedStyle(el, '::before').fontFamily,
+						numberSize: getComputedStyle(el, '::before').fontSize,
+						columns: getComputedStyle(el).gridTemplateColumns.split(' ').length,
+					})),
+					steps: {
+						textsMatch: cards.length === 3 && cards.every((el, i) => normalize(el) === normalize(originalCards[i])),
+						catalogLink: kit.querySelector('.uk-steps a')?.getAttribute('href'),
+						backgrounds: cards.map(el => getComputedStyle(el).backgroundColor),
+						xPositions: cards.map(el => el.getBoundingClientRect().x),
+						yPositions: cards.map(el => el.getBoundingClientRect().y),
+						numbers: [...kit.querySelectorAll('#uk-steps .uk-step-number')].map(el => el.textContent),
+					},
+					variants: [...kit.querySelectorAll('.uk-step-variant')].map(el => ({
+						id: el.dataset.variant,
+						links: el.querySelectorAll('.uk-step-link').length,
+						background: getComputedStyle(el.querySelector('.uk-step-surface')).backgroundColor,
+						cards: [...el.querySelectorAll('li')].map(card => ({
+							background: getComputedStyle(card).backgroundColor,
+							x: card.getBoundingClientRect().x, y: card.getBoundingClientRect().y,
+						})),
+						contentMatches: [...el.querySelectorAll('li')].every((card, i) => {
+							const original = source.querySelectorAll('.hm-paths .hm-steps li')[i];
+							return normalize(card.querySelector('h4')) === normalize(original.querySelector('h3')) && normalize(card.querySelector('p')) === normalize(original.querySelector('p')) && (!card.querySelector('a') || card.querySelector('a').getAttribute('href') === original.querySelector('a').getAttribute('href'));
+						}),
+					})),
+				};
+			}, fs.readFileSync(path.join(root, 'pages/index.html'), 'utf8'));
+			assert(state.scrollWidth <= width, JSON.stringify(state));
+			assert.equal(state.h1Count, 1);
+			assert(state.lightFonts && state.fontLoaded, JSON.stringify(state));
+			assert(!state.forbiddenLetters);
+			assert.equal(state.quotes.length, 3);
+			assert(state.quotes.every(quote => quote.textMatches && quote.font.includes('TT Livret Display') && quote.rubric === quote.color));
+			assert.equal(state.quotes[0].background, 'rgb(171, 147, 113)');
+			assert.equal(state.quotes[0].color, 'rgb(255, 255, 255)');
+			assert.equal(state.quotes[1].background, 'rgb(242, 242, 243)');
+			assert.equal(state.quotes[1].color, 'rgb(35, 31, 32)');
+			assert(state.quotes[2].image.includes('new-year-tartan.jpg'));
+			assert.equal(state.quotes[2].color, 'rgb(255, 255, 255)');
+			assert(fs.statSync(path.join(root, 'ui-kit-assets/new-year-tartan.jpg')).size > 0);
+			assert.equal(state.fourSteps.length, 4);
+			assert.equal(new Set(state.fourSteps.map(step => width < 900 ? step.x : step.y)).size, 1);
+			assert(state.fourSteps.every(step => step.numberFont.includes('TT Livret Display') && step.numberSize === (width < 900 ? '64px' : '72px') && step.columns === (width < 900 ? 2 : 1)));
+			const originalFour = await page.evaluate(source => [...new DOMParser().parseFromString(source, 'text/html').querySelectorAll('.cb-szv .steps .step')].map(el => el.textContent.replace(/\s+/gu, ' ').trim()), fs.readFileSync(path.join(root, 'pages/soberem-za-vas.html'), 'utf8'));
+			assert.deepEqual(state.fourSteps.map(step => step.text), originalFour);
+			assert(state.steps.textsMatch, 'Numbered cards must preserve homepage text');
+			assert.deepEqual(state.steps.numbers, ['01', '02', '03']);
+			assert.equal(state.steps.catalogLink, 'catalog.html');
+			assert(state.steps.backgrounds.every(color => color === 'rgb(242, 242, 242)'));
+			assert.equal(new Set(width < 768 ? state.steps.xPositions : state.steps.yPositions).size, 1, 'Expected one mobile column or one desktop row');
+			assert.equal(state.variants.length, 4);
+			for (const variant of state.variants) {
+				const white = variant.id.startsWith('white');
+				assert.equal(variant.links, variant.id.endsWith('links') ? 3 : 0);
+				assert.equal(variant.background, white ? 'rgb(242, 242, 242)' : 'rgb(255, 255, 255)');
+				assert(variant.contentMatches);
+				assert.equal(variant.cards.length, 3);
+				assert(variant.cards.every(card => card.background === (white ? 'rgb(255, 255, 255)' : 'rgb(242, 242, 242)')));
+				assert.equal(new Set(variant.cards.map(card => width < 768 ? card.x : card.y)).size, 1);
+			}
+			for (const [selector, size] of Object.entries({ '.uk-h1': width < 768 ? 26 : 36, '.uk-h1-mobile': 26, '.uk-h3-mobile': 17, '.uk-price': 16, '.uk-price--product': 24, '.uk-price--total': 29, '.uk-rubric': 14, '.uk-tag': 10.5, '.uk-body': 16, '.uk-description': 13, '.uk-button-type': 12.5 })) assert.equal(state.types[selector].size, size + 'px', selector);
+			assert.equal(state.types['.uk-button-type'].weight, '500');
+			assert.equal(state.lines, '48px');
+			assert.deepEqual(state.rubrics, { ink: 'rgb(35, 31, 32)', white: 'rgb(255, 255, 255)', background: 'rgb(35, 31, 32)', whiteLine: 'rgb(255, 255, 255)' });
+			assert.deepEqual(state.colors, ['rgb(152, 130, 95)', 'rgb(171, 147, 113)', 'rgb(215, 217, 217)', 'rgb(242, 242, 243)', 'rgb(35, 31, 32)', 'rgb(255, 255, 255)', 'rgb(132, 131, 129)']);
+			if (width !== 320) {
+				// Hide only floating shell overlays in component documentation captures.
+				await page.evaluate(() => {
+					for (const el of document.querySelectorAll('body *')) {
+						if (el.closest('.uk-page') || el.contains(document.querySelector('.uk-page'))) continue;
+						if (['fixed', 'sticky'].includes(getComputedStyle(el).position)) el.style.opacity = '0';
+					}
+				});
+				await page.locator('.uk-page').screenshot({ path: path.join(__dirname, width === 1440 ? 'desktop.png' : 'mobile.png') });
+				await page.locator('#uk-steps').screenshot({ path: path.join(__dirname, width === 1440 ? 'steps-desktop.png' : 'steps-mobile.png') });
+				await page.locator('#uk-four-steps').screenshot({ path: path.join(__dirname, `four-steps-${width}.png`) });
+				await page.locator('#uk-quotes').screenshot({ path: path.join(__dirname, `quotes-${width}.png`) });
+				await page.locator('.uk-rubric-preview').screenshot({ path: path.join(__dirname, `rubric-white-${width}.png`) });
+				for (const id of ['gray-links', 'white-links']) await page.locator(`[data-variant="${id}"]`).screenshot({ path: path.join(__dirname, `variant-${id}-${width}.png`) });
+			}
+			results.push(state);
+			// Transfer actual components outside every documentation wrapper and
+			// compare their styles against an unrelated page's inherited defaults.
+			const standalone = await page.evaluate(() => {
+				const selectors = ['#uk-steps .uk-steps', '.uk-step-surface', '.uk-four-surface', '.uk-quote', '#uk-typography .uk-rubric', '.uk-h1', '.uk-h1-mobile', '.uk-h3-mobile', '.uk-price', '.uk-tag', '.uk-body', '.uk-description', '.uk-button-type'];
+				const properties = ['fontFamily', 'fontSize', 'fontWeight', 'fontStyle', 'lineHeight', 'color', 'backgroundColor', 'backgroundImage', 'padding', 'margin', 'gap', 'letterSpacing', 'textTransform', 'borderTopColor', 'borderTopWidth', 'boxSizing'];
+				const snapshot = root => [root, ...root.querySelectorAll('*')].map(el => Object.fromEntries(['', '::before', '::after'].map(pseudo => {
+					const style = getComputedStyle(el, pseudo || null);
+					return [pseudo, Object.fromEntries(properties.map(property => [property, style[property]]))];
+				})));
+				const differences = [];
+				for (const selector of selectors) for (const original of document.querySelectorAll('.uk-page ' + selector)) {
+					const expected = snapshot(original);
+					const host = document.createElement('div');
+					host.style.cssText = `position:absolute;left:0;top:0;width:${original.getBoundingClientRect().width}px;font:19px/2 Georgia;color:magenta;`;
+					const copy = original.cloneNode(true);
+					host.append(copy);
+					document.body.append(host);
+					const actual = snapshot(copy);
+					for (let i = 0; i < expected.length; i++) for (const pseudo of ['', '::before', '::after']) for (const property of properties) {
+						if (expected[i][pseudo][property] !== actual[i][pseudo][property]) differences.push({ selector, element: i, pseudo, property, expected: expected[i][pseudo][property], actual: actual[i][pseudo][property] });
+					}
+					host.remove();
+				}
+				return differences;
+			});
+			assert(standalone.length === 0, 'Standalone differences: ' + JSON.stringify(standalone.slice(0, 12)));
+			await page.close();
+		}
+	} finally { await browser.close(); }
+	fs.writeFileSync(path.join(__dirname, 'verification.json'), JSON.stringify(results, null, 2));
+	console.log('Verified fonts, sizes, palette, 48px rules and no overflow at 1440, 390, 320px.');
+})().catch(error => { console.error(error); process.exitCode = 1; });

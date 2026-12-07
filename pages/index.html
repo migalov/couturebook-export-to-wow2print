@@ -339,12 +339,6 @@
 		.cb-home .hm-seasonal .ny-carousel-pagination { display: none; }
 		.cb-home .hm-seasonal .ny-event a:hover, .cb-home .hm-seasonal summary:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 		.cb-home .hm-seasonal .ny-mobile { display: none; }
-		.cb-home .hm-seasonal .ny-privacy a { text-decoration: underline; text-underline-offset: 0.15em; overflow-wrap: anywhere; font-size: inherit; }
-		.cb-home .hm-seasonal .ny-email { width: 100%; min-height: 50px; margin: 0px; padding: 12px 15px; border: 1px solid transparent; border-radius: 0px; background: var(--ny-paper); color: var(--ny-ink); font: 400 15px/1.4 var(--ny-sans); }
-		.cb-home .hm-seasonal .ny-email:focus { outline: 2px solid var(--ny-red); outline-offset: 1px; }
-		.cb-home .hm-seasonal .ny-email::placeholder { color: rgb(107, 103, 99); opacity: 1; }
-		.cb-home .hm-seasonal .ny-form-status { font-size: 14px; line-height: 1.5; margin: 12px 0px 0px; }
-		.cb-home .hm-seasonal .ny-form-status:empty { margin: 0px; }
 		.cb-home .hm-seasonal .ny-events { padding-block: clamp(52px, 5.4vw, 104px) clamp(52px, 3.4vw, 65px); }
 		.cb-home .hm-seasonal .ny-events-grid { margin-top: clamp(36px, 3.65vw, 70px); }
 		.cb-home .hm-seasonal .ny-event { display: flex; flex-direction: column; background: rgb(255, 255, 255); color: var(--ny-ink); padding: clamp(20px, 1.48vw, 29px); }
@@ -362,20 +356,6 @@
 		.cb-home .hm-seasonal .ny-gift svg { display: block; width: 38px; height: 38px; color: var(--ny-red); margin: 10px 0px 16px; }
 		.cb-home .hm-seasonal .ny-gift h3 { font-size: 24px !important; }
 		.cb-home .hm-seasonal .ny-gift p { color: var(--ny-muted); margin-top: 12px; }
-		.cb-home .hm-seasonal .ny-community { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: var(--ny-gap); padding-top: clamp(36px, 2.8vw, 54px); }
-		.cb-home .hm-seasonal .ny-community-card { text-align: center; padding: clamp(35px, 3.4vw, 65px) clamp(18px, 1.75vw, 34px); background: rgb(255, 255, 255); }
-		.cb-home .hm-seasonal .ny-community-card h2 { font: 400 clamp(24px, 1.5vw, 30px) / 1.24 var(--ny-sans) !important; }
-		.cb-home .hm-seasonal .ny-community-card h2 + p { margin: 42px auto 0px; max-width: 600px; }
-		.cb-home .hm-seasonal .ny-social { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; }
-		.cb-home .hm-seasonal .ny-social a { display: grid; place-items: center; width: 44px; height: 44px; }
-		.cb-home .hm-seasonal .ny-social a:hover { opacity: 0.7; }
-		.cb-home .hm-seasonal .ny-social img { width: 24px; height: 24px; }
-		.cb-home .hm-seasonal .ny-community-card--subscribe { background: var(--ny-gold); color: rgb(255, 255, 255); }
-		.cb-home .hm-seasonal .ny-community-card--subscribe .ny-kicker, .cb-home .hm-seasonal .ny-community-card--subscribe h2, .cb-home .hm-seasonal .ny-community-card--subscribe p, .cb-home .hm-seasonal .ny-community-card--subscribe .ny-privacy a { color: inherit; }
-		.cb-home .hm-seasonal .ny-subscribe-row { display: grid; grid-template-columns: 1fr auto; gap: 14px; margin-top: 36px; }
-		.cb-home .hm-seasonal .ny-subscribe-row button:disabled { background: rgb(38, 34, 32); opacity: 0.75; cursor: wait; }
-		.cb-home .hm-seasonal .ny-email { background: rgb(255, 255, 255); min-width: 0px; }
-		.cb-home .hm-seasonal .ny-privacy { font-size: 13px; margin-top: 22px; }
 		@media (max-width: 1100px) {
 		.cb-home .hm-seasonal .ny-events-grid { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
 		}
@@ -383,7 +363,6 @@
 		.cb-home .hm-seasonal { font-size: 15px; --ny-space: 52px; }
 		.cb-home .hm-seasonal .ny-desktop { display: none; }
 		.cb-home .hm-seasonal .ny-mobile { display: revert; }
-		.cb-home .hm-seasonal .ny-community { grid-template-columns: minmax(0px, 1fr); }
 		.cb-home .hm-seasonal .ny-button { min-height: 56px; }
 		.cb-home .hm-seasonal .ny-head { width: min(100%, 515px); }
 		.cb-home .hm-seasonal .ny-head > p:not(.ny-kicker) { margin-top: 20px; }
@@ -401,13 +380,8 @@
 		.cb-home .hm-seasonal .ny-event h3 { font-size: 38px !important; font-style: normal !important; }
 		.cb-home .hm-seasonal .ny-event p { margin: 16px 0px; line-height: 1.35; }
 		.cb-home .hm-seasonal .ny-events .ny-carousel-pagination { --ny-indicator-color: #fff; --ny-indicator-muted: rgba(255, 255, 255, 0.45); }
-		.cb-home .hm-seasonal .ny-gift-grid, .cb-home .hm-seasonal .ny-subscribe-row { grid-template-columns: minmax(0px, 1fr); }
-		.cb-home .hm-seasonal .ny-email { font-size: 16px; }
-		.cb-home .hm-seasonal .ny-gift-grid { gap: 20px; }
+		.cb-home .hm-seasonal .ny-gift-grid { grid-template-columns: minmax(0px, 1fr); gap: 20px; }
 		.cb-home .hm-seasonal .ny-gift { min-height: 228px; }
-		.cb-home .hm-seasonal .ny-community { gap: 0px; row-gap: 16px; }
-		.cb-home .hm-seasonal .ny-community-card h2 + p { margin-top: 24px; }
-		.cb-home .hm-seasonal .ny-subscribe-row { margin-top: 22px; }
 		}
 		.cb-home .hm-service { --ink: #231f20; --text: #4a4647; --muted: #848381; --red: #860808; --red-2: #6e0606; --green: #1c3b2a; --bronze: var(--color-bronze); --bronze-ink: var(--color-bronze-dark); --gray: #f2f3f3; --line: #eaeaea; --line-2: #d7d9d9; --white: #ffffff; --f-display: "TT Livret Display", "Cormorant Garamond", Georgia, "Times New Roman", serif; --f-text: FontRegular, Arial, sans-serif; --wrap: 1200px; --gut: max(16px, env(safe-area-inset-left, 0px)); --gut-r: max(16px, env(safe-area-inset-right, 0px)); color-scheme: light; }
 		.cb-home .hm-service .text-accent { font-family: FontBold, Arial, sans-serif; font-weight: normal; }
@@ -556,7 +530,7 @@
 	<style>
 		/* Home-specific exceptions to the components copied from the reference pages. */
 		/* All home H2s, including shared sections and italic fragments, use the Light face. */
-		#home-main.cb-home h2,
+		#home-main.cb-home h2:where(:not(.cb-community *)),
 		#home-main.cb-home h2 em{
 			font-family:"TT Livret Display",Georgia,serif!important;
 			font-weight:300!important;
@@ -614,10 +588,6 @@
 		.cb-home .hm-events-module .ny-event a{font-size:14px}
 		.cb-home .hm-seasonal .ny-plaid{background-image:url("https://static0.wow2print.com/storage/1619/content/image/3888415056af6ea949b4942.49804096.jpg")}
 		.cb-home .hm-giving-module .ny-gift svg{color:var(--color-bronze-dark,#98825f)}
-		.cb-home .hm-community-module{background:transparent}
-		.cb-home .hm-community-module [aria-labelledby="ny-social-title"] .ny-kicker{color:#98825f}
-		.cb-home .hm-community-module .ny-community{width:100%;margin-bottom:90px}
-		.cb-home .hm-seasonal .ny-social a{font-size:0}
 		.cb-home .hm-service.hm-team-module .team>div{background:var(--color-bronze,var(--color-bronze));color:#fff}
 		.cb-home .hm-service.hm-team-module .team :is(h2,p,.over){color:#fff}
 		.cb-home .hm-service.hm-team-module .team img{filter:none}
@@ -704,7 +674,6 @@
 		.cb-home .hm-giving-module{background:var(--hm-paper)}
 		.cb-home .hm-giving-module .ny-gift-grid{grid-auto-rows:1fr}
 		.cb-home .hm-giving-module .ny-gift{min-height:0}
-		#home-main.cb-home .hm-community-module .ny-community-card h2{font-family:Inter,Arial,sans-serif!important;font-weight:300!important}
 		/* One horizontal content boundary for the home page's inset sections. */
 		.cb-home{--hm-content-max:1620px;--hm-content-gutter:24px}
 		.cb-home :is(
@@ -738,7 +707,6 @@
 			.cb-home .hm-product .hm-price{padding-top:8px}
 			.cb-home{--hm-content-gutter:16px}
 			.cb-home .hm-events-module .ny-events-grid{grid-template-columns:none}
-			.cb-home .hm-community-module .ny-community{margin-bottom:64px}
 		}
 	</style>
 	<style>
@@ -773,7 +741,6 @@
 		#home-main .hm-paths{padding-top:var(--hm-section-gap);padding-bottom:var(--hm-section-inset)}
 		#home-main>.hm-manifesto{border-top:var(--hm-section-inset) solid #f2f2f2;margin-block-start:0}
 		#home-main .hm-features{margin-bottom:var(--hm-section-gap)}
-		#home-main .hm-community-module .ny-community{padding-top:0;margin-block:0 var(--hm-section-gap)}
 	</style>
 	<div class="widget-container" data-hash="0492a006700ce117eba50dbf0a9c208f">Главная страница: главный слайдер [2]</div>
 
@@ -1710,7 +1677,7 @@
 			<p class="hm-sr-only" id="selection-status" role="status"></p>
 		</section>
 		<section class="hm-team">
-			<div class="widget-container" data-hash="5b76c44b4f4d5c39519a9ecc3496b7ca">Баннер: Соберем за вас - Кто соберет книгу [Главная страница]</div>
+			<div class="widget-container" data-hash="5b76c44b4f4d5c39519a9ecc3496b7ca">Баннер: Соберем за вас ‑ Кто соберет книгу [Главная страница]</div>
 			<div class="hm-section hm-paths">
 				<ol class="hm-steps hm-inner">
 					<li>
@@ -1913,38 +1880,7 @@
 						<p>Создавайте персонализированные фотокниги с помощью готовых модулей</p>
 					</article>
 				</div>
-				<div class="hm-seasonal hm-community-module">
-					<div class="ny-community ny-wrap">
-						<section class="ny-community-card" aria-labelledby="ny-social-title">
-							<p class="ny-kicker">Начните сейчас</p>
-							<h2 id="ny-social-title">Будьте в&nbsp;курсе трендов и&nbsp;событий</h2>
-							<p>
-								Ждем вас в&nbsp;соцсетях: обзоры фотокниг, свежие коллекции, лучшие предложения от&nbsp;COUTURE BOOK
-							</p>
-							<div class="ny-social">
-								<a href="https://max.ru/id00131"><img src="https://static0.wow2print.com/storage/1619/content/image/18576696536af728866cfcb2.06827421.svg" width="24" height="24" alt="Max" loading="lazy" decoding="async" /></a>
-								<a href="https://vk.com/couturebook"><img src="https://static0.wow2print.com/storage/1619/content/image/12942391486af72888b92002.62783633.svg" width="24" height="24" alt="ВКонтакте" loading="lazy" decoding="async" /></a>
-								<a href="https://t.me/couturebooktg"><img src="https://static0.wow2print.com/storage/1619/content/image/12839267246af72888697e30.16692063.svg" width="24" height="24" alt="Telegram" loading="lazy" decoding="async" /></a>
-							</div>
-						</section>
-						<section class="ny-community-card ny-community-card--subscribe" aria-labelledby="ny-subscribe-title">
-							<p class="ny-kicker">Подписка на&nbsp;рассылку</p>
-							<h2 id="ny-subscribe-title">5% на&nbsp;ваш первый фотопродукт</h2>
-							<p>Подпишитесь на&nbsp;полезную рассылку. Начните создавать с&nbsp;привилегиями COUTURE BOOK</p>
-							<form method="post" action="https://h.integrations-hub.ru/wh/38/1lfvk4c/5dYMPKMhehSJQ50yJSAvElI7oeDcnM68UyJEpNMFFKA/" data-ny-form="newsletter" id="home-subscribe">
-								<div class="ny-subscribe-row">
-									<input class="ny-email" type="email" name="email" autocomplete="email" placeholder="ivanov@example.com" aria-label="Электронная почта для&nbsp;подписки" required="" id="home-email" />
-									<button class="ny-button ny-button--dark" type="submit">Подписаться</button>
-								</div>
-								<p class="ny-form-status hm-form-status" role="status" data-ny-status=""></p>
-								<p class="ny-privacy">
-									Нажимая на&nbsp;кнопку «Подписаться», вы&nbsp;соглашаетесь с&nbsp;нашей
-									<a href="https://couturebook.ru/agreement">политикой&nbsp;конфиденциальности</a>
-								</p>
-							</form>
-						</section>
-					</div>
-				</div>
+				<div class="widget-container" data-hash="c86a3f140ec84b16ab40732cda97f621">Сообщество и рассылка Couture Book</div>
 				<section class="hm-blog">
 					<div class="hm-heading">
 						<p class="hm-kicker"><a href="https://couturebook.ru/blog">Блог</a></p>
@@ -2059,28 +1995,6 @@
 		  mobile.addEventListener('change',updateEventCard);
 		  new ResizeObserver(updateEventCard).observe(eventTrack);
 		  updateEventCard();
-		  const form = root.querySelector('#home-subscribe');
-		  form.addEventListener('submit', async event => {
-		    event.preventDefault();
-		    if (!form.reportValidity() || form.dataset.pending === 'true') return;
-		    const button = form.querySelector('button');
-		    const email = form.elements.email;
-		    const status = form.querySelector('[role="status"]');
-		    const controller = new AbortController();
-		    const timeout = setTimeout(() => controller.abort(), 15000);
-		    form.dataset.pending = 'true'; button.disabled = true; email.readOnly = true; form.setAttribute('aria-busy','true');
-		    status.textContent = 'Отправляем заявку на подписку…';
-		    try {
-		      const response = await fetch(form.action, {method:'POST',body:new FormData(form),signal:controller.signal});
-		      if (!response.ok) throw new Error('Request failed');
-		      status.textContent = 'Спасибо за подписку! Проверьте почту, чтобы подтвердить подписку.';
-		      form.reset();
-		    } catch {
-		      status.textContent = 'Не удалось отправить заявку. Попробуйте еще раз.';
-		    } finally {
-		      clearTimeout(timeout); button.disabled = false; email.readOnly = false; form.dataset.pending = 'false'; form.removeAttribute('aria-busy');
-		    }
-		  });
 		})();
 	</script>
 	<div class="cb-seo container mt-6">

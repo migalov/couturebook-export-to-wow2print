@@ -1,7 +1,20 @@
 (() => {
 	'use strict';
 	const $ = id => document.getElementById(id);
-	const fields = ['name', 'html', 'css', 'js'];
+	const fields = ['name', 'id', 'html', 'css', 'js'];
+	let htmlDocument = '';
+	const bodyPattern = /(<body\b[^>]*>)([\s\S]*?)(<\/body\s*>)/i;
+	const editorHtml = html => bodyPattern.exec(html)?.[2].trim() ?? html;
+	function sourceHtml() {
+		const html = $('html').value;
+		// Keep the existing document's head and body attributes outside the editor.
+		// A pasted full document remains supported; new widgets can stay fragments.
+		if (/^\s*(?:<!doctype\b|<html\b|<head\b|<body\b)/i.test(html)) return html;
+		return bodyPattern.test(htmlDocument)
+			? htmlDocument.replace(bodyPattern, (_, open, body, close) => open + '\n' + html + '\n' + close)
+			: html;
+	}
+	const snapshot = () => ({ ...Object.fromEntries(fields.map(key => [key, $(key).value])), html: sourceHtml(), id: $('id').value.trim().toLowerCase() || undefined });
 	let token, widget = null, items = [], dirty = false, busy = false, loading = false;
 	let request = 0;
 	const notify = (text, error = false) => { $('message').textContent = text; $('message').classList.toggle('error', error); };
@@ -10,6 +23,7 @@
 		$('save').disabled = busy || loading;
 		$('new').disabled = busy || loading;
 		fields.forEach(key => { $(key).disabled = loading; });
+		document.querySelectorAll('[data-copy]').forEach(button => { button.disabled = loading; });
 	};
 	async function api(path, options = {}) {
 		const response = await fetch('/api/' + path, { ...options, headers: { 'Content-Type': 'application/json', 'X-Admin-Token': token, ...options.headers } });
@@ -52,7 +66,7 @@
 	}
 	function preview() {
 		// Opaque-origin sandbox: edited scripts cannot read the admin or its API token.
-		const doc = new DOMParser().parseFromString($('html').value, 'text/html');
+		const doc = new DOMParser().parseFromString(sourceHtml(), 'text/html');
 		doc.querySelectorAll('base').forEach(node => node.remove());
 		doc.querySelectorAll('link[rel="stylesheet"]').forEach(node => {
 			if (/^(?:\.\/)?style\.css$/.test(node.getAttribute('href'))) node.remove();
@@ -65,13 +79,19 @@
 		doc.head.prepend(base);
 		const meta = doc.createElement('meta');
 		meta.name = 'viewport'; meta.content = 'width=device-width, initial-scale=1'; doc.head.append(meta);
+		if (!doc.head.querySelector('meta[charset]')) {
+			const charset = doc.createElement('meta'); charset.setAttribute('charset', 'utf-8'); doc.head.prepend(charset);
+		}
+		if (!doc.documentElement.lang) doc.documentElement.lang = 'ru';
 		const style = doc.createElement('style'); style.textContent = $('css').value; doc.head.append(style);
 		const script = doc.createElement('script'); script.textContent = $('js').value; doc.body.append(script);
 		$('preview').srcdoc = '<!doctype html>\n' + doc.documentElement.outerHTML;
 	}
 	function fill(value) {
 		widget = value;
+		htmlDocument = value?.html || '';
 		fields.forEach(key => { $(key).value = value?.[key] || ''; });
+		$('html').value = editorHtml(value?.html || '');
 		$('identity').textContent = value?.id || 'Новый виджет';
 		dirty = false;
 		state(); renderList(); publication(); preview();
@@ -95,7 +115,9 @@
 					loading = true; state();
 					try {
 						const old = await api('widgets/' + id + '?version=' + entry.version);
-						fields.forEach(key => { $(key).value = old[key]; });
+						htmlDocument = old.html;
+						fields.filter(key => key !== 'id').forEach(key => { $(key).value = old[key]; });
+						$('html').value = editorHtml(old.html);
 						dirty = true; preview();
 						notify('Старая версия загружена в редактор. Сохраните ее как новую версию.');
 					} catch (error) { notify(error.message, true); }
@@ -119,7 +141,7 @@
 	$('editor').addEventListener('submit', async event => {
 		event.preventDefault();
 		if (busy || loading || !$('editor').reportValidity()) return;
-		const input = Object.fromEntries(fields.map(key => [key, $(key).value]));
+		const input = snapshot();
 		input.expectedVersion = widget?.version ?? null;
 		const before = JSON.stringify(input);
 		busy = true; state(); renderList(); notify('');
@@ -127,9 +149,11 @@
 			const saved = await api('widgets' + (widget?.id ? '/' + widget.id : ''), { method: widget?.id ? 'PUT' : 'POST', body: JSON.stringify(input) });
 			widget = saved;
 			$('identity').textContent = saved.id;
-			const after = Object.fromEntries(fields.map(key => [key, $(key).value]));
+			const after = snapshot();
 			after.expectedVersion = input.expectedVersion;
 			dirty = before !== JSON.stringify(after);
+			htmlDocument = saved.html;
+			if (after.id === input.id) $('id').value = saved.id;
 			publication();
 			notify(dirty ? 'Версия сохранена. Новые правки в редакторе еще не сохранены.' : 'Версия сохранена. CSS и JS получили новые хеши.');
 			items = await api('widgets');
@@ -152,6 +176,19 @@
 	$('search').addEventListener('input', renderList);
 	$('refresh').addEventListener('click', preview);
 	$('width').addEventListener('change', () => { $('preview').style.width = $('width').value; });
+	document.querySelectorAll('[data-copy]').forEach(button => {
+		button.addEventListener('click', async () => {
+			const field = $(button.dataset.copy);
+			const label = button.dataset.copy.toUpperCase();
+			try {
+				await navigator.clipboard.writeText(field.value);
+				notify(label + ': код скопирован.');
+			} catch {
+				field.focus(); field.select();
+				notify(label + ': код выделен. Нажмите Ctrl+C.');
+			}
+		});
+	});
 	$('copy').addEventListener('click', async () => {
 		try { await navigator.clipboard.writeText($('embed').value); notify('Код подключения скопирован.'); }
 		catch { $('embed').focus(); $('embed').select(); notify('Выделен код подключения. Нажмите Ctrl+C.'); }
