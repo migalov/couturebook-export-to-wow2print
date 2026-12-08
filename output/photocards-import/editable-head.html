@@ -1,0 +1,258 @@
+<style data-collection-critical>
+	body:has(#cb-collection-catalog-settings) .container.container-breadcrumb { display:none!important; }
+			.content-html-source > div:has(> .cb-collection-page > .cb-collection-hero) { margin-top:0!important; }
+		  .container.container-breadcrumbs { display:none!important; }
+			.container.content-html-source:has(.cb-collection-page) { width:100%; max-width:none; padding-inline:0; }
+			.cb-collection-page { --cb-collection-gold:#aa9470; --cb-collection-ink:#292724; color:var(--cb-collection-ink); font:400 16px/1.55 FontRegular,Arial,sans-serif; width:100%; }
+			.cb-collection-page *, .cb-collection-page *::before,.cb-collection-page *::after { box-sizing:border-box; }
+			.cb-collection-page :is(h1,h2,h3) { color:inherit; font-family:var(--font-unique),Georgia,serif!important; font-weight:300!important; line-height:1.2; margin:0 0 24px; text-transform:none; }
+			.cb-collection-page h1,.cb-collection-page h2 { font-size:clamp(28px,2.1vw,40px); }
+			.cb-collection-page em { font-family:var(--font-unique),Georgia,serif!important; font-weight:300; }
+			.cb-collection-page p { margin:0 0 20px; }
+			.cb-collection-page a { color:inherit; text-decoration:none; }
+			.cb-collection-page a:hover { text-decoration:underline; text-underline-offset:5px; }
+			.cb-collection-page :is(a,button,input,summary):focus-visible { outline:2px solid currentColor; outline-offset:5px; }
+			.cb-collection-page img { display:block; width:100%; height:auto; }
+			.cb-collection-page .cb-collection-kicker { font:400 12px/1.5 FontRegular,Arial,sans-serif; text-transform:uppercase; letter-spacing:.18em; color:#806946; margin-bottom:30px; }
+			.cb-collection-hero { display:grid; grid-template-columns:1fr 1fr; background:var(--cb-collection-gold); color:white; }
+			.cb-collection-hero>picture { position:relative; display:block; min-width:0; aspect-ratio:1458 / 1620; }
+			.cb-collection-hero>picture>img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+			.cb-collection-hero-copy { display:flex; flex-direction:column; justify-content:center; padding:60px clamp(28px,6vw,120px); text-align:center; }
+			.cb-collection-hero-copy .cb-collection-kicker { color:inherit; }
+			.cb-collection-hero-copy ul { text-align:left; padding-left:20px; margin-top:16px; }
+			.cb-collection-page :is(.cb-collection-heading > .cb-collection-kicker, .cb-collection-hero-copy > .cb-collection-kicker, .ny-kicker) {
+			 display:flex;
+			 align-items:center;
+			 justify-content:center;
+			 gap:clamp(12px,1.5vw,28px);
+			}
+			.cb-collection-page :is(.cb-collection-heading > .cb-collection-kicker, .cb-collection-hero-copy > .cb-collection-kicker, .ny-kicker)::before,
+			.cb-collection-page :is(.cb-collection-heading > .cb-collection-kicker, .cb-collection-hero-copy > .cb-collection-kicker, .ny-kicker)::after {
+			 content:"";
+			 flex:0 0 clamp(20px,2.5vw,48px);
+			 height:1px;
+			 background:currentColor;
+			 opacity:.65;
+			}
+			.cb-collection-hero-copy > :is(h1,h2) { max-width:380px; margin-inline:auto; }
+			.cb-collection-hero-copy > :is(p:not(.cb-collection-kicker),ul) { max-width:610px; margin-inline:auto; }
+			.cb-collection-hero + .cb-collection-heading > h2 { max-width:680px; margin-inline:auto; }
+			.cb-collection-hero + .cb-collection-heading > p:not(.cb-collection-kicker) { max-width:680px; margin-inline:auto; }
+			@media(max-width:1000px) {
+			 .cb-collection-hero-copy { padding:40px 30px; }
+			}
+			@media(max-width:650px) {
+			
+			 .cb-collection-hero-copy { padding:44px 24px; }
+			}
+			@media(max-width:767px) {
+				.cb-collection-hero { grid-template-columns:1fr; }
+				.cb-collection-hero>picture { aspect-ratio:780 / 926; }
+			}
+	
+			.cb-collection-hero { height:var(--cb-collection-hero-height,calc(100dvh - var(--cbh-header-height,112px))); min-height:0; grid-template-rows:minmax(0,1fr); overflow:hidden; }
+			.cb-collection-hero>picture { height:100%; min-height:0; aspect-ratio:auto; }
+			.cb-collection-hero .cb-collection-hero-copy { min-height:0; min-width:0; overflow-y:auto; justify-content:safe center; padding:clamp(20px,4dvh,48px) clamp(24px,4vw,80px); }
+			.cb-collection-hero-copy > * { flex-shrink:0; }
+			@media(max-width:767px) {
+				.cb-collection-hero { grid-template-rows:repeat(2,minmax(0,1fr)); }
+				.cb-collection-hero>picture { height:100%; aspect-ratio:auto; }
+				.cb-collection-hero .cb-collection-hero-copy { container-type:size; padding:12px 16px; overflow-y:auto; font-size:clamp(11px,3.8cqh,14px); line-height:1.25; }
+				.cb-collection-hero-copy > :is(h1,h2,p:not(.cb-collection-kicker),ul) { width:100%; max-width:none; }
+				.cb-collection-hero-copy > .cb-collection-kicker { font-size:clamp(9px,2.9cqh,11px); line-height:1.3; letter-spacing:.12em; margin:0 0 8px; gap:10px; }
+				.cb-collection-hero-copy > .cb-collection-kicker::before,
+				.cb-collection-hero-copy > .cb-collection-kicker::after { flex-basis:20px; }
+				.cb-collection-hero-copy > h1 { font-size:clamp(20px,7cqh,28px); line-height:1.08; margin:0 auto 10px; }
+				.cb-collection-hero-copy > p:not(.cb-collection-kicker) { font-size:clamp(11px,3.8cqh,14px); line-height:1.25; margin:0 auto 8px; }
+				.cb-collection-hero-copy > ul { font-size:clamp(11px,3.8cqh,14px); line-height:1.25; margin:0 auto; padding-left:16px; }
+			}
+	
+			.cb-collection-page .cb-collection-mobile-copy { display:none!important; }
+			@media(max-width:767px) {
+				.cb-collection-page .cb-collection-desktop-copy { display:none!important; }
+				.cb-collection-page .cb-collection-mobile-copy { display:block!important; }
+			}
+				
+.content-html-source:has(.cb-collection-cms){width:100%;max-width:none;padding-inline:0}
+</style>
+<link rel="stylesheet" href="collection.min.css">
+<link rel="stylesheet" href="collection-pages.css">
+<div class="cb-collection-page cb-collection-cms" data-collection="photocards">
+	<section class="cb-collection-hero" id="cb-hero-main">
+		<picture>
+			<img src="collection-assets/photocards/hero.webp" alt="Фотокарточки: Ваши фотографии в классическом  стиле" fetchpriority="high" width="1400" height="1243">
+		</picture>
+		<div class="cb-collection-hero-copy" tabindex="0" role="region" aria-label="О коллекции Фотокарточки">
+			<p class="cb-collection-kicker">Фотокарточки · Photographs</p>
+			<h1>Ваши фотографии<br>в <em>классическом</em> стиле</h1>
+			<p class="cb-collection-desktop-copy">Для тех, кто хочет оформить фотографии в классическом стиле — чтобы любые цифровые файлы выглядели как музейное произведение</p>
+			<ul class="cb-collection-desktop-copy">
+				<li>Всего 10 или 12 фото в комплекте</li>
+				<li>Фотография в паспарту как в музее</li>
+				<li>2 варианта — с паспарту или без, 6 форматов</li>
+				<li>Быстрое и стильное оформление подарка или любимых снимков</li>
+				<li>Подарочная упаковка в комплекте: распаковка как часть впечатления</li>
+			</ul>
+			<p class="cb-collection-mobile-copy">Личные фотографии в классическом стиле — для интерьера и подарка.</p>
+			<ul class="cb-collection-mobile-copy">
+				<li>С паспарту или без: 10 или 12 кадров в подарочной упаковке.</li>
+			</ul>
+		</div>
+	</section>
+	<header class="cb-collection-heading">
+		<p class="cb-collection-kicker">Галерея из фотоснимков</p>
+		<h2>Личные <em>кадры</em> как часть интерьера</h2>
+		<p>Музейная классика из ваших снимков. Превратите любимые кадры в домашнюю галерею. Благородное паспарту, тактильная бумага и красивая упаковка, с которой начинается впечатление</p>
+	</header>
+	<div class="cb-collection-gallery">
+		<figure>
+			<img src="collection-assets/photocards/gallery-1.webp" alt="Фотография в паспарту в руках" loading="lazy" />
+			<figcaption>
+			Неповторимые ощущения: фотографии в плотном паспарту становятся вашей личной историей на кофейном столике
+			</figcaption>
+		</figure>
+		<figure>
+			<img src="collection-assets/photocards/gallery-2.webp" alt="Фотокарточка в интерьере" loading="lazy" />
+			<figcaption>
+			Больше чем цифровой файл: это настоящий арт‑объект для вашего семейного наследия
+			</figcaption>
+		</figure>
+		<figure>
+			<img src="collection-assets/photocards/gallery-3.webp" alt="Портрет в паспарту" loading="lazy" />
+			<figcaption>
+			Осязаемые прикосновения: настоящие письма в будущее как послание для детей и внуков
+			</figcaption>
+		</figure>
+		<figure>
+			<img src="collection-assets/photocards/gallery-4.webp" alt="Авторская фотокарточка" loading="lazy" />
+			<figcaption>Эстетика впечатлений: фотокарточки в духе фотоателье усиливают атмосферность и красоту ваших кадров</figcaption>
+		</figure>
+	</div>
+	<header class="cb-collection-heading">
+		<p class="cb-collection-kicker">Для архива и наследия</p>
+		<h2>Соберите личную <em>галерею</em> ваших воспоминаний</h2>
+	</header>
+</div>
+<div id="cb-collection-catalog">
+</div>
+<script type="application/json" id="cb-collection-catalog-settings">
+	{
+		"hideFilters": true,
+		"layout": {
+			"desktop": {
+				"columns": 4,
+				"rowGap": 42,
+				"columnGap": 20
+			},
+			"wide": {
+				"columns": 4,
+				"rowGap": 48,
+				"columnGap": 24
+			},
+			"tablet": {
+				"columns": 3,
+				"rowGap": 42,
+				"columnGap": 20
+			},
+			"mobile": {
+				"columns": 2,
+				"rowGap": 24,
+				"columnGap": 16
+			}
+		},
+		"collectionLabel": "Фотокарточки · Photographs",
+		"recommendedOrder": [
+			"/produkciya/fotokartochki-s-paspartu-cbk",
+			"/produkciya/fotokartochki-cbk",
+			"/produkciya/fotokartochka-s-paspartu-cbk",
+			"/produkciya/fotokartochka-cbk",
+			"/produkciya/cbk-otkritki-2",
+			"/produkciya/cbk-otkritki-1",
+			"/produkciya/cbk-otkritki-4",
+			"/produkciya/art-cards",
+			"/produkciya/cbk-otkritki-6",
+			"/produkciya/cbk-otkritki-5",
+			"/produkciya/cbk-otkritki-7",
+			"/produkciya/cbk-otkritki-3"
+		],
+		"products": {
+			"/produkciya/fotokartochki-s-paspartu-cbk": {
+				"shortTitle": "Фотокарточки с паспарту",
+				"description": "Комплект фотокарточек с паспарту в упаковке",
+				"collectionLabel": "Комплект фотокарточек · Set of Photocards"
+			},
+			"/produkciya/fotokartochki-cbk": {
+				"shortTitle": "Фотокарточки без паспарту",
+				"description": "Комплект фотокарточек без паспарту в упаковке",
+				"collectionLabel": "Комплект фотокарточек · Set of Photocards"
+			},
+			"/produkciya/fotokartochka-s-paspartu-cbk": {
+				"shortTitle": "Фотокарточка с паспарту",
+				"description": "Фотокарточка с паспарту в упаковке",
+				"collectionLabel": "Фотокарточка · Photocard"
+			},
+			"/produkciya/fotokartochka-cbk": {
+				"shortTitle": "Фотокарточка без паспарту",
+				"description": "Фотокарточка без паспарту с подставкой",
+				"collectionLabel": "Фотокарточка · Photocard"
+			},
+			"/produkciya/cbk-otkritki-2": {
+				"shortTitle": "Берегиня",
+				"collectionLabel": "Открытка · Postcard",
+				"description": "Авторская открытка"
+			},
+			"/produkciya/cbk-otkritki-1": {
+				"shortTitle": "Алконост",
+				"collectionLabel": "Открытка · Postcard",
+				"description": "Авторская открытка"
+			},
+			"/produkciya/cbk-otkritki-4": {
+				"shortTitle": "Фараонка",
+				"collectionLabel": "Открытка · Postcard",
+				"description": "Авторская открытка"
+			},
+			"/produkciya/art-cards": {
+				"shortTitle": "Арт‑открытки",
+				"collectionLabel": "Комплект открыток · Set of Art‑cards",
+				"description": "Комплект арт‑открыток в конверте"
+			},
+			"/produkciya/cbk-otkritki-6": {
+				"shortTitle": "Девочка Снежинка",
+				"collectionLabel": "Открытка · Postcard",
+				"description": "Авторская открытка"
+			},
+			"/produkciya/cbk-otkritki-5": {
+				"shortTitle": "Эгле",
+				"collectionLabel": "Открытка · Postcard",
+				"description": "Авторская открытка"
+			},
+			"/produkciya/cbk-otkritki-7": {
+				"shortTitle": "Щелкунчик",
+				"collectionLabel": "Открытка · Postcard",
+				"description": "Авторская открытка"
+			},
+			"/produkciya/cbk-otkritki-3": {
+				"shortTitle": "Елка",
+				"collectionLabel": "Открытка · Postcard",
+				"description": "Авторская открытка"
+			}
+		}
+	}
+	</script>
+<div class="cb-collection-inline-catalog">
+	<!-- CB_NATIVE_PHOTO_WIDGET -->
+</div>
+<div class="cb-collection-page" data-collection="photocards">
+	<section class="cb-collection-manifesto">
+		<header class="cb-collection-heading">
+			<p class="cb-collection-kicker">Подарок со вкусом</p>
+			<h2><em>Комплимент</em> к подарку. Авторская графика,<br>дизайнерская <em>бумага</em>, деликатный блеск, тактильный конверт.<br>Финальный штрих, который делает сюрприз личным и завершенным</h2>
+		</header>
+	</section>
+	<header class="cb-collection-heading">
+		<p class="cb-collection-kicker">Для подарков и творчества</p>
+		<h2><em>Открытки</em> и <em>арт‑открытки</em></h2>
+		<p>Открытки COUTURE BOOK с деликатным 3D‑блеском, авторской графикой и тактильными конвертами — тот самый завершающий штрих к вашему подарку. Они делают сюрприз более личным и по‑настоящему завершенным.</p>
+		<p>А комплект арт‑открыток в конверте из дизайнерской бумаги — способ красиво визуализировать ваши любимые фотографии или творческие работы, если вы фотограф или художник</p>
+	</header>
+</div>

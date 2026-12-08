@@ -1,0 +1,107 @@
+/* Extensions of the approved Status layout, scoped to the new collection pages. */
+.cb-collection-page[data-collection] .cb-collection-hero-copy > h1 {
+	max-width: 520px;
+}
+.cb-collection-page[data-collection] .cb-collection-hero-copy li + li {
+	margin-top: 5px;
+}
+body:has(.cb-collection-page[data-collection]) .bg-content-site > .container {
+	width: min(1620px, calc(100% - 64px));
+	max-width: none;
+	padding: 0;
+}
+body:has(.cb-collection-page[data-collection]) .heading-line {
+	display: none;
+}
+.cb-collection-inline-catalog {
+	width: min(1620px, calc(100% - 64px));
+	margin-inline: auto;
+}
+.cb-collection-inline-catalog > .container {
+	width: 100%;
+	max-width: none;
+	padding: 0;
+}
+.cb-collection-inline-catalog > .container > .row {
+	margin: 0;
+}
+.cb-collection-inline-catalog .col-sm-12 {
+	width: 100%;
+	padding: 0;
+}
+.cb-collection-page[data-collection] .cb-seo-wrap {
+	max-height: 180px;
+	overflow: hidden;
+}
+.cb-collection-page[data-collection] .cb-seo---show .cb-seo-wrap {
+	max-height: none;
+}
+.cb-collection-page[data-collection] .cb-seo-buttton-spoiler {
+	display: block;
+	min-height: 44px;
+	margin: 16px auto 0;
+	padding: 8px 16px;
+	border: 0;
+	background: transparent;
+	color: #806946;
+	font: inherit;
+	cursor: pointer;
+}
+.cb-collection-page[data-collection] .cb-seo-buttton-spoiler > span:nth-child(2),
+.cb-collection-page[data-collection] .cb-seo---show .cb-seo-buttton-spoiler > span:first-child {
+	display: none;
+}
+.cb-collection-page[data-collection] .cb-seo---show .cb-seo-buttton-spoiler > span:nth-child(2) {
+	display: inline;
+}
+/* /photocards already has these four products in its main CMS list as well. */
+body:has(.cb-collection-cms[data-collection="photocards"]) .bg-content-site .category-block:has(.category-title[href*="/produkciya/fotokartochk"]) {
+	display: none !important;
+}
+body:has(.cb-collection-page[data-collection]) .widget-products .card-image {
+	position: relative;
+}
+.cb-collection-page[data-collection] .cb-collection-hero,
+.cb-collection-page[data-collection] .cb-collection-manifesto {
+	text-wrap: pretty;
+}
+@media (max-width: 767px) {
+	/* Longer PDF copy stays legible and can scroll within the first screen. */
+	.cb-collection-page[data-collection] .cb-collection-hero-copy > ul {
+		font-size: 13px;
+		line-height: 1.4;
+	}
+	.cb-collection-page[data-collection] .cb-collection-hero-copy > p:not(.cb-collection-kicker) {
+		font-size: 13px;
+		line-height: 1.4;
+	}
+	.cb-collection-page[data-collection] .cb-collection-hero .cb-collection-hero-copy {
+		padding-bottom: calc(12px + var(--cbh-dock-height, 0px));
+	}
+	body:has(.cb-collection-page[data-collection]) .bg-content-site > .container {
+		width: calc(100% - 32px);
+	}
+	.cb-collection-inline-catalog {
+		width: calc(100% - 32px);
+	}
+}
+@media (max-width: 650px) {
+	.cb-collection-page[data-collection] .cb-collection-service {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.cb-collection-page[data-collection] .cb-collection-service > div {
+		min-width: 0;
+	}
+	.cb-collection-page[data-collection] .cb-collection-service table {
+		table-layout: fixed;
+	}
+	.cb-collection-page[data-collection] .cb-collection-service :is(th, td):first-child {
+		width: 44%;
+	}
+	.cb-collection-page[data-collection] .cb-collection-service :is(th, td):nth-child(2) {
+		width: 22%;
+	}
+	.cb-collection-page[data-collection] .cb-collection-service td:last-child {
+		white-space: nowrap;
+	}
+}

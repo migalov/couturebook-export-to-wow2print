@@ -42,9 +42,10 @@
 			inputs: [...group.querySelectorAll('input[data-tag]')]
 		})).filter(group => group.name && group.inputs.length);
 		const collectionGroup = groups.find(group => group.inputs.some(input => collectionByTag.has(input.dataset.tag)));
-		const themeGroup = groups.find(group => /события|темы/i.test(group.name));
-		const themes = themeGroup?.inputs || [];
-		const parameterGroups = groups.filter(group => group !== collectionGroup && group !== themeGroup);
+		const rowGroups = ['События', 'Праздники', 'Темы']
+			.map(name => groups.find(group => group.name.toLowerCase() === name.toLowerCase()))
+			.filter(Boolean);
+		const parameterGroups = groups.filter(group => group !== collectionGroup && !rowGroups.includes(group));
 		const nativeCards = () => [...catalog.querySelectorAll('.category-block')];
 		const pathFor = card => new URL(card.querySelector('.category-title').getAttribute('href'), location.href).pathname;
 		const recommendationFor = card => {
@@ -68,6 +69,14 @@
 		function button(cls, text, click) {
 			const el = node('button', cls, text); el.type = 'button';
 			el.addEventListener('click', click); return el;
+		}
+		function tagButton(className, input, exclusive, label = labelFor(input)) {
+			const tag = input.dataset.tag;
+			const chip = button(className, label, () => toggle(tag, exclusive));
+			chip.dataset.filterTag = tag;
+			const count = metadata.tagCounts?.[tag];
+			if (Number.isInteger(count)) chip.append(node('span', 'cb-tag-count', count));
+			return chip;
 		}
 		// Update all desired states, then let one real input click issue one native request.
 		function applySelection(next) {
@@ -107,14 +116,28 @@
 			if (books.length) card.append(node('span', 'cb-collection__price', 'от\u00a0' + formatPrice(Math.min(...books.map(b => b.price)))));
 			root.querySelector('.cb-collection-list').append(card);
 		});
-		const allThemes = button('cb-filter-chip', 'Все темы', () => {
-			const next = selected(); themes.forEach(input => next.delete(input.dataset.tag)); applySelection(next);
-		});
-		root.querySelector('.cb-theme-list').append(allThemes);
-		themes.forEach(input => {
-			const chip = button('cb-filter-chip', labelFor(input), () => toggle(input.dataset.tag, themes.map(i => i.dataset.tag)));
-			chip.dataset.filterTag = input.dataset.tag;
-			root.querySelector('.cb-theme-list').append(chip);
+		const groupResetButtons = [];
+		function groupReset(group, className) {
+			const label = group === collectionGroup ? 'Все' : 'Все ' + group.name.toLowerCase();
+			const control = button(className, label, () => {
+				const next = selected();
+				group.inputs.forEach(input => next.delete(input.dataset.tag));
+				applySelection(next);
+			});
+			groupResetButtons.push({group, control});
+			return control;
+		}
+		const filterRows = root.querySelector('.cb-catalog-filter-rows');
+		rowGroups.forEach(group => {
+			const row = node('div', 'cb-theme-list');
+			row.setAttribute('role', 'group');
+			row.setAttribute('aria-label', group.name);
+			row.append(groupReset(group, 'cb-filter-chip'));
+			const tags = group.inputs.map(input => input.dataset.tag);
+			group.inputs.forEach(input => {
+				row.append(tagButton('cb-filter-chip', input, tags));
+			});
+			filterRows.append(row);
 		});
 		const dropdowns = [];
 		const allDropdowns = () => [...root.querySelectorAll('.cb-filter-dropdown')];
@@ -124,35 +147,58 @@
 		parameterGroups.forEach(group => {
 			if (group.inputs.length === 1) {
 				const input = group.inputs[0];
-				const chip = button('cb-filter-chip', labelFor(input), () => toggle(input.dataset.tag));
-				chip.dataset.filterTag = input.dataset.tag;
-				root.querySelector('.cb-parameter-list').append(chip); return;
+				root.querySelector('.cb-parameter-list').append(tagButton('cb-filter-chip', input)); return;
 			}
 			const details = node('details', 'cb-filter-dropdown');
 			const summary = node('summary', '', group.name);
-			const panel = node('div', 'cb-filter-dropdown__panel');
+			const appliedCount = node('span', 'cb-applied-count');
+			summary.append(appliedCount);
+			const panel = node('div', 'cb-filter-dropdown__panel cb-parameter-panel');
+			const checks = [];
 			group.inputs.forEach(input => {
 				const label = node('label', 'cb-filter-option');
 				const checkbox = document.createElement('input'); checkbox.type = 'checkbox'; checkbox.dataset.proxyTag = input.dataset.tag;
-				checkbox.addEventListener('change', () => toggle(input.dataset.tag));
+				checks.push(checkbox);
 				label.append(checkbox, node('span', '', labelFor(input))); panel.append(label);
 			});
+			details.addEventListener('toggle', () => {
+				if (details.open) {
+					const active = selected();
+					checks.forEach(check => { check.checked = active.has(check.dataset.proxyTag); });
+				}
+			});
+			const actions = node('div', 'cb-parameter-actions');
+			const clear = button('cb-parameter-clear', 'Очистить', () => {
+				checks.forEach(check => { check.checked = false; });
+			});
+			const apply = button('cb-parameter-apply', 'Применить', () => {
+				const next = selected();
+				checks.forEach(check => {
+					if (check.checked) next.add(check.dataset.proxyTag);
+					else next.delete(check.dataset.proxyTag);
+				});
+				details.open = false;
+				applySelection(next);
+				summary.focus({preventScroll: true});
+			});
+			actions.append(clear, apply);
+			panel.append(actions);
 			details.append(summary, panel);
 			registerDropdown(details);
 			root.querySelector('.cb-parameter-list').append(details);
-			dropdowns.push(details);
+			dropdowns.push({details, group, appliedCount});
 		});
 		document.addEventListener('click', event => { if (!event.target.closest('.cb-filter-dropdown') && !nativeFilters.contains(event.target)) allDropdowns().forEach(d => d.open = false); });
 		document.addEventListener('keydown', event => { if (event.key === 'Escape') allDropdowns().forEach(d => { if (d.open) { d.open = false; d.querySelector('summary').focus(); } }); });
 		function sync() {
 			const active = selected();
 			root.querySelectorAll('[data-filter-tag]').forEach(control => control.setAttribute('aria-pressed', String(active.has(control.dataset.filterTag))));
-			root.querySelectorAll('[data-proxy-tag]').forEach(control => control.checked = active.has(control.dataset.proxyTag));
-			allThemes.setAttribute('aria-pressed', String(!themes.some(i => active.has(i.dataset.tag))));
-			dropdowns.forEach((details, index) => {
-				const group = parameterGroups.filter(g => g.inputs.length !== 1)[index];
+			groupResetButtons.forEach(({group, control}) => {
+				control.setAttribute('aria-pressed', String(!group.inputs.some(input => active.has(input.dataset.tag))));
+			});
+			dropdowns.forEach(({details, group, appliedCount}) => {
 				const count = group.inputs.filter(input => active.has(input.dataset.tag)).length;
-				details.querySelector('summary').textContent = group.name + (count ? '\u00a0' + count : '');
+				appliedCount.textContent = count || '';
 				details.classList.toggle('has-selection', count > 0);
 			});
 			const selection = root.querySelector('.cb-catalog-selection'); selection.replaceChildren();
@@ -214,29 +260,18 @@
 		sheetClose.setAttribute('aria-label', 'Закрыть фильтры');
 		sheetHeader.append(sheetTitle, sheetClose);
 		const sheetBody = node('div', 'cb-catalog-sheet__body');
-		const sheetGroups = [...groups].sort((a, b) => {
-			const rank = group => group === collectionGroup ? 0 : group === themeGroup ? 1 : 2;
-			return rank(a) - rank(b);
-		});
+		const sheetGroups = [collectionGroup, ...rowGroups, ...parameterGroups].filter(Boolean);
 		sheetGroups.forEach(group => {
 			const fieldset = node('fieldset', 'cb-sheet-group');
-			const name = group === collectionGroup ? 'Коллекция' : group === themeGroup ? 'Тема' : humanText(group.name);
+			const name = group === collectionGroup ? 'Коллекция' : humanText(group.name);
 			fieldset.append(node('legend', '', name));
 			const choices = node('div', 'cb-sheet-choices');
-			const exclusive = group === collectionGroup || group === themeGroup ? group.inputs.map(input => input.dataset.tag) : [];
-			if (exclusive.length) {
-				const all = button('cb-sheet-chip', group === collectionGroup ? 'Все' : 'Все темы', () => {
-					const next = selected(); exclusive.forEach(tag => next.delete(tag)); applySelection(next);
-				});
-				all.dataset.clearGroup = group === collectionGroup ? 'collection' : 'theme';
-				choices.append(all);
-			}
+			const exclusive = group === collectionGroup || rowGroups.includes(group) ? group.inputs.map(input => input.dataset.tag) : [];
+			if (exclusive.length) choices.append(groupReset(group, 'cb-sheet-chip'));
 			const orderedInputs = group === collectionGroup ? [...group.inputs].sort((a, b) => collectionTags.indexOf(a.dataset.tag) - collectionTags.indexOf(b.dataset.tag)) : group.inputs;
 			orderedInputs.forEach(input => {
 				const collection = collectionByTag.get(input.dataset.tag);
-				const chip = button('cb-sheet-chip', collection?.name || labelFor(input), () => toggle(input.dataset.tag, exclusive));
-				chip.dataset.filterTag = input.dataset.tag;
-				choices.append(chip);
+				choices.append(tagButton('cb-sheet-chip', input, exclusive, collection?.name || labelFor(input)));
 			});
 			fieldset.append(choices); sheetBody.append(fieldset);
 		});
@@ -304,8 +339,6 @@
 		});
 		function syncSheet() {
 			const active = selected();
-			sheet.querySelector('[data-clear-group="collection"]')?.setAttribute('aria-pressed', String(!collectionTags.some(tag => active.has(tag))));
-			sheet.querySelector('[data-clear-group="theme"]')?.setAttribute('aria-pressed', String(!themes.some(input => active.has(input.dataset.tag))));
 			sheetSort.querySelectorAll('input').forEach(input => input.checked = input.value === sort.value);
 			const countText = root.querySelector('.cb-catalog-count').textContent;
 			showBooks.textContent = 'Показать ' + countText;

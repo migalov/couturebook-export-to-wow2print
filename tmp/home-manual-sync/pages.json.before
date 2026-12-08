@@ -1,0 +1,111 @@
+{
+  "new-year.html": {
+    "title": "Новогодние фотокниги — Couture Book",
+    "heading": "Новогодние фотокниги"
+  },
+  "s-nami-komfortno.html": {
+    "title": "С нами комфортно — Couture Book",
+    "heading": "С нами комфортно",
+    "description": "Материалы, персональный подход, цветопередача, конфиденциальность и онлайн‑редактор Couture Book.",
+    "robots": "noindex, nofollow"
+  },
+  "soberem-za-vas.html": {
+    "title": "Соберем за вас — Couture Book",
+    "heading": "Соберем за вас",
+    "showHeading": false,
+    "description": "Соберем фотокнигу из ваших фотографий: выберите коллекцию, рассчитайте стоимость сборки макета и оставьте заявку."
+  },
+  "story-banner-page.html": {
+    "title": "История в фотокниге — Couture Book",
+    "heading": "История в фотокниге"
+  },
+  "index.html": {
+    "title": "Печатаем фотокниги в Москве на заказ и с доставкой по городу",
+    "heading": "Главная",
+    "showHeading": false,
+    "description": "COUTURE BOOK – это тематические коллекции фотокниг, книги с блоком сшитым на нитку. Фотокарточки c паспарту и без."
+  },
+  "home-hero-widget.html": {
+    "title": "Hero: фотокниги и специальные предложения — Couture Book",
+    "heading": "Hero",
+    "showHeading": false,
+    "description": "Отдельный виджет главной карусели Couture Book.",
+    "robots": "noindex, nofollow"
+  },
+  "travel-landscape-photographers.html": {
+    "title": "Фотокниги для travel‑фотографов — COUTURE BOOK",
+    "heading": "Фотокниги для travel‑фотографов",
+    "showHeading": false,
+    "description": "Создавайте авторские фотокниги о путешествиях вместе с COUTURE BOOK: подберем формат, материалы и поможем подготовить издание."
+  },
+  "wedding-photographers.html": {
+    "title": "Фотокниги для свадебных фотографов — COUTURE BOOK",
+    "heading": "Фотокниги для свадебных фотографов",
+    "showHeading": false,
+    "description": "Премиальные свадебные фотокниги COUTURE BOOK: увеличивайте средний чек, создавайте семейные реликвии и получайте привилегии для фотографов."
+  },
+  "fotoknigi.html": {
+    "title": "Премиальные фотокниги ручной работы от бренда COUTURE BOOK с доставкой по России",
+    "heading": "Фотокниги",
+    "description": "Персональная фотокнига для дорогих воспоминаний. В каждом издании ‑ мастерство, ручная работа, эстетика. В комплекте – элегантная упаковка для подарка и хранения. Оцените комфорт с COUTURE BOOK: услуга «Соберем за вас»."
+  },
+  "status.html": {
+    "title": "Коллекция Статус | Status — Couture Book",
+    "heading": "Статус",
+    "showHeading": false,
+    "description": "Коллекция фотокниг Статус: обложки из экокожи и с фотографией, переплет лэйфлэт. Создайте книгу самостоятельно или доверьте макет специалисту."
+  },
+  "ui-kit.html": {
+    "title": "UI‑kit — Couture Book",
+    "heading": "UI‑kit",
+    "showHeading": false,
+    "description": "Типографика и цвета Couture Book.",
+    "robots": "noindex, nofollow"
+  },
+  "test-widget.html": {
+    "title": "test‑widget",
+    "heading": "test‑widget"
+  },
+  "new-year-deadlines.html": {
+    "title": "Новогодние дедлайны 2026 — Couture Book",
+    "heading": "Новогодние дедлайны",
+    "showHeading": false,
+    "description": "Сроки оформления фотокниг к Новому году: доставка по городам России и самовывоз из шоурума Couture Book в Москве."
+  },
+  "photocards.html": {
+    "title": "Фотокарточки с паспарту и без — Couture Book",
+    "heading": "Фотокарточки",
+    "showHeading": false,
+    "description": "Фотокарточки с паспарту и без: комплекты в подарочной упаковке, отдельные фотографии с подставкой, авторские открытки и арт‑открытки."
+  },
+  "premium-collection.html": {
+    "title": "Коллекция Премиум | Premium — Couture Book",
+    "heading": "Премиум",
+    "showHeading": false,
+    "description": "Коллекция Премиум: тканевые обложки с фотоокном, дизайнерская бумага, 80 страниц и коллекционный шубер."
+  },
+  "kollekciya-klassika.html": {
+    "title": "Коллекция Классика | Classic — Couture Book",
+    "heading": "Классика",
+    "showHeading": false,
+    "description": "Коллекция Классика: переплет на нитку, тканевые обложки с тиснением, суперобложка или сливер с вашим фото."
+  },
+  "heritage-collection.html": {
+    "title": "Коллекция Наследие | Heritage — Couture Book",
+    "heading": "Наследие",
+    "showHeading": false,
+    "description": "Коллекция Наследие: фотокниги с паспарту, 22 страницы, натуральные ткани, ручной переплет и премиальная упаковка."
+  },
+  "kollekciya-minimalizm.html": {
+    "title": "Коллекция Минимализм | Minimalism — Couture Book",
+    "heading": "Минимализм",
+    "showHeading": false,
+    "description": "Коллекция Минимализм: лаконичные фотообложки, тиснение фольгой, сшитый переплет и формат 22,5×30 см."
+  },
+  "kollekciya-light.html": {
+    "title": "Коллекция Легкая | Light — Couture Book",
+    "heading": "Легкая",
+    "showHeading": false,
+    "description": "Коллекция Легкая: фотожурналы Lifestyle, Gloss и Zinbook в мягком переплете для повседневных кадров, свадеб и путешествий."
+  }
+}

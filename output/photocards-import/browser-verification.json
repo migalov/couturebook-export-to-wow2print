@@ -1,0 +1,224 @@
+[
+  {
+    "mode": "local",
+    "width": 1440,
+    "overflow": false,
+    "h1": 1,
+    "headProducts": [
+      "/produkciya/fotokartochki-s-paspartu-cbk",
+      "/produkciya/fotokartochki-cbk",
+      "/produkciya/fotokartochka-s-paspartu-cbk",
+      "/produkciya/fotokartochka-cbk"
+    ],
+    "mainProducts": [
+      "/produkciya/cbk-otkritki-2",
+      "/produkciya/cbk-otkritki-1",
+      "/produkciya/cbk-otkritki-4",
+      "/produkciya/art-cards",
+      "/produkciya/cbk-otkritki-6",
+      "/produkciya/cbk-otkritki-5",
+      "/produkciya/cbk-otkritki-7",
+      "/produkciya/cbk-otkritki-3"
+    ],
+    "nativeMainCount": 12,
+    "broken": [],
+    "heroBottom": 900,
+    "height": 900,
+    "missingAnchors": [],
+    "form": true,
+    "integrity": {
+      "head": true,
+      "main": true
+    },
+    "seoToggle": true,
+    "errors": [],
+    "failed": [],
+    "formSubmission": "not performed; external form blocked during QA"
+  },
+  {
+    "mode": "local",
+    "width": 390,
+    "overflow": false,
+    "h1": 1,
+    "headProducts": [
+      "/produkciya/fotokartochki-s-paspartu-cbk",
+      "/produkciya/fotokartochki-cbk",
+      "/produkciya/fotokartochka-s-paspartu-cbk",
+      "/produkciya/fotokartochka-cbk"
+    ],
+    "mainProducts": [
+      "/produkciya/cbk-otkritki-2",
+      "/produkciya/cbk-otkritki-1",
+      "/produkciya/cbk-otkritki-4",
+      "/produkciya/art-cards",
+      "/produkciya/cbk-otkritki-6",
+      "/produkciya/cbk-otkritki-5",
+      "/produkciya/cbk-otkritki-7",
+      "/produkciya/cbk-otkritki-3"
+    ],
+    "nativeMainCount": 12,
+    "broken": [],
+    "heroBottom": 844,
+    "height": 844,
+    "missingAnchors": [],
+    "form": true,
+    "integrity": {
+      "head": true,
+      "main": true
+    },
+    "seoToggle": true,
+    "errors": [],
+    "failed": [],
+    "formSubmission": "not performed; external form blocked during QA"
+  },
+  {
+    "mode": "local",
+    "width": 320,
+    "overflow": false,
+    "h1": 1,
+    "headProducts": [
+      "/produkciya/fotokartochki-s-paspartu-cbk",
+      "/produkciya/fotokartochki-cbk",
+      "/produkciya/fotokartochka-s-paspartu-cbk",
+      "/produkciya/fotokartochka-cbk"
+    ],
+    "mainProducts": [
+      "/produkciya/cbk-otkritki-2",
+      "/produkciya/cbk-otkritki-1",
+      "/produkciya/cbk-otkritki-4",
+      "/produkciya/art-cards",
+      "/produkciya/cbk-otkritki-6",
+      "/produkciya/cbk-otkritki-5",
+      "/produkciya/cbk-otkritki-7",
+      "/produkciya/cbk-otkritki-3"
+    ],
+    "nativeMainCount": 12,
+    "broken": [],
+    "heroBottom": 568,
+    "height": 568,
+    "missingAnchors": [],
+    "form": true,
+    "integrity": {
+      "head": true,
+      "main": true
+    },
+    "seoToggle": true,
+    "errors": [],
+    "failed": [],
+    "formSubmission": "not performed; external form blocked during QA"
+  },
+  {
+    "mode": "cms",
+    "width": 1440,
+    "overflow": false,
+    "h1": 1,
+    "headProducts": [
+      "/produkciya/fotokartochki-s-paspartu-cbk",
+      "/produkciya/fotokartochki-cbk",
+      "/produkciya/fotokartochka-s-paspartu-cbk",
+      "/produkciya/fotokartochka-cbk"
+    ],
+    "mainProducts": [
+      "/produkciya/cbk-otkritki-2",
+      "/produkciya/cbk-otkritki-1",
+      "/produkciya/cbk-otkritki-4",
+      "/produkciya/art-cards",
+      "/produkciya/cbk-otkritki-6",
+      "/produkciya/cbk-otkritki-5",
+      "/produkciya/cbk-otkritki-7",
+      "/produkciya/cbk-otkritki-3"
+    ],
+    "nativeMainCount": 12,
+    "broken": [],
+    "heroBottom": 900,
+    "height": 900,
+    "missingAnchors": [],
+    "form": true,
+    "integrity": {
+      "head": true,
+      "main": true
+    },
+    "seoToggle": true,
+    "errors": [],
+    "failed": [
+      "https://mdd.yandex.net/"
+    ],
+    "formSubmission": "not performed; external form blocked during QA"
+  },
+  {
+    "mode": "cms",
+    "width": 390,
+    "overflow": false,
+    "h1": 1,
+    "headProducts": [
+      "/produkciya/fotokartochki-s-paspartu-cbk",
+      "/produkciya/fotokartochki-cbk",
+      "/produkciya/fotokartochka-s-paspartu-cbk",
+      "/produkciya/fotokartochka-cbk"
+    ],
+    "mainProducts": [
+      "/produkciya/cbk-otkritki-2",
+      "/produkciya/cbk-otkritki-1",
+      "/produkciya/cbk-otkritki-4",
+      "/produkciya/art-cards",
+      "/produkciya/cbk-otkritki-6",
+      "/produkciya/cbk-otkritki-5",
+      "/produkciya/cbk-otkritki-7",
+      "/produkciya/cbk-otkritki-3"
+    ],
+    "nativeMainCount": 12,
+    "broken": [],
+    "heroBottom": 844,
+    "height": 844,
+    "missingAnchors": [],
+    "form": true,
+    "integrity": {
+      "head": true,
+      "main": true
+    },
+    "seoToggle": true,
+    "errors": [],
+    "failed": [
+      "https://mdd.yandex.net/"
+    ],
+    "formSubmission": "not performed; external form blocked during QA"
+  },
+  {
+    "mode": "cms",
+    "width": 320,
+    "overflow": false,
+    "h1": 1,
+    "headProducts": [
+      "/produkciya/fotokartochki-s-paspartu-cbk",
+      "/produkciya/fotokartochki-cbk",
+      "/produkciya/fotokartochka-s-paspartu-cbk",
+      "/produkciya/fotokartochka-cbk"
+    ],
+    "mainProducts": [
+      "/produkciya/cbk-otkritki-2",
+      "/produkciya/cbk-otkritki-1",
+      "/produkciya/cbk-otkritki-4",
+      "/produkciya/art-cards",
+      "/produkciya/cbk-otkritki-6",
+      "/produkciya/cbk-otkritki-5",
+      "/produkciya/cbk-otkritki-7",
+      "/produkciya/cbk-otkritki-3"
+    ],
+    "nativeMainCount": 12,
+    "broken": [],
+    "heroBottom": 568,
+    "height": 568,
+    "missingAnchors": [],
+    "form": true,
+    "integrity": {
+      "head": true,
+      "main": true
+    },
+    "seoToggle": true,
+    "errors": [],
+    "failed": [
+      "https://mdd.yandex.net/"
+    ],
+    "formSubmission": "not performed; external form blocked during QA"
+  }
+]

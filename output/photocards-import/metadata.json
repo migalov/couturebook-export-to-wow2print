@@ -1,0 +1,22 @@
+{
+  "root": "C:\\Projects\\refactoring\\couturebook\\tmp\\photocards-metadata",
+  "files_scanned": 1,
+  "passed": false,
+  "checks": {
+    "title": true,
+    "description": true,
+    "canonical": false,
+    "og_title": false,
+    "og_description": false,
+    "og_image": false,
+    "twitter_card": false,
+    "h1": true
+  },
+  "missing": [
+    "canonical",
+    "og_title",
+    "og_description",
+    "og_image",
+    "twitter_card"
+  ]
+}

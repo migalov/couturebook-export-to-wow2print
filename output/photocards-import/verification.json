@@ -1,0 +1,18 @@
+{
+  "url": "https://couturebook.ru/photocards",
+  "importedAt": "2026-12-08T13:34:23.258Z",
+  "source": "pages/collections/photocards.html",
+  "compiled": "photocards.html",
+  "nativeMiddleUnchanged": true,
+  "nativeMiddleSha256": "e2a97bf903525ed345b0313a2b684967da83c0b476457c83421586d8dd6653a4",
+  "nativeCatalogSha256": "fb30884d232b355f78c02579c07162eae760f70d0bb342c22101cef9180baf47",
+  "nativeHeadWidgetUnchanged": true,
+  "nativeHeadWidgetSha256": "d5682cad936e3a30b4b5602c811557f43a57cb74c7b4bab75ca55c37d27afc01",
+  "nativeHeadProducts": 4,
+  "nativeMainProducts": 12,
+  "exportedFields": [
+    "HEAD.html",
+    "FOOT.html"
+  ],
+  "compiledHasNativeCatalog": true
+}

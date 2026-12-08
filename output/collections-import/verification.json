@@ -43,8 +43,10 @@
     "url": "https://couturebook.ru/photocards",
     "source": "pages/collections/photocards.html",
     "nativeCatalogUnchanged": true,
-    "nativeCatalogSha256": "ebc87f568fa2ec1f45ae8ac53bc021380a53e7db7cc30f3f09e8229dc2d00868",
+    "nativeCatalogSha256": "fb30884d232b355f78c02579c07162eae760f70d0bb342c22101cef9180baf47",
     "head": "HEAD.html",
-    "foot": "FOOT.html"
+    "foot": "FOOT.html",
+    "nativeHeadWidgetUnchanged": true,
+    "verification": "../photocards-import/verification.json"
   }
 }

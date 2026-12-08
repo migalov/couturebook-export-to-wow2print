@@ -44,14 +44,8 @@ for key,route in ROUTES.items():
  source=(ROOT/(route+'.html')).read_text('utf-8')
  head=source.split('<!-- BEGIN HEAD SECTION -->')[1].split('<!-- END HEAD SECTION -->')[0].strip()
  foot=source.split('<!-- BEGIN FOOT SECTION -->')[1].split('<!-- END FOOT SECTION -->')[0].strip()
- if key=='photocards':
-  # This page already contains a separate four-photo block in HEAD and a main
-  # CMS catalog with eight postcards plus those four photos. Keep this topology.
-  photos=source.split('<!-- END HEAD SECTION -->')[1].split('<!-- BEGIN FOOT SECTION -->')[0].strip()
-  photos=photos.replace('class="bg-content-site"','class="cb-collection-inline-catalog"',1)
-  a,_,_,b=spans(foot,'bg-content-site')[0]
-  head+='\n'+photos+'\n'+foot[:a].strip()
-  foot=foot[b:].strip()
+ # Photocards now uses the same boundaries as Status: its native four-product
+ # widget is already inside HEAD; the actual CMS catalog is between the fields.
  head=cms_assets(head)
  foot=cms_assets(foot)
  head=head.replace('</style>','.content-html-source:has(.cb-collection-cms){width:100%;max-width:none;padding-inline:0}</style>',1)

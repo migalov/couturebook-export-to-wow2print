@@ -4,6 +4,8 @@ const root=path.resolve(__dirname,'../..');
 const metadata=JSON.parse(fs.readFileSync(path.join(root,'fotoknigi-collections.json'),'utf8'));
 const file=path.join(root,'pages/fotoknigi.html');
 const source=fs.readFileSync(file,'utf8');
+const membership = JSON.parse(fs.readFileSync(path.join(root, 'fotoknigi-assets/membership.json'), 'utf8'));
+metadata.tagCounts = Object.fromEntries(Object.entries(membership).map(([tag, paths]) => [tag, new Set(paths).size]));
 const embedded=JSON.stringify(metadata,null,'\t').replace(/</g,'\\u003c');
 const next=source.replace(/(<script type="application\/json" id="cb-catalog-metadata">)[\s\S]*?(<\/script>)/,(_,a,b)=>a+'\n'+embedded.split('\n').map(l=>'\t\t'+l).join('\n')+'\n\t'+b);
 if(next!==source)fs.writeFileSync(file,next);

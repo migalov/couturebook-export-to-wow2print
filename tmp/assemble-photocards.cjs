@@ -1,0 +1,11 @@
+const fs = require('node:fs');
+const { section, nativeParts } = require('../output/photocards-cms.cjs');
+const out = 'output/photocards-import';
+const live = fs.readFileSync(`${out}/photocards-live.html`, 'utf8');
+const native = nativeParts(live);
+const head = fs.readFileSync(`${out}/editable-head.html`, 'utf8').trim().replace('<!-- CB_NATIVE_PHOTO_WIDGET -->', native.widget);
+const foot = fs.readFileSync(`${out}/editable-foot.html`, 'utf8').trim();
+const prefix = '<div class="content-html-source">\n\t<script src="catalog-assets/code.jquery.com/jquery-3.6.0.min.js"></script>\n\t<div class="container content-html-source">\n\t\t<div style="margin: 15px auto">\n\t\t\t<!-- BEGIN HEAD SECTION -->\n';
+const suffix = '\n\t\t\t<!-- END FOOT SECTION -->\n\t\t</div>\n\t</div>\n</div>\n';
+fs.writeFileSync('pages/collections/photocards.html', prefix + head + '\n<!-- END HEAD SECTION -->' + native.middle + '<!-- BEGIN FOOT SECTION -->\n' + foot + suffix);
+console.log('Restored native CMS middle and HEAD widget into photocards source.');
