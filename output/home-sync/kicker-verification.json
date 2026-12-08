@@ -1,0 +1,70 @@
+[
+  {
+    "width": 1440,
+    "sizes": [
+      {
+        "text": "Идеи для подарка к Новому году",
+        "fontSize": "12.6px"
+      },
+      {
+        "text": "Коллекция Статус · Status",
+        "fontSize": "12.6px"
+      },
+      {
+        "text": "Коллекция Классика · Classic",
+        "fontSize": "12.6px"
+      },
+      {
+        "text": "Коллекция Минимализм · Minimalism",
+        "fontSize": "12.6px"
+      },
+      {
+        "text": "Коллекция Наследие · Heritage",
+        "fontSize": "12.6px"
+      },
+      {
+        "text": "Коллекция Премиум · Premium",
+        "fontSize": "12.6px"
+      },
+      {
+        "text": "Коллекция Легкая · Light",
+        "fontSize": "12.6px"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "sizes": [
+      {
+        "text": "Идеи для подарка к Новому году",
+        "fontSize": "10px"
+      },
+      {
+        "text": "Коллекция Статус · Status",
+        "fontSize": "10px"
+      },
+      {
+        "text": "Коллекция Классика · Classic",
+        "fontSize": "10px"
+      },
+      {
+        "text": "Коллекция Минимализм · Minimalism",
+        "fontSize": "10px"
+      },
+      {
+        "text": "Коллекция Наследие · Heritage",
+        "fontSize": "10px"
+      },
+      {
+        "text": "Коллекция Премиум · Premium",
+        "fontSize": "10px"
+      },
+      {
+        "text": "Коллекция Легкая · Light",
+        "fontSize": "10px"
+      }
+    ],
+    "errors": []
+  }
+]

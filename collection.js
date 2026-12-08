@@ -25,8 +25,8 @@
 (() => {
  'use strict';
  const configNode = document.getElementById('cb-collection-catalog-settings');
- const catalog = document.querySelector('.bg-content-site .widget-products');
- if (!configNode || !catalog) return;
+ const catalogs = [...document.querySelectorAll('.widget-products')];
+ if (!configNode || !catalogs.length) return;
  let config;
  try { config = JSON.parse(configNode.textContent); }
  catch (error) { console.warn('Invalid Status catalog JSON', error); return; }
@@ -35,7 +35,7 @@
  const humanText = value => String(value).replace(/\u0451/g,'е').replace(/\u0401/g,'Е')
   .replace(/(^|[\s(«])(и|а|но|или|не|ни|в|во|на|с|со|к|ко|у|о|об|от|до|за|из|по|для|под|над|без|при|про|через|между|перед|после)[ \t]+(?=\S)/giu,'$1$2\u00a0')
   .replace(/\s+—/g,'\u00a0—').replace(/(?<=\p{L})-(?=\p{L})/gu,'\u2011');
- const productName = text => humanText(text.replace(/[«»„“”"]/g,'').replace(/[\t \u00a0]+\/[\t \u00a0]+/g,' | '));
+ const productName = text => humanText(text.split(/\s*[|/]\s*/u)[0].replace(/[«»„“”"]/g,'').trim());
  const rules = [];
  if (config.hideFilters !== false) rules.push('body:has(#cb-collection-catalog-settings) .bg-content-site .tags-block,body:has(#cb-collection-catalog-settings) .bg-content-site .row > .col-sm-3{display:none!important;}');
  const bounded = (value, fallback, min, max) => Number.isFinite(Number(value)) ? Math.min(max,Math.max(min,Number(value))) : fallback;
@@ -51,7 +51,7 @@
  const order = new Map((Array.isArray(config.recommendedOrder) ? config.recommendedOrder : []).map((path,index)=>[path,index]));
  function render() {
   const productRules=[];
-  for(const card of catalog.querySelectorAll('.category-block')) {
+  for(const card of catalogs.flatMap(catalog => [...catalog.querySelectorAll('.category-block')])) {
    const title=card.querySelector('.category-title');
    if(!title) continue;
    const path=new URL(title.getAttribute('href'),'https://couturebook.ru/').pathname;
@@ -60,7 +60,7 @@
    productRules.push(`${selector}{order:${order.get(path) ?? 100000};}`);
    if(meta) {
     productRules.push(`${selector} .category-title{font-size:0!important;line-height:0;}`);
-    productRules.push(`${selector} .category-title::before{content:${quote(humanText(config.collectionLabel || ''))};}`);
+    productRules.push(`${selector} .category-title::before{content:${quote(humanText(meta.collectionLabel || config.collectionLabel || ''))};}`);
     productRules.push(`${selector} .category-title::after{content:${quote(productName(meta.shortTitle || title.textContent.trim()))};}`);
     if(meta.description) productRules.push(`${selector} .widget-products__item-image::after{content:${quote(humanText(meta.description))};}`);
    }
@@ -80,7 +80,8 @@
  document.head.append(style);
  render();
  // Native AJAX can replace cards; the observer only reads its result.
- new MutationObserver(render).observe(catalog,{childList:true,subtree:true});
+ const observer = new MutationObserver(render);
+ catalogs.forEach(catalog => observer.observe(catalog,{childList:true,subtree:true}));
 })();
 
 /* The newsletter uses the same endpoint as the homepage. No submissions during QA. */
@@ -106,6 +107,23 @@
  });
 })();
 /* The FOOT occasion selector mirrors the homepage's two-level selection. */
+/* Keep the CMS SEO listener's expected button and synchronize its accessible state. */
+(() => {
+ 'use strict';
+ const button=document.querySelector('[data-cb-collection-seo]');
+ const root=button?.closest('.cb-seo');
+ if(!root) return;
+ button.addEventListener('click',()=>{
+  const expanded=button.getAttribute('aria-expanded')!=='true';
+  // The CMS also toggles this class during the same click. Apply the intended
+  // state after all click listeners so both CMS and standalone previews agree.
+  queueMicrotask(()=>{
+   root.classList.toggle('cb-seo---show',expanded);
+   button.setAttribute('aria-expanded',String(expanded));
+  });
+ });
+})();
+
 (() => {
  'use strict';
  const root=document.getElementById('cb-collection-selection');

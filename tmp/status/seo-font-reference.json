@@ -1,0 +1,66 @@
+[
+  {
+    "path": "index.html",
+    "width": 1440,
+    "body": {
+      "font": "Liter, sans-serif",
+      "size": "12px",
+      "weight": "400",
+      "line": "16.8px"
+    },
+    "heading": {
+      "font": "FontMedium",
+      "size": "14px",
+      "weight": "500",
+      "line": "17.5px"
+    }
+  },
+  {
+    "path": "status.html",
+    "width": 1440,
+    "body": {
+      "font": "Liter, sans-serif",
+      "size": "12px",
+      "weight": "400",
+      "line": "16.8px"
+    },
+    "heading": {
+      "font": "\"TT Livret Display\", sans-serif, Georgia, serif",
+      "size": "30.24px",
+      "weight": "300",
+      "line": "36.288px"
+    }
+  },
+  {
+    "path": "index.html",
+    "width": 390,
+    "body": {
+      "font": "Liter, sans-serif",
+      "size": "10.5px",
+      "weight": "400",
+      "line": "14.7px"
+    },
+    "heading": {
+      "font": "FontMedium",
+      "size": "12.25px",
+      "weight": "500",
+      "line": "15.3125px"
+    }
+  },
+  {
+    "path": "status.html",
+    "width": 390,
+    "body": {
+      "font": "Liter, sans-serif",
+      "size": "10.5px",
+      "weight": "400",
+      "line": "14.7px"
+    },
+    "heading": {
+      "font": "\"TT Livret Display\", sans-serif, Georgia, serif",
+      "size": "28px",
+      "weight": "300",
+      "line": "33.6px"
+    }
+  }
+]

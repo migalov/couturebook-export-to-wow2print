@@ -1,0 +1,1415 @@
+<div class="content-html-source">
+	<!-- BEGIN HEAD SECTION -->
+	<style data-collection-critical>
+	body:has(#cb-collection-catalog-settings) .container.container-breadcrumb { display:none!important; }
+			.content-html-source > div:has(> .cb-collection-page > .cb-collection-hero) { margin-top:0!important; }
+		  .container.container-breadcrumbs { display:none!important; }
+			.container.content-html-source:has(.cb-collection-page) { width:100%; max-width:none; padding-inline:0; }
+			.cb-collection-page { --cb-collection-gold:#aa9470; --cb-collection-ink:#292724; color:var(--cb-collection-ink); font:400 16px/1.55 FontRegular,Arial,sans-serif; width:100%; }
+			.cb-collection-page *, .cb-collection-page *::before,.cb-collection-page *::after { box-sizing:border-box; }
+			.cb-collection-page :is(h1,h2,h3) { color:inherit; font-family:var(--font-unique),Georgia,serif!important; font-weight:300!important; line-height:1.2; margin:0 0 24px; text-transform:none; }
+			.cb-collection-page h1,.cb-collection-page h2 { font-size:clamp(28px,2.1vw,40px); }
+			.cb-collection-page em { font-family:var(--font-unique),Georgia,serif!important; font-weight:300; }
+			.cb-collection-page p { margin:0 0 20px; }
+			.cb-collection-page a { color:inherit; text-decoration:none; }
+			.cb-collection-page a:hover { text-decoration:underline; text-underline-offset:5px; }
+			.cb-collection-page :is(a,button,input,summary):focus-visible { outline:2px solid currentColor; outline-offset:5px; }
+			.cb-collection-page img { display:block; width:100%; height:auto; }
+			.cb-collection-page .cb-collection-kicker { font:400 12px/1.5 FontRegular,Arial,sans-serif; text-transform:uppercase; letter-spacing:.18em; color:#806946; margin-bottom:30px; }
+			.cb-collection-hero { display:grid; grid-template-columns:1fr 1fr; background:var(--cb-collection-gold); color:white; }
+			.cb-collection-hero>picture { position:relative; display:block; min-width:0; aspect-ratio:1458 / 1620; }
+			.cb-collection-hero>picture>img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+			.cb-collection-hero-copy { display:flex; flex-direction:column; justify-content:center; padding:60px clamp(28px,6vw,120px); text-align:center; }
+			.cb-collection-hero-copy .cb-collection-kicker { color:inherit; }
+			.cb-collection-hero-copy ul { text-align:left; padding-left:20px; margin-top:16px; }
+			.cb-collection-page :is(.cb-collection-heading > .cb-collection-kicker, .cb-collection-hero-copy > .cb-collection-kicker, .ny-kicker) {
+			 display:flex;
+			 align-items:center;
+			 justify-content:center;
+			 gap:clamp(12px,1.5vw,28px);
+			}
+			.cb-collection-page :is(.cb-collection-heading > .cb-collection-kicker, .cb-collection-hero-copy > .cb-collection-kicker, .ny-kicker)::before,
+			.cb-collection-page :is(.cb-collection-heading > .cb-collection-kicker, .cb-collection-hero-copy > .cb-collection-kicker, .ny-kicker)::after {
+			 content:"";
+			 flex:0 0 clamp(20px,2.5vw,48px);
+			 height:1px;
+			 background:currentColor;
+			 opacity:.65;
+			}
+			.cb-collection-hero-copy > :is(h1,h2) { max-width:380px; margin-inline:auto; }
+			.cb-collection-hero-copy > :is(p:not(.cb-collection-kicker),ul) { max-width:610px; margin-inline:auto; }
+			.cb-collection-hero + .cb-collection-heading > h2 { max-width:680px; margin-inline:auto; }
+			.cb-collection-hero + .cb-collection-heading > p:not(.cb-collection-kicker) { max-width:680px; margin-inline:auto; }
+			@media(max-width:1000px) {
+			 .cb-collection-hero-copy { padding:40px 30px; }
+			}
+			@media(max-width:650px) {
+			
+			 .cb-collection-hero-copy { padding:44px 24px; }
+			}
+			@media(max-width:767px) {
+				.cb-collection-hero { grid-template-columns:1fr; }
+				.cb-collection-hero>picture { aspect-ratio:780 / 926; }
+			}
+	
+			.cb-collection-hero { height:var(--cb-collection-hero-height,calc(100dvh - var(--cbh-header-height,112px))); min-height:0; grid-template-rows:minmax(0,1fr); overflow:hidden; }
+			.cb-collection-hero>picture { height:100%; min-height:0; aspect-ratio:auto; }
+			.cb-collection-hero .cb-collection-hero-copy { min-height:0; min-width:0; overflow-y:auto; justify-content:safe center; padding:clamp(20px,4dvh,48px) clamp(24px,4vw,80px); }
+			.cb-collection-hero-copy > * { flex-shrink:0; }
+			@media(max-width:767px) {
+				.cb-collection-hero { grid-template-rows:repeat(2,minmax(0,1fr)); }
+				.cb-collection-hero>picture { height:100%; aspect-ratio:auto; }
+				.cb-collection-hero .cb-collection-hero-copy { container-type:size; padding:12px 16px; overflow-y:auto; font-size:clamp(11px,3.8cqh,14px); line-height:1.25; }
+				.cb-collection-hero-copy > :is(h1,h2,p:not(.cb-collection-kicker),ul) { width:100%; max-width:none; }
+				.cb-collection-hero-copy > .cb-collection-kicker { font-size:clamp(9px,2.9cqh,11px); line-height:1.3; letter-spacing:.12em; margin:0 0 8px; gap:10px; }
+				.cb-collection-hero-copy > .cb-collection-kicker::before,
+				.cb-collection-hero-copy > .cb-collection-kicker::after { flex-basis:20px; }
+				.cb-collection-hero-copy > h1 { font-size:clamp(20px,7cqh,28px); line-height:1.08; margin:0 auto 10px; }
+				.cb-collection-hero-copy > p:not(.cb-collection-kicker) { font-size:clamp(11px,3.8cqh,14px); line-height:1.25; margin:0 auto 8px; }
+				.cb-collection-hero-copy > ul { font-size:clamp(11px,3.8cqh,14px); line-height:1.25; margin:0 auto; padding-left:16px; }
+			}
+	
+			.cb-collection-page .cb-collection-mobile-copy { display:none!important; }
+			@media(max-width:767px) {
+				.cb-collection-page .cb-collection-desktop-copy { display:none!important; }
+				.cb-collection-page .cb-collection-mobile-copy { display:block!important; }
+			}
+				</style>
+	<link rel="stylesheet" href="collection.min.css">
+	<link rel="stylesheet" href="collection-pages.css">
+	<div class="cb-collection-page" data-collection="premium">
+		<section class="cb-collection-hero" id="cb-hero-main">
+			<picture>
+				<img src="collection-assets/premium/hero.webp" alt="Премиум: Сохраняем значимые события и эмоции" fetchpriority="high" width="1400" height="1243">
+			</picture>
+			<div class="cb-collection-hero-copy" tabindex="0" role="region" aria-label="О коллекции Премиум">
+				<p class="cb-collection-kicker">Коллекция Премиум · Premium</p>
+				<h1>Сохраняем значимые<br><em>события и эмоции</em></h1>
+				<p class="cb-collection-desktop-copy">Для тех, кто хочет сохранить значимые истории и события в современной роскошной фотокниге, получить уникальное эмоциональное и эстетическое впечатление</p>
+				<ul class="cb-collection-desktop-copy">
+					<li>Современный дизайн и концепт: гармония цвета и материалов обложки, форзаца, упаковки, тиснения</li>
+					<li>Тактильное удовольствие: матовая дизайнерская бумага, тканевый переплет, персональное тиснение</li>
+					<li>Твердый переплет из ткани и раскрытие разворота на 180°</li>
+					<li>Коллекционный шубер для удобного хранения и эффектной распаковки</li>
+				</ul>
+				<p class="cb-collection-mobile-copy">Роскошная фотокнига для значимых событий, историй и эмоций.</p>
+				<ul class="cb-collection-mobile-copy">
+					<li>Тканевый переплет, 80 страниц и коллекционный шубер.</li>
+				</ul>
+			</div>
+		</section>
+		<header class="cb-collection-heading">
+			<p class="cb-collection-kicker">Личная фотогалерея</p>
+			<h2>Важные кадры в <em>личной</em> фотокниге</h2>
+			<p>
+			Любое важное событие заслуживает того, чтобы стать книгой. В COUTURE BOOK мы доводим это до совершенства:
+			премиальная бумага, ручной переплет и бережная помощь с макетом — от первого снимка до подарочной упаковки.
+			Такой подарок не меркнет со временем: к нему возвращаются всей семьей, год за годом
+			</p>
+		</header>
+		<div class="cb-collection-gallery">
+			<figure>
+				<img src="collection-assets/premium/gallery-1.webp" alt="Фотокнига Премиум: личная фотоистория" loading="lazy" />
+				<figcaption>
+				Неповторимые ощущения: фотографии на этих страницах обретают голос и становятся вашей личной историей
+				</figcaption>
+			</figure>
+			<figure>
+				<img src="collection-assets/premium/gallery-2.webp" alt="Материалы и оформление коллекции Премиум" loading="lazy" />
+				<figcaption>
+				Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наследия
+				</figcaption>
+			</figure>
+			<figure>
+				<img src="collection-assets/premium/gallery-3.webp" alt="Фотокнига Премиум в руках" loading="lazy" />
+				<figcaption>
+				Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам
+				</figcaption>
+			</figure>
+			<figure>
+				<img src="collection-assets/premium/gallery-4.webp" alt="Страницы коллекции Премиум" loading="lazy" />
+				<figcaption>Эстетические впечатления: в особых деталях раскрывается настоящая красота</figcaption>
+			</figure>
+		</div>
+		<section class="cb-collection-manifesto">
+			<header class="cb-collection-heading">
+				<p class="cb-collection-kicker">Важно не потерять</p>
+				<h2>
+				<span class="cb-collection-desktop-copy">Большие <em>кадры</em>, напечатанные на текстурной <em>бумаге</em><br />в книге
+				<em>ручного переплета</em>. Ощущение веса, шероховатость страниц и глубина цвета — это невозможно передать
+				через экран. Это <em>истории</em> в ваших руках</span>
+				<span class="cb-collection-mobile-copy">Большие <em>кадры</em>,<br>
+				напечатанные<br>
+				на текстурной <em>бумаге</em>,<br>
+				в книге <em>ручного переплета</em>.<br>
+				<em>Это истории</em> в ваших руках.</span>
+				</h2>
+			</header>
+		</section>
+		<header class="cb-collection-heading">
+			<p class="cb-collection-kicker">Для архива и наследия</p>
+			<h2>Выберите <em>дизайн</em> вашей фотокниги</h2>
+		</header>
+	</div>
+	<div id="cb-collection-catalog">
+	</div>
+	<script type="application/json" id="cb-collection-catalog-settings">
+	{
+		"hideFilters": true,
+		"layout": {
+			"desktop": {
+				"columns": 4,
+				"rowGap": 42,
+				"columnGap": 20
+			},
+			"wide": {
+				"columns": 4,
+				"rowGap": 48,
+				"columnGap": 24
+			},
+			"tablet": {
+				"columns": 3,
+				"rowGap": 42,
+				"columnGap": 20
+			},
+			"mobile": {
+				"columns": 2,
+				"rowGap": 24,
+				"columnGap": 16
+			}
+		},
+		"collectionLabel": "Премиум · Premium",
+		"recommendedOrder": [
+			"/produkciya/premium-stories-about-us",
+			"/produkciya/premium-simple-stories",
+			"/produkciya/premium-love-in",
+			"/produkciya/premium-happy-days",
+			"/produkciya/premium-our-wedding-biege",
+			"/produkciya/premium-our-wedding-white",
+			"/produkciya/premium-our-wedding-silver"
+		],
+		"products": {
+			"/produkciya/premium-stories-about-us": {
+				"shortTitle": "Stories About Us",
+				"description": "Фотокнига в твердой серой тканевой обложке",
+				"collectionLabel": "Премиум · Premium Plain"
+			},
+			"/produkciya/premium-simple-stories": {
+				"shortTitle": "Simple Stories",
+				"description": "Фотокнига в твердой бежевой тканевой обложке",
+				"collectionLabel": "Премиум · Premium Plain"
+			},
+			"/produkciya/premium-love-in": {
+				"shortTitle": "Love in...",
+				"description": "Фотокнига в твердой небесной тканевой обложке",
+				"collectionLabel": "Премиум · Premium Plain"
+			},
+			"/produkciya/premium-happy-days": {
+				"shortTitle": "Happy Days",
+				"description": "Фотокнига в твердой зеленой тканевой обложке",
+				"collectionLabel": "Премиум · Premium Plain"
+			},
+			"/produkciya/premium-our-wedding-biege": {
+				"shortTitle": "Our Wedding Beige",
+				"description": "Фотокнига в твердой жемчужной обложке",
+				"collectionLabel": "Премиум · Premium Pearl"
+			},
+			"/produkciya/premium-our-wedding-white": {
+				"shortTitle": "Our Wedding White",
+				"description": "Фотокнига в твердой жемчужной обложке",
+				"collectionLabel": "Премиум · Premium Pearl"
+			},
+			"/produkciya/premium-our-wedding-silver": {
+				"shortTitle": "Our Wedding Silver",
+				"description": "Фотокнига в твердой жемчужной обложке",
+				"collectionLabel": "Премиум · Premium Pearl"
+			}
+		}
+	}
+	</script>
+	<!-- END HEAD SECTION -->
+	<div class="bg-content-site">
+		<div class="container">
+			<div class="row">
+				<div class="col-sm-12">
+					<div class="widget-products">
+						<div class="widget-products__items">
+							<article class="widget-products__item category-block">
+								<div class="widget-products__item-image">
+									<a href="https://couturebook.ru/produkciya/premium-stories-about-us" aria-label="Stories About Us">
+									<div class="position-relative card-image">
+										<img src="collection-assets/premium/product-1.webp" alt="Фотокнига в твердой серой тканевой обложке" loading="lazy" width="780" height="780">
+									</div>
+									</a>
+									<a class="category-title" href="https://couturebook.ru/produkciya/premium-stories-about-us">Stories About Us</a>
+								</div>
+								<div class="additional-description-wrapper">
+									<p class="additional-description">22,5×30 см · 80 стр.</p>
+									<div class="product-min-price-container">
+										<span class="text-3">от </span><span class="price text-3">7 990</span>
+									</div>
+								</div>
+							</article>
+							<article class="widget-products__item category-block">
+								<div class="widget-products__item-image">
+									<a href="https://couturebook.ru/produkciya/premium-simple-stories" aria-label="Simple Stories">
+									<div class="position-relative card-image">
+										<img src="collection-assets/premium/product-2.webp" alt="Фотокнига в твердой бежевой тканевой обложке" loading="lazy" width="780" height="780">
+									</div>
+									</a>
+									<a class="category-title" href="https://couturebook.ru/produkciya/premium-simple-stories">Simple Stories</a>
+								</div>
+								<div class="additional-description-wrapper">
+									<p class="additional-description">22,5×30 см · 80 стр.</p>
+									<div class="product-min-price-container">
+										<span class="text-3">от </span><span class="price text-3">7 990</span>
+									</div>
+								</div>
+							</article>
+							<article class="widget-products__item category-block">
+								<div class="widget-products__item-image">
+									<a href="https://couturebook.ru/produkciya/premium-love-in" aria-label="Love in...">
+									<div class="position-relative card-image">
+										<img src="collection-assets/premium/product-3.webp" alt="Фотокнига в твердой небесной тканевой обложке" loading="lazy" width="780" height="780">
+									</div>
+									</a>
+									<a class="category-title" href="https://couturebook.ru/produkciya/premium-love-in">Love in...</a>
+								</div>
+								<div class="additional-description-wrapper">
+									<p class="additional-description">22,5×30 см · 80 стр.</p>
+									<div class="product-min-price-container">
+										<span class="text-3">от </span><span class="price text-3">7 990</span>
+									</div>
+								</div>
+							</article>
+							<article class="widget-products__item category-block">
+								<div class="widget-products__item-image">
+									<a href="https://couturebook.ru/produkciya/premium-happy-days" aria-label="Happy Days">
+									<div class="position-relative card-image">
+										<img src="collection-assets/premium/product-4.webp" alt="Фотокнига в твердой зеленой тканевой обложке" loading="lazy" width="780" height="780">
+									</div>
+									</a>
+									<a class="category-title" href="https://couturebook.ru/produkciya/premium-happy-days">Happy Days</a>
+								</div>
+								<div class="additional-description-wrapper">
+									<p class="additional-description">22,5×30 см · 80 стр.</p>
+									<div class="product-min-price-container">
+										<span class="text-3">от </span><span class="price text-3">7 990</span>
+									</div>
+								</div>
+							</article>
+							<article class="widget-products__item category-block">
+								<div class="widget-products__item-image">
+									<a href="https://couturebook.ru/produkciya/premium-our-wedding-biege" aria-label="Our Wedding Beige">
+									<div class="position-relative card-image">
+										<img src="collection-assets/premium/product-5.webp" alt="Фотокнига в твердой жемчужной обложке" loading="lazy" width="780" height="780">
+									</div>
+									</a>
+									<a class="category-title" href="https://couturebook.ru/produkciya/premium-our-wedding-biege">Our Wedding Beige</a>
+								</div>
+								<div class="additional-description-wrapper">
+									<p class="additional-description">22,5×30 см · 80 стр.</p>
+									<div class="product-min-price-container">
+										<span class="text-3">от </span><span class="price text-3">8 990</span>
+									</div>
+								</div>
+							</article>
+							<article class="widget-products__item category-block">
+								<div class="widget-products__item-image">
+									<a href="https://couturebook.ru/produkciya/premium-our-wedding-white" aria-label="Our Wedding White">
+									<div class="position-relative card-image">
+										<img src="collection-assets/premium/product-6.webp" alt="Фотокнига в твердой жемчужной обложке" loading="lazy" width="780" height="780">
+									</div>
+									</a>
+									<a class="category-title" href="https://couturebook.ru/produkciya/premium-our-wedding-white">Our Wedding White</a>
+								</div>
+								<div class="additional-description-wrapper">
+									<p class="additional-description">22,5×30 см · 80 стр.</p>
+									<div class="product-min-price-container">
+										<span class="text-3">от </span><span class="price text-3">8 990</span>
+									</div>
+								</div>
+							</article>
+							<article class="widget-products__item category-block">
+								<div class="widget-products__item-image">
+									<a href="https://couturebook.ru/produkciya/premium-our-wedding-silver" aria-label="Our Wedding Silver">
+									<div class="position-relative card-image">
+										<img src="collection-assets/premium/product-7.webp" alt="Фотокнига в твердой жемчужной обложке" loading="lazy" width="780" height="780">
+									</div>
+									</a>
+									<a class="category-title" href="https://couturebook.ru/produkciya/premium-our-wedding-silver">Our Wedding Silver</a>
+								</div>
+								<div class="additional-description-wrapper">
+									<p class="additional-description">22,5×30 см · 80 стр.</p>
+									<div class="product-min-price-container">
+										<span class="text-3">от </span><span class="price text-3">8 990</span>
+									</div>
+								</div>
+							</article>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- BEGIN FOOT SECTION -->
+	<div class="cb-collection-page" data-collection="premium">
+		<section class="cb-collection-steps">
+			<header class="cb-collection-heading">
+				<p class="cb-collection-kicker">Создавайте с нами</p>
+				<h2>Три шага до <em>готовой</em> фотокниги</h2>
+			</header>
+			<ol class="cb-collection-step-grid container">
+				<li>
+				<span>01</span>
+				<h3>Подготовьте фотографии</h3>
+				<p>
+				Начните собирать кадры в отдельные папки — по событиям, путешествиям и семейным встречам. Так выбрать
+				фотографии для книги будет легче
+				</p>
+				<a href="#cb-collection-events">→ Идеи для фотокниги</a>
+				</li>
+				<li>
+				<span>02</span>
+				<h3>Доверьте создание нам</h3>
+				<p>
+				Хотите получить готовую фотокнигу без лишних хлопот? Оставьте заявку и отправьте фотографии — мы соберем
+				их в цельное издание
+				</p>
+				<a href="#zayavka">→ Оставить заявку</a>
+				</li>
+				<li>
+				<span>03</span>
+				<h3>Создайте фотокнигу самостоятельно</h3>
+				<p>
+				Подарите себе время для любимых фотографий. Выберите оформление и создайте издание в своем стиле.
+				ИИ‑помощник сделает процесс легче
+				</p>
+				<a href="#cb-collection-catalog">→ Выбрать фотокнигу</a>
+				</li>
+			</ol>
+		</section>
+		<header class="cb-collection-heading">
+			<p class="cb-collection-kicker">Услуга «Соберем за вас»</p>
+			<h2>Коллекция Премиум и <em>услуга</em> специалиста</h2>
+			<p>
+			Все детали уже продуманы — от переплета и формата до материалов, оформления и декора, соединенных в единой
+			эстетике. Выберите близкую вам тему и доверьте сборку макета нам: специалист превратит ваши фотоснимки
+			в гармоничную фотокнигу
+			</p>
+		</header>
+		<section class="cb-collection-service">
+			<picture>
+				<img src="collection-assets/shared/service.webp" alt="Сборка макета в онлайн‑редакторе" loading="lazy" width="1200" height="2133">
+			</picture>
+			<div>
+				<table>
+					<thead>
+						<tr>
+							<th>Коллекция</th>
+							<th>Кол‑во страниц</th>
+							<th>Цена с услугой</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>Премиум | Premium Plain</td>
+							<td>80</td>
+							<td>от 11 980 ₽</td>
+						</tr>
+						<tr>
+							<td>Премиум | Premium Pearl</td>
+							<td>80</td>
+							<td>от 12 980 ₽</td>
+						</tr>
+					</tbody>
+				</table>
+				<p>Макет фотокниги подготовит специалист, согласует с вами, затем передаст его в ваш личный кабинет.</p>
+			</div>
+		</section>
+		<div class="cb-request">
+			<section aria-labelledby="zayavka-title" class="request-section request-wrap" id="zayavka">
+				<div class="request-info">
+					<p class="request-kicker">Заявка на услугу</p>
+					<h2 class="request-display" id="zayavka-title">Собрать <em>фотокнигу</em> с помощью специалиста</h2>
+					<p>
+					Оставьте заявку в анкете — специалист свяжется с вами, чтобы обсудить сборку макета. Форма предназначена
+					только для заказа услуги «Соберем за вас». Помочь с выбором книги или материалов мы всегда рады
+					по телефону
+					<a href="tel:+74952150418">+7 495 215‑04‑18</a> и почте
+					<a href="mailto:support@couturebook.ru">support@couturebook.ru</a>
+					</p>
+					<ol class="request-steps request-desktop">
+						<li>Вы заполняете заявку и регистрируетесь на сайте</li>
+						<li>Все детали обсуждаете со специалистом по сборке</li>
+						<li>Утверждаете макет перед печатью</li>
+						<li>Запускаем вашу книгу в печать</li>
+					</ol>
+				</div>
+				<div class="request-bitrix">
+					<script data-b24-form="inline/9/yfk7n7" data-b24-form-telemetry-sign="v1:9:site.8a408268c1acfaab094f95a7a733d61f40b9a9d8d69160e6e42fe5d119d910a7" data-skip-moving="true">
+											(function (w, d, u) {
+												var s = d.createElement("script");
+												s.async = true;
+												s.src = u + "?" + ((Date.now() / 180000) | 0);
+												var h = d.getElementsByTagName("script")[0];
+												h.parentNode.insertBefore(s, h);
+											})(window, document, "https://cdn-ru.bitrix24.ru/b35515002/crm/form/loader_9.js");
+										</script>
+				</div>
+			</section>
+		</div>
+		<section class="cb-collection-events" id="cb-collection-events">
+			<header class="cb-collection-heading">
+				<p class="cb-collection-kicker">Для вашей фотохроники</p>
+				<h2>События <em>жизни</em></h2>
+				<p>
+				Свадьба, первый год малыша, большое путешествие, юбилей — у каждого события своя история. Выберите повод,
+				и мы подскажем, какая фотокнига подойдет
+				</p>
+			</header>
+			<div class="cb-collection-event-grid cb-collection-wrap">
+				<article>
+					<h3>Свадьба</h3>
+					<p>История вашей пары — от первого свидания до медового месяца</p>
+					<a href="#cb-collection-selection" data-cb-collection-event="0" data-cb-collection-occasion="0">Love Story<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="0" data-cb-collection-occasion="1">Свадьба<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="0" data-cb-collection-occasion="2">Предложение руки и сердца<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="0" data-cb-collection-occasion="3">Медовый месяц<span aria-hidden="true">→</span></a>
+				</article>
+				<article>
+					<h3>Семья</h3>
+					<p>Важные события года, фотосессии, торжественные обеды и встречи всей семьей</p>
+					<a href="#cb-collection-selection" data-cb-collection-event="1" data-cb-collection-occasion="0">Семейная фотосессия<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="1" data-cb-collection-occasion="1">Итоги года<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="1" data-cb-collection-occasion="2">Семейная встреча<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="1" data-cb-collection-occasion="3">Семейный архив<span aria-hidden="true">→</span></a>
+				</article>
+				<article>
+					<h3>Дети</h3>
+					<p>Год, за который ребенок вырос, — страница за страницей</p>
+					<a href="#cb-collection-selection" data-cb-collection-event="2" data-cb-collection-occasion="0">Беременность<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="2" data-cb-collection-occasion="1">Первый год жизни<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="2" data-cb-collection-occasion="2">Юность<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="2" data-cb-collection-occasion="3">Детский сад и школа<span aria-hidden="true">→</span></a>
+				</article>
+				<article>
+					<h3>Праздники</h3>
+					<p>Вечера, которые хочется пережить еще раз</p>
+					<a href="#cb-collection-selection" data-cb-collection-event="3" data-cb-collection-occasion="0">Новый год и Рождество<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="3" data-cb-collection-occasion="1">День рождения<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="3" data-cb-collection-occasion="2">Для нее (День матери / 8 марта)<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="3" data-cb-collection-occasion="3">Годовщина<span aria-hidden="true">→</span></a>
+				</article>
+				<article>
+					<h3>Путешествия</h3>
+					<p>Маршруты года и новые главы жизни</p>
+					<a href="#cb-collection-selection" data-cb-collection-event="4" data-cb-collection-occasion="0">Большое путешествие<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="4" data-cb-collection-occasion="1">Поездка на море<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="4" data-cb-collection-occasion="2">Путешествие с друзьями<span aria-hidden="true">→</span></a>
+					<a href="#cb-collection-selection" data-cb-collection-event="4" data-cb-collection-occasion="3">Уик‑энд вместе<span aria-hidden="true">→</span></a>
+				</article>
+			</div>
+		</section>
+		<section class="cb-collection-selection" id="cb-collection-selection">
+			<header class="cb-collection-heading">
+				<p class="cb-collection-kicker">Для семьи и в подарок</p>
+				<h2>Фотокнига для <em>любого</em> события</h2>
+			</header>
+			<div class="cb-collection-selection-controls cb-collection-wrap">
+				<div class="cb-collection-tabs" role="tablist" aria-label="События жизни">
+					<button type="button" role="tab" id="cb-collection-event-tab-0" data-cb-collection-tab="0" aria-controls="cb-collection-selection-panel" aria-selected="true" tabindex="0">
+					Свадьба
+					</button>
+					<button type="button" role="tab" id="cb-collection-event-tab-1" data-cb-collection-tab="1" aria-controls="cb-collection-selection-panel" aria-selected="false" tabindex="-1">
+					Семья
+					</button>
+					<button type="button" role="tab" id="cb-collection-event-tab-2" data-cb-collection-tab="2" aria-controls="cb-collection-selection-panel" aria-selected="false" tabindex="-1">
+					Дети
+					</button>
+					<button type="button" role="tab" id="cb-collection-event-tab-3" data-cb-collection-tab="3" aria-controls="cb-collection-selection-panel" aria-selected="false" tabindex="-1">
+					Праздники
+					</button>
+					<button type="button" role="tab" id="cb-collection-event-tab-4" data-cb-collection-tab="4" aria-controls="cb-collection-selection-panel" aria-selected="false" tabindex="-1">
+					Путешествия
+					</button>
+				</div>
+				<div class="cb-collection-occasions" data-cb-collection-occasion-group="0" role="group" aria-label="Повод">
+					<button type="button" data-cb-collection-occasion-choice="0" aria-pressed="true">Love Story</button>
+					<button type="button" data-cb-collection-occasion-choice="1" aria-pressed="false">Свадьба</button>
+					<button type="button" data-cb-collection-occasion-choice="2" aria-pressed="false">Предложение руки и сердца</button>
+					<button type="button" data-cb-collection-occasion-choice="3" aria-pressed="false">Медовый месяц</button>
+				</div>
+				<div class="cb-collection-occasions" data-cb-collection-occasion-group="1" role="group" aria-label="Повод" hidden>
+					<button type="button" data-cb-collection-occasion-choice="0" aria-pressed="true">Семейная фотосессия</button>
+					<button type="button" data-cb-collection-occasion-choice="1" aria-pressed="false">Итоги года</button>
+					<button type="button" data-cb-collection-occasion-choice="2" aria-pressed="false">Семейная встреча</button>
+					<button type="button" data-cb-collection-occasion-choice="3" aria-pressed="false">Семейный архив</button>
+				</div>
+				<div class="cb-collection-occasions" data-cb-collection-occasion-group="2" role="group" aria-label="Повод" hidden>
+					<button type="button" data-cb-collection-occasion-choice="0" aria-pressed="true">Беременность</button>
+					<button type="button" data-cb-collection-occasion-choice="1" aria-pressed="false">Первый год жизни</button>
+					<button type="button" data-cb-collection-occasion-choice="2" aria-pressed="false">Юность</button>
+					<button type="button" data-cb-collection-occasion-choice="3" aria-pressed="false">Детский сад и школа</button>
+				</div>
+				<div class="cb-collection-occasions" data-cb-collection-occasion-group="3" role="group" aria-label="Повод" hidden>
+					<button type="button" data-cb-collection-occasion-choice="0" aria-pressed="true">Новый год и Рождество</button>
+					<button type="button" data-cb-collection-occasion-choice="1" aria-pressed="false">День рождения</button>
+					<button type="button" data-cb-collection-occasion-choice="2" aria-pressed="false">
+					Для нее (День матери / 8 марта)
+					</button>
+					<button type="button" data-cb-collection-occasion-choice="3" aria-pressed="false">Годовщина</button>
+				</div>
+				<div class="cb-collection-occasions" data-cb-collection-occasion-group="4" role="group" aria-label="Повод" hidden>
+					<button type="button" data-cb-collection-occasion-choice="0" aria-pressed="true">Большое путешествие</button>
+					<button type="button" data-cb-collection-occasion-choice="1" aria-pressed="false">Поездка на море</button>
+					<button type="button" data-cb-collection-occasion-choice="2" aria-pressed="false">Путешествие с друзьями</button>
+					<button type="button" data-cb-collection-occasion-choice="3" aria-pressed="false">Уик‑энд вместе</button>
+				</div>
+				<p class="cb-collection-selection-status" role="status" id="cb-collection-selection-status">Подборка: Свадьба, Love Story</p>
+			</div>
+			<div id="cb-collection-selection-panel" role="tabpanel" aria-labelledby="cb-collection-event-tab-0" tabindex="0">
+				<div class="cb-collection-featured" data-cb-collection-selection-group="0" data-cb-collection-selection-occasion="0">
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Вестерн Дуранго)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Вестерн Дуранго</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-05"><img src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" alt="Фотокнига со вставкой Status Saffron (Шафран)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Saffron</h3>
+						</a>
+						<p>Шафран</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="0" data-cb-collection-selection-occasion="1" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-4"><img src="https://static0.wow2print.com/storage/1619/store/product/12541746326afeb974163d96.12008371.jpg" alt="Фотокнига «Свадьба» (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Свадьба</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-1"><img src="https://static0.wow2print.com/storage/1619/store/product/1781571276afeb9b8309400.05614301.jpg" alt="Фотокнига Wedding (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Wedding</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-06"><img src="https://static0.wow2print.com/storage/1619/store/product/21209638356b055d1aa31d52.68851086.jpg" alt="Фотокнига со вставкой Status Noir (Глубокий черный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Noir</h3>
+						</a>
+						<p>Глубокий черный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="0" data-cb-collection-selection-occasion="2" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Прерия)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Прерия</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-04"><img src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" alt="Фотокнига со вставкой Status Tomato (Томатный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Tomato</h3>
+						</a>
+						<p>Томатный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-06"><img src="https://static0.wow2print.com/storage/1619/store/product/21209638356b055d1aa31d52.68851086.jpg" alt="Фотокнига со вставкой Status Noir (Глубокий черный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Noir</h3>
+						</a>
+						<p>Глубокий черный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="0" data-cb-collection-selection-occasion="3" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-02"><img src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" alt="Фотокнига со вставкой Status Azure (Лазурный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Azure</h3>
+						</a>
+						<p>Лазурный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-3"><img src="https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg" alt="Фотокнига «Летопись» (экокожа Вестерн Мустанг)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Летопись</h3>
+						</a>
+						<p>Экокожа Вестерн Мустанг</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-05"><img src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" alt="Фотокнига со вставкой Status Saffron (Шафран)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Saffron</h3>
+						</a>
+						<p>Шафран</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Вестерн Дуранго)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Вестерн Дуранго</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="1" data-cb-collection-selection-occasion="0" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-5"><img src="https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg" alt="Фотокнига «Семья» (экокожа Виски)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Семья</h3>
+						</a>
+						<p>Экокожа Виски</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-01"><img src="https://static0.wow2print.com/storage/1619/store/product/19160569566b055d0375aab2.39968106.jpg" alt="Фотокнига со вставкой Status Orange (Апельсин)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Orange</h3>
+						</a>
+						<p>Апельсин</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="1" data-cb-collection-selection-occasion="1" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-3"><img src="https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg" alt="Фотокнига «Летопись» (экокожа Виски)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Летопись</h3>
+						</a>
+						<p>Экокожа Виски</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-5"><img src="https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg" alt="Фотокнига «Семья» (экокожа Вестерн Мустанг)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Семья</h3>
+						</a>
+						<p>Экокожа Вестерн Мустанг</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-01"><img src="https://static0.wow2print.com/storage/1619/store/product/19160569566b055d0375aab2.39968106.jpg" alt="Фотокнига со вставкой Status Orange (Апельсин)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Orange</h3>
+						</a>
+						<p>Апельсин</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Вестерн Клондайк)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Вестерн Клондайк</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="1" data-cb-collection-selection-occasion="2" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-5"><img src="https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg" alt="Фотокнига «Семья» (экокожа Вестерн Дуранго)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Семья</h3>
+						</a>
+						<p>Экокожа Вестерн Дуранго</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-7"><img src="https://static0.wow2print.com/storage/1619/store/product/8260771056afeb9ad79ae68.11931598.jpg" alt="Фотокнига «Юбилей» (экокожа Вестерн Клондайк)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Юбилей</h3>
+						</a>
+						<p>Экокожа Вестерн Клондайк</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Прерия)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Прерия</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-05"><img src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" alt="Фотокнига со вставкой Status Saffron (Шафран)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Saffron</h3>
+						</a>
+						<p>Шафран</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="1" data-cb-collection-selection-occasion="3" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-3"><img src="https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg" alt="Фотокнига «Летопись» (экокожа Вестерн Мустанг)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Летопись</h3>
+						</a>
+						<p>Экокожа Вестерн Мустанг</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-5"><img src="https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg" alt="Фотокнига «Семья» (экокожа Вестерн Клондайк)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Семья</h3>
+						</a>
+						<p>Экокожа Вестерн Клондайк</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Виски)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Виски</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндаль)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндаль</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="2" data-cb-collection-selection-occasion="0" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Прерия)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Прерия</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-05"><img src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" alt="Фотокнига со вставкой Status Saffron (Шафран)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Saffron</h3>
+						</a>
+						<p>Шафран</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="2" data-cb-collection-selection-occasion="1" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-05"><img src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" alt="Фотокнига со вставкой Status Saffron (Шафран)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Saffron</h3>
+						</a>
+						<p>Шафран</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Вестерн Дуранго)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Вестерн Дуранго</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-02"><img src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" alt="Фотокнига Status Azure (Лазурный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Azure</h3>
+						</a>
+						<p>Лазурный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="2" data-cb-collection-selection-occasion="2" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-02"><img src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" alt="Фотокнига Status Azure (Лазурный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Azure</h3>
+						</a>
+						<p>Лазурный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-3"><img src="https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg" alt="Фотокнига «Летопись» (экокожа Виски)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Летопись</h3>
+						</a>
+						<p>Экокожа Виски</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-04"><img src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" alt="Фотокнига со вставкой Status Tomato (Томатный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Tomato</h3>
+						</a>
+						<p>Томатный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="2" data-cb-collection-selection-occasion="3" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-01"><img src="https://static0.wow2print.com/storage/1619/store/product/19160569566b055d0375aab2.39968106.jpg" alt="Фотокнига со вставкой Status Orange (Апельсин)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Orange</h3>
+						</a>
+						<p>Апельсин</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-02"><img src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" alt="Фотокнига со вставкой Status Azure (Лазурный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Azure</h3>
+						</a>
+						<p>Лазурный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-3"><img src="https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg" alt="Фотокнига «Летопись» (экокожа Вестерн Дуранго)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Летопись</h3>
+						</a>
+						<p>Экокожа Вестерн Дуранго</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-04"><img src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" alt="Фотокнига со вставкой Status Tomato (Томатный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Tomato</h3>
+						</a>
+						<p>Томатный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="3" data-cb-collection-selection-occasion="0" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-04"><img src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" alt="Фотокнига со вставкой Status Tomato (Томатный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Tomato</h3>
+						</a>
+						<p>Томатный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-5"><img src="https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg" alt="Фотокнига «Семья» (экокожа Вестерн Клондайк)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Семья</h3>
+						</a>
+						<p>Экокожа Вестерн Клондайк</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="3" data-cb-collection-selection-occasion="1" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-7"><img src="https://static0.wow2print.com/storage/1619/store/product/8260771056afeb9ad79ae68.11931598.jpg" alt="Фотокнига «Юбилей» (экокожа Вестерн Клондайк)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Юбилей</h3>
+						</a>
+						<p>Экокожа Вестерн Клондайк</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-01"><img src="https://static0.wow2print.com/storage/1619/store/product/19160569566b055d0375aab2.39968106.jpg" alt="Фотокнига со вставкой Status Orange (Апельсин)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Orange</h3>
+						</a>
+						<p>Апельсин</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Виски)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Виски</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-05"><img src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" alt="Фотокнига со вставкой Status Saffron (Шафран)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Saffron</h3>
+						</a>
+						<p>Шафран</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="3" data-cb-collection-selection-occasion="2" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-04"><img src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" alt="Фотокнига со вставкой Status Tomato (Томатный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Tomato</h3>
+						</a>
+						<p>Томатный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-5"><img src="https://static0.wow2print.com/storage/1619/store/product/7185233856afeb99b75a630.85373362.jpg" alt="Фотокнига «Семья» (экокожа Прерия)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Семья</h3>
+						</a>
+						<p>Экокожа Прерия</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="3" data-cb-collection-selection-occasion="3" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Вестерн Клондайк)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Вестерн Клондайк</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-7"><img src="https://static0.wow2print.com/storage/1619/store/product/8260771056afeb9ad79ae68.11931598.jpg" alt="Фотокнига «Юбилей» (экокожа Виски)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Юбилей</h3>
+						</a>
+						<p>Экокожа Виски</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-06"><img src="https://static0.wow2print.com/storage/1619/store/product/21209638356b055d1aa31d52.68851086.jpg" alt="Фотокнига со вставкой Status Noir (Глубокий черный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Noir</h3>
+						</a>
+						<p>Глубокий черный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-4"><img src="https://static0.wow2print.com/storage/1619/store/product/12541746326afeb974163d96.12008371.jpg" alt="Фотокнига «Свадьба» (экокожа Вестерн Дуранго)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Свадьба</h3>
+						</a>
+						<p>Экокожа Вестерн Дуранго</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="4" data-cb-collection-selection-occasion="0" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-3"><img src="https://static0.wow2print.com/storage/1619/store/product/5573459246afeb982d5b793.89336484.jpg" alt="Фотокнига «Летопись» (экокожа Вестерн Мустанг)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Летопись</h3>
+						</a>
+						<p>Экокожа Вестерн Мустанг</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-02"><img src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" alt="Фотокнига со вставкой Status Azure (Лазурный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Azure</h3>
+						</a>
+						<p>Лазурный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-04"><img src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" alt="Фотокнига со вставкой Status Tomato (Томатный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Tomato</h3>
+						</a>
+						<p>Томатный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-02"><img src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" alt="Фотокнига Status Azure (Лазурный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Azure</h3>
+						</a>
+						<p>Лазурный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="4" data-cb-collection-selection-occasion="1" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-02"><img src="https://static0.wow2print.com/storage/1619/store/product/18662199826b055cefdbd942.74119446.jpg" alt="Фотокнига Status Azure (Лазурный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Azure</h3>
+						</a>
+						<p>Лазурный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-05"><img src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" alt="Фотокнига со вставкой Status Saffron (Шафран)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Saffron</h3>
+						</a>
+						<p>Шафран</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Того Альпы)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Того Альпы</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-01"><img src="https://static0.wow2print.com/storage/1619/store/product/19160569566b055d0375aab2.39968106.jpg" alt="Фотокнига со вставкой Status Orange (Апельсин)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Orange</h3>
+						</a>
+						<p>Апельсин</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="4" data-cb-collection-selection-occasion="2" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-01"><img src="https://static0.wow2print.com/storage/1619/store/product/19160569566b055d0375aab2.39968106.jpg" alt="Фотокнига со вставкой Status Orange (Апельсин)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Orange</h3>
+						</a>
+						<p>Апельсин</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-04"><img src="https://static0.wow2print.com/storage/1619/store/product/20034107416b055cb910a4d2.93951668.jpg" alt="Фотокнига со вставкой Status Tomato (Томатный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Tomato</h3>
+						</a>
+						<p>Томатный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Вестерн Дуранго)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Вестерн Дуранго</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-06"><img src="https://static0.wow2print.com/storage/1619/store/product/21209638356b055d1aa31d52.68851086.jpg" alt="Фотокнига со вставкой Status Noir (Глубокий черный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Noir</h3>
+						</a>
+						<p>Глубокий черный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+				</div>
+				<div class="cb-collection-featured" data-cb-collection-selection-group="4" data-cb-collection-selection-occasion="3" hidden>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-03"><img src="https://static0.wow2print.com/storage/1619/store/product/8830742826b055cd920e107.63636881.jpg" alt="Фотокнига со вставкой Status Almond (Миндальный)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Almond</h3>
+						</a>
+						<p>Миндальный</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-2"><img src="https://static0.wow2print.com/storage/1619/store/product/4546447166afeb987260d02.35589495.jpg" alt="Фотокнига «Вместе» (экокожа Прерия)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Вместе</h3>
+						</a>
+						<p>Экокожа Прерия</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-combi-05"><img src="https://static0.wow2print.com/storage/1619/store/product/17766559276b055ca0705a32.16973578.jpg" alt="Фотокнига со вставкой Status Saffron (Шафран)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Color</p>
+						<h3>Saffron</h3>
+						</a>
+						<p>Шафран</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 400 ₽</p>
+					</article>
+					<article class="cb-collection-product">
+						<a href="https://couturebook.ru/produkciya/status-tisnenie-6"><img src="https://static0.wow2print.com/storage/1619/store/product/5388631176afeb9a584bda2.53822985.jpg" alt="Фотокнига «Счастье» (экокожа Виски)" loading="lazy" />
+						<p class="cb-collection-kicker">Статус · Status Leather</p>
+						<h3>Счастье</h3>
+						</a>
+						<p>Экокожа Виски</p>
+						<p>22,5×30, 25×25 см · от 20 до 50 стр.</p>
+						<p class="cb-collection-price">от 7 900 ₽</p>
+					</article>
+				</div>
+			</div>
+		</section>
+		<section class="cb-collection-certificate">
+			<picture>
+				<img src="collection-assets/shared/certificate.webp" alt="Подарочный сертификат Couture Book" loading="lazy" width="1200" height="800">
+			</picture>
+			<div>
+				<h2>Некоторые <em>впечатления</em> переживут <em>тренды</em><br />и смену гаджетов в телефоне</h2>
+				<p>
+				Подарите любимым сертификат на фотокнигу. Владелец самостоятельно выберет фотографии и оформление
+				для ценных воспоминаний — в книге ручной работы, которая станет частью интерьера
+				</p>
+				<a class="cb-collection-button" href="https://couturebook.ru/produkciya/el-sertificat-cbk">Подарить сертификат</a>
+			</div>
+		</section>
+		<div class="ny-community ny-wrap">
+			<section aria-labelledby="ny-social-title" class="ny-community-card">
+				<p class="ny-kicker">Начните сейчас</p>
+				<h2 id="ny-social-title">Будьте в курсе трендов и событий</h2>
+				<p>Ждем вас в соцсетях: обзоры фотокниг, свежие коллекции, лучшие предложения от COUTURE BOOK</p>
+				<div class="ny-social">
+					<a href="https://max.ru/id00131"><img alt="Max" decoding="async" height="24" loading="lazy" src="https://static0.wow2print.com/storage/1619/content/image/18576696536af728866cfcb2.06827421.svg" width="24" /></a>
+					<a href="https://vk.com/couturebook"><img alt="ВКонтакте" decoding="async" height="24" loading="lazy" src="https://static0.wow2print.com/storage/1619/content/image/12942391486af72888b92002.62783633.svg" width="24" /></a>
+					<a href="https://t.me/couturebooktg"><img alt="Telegram" decoding="async" height="24" loading="lazy" src="https://static0.wow2print.com/storage/1619/content/image/12839267246af72888697e30.16692063.svg" width="24" /></a>
+				</div>
+			</section>
+			<section aria-labelledby="ny-subscribe-title" class="ny-community-card ny-community-card--subscribe">
+				<p class="ny-kicker">Подписка на рассылку</p>
+				<h2 id="ny-subscribe-title">5% на ваш первый фотопродукт</h2>
+				<p>Подпишитесь на полезную рассылку. Начните создавать с привилегиями COUTURE BOOK</p>
+				<form action="https://h.integrations-hub.ru/wh/38/1lfvk4c/5dYMPKMhehSJQ50yJSAvElI7oeDcnM68UyJEpNMFFKA/" data-ny-form="newsletter" id="home-subscribe" method="post">
+					<div class="ny-subscribe-row">
+						<input aria-label="Электронная почта для подписки" autocomplete="email" class="ny-email" id="home-email" name="email" placeholder="ivanov@example.com" required="" type="email" />
+						<button class="ny-button ny-button--dark" type="submit">Подписаться</button>
+					</div>
+					<p class="ny-form-status hm-form-status" data-ny-status="" role="status"></p>
+					<p class="ny-privacy">
+					Нажимая на кнопку «Подписаться», вы соглашаетесь с нашей
+					<a href="https://couturebook.ru/agreement">политикой конфиденциальности</a>
+					</p>
+				</form>
+			</section>
+		</div>
+		<div class="cb-seo">
+			<div class="cb-seo-wrap" id="cb-collection-seo-text">
+				<div class="cb-seo-column">
+					<h2>Коллекция фотокниг Premium</h2>
+					<p>Бренд COUTURE BOOK представляет коллекцию Premium. Эти премиум издания олицетворяют гармоничный союз элегантной классики и современных технологий печати, создающий новую эстетику в мире фотокниг.</p>
+					<h2>Уникальные черты коллекции фотокниг Premium</h2>
+					<p>В коллекции Premium представлены 8 роскошных изданий с фотоокном и тиснением на твердой обложке. Каждая книга дополнена шубером – футляром из дизайнерской бумаги, в котором клиент получает свою фотолетопись. Шубер дополнен блинтовым тиснением с графикой, повторяющей графику форзаца. Футляр выполняет защитную и декоративную функцию, а также придает фотопродукту утонченность и законченность.</p>
+					<p>Обложки изданий отражают модные тенденции последних лет: они выполнены в приглушенных природных тонах, черном цвете и в оттенке «Mocha Mousse», который институт Pantone назвал цветом 2025 года. Книги гармонично сочетаются между собой, создавая единую серию фотоисторий, при этом каждая из них самостоятельна и отличается уникальным оформлением, отражающим стиль «тихой роскоши».</p>
+					<p>Помимо этих различий, стоит отметить и особенности цветовой палитры каждой книги в коллекции. Так как в дизайне применяются материалы разных цветов, оттенок тиснения и форзаца подобран с учетом гармоничности сочетаний. Тематике изделий соответствует определенный паттерн – бесшовный узор на форзаце, выполненный фольгой того же цвета, что и на обложке. </p>
+					<p>У книг коллекции Premium также есть уникальный переплет: их страницы раскрываются на абсолютно ровные 180 градусов, а блок имеет открытый срез, декоративно оформленный дизайнерской бумагой. Форзац изделия украшен тиснением в виде паттерна — бесшовного повторяющегося рисунка.</p>
+					<h2>Тематики фотокниг коллекции Premium</h2>
+					<p>В коллекции Premium 2 вида изданий, воплощающих популярные тематики фотографий и воспоминаний.</p>
+					<p>Фотокниги «Stories» – это 4 книги в обложке из тканевого материала. Их названия отражают самые важные моменты жизни: «Stories about us», «Love in...», «Happy days» и «Simple stories». Альбомы станут местом для хранения ваших значимых повседневных историй — о прогулках и путешествиях, свиданиях и встречах, праздниках и знаменательных событиях.</p>
+					<p>Для спокойных размеренных фотоисторий мы подобрали «природную» палитру, включающую оттенко азуро, графит, верде и мокко. Шубер из дизайнерской бумаги, который идет в комплекте, внешне повторяет оформление обложки, а его внутренняя часть выполнена в черном цвете. Шубер украшен блинтовым тиснением, соответствующим тиснению на форзаце и подчеркивающим премиальный статус и дизайн книги.</p>
+					<p>Фотокниги «Wedding» – это изящные издания на свадебную тематику. Их обложки изготовлены из материала «Жемчужный лен» и имеют разные цвета — «Графит», «Флюорит», «Лунный камень» и «Гематит». Каждая книга дополнена тиснением в тон оттенка обложки и представляет собой современную эстетику свадебных фотоальбомов, строгую, продуманную и стильную.</p>
+					<p>Шубер для таких книг подобран неклассический: снаружи он выполнен из металлизированной бумаги, а внутри имеет глубокий черный цвет. Такой контраст дает необычное сочетание, подходящее для свадебных фотоисторий, фото помолвки и венчания. Шубер оформлен блинтовым тиснением, повторяющим узор на форзаце, что создает единый лаконичный стиль.</p>
+				</div>
+				<div class="cb-seo-column">
+					<h2>Технические характеристики</h2>
+					<p>Фотокниги коллекции Premium представлены в двух форматах: 225х225 мм и 225х300 мм. Это не pocket‑версия фотоальбомов, а роскошные издания с плотными, но гибкими страницами, которые станут украшением интерьера и прекрасным подарком близкому человеку.</p>
+					<p>На обложках книг предусмотрено окно для фотографии – ее можно разместить в онлайн‑редакторе. В дополнение к основному тиснению на обложке вы можете добавить персональное, отражающее тематику наполнения.</p>
+					<p>Внутри изданий – блок на 80 страниц, изготовленных из бумаги плотностью 260 г/м2 натурального белого цвета. На них найдется место трогательным цветным фотоисториям, черно‑белым кадрам профессиональной фотосессии, череде фото ярких семейных праздников и самым значимым в жизни моментам.</p>
+					<h2>Как оформить заказ</h2>
+					<p>Создайте премиальное издание на сайте COUTURE BOOK на компьютере или смартфоне. Пройдите регистрацию, выберите книгу из коллекции Premium в зависимости от желаемого дизайна и необходимых характеристик – формата, материала обложки, тиснения. </p>
+					<p>Для заполнения макета изображениями нажмите «Заказать фотокнигу». На экране появится онлайн‑конструктор. Загрузите фото, выберите готовые шаблоны и наполните их снимками. Сохраните проект и перейдите «В корзину».</p>
+					<p>Введите данные в поле заказа и укажите способ получения продукта. Для клиентов бренда COUTURE BOOK доступен самовывоз из шоурума в Москве и доставка по России. Оплатите книгу и ждите сообщения о ее готовности.</p>
+					<h2>Преимущества COUTURE BOOK</h2>
+					<p>Бренд COUTURE BOOK изготавливает фотокниги на собственном производстве с современными печатными машинами HP INDIGO 7600, 7900, 12000, используя безопасные и экологические полиграфические материалы. Благодаря этому книги имеют отличное качество и долгие сроки хранения.</p>
+					<p>Изготовление книг происходит с применением цифровой офсетной печати. Этот метод обеспечивает качественную цветопередачу и точность фотографий, а также выполнение заказов от 10 рабочих дней.</p>
+					<p>В каталоге COUTURE BOOK вы найдете книги, отвечающие индивидуальным требованиям. Помимо коллекции Premium, здесь есть фотопродукты разных тематик, варианты с современным и классическим дизайном, в стиле последних трендов и с элементами винтажной эстетики. Для удобства на сайте размещены подразделы с примерами использования фотокниг в зависимости от профессии или статуса клиента, событий и функции издания.</p>
+					<p>Оформить премиальное издание можно онлайн на сайте COUTURE BOOK. Благодаря готовым шаблонам создание книги занимает 1‑2 часа. Получить готовый заказ можно в срок от 10 рабочих дней в Москве в шоуруме бренда или в своем городе через доставку. </p>
+					<p>На сайте COUTURE BOOK клиентам доступна услуга «Соберем за вас». Оставьте заявку с фотографиями и подробным ТЗ, и дизайнер бренда выполнит макет вашей идеальной книги. После внесения правок и согласования работы он передаст вам проект в электронном виде. Далее готовый результат вы можете сразу отправить в печать на нашем сайте.</p>
+					<p>Коллекция фотокниг Premium – это возможность создать что‑то по‑настоящему роскошное, элегантное и ценное для себя и своих близких. Это книги, которые выглядят, как дорогие изделия ручной работы, но изготавливаются намного быстрее. Их хочется дарить, хранить, передавать следующим поколениям и бесконечное количество раз пересматривать, вновь и вновь погружаясь в счастливые воспоминания.</p>
+				</div>
+			</div>
+			<button type="button" class="cb-seo-buttton-spoiler" data-cb-collection-seo aria-controls="cb-collection-seo-text" aria-expanded="false"><span>Читать далее</span><span>Скрыть</span><span class="cb-icon icon-arrow" aria-hidden="true"></span></button>
+		</div>
+	</div>
+	<script defer src="collection.min.js"></script>
+	<!-- END FOOT SECTION -->
+</div>

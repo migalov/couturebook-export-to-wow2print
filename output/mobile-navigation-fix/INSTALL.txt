@@ -1,0 +1,15 @@
+Файлы проверены по текущим подключениям https://couturebook.ru/empty (2026-12-07).
+
+Заменить содержимое файлов сайта:
+/css/couturebook-mobile-chat.css
+/js/couturebook-mobile-chat.js
+
+CSS содержит только стили нижних панелей и чата. JS сохраняет ожидание DOMContentLoaded; загрузчик Bitrix и обработчик cookie не добавляются.
+
+После замены обновить подключения общего шаблона:
+<link href="/css/couturebook-mobile-chat.css?v=2" rel="stylesheet" />
+<script src="/js/couturebook-mobile-chat.js?v=2"></script>
+
+HTML страниц импортировать не нужно. Файлы cbh.min.css и cbh.min.js менять не нужно.
+
+Исправление: навигация остается при bottom: 0. Высота видимой навигации используется для размещения панелей над ней. Мобильная граница 992px сохранена как на сайте.

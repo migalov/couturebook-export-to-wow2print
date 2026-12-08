@@ -1,0 +1,50 @@
+{
+  "premium": {
+    "url": "https://couturebook.ru/premium-collection",
+    "source": "pages/collections/premium-collection.html",
+    "nativeCatalogUnchanged": true,
+    "nativeCatalogSha256": "6b2a88b6da3b1c5ebf06b9aec880cf7859398c5faed4be45a73a899e5ab0d750",
+    "head": "HEAD.html",
+    "foot": "FOOT.html"
+  },
+  "classic": {
+    "url": "https://couturebook.ru/kollekciya-klassika",
+    "source": "pages/collections/kollekciya-klassika.html",
+    "nativeCatalogUnchanged": true,
+    "nativeCatalogSha256": "3b0adacfcc657d26f17aee029ed854e1c7d5dcd7744cc55f215a1393ef9e91b3",
+    "head": "HEAD.html",
+    "foot": "FOOT.html"
+  },
+  "heritage": {
+    "url": "https://couturebook.ru/heritage-collection",
+    "source": "pages/collections/heritage-collection.html",
+    "nativeCatalogUnchanged": true,
+    "nativeCatalogSha256": "3ca2cdf17b7e191fc28f3de67ab08fe69e9ff06fd0f77037787b0193959b3981",
+    "head": "HEAD.html",
+    "foot": "FOOT.html"
+  },
+  "minimalism": {
+    "url": "https://couturebook.ru/kollekciya-minimalizm",
+    "source": "pages/collections/kollekciya-minimalizm.html",
+    "nativeCatalogUnchanged": true,
+    "nativeCatalogSha256": "8b2590e799c5537a6ebbe3634c3959c9ffa8385ffca3e8e4aa5f6e848efbc91b",
+    "head": "HEAD.html",
+    "foot": "FOOT.html"
+  },
+  "light": {
+    "url": "https://couturebook.ru/kollekciya-light",
+    "source": "pages/collections/kollekciya-light.html",
+    "nativeCatalogUnchanged": true,
+    "nativeCatalogSha256": "2e662c7910e99f55928bea28fef43ab7d6cafff6d1236f27fcc707ccd16c5d64",
+    "head": "HEAD.html",
+    "foot": "FOOT.html"
+  },
+  "photocards": {
+    "url": "https://couturebook.ru/photocards",
+    "source": "pages/collections/photocards.html",
+    "nativeCatalogUnchanged": true,
+    "nativeCatalogSha256": "ebc87f568fa2ec1f45ae8ac53bc021380a53e7db7cc30f3f09e8229dc2d00868",
+    "head": "HEAD.html",
+    "foot": "FOOT.html"
+  }
+}

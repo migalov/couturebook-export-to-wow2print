@@ -35,7 +35,7 @@
       '.cookie-container, [data-cb-cookie], [data-cb-bottom-layer="cookie"]'
     ];
     var stackSelector = layerSelectors.join(', ');
-    var offsetProperties = ['--cb-navigation-bottom', '--cb-actions-bottom', '--cb-cookie-bottom'];
+    var offsetProperties = ['--cb-actions-bottom', '--cb-cookie-bottom'];
 
     function visiblePanel(node, viewportBottom, viewportRight) {
       if (!node.isConnected || node.closest('[hidden], [inert], [aria-hidden="true"]')) return null;
@@ -57,6 +57,7 @@
       positionFrame = 0;
       if (!mobileChat.matches) {
         root.style.removeProperty('--cb-chat-bottom');
+        root.style.removeProperty('--cb-navigation-bottom');
         offsetProperties.forEach(function (property) { root.style.removeProperty(property); });
         root.removeAttribute('data-cb-bottom-stack');
         return;
@@ -87,18 +88,22 @@
         }
       }
 
+      // Navigation stays at the CSS fixed edge. Browser chrome and the keyboard
+      // can change visualViewport without changing the fixed containing block.
+      // Never turn that difference into a second bottom offset for navigation.
+      root.style.removeProperty('--cb-navigation-bottom');
       // Pack the known bands in order; an absent band contributes zero height.
       layerSelectors.forEach(function (selector, index) {
-        // A fixed dock already follows the visible viewport. Measure its actual
-        // edge instead of adding browser-toolbar/keyboard displacement twice.
-        var dock = index === 0 && document.querySelector('.cbh-mobile-dock');
-        var dockRect = dock && visiblePanel(dock, viewportBottom, viewportRight);
-        if (dockRect) {
-          setOffset(offsetProperties[index], 0);
-          occupied = Math.max(occupied, window.innerHeight - dockRect.top);
+        if (index === 0) {
+          document.querySelectorAll(selector).forEach(function (node) {
+            var position = getComputedStyle(node).position;
+            if (position !== 'fixed' && position !== 'sticky') return;
+            var rect = visiblePanel(node, viewportBottom, viewportRight);
+            if (rect) occupied = Math.max(occupied, window.innerHeight - rect.top);
+          });
           return;
         }
-        setOffset(offsetProperties[index], occupied);
+        setOffset(offsetProperties[index - 1], occupied);
         var height = 0;
         document.querySelectorAll(selector).forEach(function (node) {
           var position = getComputedStyle(node).position;

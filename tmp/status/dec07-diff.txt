@@ -1,0 +1,137 @@
+--- 
++++ 
+@@ -80,7 +80,7 @@
+                                     </div>
+                         </div>
+                                         <div class="col-sm-9">
+-                        <div class="widget-products widget-products-5e15541773b34e1940ac54492975f71a py-4">
++                        <div class="widget-products widget-products-8d145868f17e89c55afadef446aa3f07 py-4">
+                             <script>
+ 
+     function reloadPage() {
+@@ -150,7 +150,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 14 декабря            </div>
++                Изготовим: 16 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -212,7 +212,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 14 декабря            </div>
++                Изготовим: 15 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -274,7 +274,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 14 декабря            </div>
++                Изготовим: 15 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -336,7 +336,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 12 декабря            </div>
++                Изготовим: 16 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -398,7 +398,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 12 декабря            </div>
++                Изготовим: 16 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -460,7 +460,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 14 декабря            </div>
++                Изготовим: 15 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -522,7 +522,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 15 декабря            </div>
++                Изготовим: 17 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -584,7 +584,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 15 декабря            </div>
++                Изготовим: 17 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -646,7 +646,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 15 декабря            </div>
++                Изготовим: 17 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -708,7 +708,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 15 декабря            </div>
++                Изготовим: 16 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -770,7 +770,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 15 декабря            </div>
++                Изготовим: 18 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -832,7 +832,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 16 декабря            </div>
++                Изготовим: 17 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -1010,7 +1010,7 @@
+     });
+ 
+     function getProductsForCategory(tag = null) {
+-        $('.widget-products-5e15541773b34e1940ac54492975f71a .widget-products__items').css('opacity', '0.3');
++        $('.widget-products-8d145868f17e89c55afadef446aa3f07 .widget-products__items').css('opacity', '0.3');
+         if (tag) {
+             tag.toggleClass('active');
+         }
+@@ -1032,7 +1032,7 @@
+                 tags: tags,
+             },
+             success: function (data) {
+-                $('.widget-products-5e15541773b34e1940ac54492975f71a').html(data);
++                $('.widget-products-8d145868f17e89c55afadef446aa3f07').html(data);
+             }
+         });
+     }

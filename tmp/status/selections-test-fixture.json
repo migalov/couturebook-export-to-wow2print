@@ -1,0 +1,456 @@
+
+{
+	"groups": [
+		{
+			"title": "Свадьба",
+			"description": "История вашей пары — от первого свидания до медового месяца",
+			"occasions": [
+				{
+					"title": "Love Story",
+					"products": [
+						{
+							"label": "Фотокнига «Вместе» (экокожа Вестерн Дуранго)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Saffron (Шафран)",
+							"url": "https://couturebook.ru/produkciya/status-combi-05"
+						}
+					]
+				},
+				{
+					"title": "Свадьба",
+					"products": [
+						{
+							"label": "Фотокнига «Свадьба» (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-4"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						},
+						{
+							"label": "Фотокнига Wedding (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-1"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Noir (Глубокий черный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-06"
+						}
+					]
+				},
+				{
+					"title": "Предложение руки и сердца",
+					"products": [
+						{
+							"label": "Фотокнига «Счастье» (экокожа Прерия)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Tomato (Томатный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-04"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Noir (Глубокий черный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-06"
+						},
+						{
+							"label": "Фотокнига «Вместе» (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						}
+					]
+				},
+				{
+					"title": "Медовый месяц",
+					"products": [
+						{
+							"label": "Фотокнига со вставкой Status Azure (Лазурный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-02"
+						},
+						{
+							"label": "Фотокнига «Летопись» (экокожа Вестерн Мустанг)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-3"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Saffron (Шафран)",
+							"url": "https://couturebook.ru/produkciya/status-combi-05"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Вестерн Дуранго)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Семья",
+			"description": "Важные события года, фотосессии, торжественные обеды и встречи всей семьей",
+			"occasions": [
+				{
+					"title": "Семейная фотосессия",
+					"products": [
+						{
+							"label": "Фотокнига «Семья» (экокожа Виски)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-5"
+						},
+						{
+							"label": "Фотокнига «Вместе» (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Orange (Апельсин)",
+							"url": "https://couturebook.ru/produkciya/status-combi-01"
+						}
+					]
+				},
+				{
+					"title": "Итоги года",
+					"products": [
+						{
+							"label": "Фотокнига «Летопись» (экокожа Виски)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-3"
+						},
+						{
+							"label": "Фотокнига «Семья» (экокожа Вестерн Мустанг)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-5"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Orange (Апельсин)",
+							"url": "https://couturebook.ru/produkciya/status-combi-01"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Вестерн Клондайк)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						}
+					]
+				},
+				{
+					"title": "Семейная встреча",
+					"products": [
+						{
+							"label": "Фотокнига «Семья» (экокожа Вестерн Дуранго)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-5"
+						},
+						{
+							"label": "Фотокнига «Юбилей» (экокожа Вестерн Клондайк)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-7"
+						},
+						{
+							"label": "Фотокнига «Вместе» (экокожа Прерия)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Saffron (Шафран)",
+							"url": "https://couturebook.ru/produkciya/status-combi-05"
+						}
+					]
+				},
+				{
+					"title": "Семейный архив",
+					"products": [
+						{
+							"label": "Фотокнига «Летопись» (экокожа Вестерн Мустанг)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-3"
+						},
+						{
+							"label": "Фотокнига «Семья» (экокожа Вестерн Клондайк)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-5"
+						},
+						{
+							"label": "Фотокнига «Вместе» (экокожа Виски)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндаль)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Дети",
+			"description": "Год, за который ребенок вырос, — страница за страницей",
+			"occasions": [
+				{
+					"title": "Беременность",
+					"products": [
+						{
+							"label": "Фотокнига «Счастье» (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						},
+						{
+							"label": "Фотокнига «Вместе» (экокожа Прерия)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Saffron (Шафран)",
+							"url": "https://couturebook.ru/produkciya/status-combi-05"
+						}
+					]
+				},
+				{
+					"title": "Первый год жизни",
+					"products": [
+						{
+							"label": "Фотокнига со вставкой Status Saffron (Шафран)",
+							"url": "https://couturebook.ru/produkciya/status-combi-05"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Вестерн Дуранго)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						},
+						{
+							"label": "Фотокнига Status Azure (Лазурный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-02"
+						}
+					]
+				},
+				{
+					"title": "Юность",
+					"products": [
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						},
+						{
+							"label": "Фотокнига Status Azure (Лазурный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-02"
+						},
+						{
+							"label": "Фотокнига «Летопись» (экокожа Виски)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-3"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Tomato (Томатный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-04"
+						}
+					]
+				},
+				{
+					"title": "Детский сад и школа",
+					"products": [
+						{
+							"label": "Фотокнига со вставкой Status Orange (Апельсин)",
+							"url": "https://couturebook.ru/produkciya/status-combi-01"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Azure (Лазурный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-02"
+						},
+						{
+							"label": "Фотокнига «Летопись» (экокожа Вестерн Дуранго)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-3"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Tomato (Томатный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-04"
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Праздники",
+			"description": "Вечера, которые хочется пережить еще раз",
+			"occasions": [
+				{
+					"title": "Новый год и Рождество",
+					"products": [
+						{
+							"label": "Фотокнига со вставкой Status Tomato (Томатный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-04"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						},
+						{
+							"label": "Фотокнига «Семья» (экокожа Вестерн Клондайк)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-5"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						}
+					]
+				},
+				{
+					"title": "День рождения",
+					"products": [
+						{
+							"label": "Фотокнига «Юбилей» (экокожа Вестерн Клондайк)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-7"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Orange (Апельсин)",
+							"url": "https://couturebook.ru/produkciya/status-combi-01"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Виски)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Saffron (Шафран)",
+							"url": "https://couturebook.ru/produkciya/status-combi-05"
+						}
+					]
+				},
+				{
+					"title": "Для нее (День матери / 8 марта)",
+					"products": [
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Tomato (Томатный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-04"
+						},
+						{
+							"label": "Фотокнига «Семья» (экокожа Прерия)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-5"
+						}
+					]
+				},
+				{
+					"title": "Годовщина",
+					"products": [
+						{
+							"label": "Фотокнига «Вместе» (экокожа Вестерн Клондайк)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						},
+						{
+							"label": "Фотокнига «Юбилей» (экокожа Виски)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-7"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Noir (Глубокий черный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-06"
+						},
+						{
+							"label": "Фотокнига «Свадьба» (экокожа Вестерн Дуранго)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-4"
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Путешествия",
+			"description": "Маршруты года и новые главы жизни",
+			"occasions": [
+				{
+					"title": "Большое путешествие",
+					"products": [
+						{
+							"label": "Фотокнига «Летопись» (экокожа Вестерн Мустанг)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-3"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Azure (Лазурный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-02"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Tomato (Томатный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-04"
+						},
+						{
+							"label": "Фотокнига Status Azure (Лазурный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-02"
+						}
+					]
+				},
+				{
+					"title": "Поездка на море",
+					"products": [
+						{
+							"label": "Фотокнига Status Azure (Лазурный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-02"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Saffron (Шафран)",
+							"url": "https://couturebook.ru/produkciya/status-combi-05"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Того Альпы)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Orange (Апельсин)",
+							"url": "https://couturebook.ru/produkciya/status-combi-01"
+						}
+					]
+				},
+				{
+					"title": "Путешествие с друзьями",
+					"products": [
+						{
+							"label": "Фотокнига со вставкой Status Orange (Апельсин)",
+							"url": "https://couturebook.ru/produkciya/status-combi-01"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Tomato (Томатный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-04"
+						},
+						{
+							"label": "Фотокнига «Вместе» (экокожа Вестерн Дуранго)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Noir (Глубокий черный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-06"
+						}
+					]
+				},
+				{
+					"title": "Уик‑энд вместе",
+					"products": [
+						{
+							"label": "Фотокнига со вставкой Status Almond (Миндальный)",
+							"url": "https://couturebook.ru/produkciya/status-combi-03"
+						},
+						{
+							"label": "Фотокнига «Вместе» (экокожа Прерия)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-2"
+						},
+						{
+							"label": "Фотокнига со вставкой Status Saffron (Шафран)",
+							"url": "https://couturebook.ru/produkciya/status-combi-05"
+						},
+						{
+							"label": "Фотокнига «Счастье» (экокожа Виски)",
+							"url": "https://couturebook.ru/produkciya/status-tisnenie-6"
+						}
+					]
+				}
+			]
+		}
+	]
+}
+			

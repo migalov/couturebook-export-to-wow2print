@@ -1,0 +1,29 @@
+--- 
++++ 
+@@ -80,7 +80,7 @@
+                                     </div>
+                         </div>
+                                         <div class="col-sm-9">
+-                        <div class="widget-products widget-products-69d07d34e9f8a6d74a6a4587062209bd py-4">
++                        <div class="widget-products widget-products-5e15541773b34e1940ac54492975f71a py-4">
+                             <script>
+ 
+     function reloadPage() {
+@@ -1010,7 +1010,7 @@
+     });
+ 
+     function getProductsForCategory(tag = null) {
+-        $('.widget-products-69d07d34e9f8a6d74a6a4587062209bd .widget-products__items').css('opacity', '0.3');
++        $('.widget-products-5e15541773b34e1940ac54492975f71a .widget-products__items').css('opacity', '0.3');
+         if (tag) {
+             tag.toggleClass('active');
+         }
+@@ -1032,7 +1032,7 @@
+                 tags: tags,
+             },
+             success: function (data) {
+-                $('.widget-products-69d07d34e9f8a6d74a6a4587062209bd').html(data);
++                $('.widget-products-5e15541773b34e1940ac54492975f71a').html(data);
+             }
+         });
+     }

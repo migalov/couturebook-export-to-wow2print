@@ -1,0 +1,3 @@
+const fs=require('fs');const Module=require('module');const path=require('path');
+let code=fs.readFileSync('output/format-home.cjs','utf8').replace('C:/Users/m.muniagiseni/AppData/Local/npm-cache/_npx/360157ef5dc9b5fb/node_modules/prettier',path.resolve('tmp/home-sync-tooling/node_modules/prettier').replaceAll('\\','/')).replace('C:/Users/m.muniagiseni/.cache','C:/Users/user/.cache').replace('C:/Program Files/Google/Chrome/Application/chrome.exe','C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe').replaceAll("['build.mjs']","['build.mjs', 'index.html']");
+const m=new Module(path.resolve('output/format-home.cjs'),module);m.filename=path.resolve('output/format-home.cjs');m.paths=module.paths;m._compile(code,m.filename);

@@ -1,0 +1,280 @@
+[
+  {
+    "file": "fotoknigi.html",
+    "width": 1440,
+    "scroll": 1440,
+    "cards": [
+      {
+        "path": "/produkciya/status-combi-01",
+        "title": "Orange",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-05",
+        "title": "Saffron",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-06",
+        "title": "Noir",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-04",
+        "title": "Tomato",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-03",
+        "title": "Almond",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-1",
+        "title": "Wedding",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-3",
+        "title": "Летопись",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-7",
+        "title": "Юбилей",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-6",
+        "title": "Счастье",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-5",
+        "title": "Семья",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-4",
+        "title": "Свадьба",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-combi-02",
+        "title": "Azure",
+        "label": "Статус · Status Color"
+      }
+    ]
+  },
+  {
+    "file": "fotoknigi.html",
+    "width": 390,
+    "scroll": 390,
+    "cards": [
+      {
+        "path": "/produkciya/status-combi-01",
+        "title": "Orange",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-05",
+        "title": "Saffron",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-06",
+        "title": "Noir",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-04",
+        "title": "Tomato",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-03",
+        "title": "Almond",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-1",
+        "title": "Wedding",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-3",
+        "title": "Летопись",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-7",
+        "title": "Юбилей",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-6",
+        "title": "Счастье",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-5",
+        "title": "Семья",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-4",
+        "title": "Свадьба",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-combi-02",
+        "title": "Azure",
+        "label": "Статус · Status Color"
+      }
+    ]
+  },
+  {
+    "file": "status.html",
+    "width": 1440,
+    "scroll": 1440,
+    "cards": [
+      {
+        "path": "/produkciya/status-combi-03",
+        "title": "Almond",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-06",
+        "title": "Noir",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-01",
+        "title": "Orange",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-02",
+        "title": "Azure",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-05",
+        "title": "Saffron",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-04",
+        "title": "Tomato",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-1",
+        "title": "Wedding",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-7",
+        "title": "Юбилей",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-6",
+        "title": "Счастье",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-5",
+        "title": "Семья",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-4",
+        "title": "Свадьба",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-3",
+        "title": "Летопись",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-2",
+        "title": "Вместе",
+        "label": "Статус · Status Leather"
+      }
+    ]
+  },
+  {
+    "file": "status.html",
+    "width": 390,
+    "scroll": 390,
+    "cards": [
+      {
+        "path": "/produkciya/status-combi-03",
+        "title": "Almond",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-06",
+        "title": "Noir",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-01",
+        "title": "Orange",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-02",
+        "title": "Azure",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-05",
+        "title": "Saffron",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-combi-04",
+        "title": "Tomato",
+        "label": "Статус · Status Color"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-1",
+        "title": "Wedding",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-7",
+        "title": "Юбилей",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-6",
+        "title": "Счастье",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-5",
+        "title": "Семья",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-4",
+        "title": "Свадьба",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-3",
+        "title": "Летопись",
+        "label": "Статус · Status Leather"
+      },
+      {
+        "path": "/produkciya/status-tisnenie-2",
+        "title": "Вместе",
+        "label": "Статус · Status Leather"
+      }
+    ]
+  }
+]

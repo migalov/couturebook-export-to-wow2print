@@ -1,0 +1,148 @@
+[
+  {
+    "width": 1440,
+    "section": {
+      "padding": "48px 0px",
+      "margin": "0px",
+      "gap": "normal",
+      "width": 1440,
+      "height": 714.078125
+    },
+    "heading": {
+      "padding": "0px 14px",
+      "margin": "0px 310px",
+      "gap": "normal",
+      "width": 820,
+      "height": 159.375
+    },
+    "kicker": {
+      "padding": "0px",
+      "margin": "0px 0px 26px",
+      "gap": "18px",
+      "width": 792,
+      "height": 20.390625
+    },
+    "title": {
+      "padding": "0px",
+      "margin": "0px",
+      "gap": "normal",
+      "width": 792,
+      "height": 41.390625
+    },
+    "copy": {
+      "padding": "0px",
+      "margin": "22px 26px 0px",
+      "gap": "normal",
+      "width": 740,
+      "height": 49.59375
+    },
+    "grid": {
+      "padding": "0px",
+      "margin": "52.56px 24px 0px",
+      "gap": "18px",
+      "width": 1392,
+      "height": 406.15625
+    },
+    "card": {
+      "padding": "21.312px",
+      "margin": "0px",
+      "gap": "0px normal",
+      "width": 264,
+      "height": 406.15625
+    },
+    "cardTitle": {
+      "padding": "0px",
+      "margin": "0px",
+      "gap": "normal",
+      "width": 221.40625,
+      "height": 33
+    },
+    "cardCopy": {
+      "padding": "0px",
+      "margin": "18px 0px",
+      "gap": "normal",
+      "width": 221.40625,
+      "height": 99.1875
+    },
+    "link": {
+      "padding": "9px 0px",
+      "margin": "0px",
+      "gap": "8px",
+      "width": 221.40625,
+      "height": 44
+    }
+  },
+  {
+    "width": 390,
+    "section": {
+      "padding": "32.0938px 0px",
+      "margin": "0px",
+      "gap": "normal",
+      "width": 390,
+      "height": 720.90625
+    },
+    "heading": {
+      "padding": "0px 14px",
+      "margin": "0px",
+      "gap": "normal",
+      "width": 390,
+      "height": 207.171875
+    },
+    "kicker": {
+      "padding": "0px",
+      "margin": "0px 0px 22px",
+      "gap": "12px",
+      "width": 362,
+      "height": 18.6875
+    },
+    "title": {
+      "padding": "0px",
+      "margin": "0px",
+      "gap": "normal",
+      "width": 362,
+      "height": 30.234375
+    },
+    "copy": {
+      "padding": "0px",
+      "margin": "20px 21px 0px",
+      "gap": "normal",
+      "width": 320,
+      "height": 116.25
+    },
+    "grid": {
+      "padding": "0px",
+      "margin": "48px 16px 0px",
+      "gap": "12px",
+      "width": 358,
+      "height": 357.546875
+    },
+    "card": {
+      "padding": "26px 20px 20px",
+      "margin": "0px",
+      "gap": "normal",
+      "width": 286.390625,
+      "height": 357.546875
+    },
+    "cardTitle": {
+      "padding": "0px",
+      "margin": "0px",
+      "gap": "normal",
+      "width": 246.390625,
+      "height": 41.796875
+    },
+    "cardCopy": {
+      "padding": "0px",
+      "margin": "16px 0px",
+      "gap": "normal",
+      "width": 246.390625,
+      "height": 60.75
+    },
+    "link": {
+      "padding": "9px 0px",
+      "margin": "0px",
+      "gap": "8px",
+      "width": 246.390625,
+      "height": 44
+    }
+  }
+]

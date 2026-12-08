@@ -129,10 +129,14 @@ export async function build(selected = []) {
   if (!names.length) throw new Error('В pages/ нет HTML-страниц.');
   // Validate every selected page before replacing any generated files.
   const results = [];
+  const collectionNames = names.filter(name => sourcePaths.get(name)?.includes(join('pages', 'collections')));
+  const collectionAssets = collectionNames.length ? await import(`./build-collection-assets.mjs?reload=${Date.now()}`) : null;
+  if (collectionAssets) await collectionAssets.buildCollectionAssets();
   for (const name of names) {
     if (!sources.includes(name) || !settings[name]) throw new Error(`Нет исходника или настроек для ${name}.`);
     if (name === 'empty.html') throw new Error('Имя empty.html зарезервировано для шаблона.');
-    const source = await readFile(sourcePaths.get(name), 'utf8');
+    let source = await readFile(sourcePaths.get(name), 'utf8');
+    if (collectionNames.includes(name)) source = await collectionAssets.minifyCollectionCritical(source);
     results.push([name, render(template, await expandWidgets(source), settings[name])]);
   }
   for (const [name, html] of results) {
@@ -180,7 +184,7 @@ export async function watchPages(selected = []) {
         schedule();
         return;
       }
-      if (!filename || ['empty.html', 'pages.json'].includes(String(filename))) schedule();
+      if (!filename || ['empty.html', 'pages.json', 'collection.css', 'collection-request.css', 'collection.js', 'collection-request.js', 'build-collection-assets.mjs'].includes(String(filename))) schedule();
     }));
     watchers.push(watch(join(root, 'pages'), { recursive: true }, (_, filename) => {
       if (!filename || String(filename).endsWith('.html')) schedule();

@@ -1,0 +1,246 @@
+<div class="container content-html-source">
+<div style="margin-top: 15px">
+<!-- BEGIN FOOT SECTION -->
+
+ <link href="css/catalog-banner.css" rel="stylesheet"/>
+<div class="cb-ideas-grid">
+<!--       <style>
+        .cb-story-banner {
+        container: cb-story / inline-size;
+        width: 100%;
+        color: inherit;
+        background: var(--color-gray-3);
+        font: 400 16px/1.375 FontRegular, Arial, sans-serif;
+        text-align: left;
+        }
+
+        .cb-story-banner,
+        .cb-story-banner * {
+        box-sizing: border-box;
+        }
+
+        .cb-story-banner__layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        max-width: none;
+        column-gap: 30px;
+        margin-inline: auto;
+        }
+
+        .cb-story-banner__content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        min-width: 0;
+        width: calc(100% - 24px);
+        max-width: 665px;
+        margin-inline-start: auto;
+        padding: 24px 0;
+        }
+
+        .cb-story-banner .cb-story-banner__title {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        color: inherit;
+        font: 300 28px/1.33 Font2Regular, Georgia, serif;
+        font-size: clamp(20px, 1.061rem + .808vw, 28px);
+        letter-spacing: normal;
+        text-transform: none;
+        overflow-wrap: break-word;
+        }
+
+        .cb-story-banner .cb-story-banner__description {
+        max-width: 100%;
+        margin: 16px 0 0;
+        padding: 0;
+        color: inherit;
+        font: inherit;
+        }
+
+        .cb-story-banner__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        width: 100%;
+        margin-top: 16px;
+        }
+
+        .cb-story-banner .cb-story-banner__action {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: min(200px, 100%);
+
+        max-width: 100%;
+        padding: 9.6px;
+        border: 0;
+        border-radius: 0;
+        background: var(--color-white);
+        color: var(--color-black);
+        font: 400 12px/1.375 FontRegular, Arial, sans-serif;
+        letter-spacing: normal;
+        text-align: center;
+        text-decoration: none;
+        text-transform: uppercase;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        transition: opacity .3s ease;
+        }
+
+        .cb-story-banner .cb-story-banner__action--secondary {
+        background: var(--color-white);
+        color: var(--color-black);
+        }
+
+        .cb-story-banner .cb-story-banner__action:focus-visible {
+        outline: 2px solid var(--company-color1);
+        outline-offset: 4px;
+        }
+
+        @media (hover: hover) {
+        .cb-story-banner .cb-story-banner__action:hover {
+            opacity: .6;
+            color: var(--color-black);
+        }
+        .cb-story-banner .cb-story-banner__action--secondary:hover {
+            opacity: .6;
+            color: var(--color-black);
+        }
+        }
+
+        .cb-story-banner__media {
+        position: relative;
+        min-width: 0;
+        min-height: 432px;
+        margin: 0;
+        }
+
+        .cb-story-banner .cb-story-banner__image {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        margin: 0;
+        object-fit: cover;
+        object-position: center;
+        }
+
+        @container cb-story (max-width: 760px) {
+        .cb-story-banner__layout { grid-template-columns: minmax(0, 1fr); }
+        .cb-story-banner__media {
+            grid-row: 1;
+            min-height: 0;
+            aspect-ratio: 16 / 10;
+        }
+        .cb-story-banner__content { width: 100%; max-width: none; margin: 0; padding: 24px; }
+        .cb-story-banner .cb-story-banner__description { margin-top: 16px; }
+        .cb-story-banner__actions { margin-top: 16px; }
+        }
+
+        @container cb-story (max-width: 480px) {
+        .cb-story-banner__actions { flex-direction: column; }
+        .cb-story-banner .cb-story-banner__action { width: 100%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+        .cb-story-banner .cb-story-banner__action { transition: none; }
+        }
+
+        .cb-story-banner .cb-story-banner__title { font-family: Font2Regular, Georgia, serif !important; }
+
+        .content-grid > .cb-story-banner {
+          display: grid;
+          row-gap: 0;
+        }
+        .cb-story-banner .cb-story-banner__layout { display: contents; }
+        .cb-story-banner .cb-story-banner__content {
+          grid-column: content-start / center-line-start;
+          grid-row: 1;
+          width: 100%;
+          max-width: none;
+          margin: 0;
+        }
+        .cb-story-banner .cb-story-banner__media {
+          grid-column: center-line-end / full-width-page-end;
+          grid-row: 1;
+        }
+        @container cb-story (max-width: 760px) {
+          .cb-story-banner .cb-story-banner__media {
+            grid-column: full-width-page;
+            grid-row: 1;
+          }
+          .cb-story-banner .cb-story-banner__content {
+            grid-column: content;
+            grid-row: 2;
+            padding: 24px 0;
+          }
+        }
+</style>
+<section class="cb-story-banner full-width-page" aria-labelledby="story-banner-title">
+      <div class="cb-story-banner__layout">
+        <div class="cb-story-banner__content">
+          <h2 class="cb-story-banner__title" id="story-banner-title">Создадим историю в фотокниге из ваших снимков</h2>
+          <p class="cb-story-banner__description">Вы присылаете фотографии, остальное делаем мы</p>
+          <div class="cb-story-banner__actions">
+            <a class="cb-story-banner__action" href="https://couturebook.ru/fotokniga-za-vas">Соберем за вас</a>
+            <a class="cb-story-banner__action cb-story-banner__action--secondary" href="https://couturebook.ru/fotoknigi">Самостоятельно</a>
+          </div>
+        </div>
+        <figure class="cb-story-banner__media">
+          <img class="cb-story-banner__image" src="https://static0.wow2print.com/storage/1619/content/image/7474982896809e25d1a9d22.89688754.webp" alt="Работа над макетом фотокниги в редакторе на ноутбуке" width="2000" height="1334" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+-->
+<section aria-labelledby="service-team-title" class="cb-service-team">
+<img alt="Работа над фотокнигой COUTURE BOOK на планшете с клавиатурой" height="860" loading="lazy" src="https://static0.wow2print.com/storage/1619/content/image/18363556006b0002851ed302.91718824.jpg" width="960"/>
+<div class="cb-service-team__copy">
+<p class="cb-service-team__label">Кто соберет книгу</p>
+<h2 id="service-team-title">Ваша история <em>в надежных руках</em></h2>
+<p class="cb-service-team__lead">За каждой книгой — команда специалистов</p>
+<p>Мы знаем, как гармонично выстроить кадры в цельную историю, и учитываем, где пройдёт сгиб разворота. В нашем шоуруме вы можете посмотреть коллекции вживую и выбрать книгу для своего события</p>
+<p class="cb-service-team__address">Шоурум в Москве: ул. Зорге, 15, корп. 1, офис 302, 5 этаж.</p>
+</div>
+</section>
+<div class="cb-seo">
+<div class="cb-seo-wrap">
+<div class="cb-seo-column">
+<h2>Коллекция фотокниг Статус | Status</h2>
+<p>Фотографии становятся особенно ценными, когда складываются в цельную историю — о семье, путешествии, важном событии или личном этапе. Бренд COUTURE BOOK создал коллекцию Статус | Status для тех, кто выбирает премиальный формат фотокниги и современную эстетику печатного издания. Качественная печать, переплет лэйфлэт и лаконичный дизайн помогают собрать важные воспоминания в личный архив. Производство находится в Москве — каждый готовый альбом проходит контроль качества и бережно доставляется по всей России.</p>
+<h2>Особенность коллекции</h2>
+<p>Главный акцент коллекции Статус | Status — современный переплет лэйфлэт. Такие издания создаются для фотоисторий, где важны крупные изображения, чистая композиция и цельное впечатление от каждого разворота. Книга раскрывается на 180 градусов, поэтому фотография может занимать всю плоскость без визуальной потери в корешке, создавая единый панорамный кадр.</p>
+<p>Layflat — эстетичная альтернатива классическим фотоальбомам и фотокнигам с фотохимической печатью.Такой формат особенно хорошо подходит для семейной съемки, путешествий, детских фотографий и личного архива.</p>
+<p>Внутри — плотные страницы: они долго сохраняют аккуратный вид даже при частом перелистывании придают изданию весомость и статусность. За счет переплета лэйфлэт и крепкой основы фотокнига воспринимается как полноценный премиум-альбом. Каждый кадр получает достаточно пространства, а развороты выглядят ровно и аккуратно.</p>
+<p>За качество изображения отвечает цифровая фотопечать HP Indigo. Эта современная и самая передовая полиграфическая машина точно передает оттенки, детали и мягкие переходы света. Готовая страница выглядит аккуратно и выразительно, фотографии сохраняют глубину цвета и четкость на многие десятилетия.</p>
+<h2>Издания коллекции Статус | Status</h2>
+<p>В коллекции Статус | Status представлены два варианта изданий с твердой обложкой: фотокнига с фотообложкой и альбом из экокожи. Оба решения сохраняют общий характер линейки — сдержанный, современный, премиальный. Разница заключается в том, как оформляется внешняя часть книги и какой акцент становится главным: фотография на обложке или фактура материала с тиснением.</p>
+<p>Фотокнига с фотообложкой строится вокруг изображения на обложке и подписи на ней. На лицевой стороне может быть один крупный кадр, снимок на всю плоскость, фотография с цветной плашкой на корешке или серия фото с небольшим текстовым блоком. Название, имена, город, год съемки или короткая фраза печатаются прямо на обложке и становятся частью общего дизайна.</p>
+<p>Для фотообложки подготовлено несколько готовых дизайнерских макетов. Они отличаются композицией, шрифтовыми решениями и расположением фото: изображения могут занимать обе стороны обложки с цветной плашкой на корешке, располагаться крупным кадром на лицевой стороне с дополнительными фото и текстом сзади, оформляться как коллаж из нескольких снимков.</p>
+<p>В макетах предусмотрено свободное поле для небольшого текста — например, вступительной подписи или нескольких строк о героях истории. Благодаря этому оформление обложки становится проще и комфортнее: остается только подобрать фотографии и добавить слова, которые точнее передают настроение книги.</p>
+<p>Фотокнига в обложке из экокожи — статусное решение. Для нее используется кожзам с приятной фактурой и основным тиснением Family. Крупная типографика на обложке смотрится сдержанно и графично, а материал придает изданию статусный характер издания — семейного альбома, личной фотоистории, архивного издания для домашней библиотеки. Для обложек из экокожи предусмотрены материалы Вестерн и Гламур. Палитра Вестерн ближе к природным и глубоким оттенкам: коричневый, песочный, шоколадный, темно-зеленый. Палитра Гламур звучит ярче: желтый, бежевый, красный, оранжевый.</p>
+<p>В варианте из экокожи основным оформлением становится тиснение Family, которое уже предусмотрено в дизайне обложки. Дополнить его можно фамилией — она размещается как персональная деталь и делает готовый альбом индивидуальным и еще более личным.</p>
+</div>
+<div class="cb-seo-column">
+<h2>Как оформить заказ</h2>
+<p>Создать фотокнигу в COUTURE BOOK можно через сайт в понятном онлайн-редакторе. Выберите подходящий вариант из коллекции, откройте дизайнерский шаблон и загрузите фотографии. При желании к снимкам можно добавить текстовое описание.</p>
+<p>После оформления заказа типография в Москве приступает к производству. Собственные производственные площади позволяют контролировать качество на каждом этапе и, при необходимости, выполнять заказы в сжатые сроки без потери внимания к деталям. Если фотокнига нужна к определенной дате, можно уточнить возможность срочного изготовления. Готовое издание доставляется курьерской службой СДЭК или Почтой. Также доступен самовывоз из шоурума COUTURE BOOK в Москве на ул. Зорге, 15.</p>
+<p>Нет времени заниматься версткой макета? Для клиентов сервиса доступна услуга «Соберем за вас» — специалисты COUTURE BOOK подготовят развороты и оформят фотоисторию. Если фотокнига планируется как подарок, но доступа к архиву фотографий нет, подходящим решением станет подарочный сертификат. Получатель самостоятельно выберет формат, загрузит фотографии и создаст свой альбом.</p>
+<h2>Фотокниги из коллекции Статус | Status от COUTURE BOOK</h2>
+<p>COUTURE BOOK создает фотокниги, которые бережно хранят личные истории и становятся частью семейного архива. Проект входит в группу компаний FINEARTPRINT: за плечами команды — 20 лет работы в полиграфии и 10 лет опыта в создании фотокниг. В каждом издании соединяются современная печать, качественные материалы, ручная сборка и внимательное отношение к деталям.
+Качество остается одним из главных принципов проекта. В COUTURE BOOK внимательно относятся к подготовке макета, печати, сборке и упаковке, а при производственном браке помогают решить вопрос в рамках гарантии. Если перед оформлением заказа нужна консультация, специалисты подскажут по форматам, цене, материалам, срокам изготовления, доставке и возможностям персонализации.</p>
+<p>Коллекция Статус | Status создана для фотографий, в которых есть особая ценность: тепло семьи, красота выходного дня, настроение путешествия, история взросления или важный личный этап. В такой фотокниге снимки обретают свое место, становятся частью семейной истории, которые хочется хранить бережно. Выберите шаблон, загрузите фотографии в редактор или доверьте макет специалистам COUTURE BOOK, чтобы создать издание, достойное самых дорогих воспоминаний.</p>
+</div>
+</div>
+<label class="cb-seo-buttton-spoiler">
+<span>Читать далее</span> <span>Скрыть</span>
+<span class="cb-icon icon-arrow"></span>
+</label>
+</div>
+</div>
+<!-- END FOOT SECTION --> </div>
+</div>

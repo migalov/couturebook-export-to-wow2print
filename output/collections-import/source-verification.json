@@ -1,0 +1,53 @@
+{
+  "repeatBuildStable": true,
+  "pages": [
+    {
+      "route": "premium-collection",
+      "tabIndentation": true,
+      "compactTags": true,
+      "noForbiddenCharacters": true,
+      "catalogProducts": 7,
+      "sha256": "0aad3bd78e18074fb11b92dc546df888fbb2f564e7640499d1c805550cd98fe8"
+    },
+    {
+      "route": "kollekciya-klassika",
+      "tabIndentation": true,
+      "compactTags": true,
+      "noForbiddenCharacters": true,
+      "catalogProducts": 13,
+      "sha256": "29490ca0c6bb88865d59e73769eefe0708c88f6808c475b5ce724603db716cb4"
+    },
+    {
+      "route": "heritage-collection",
+      "tabIndentation": true,
+      "compactTags": true,
+      "noForbiddenCharacters": true,
+      "catalogProducts": 5,
+      "sha256": "931aff8f6beb27b595d44dfa5574af0e759dd893aa2905e5a70f6bd031960f82"
+    },
+    {
+      "route": "kollekciya-minimalizm",
+      "tabIndentation": true,
+      "compactTags": true,
+      "noForbiddenCharacters": true,
+      "catalogProducts": 9,
+      "sha256": "13f9bc0296d20cb2a0aa2cb486a77a49dd8b2a69603df830c4b6a5742b12651a"
+    },
+    {
+      "route": "kollekciya-light",
+      "tabIndentation": true,
+      "compactTags": true,
+      "noForbiddenCharacters": true,
+      "catalogProducts": 13,
+      "sha256": "914a05cb5a3eee9e52aa331ea0bc31fe10b50b4e91b7873e3896296d61927b77"
+    },
+    {
+      "route": "photocards",
+      "tabIndentation": true,
+      "compactTags": true,
+      "noForbiddenCharacters": true,
+      "catalogProducts": 12,
+      "sha256": "3413b9340e6f260f32e5c77491630f6b71e72c6c2c2e6b9882d03c40c53fa77b"
+    }
+  ]
+}

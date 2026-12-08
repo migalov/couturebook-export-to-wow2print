@@ -1,0 +1,53 @@
+--- 
++++ 
+@@ -1,13 +1,6 @@
+             </div>
+         </div>
+-        <div class="heading-line" style="margin-bottom: 0px">
+-        <div class="container text-center"
+-             style="margin-bottom: 0px; display: flex; align-items: center; justify-content: space-between;">
+-            <h1 style="margin: 0;">Статус</h1>
+-            <div class="dynamic-button-container"></div>
+-        </div>
+-    </div>
+-<div class="bg-content-site">
++    <div class="bg-content-site">
+             <div class="container">
+                                     <div class="row">
+                                             <div class="col-sm-3">
+@@ -87,7 +80,7 @@
+                                     </div>
+                         </div>
+                                         <div class="col-sm-9">
+-                        <div class="widget-products widget-products-8bd27d3f9214d74d0257826589de5899 py-4">
++                        <div class="widget-products widget-products-69d07d34e9f8a6d74a6a4587062209bd py-4">
+                             <script>
+ 
+     function reloadPage() {
+@@ -281,7 +274,7 @@
+                     <span class="quantity">&nbsp;</span>
+         
+                     <div>
+-                Изготовим: 15 декабря            </div>
++                Изготовим: 14 декабря            </div>
+             </div>
+                                             <div class="additional-description text-gray-900 small-text mb-2">
+                             25х25, 22,5х30 см I от 20 до 50 страниц                        </div>
+@@ -1017,7 +1010,7 @@
+     });
+ 
+     function getProductsForCategory(tag = null) {
+-        $('.widget-products-8bd27d3f9214d74d0257826589de5899 .widget-products__items').css('opacity', '0.3');
++        $('.widget-products-69d07d34e9f8a6d74a6a4587062209bd .widget-products__items').css('opacity', '0.3');
+         if (tag) {
+             tag.toggleClass('active');
+         }
+@@ -1039,7 +1032,7 @@
+                 tags: tags,
+             },
+             success: function (data) {
+-                $('.widget-products-8bd27d3f9214d74d0257826589de5899').html(data);
++                $('.widget-products-69d07d34e9f8a6d74a6a4587062209bd').html(data);
+             }
+         });
+     }

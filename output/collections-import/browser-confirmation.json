@@ -1,0 +1,1816 @@
+[
+  {
+    "key": "premium",
+    "mode": "local",
+    "width": 320,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Праздники",
+        99.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 568,
+    "viewport": 568,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/premium-stories-about-us",
+          "order": 0,
+          "label": "\"Премиум · Premium Plain\"",
+          "title": "\"Stories About Us\""
+        },
+        {
+          "path": "/produkciya/premium-simple-stories",
+          "order": 1,
+          "label": "\"Премиум · Premium Plain\"",
+          "title": "\"Simple Stories\""
+        },
+        {
+          "path": "/produkciya/premium-love-in",
+          "order": 2,
+          "label": "\"Премиум · Premium Plain\"",
+          "title": "\"Love in...\""
+        },
+        {
+          "path": "/produkciya/premium-happy-days",
+          "order": 3,
+          "label": "\"Премиум · Premium Plain\"",
+          "title": "\"Happy Days\""
+        },
+        {
+          "path": "/produkciya/premium-our-wedding-biege",
+          "order": 4,
+          "label": "\"Премиум · Premium Pearl\"",
+          "title": "\"Our Wedding Beige\""
+        },
+        {
+          "path": "/produkciya/premium-our-wedding-white",
+          "order": 5,
+          "label": "\"Премиум · Premium Pearl\"",
+          "title": "\"Our Wedding White\""
+        },
+        {
+          "path": "/produkciya/premium-our-wedding-silver",
+          "order": 6,
+          "label": "\"Премиум · Premium Pearl\"",
+          "title": "\"Our Wedding Silver\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/premium-stories-about-us",
+      "/produkciya/premium-simple-stories",
+      "/produkciya/premium-love-in",
+      "/produkciya/premium-happy-days",
+      "/produkciya/premium-our-wedding-biege",
+      "/produkciya/premium-our-wedding-white",
+      "/produkciya/premium-our-wedding-silver"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "premium",
+    "mode": "cms",
+    "width": 390,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGCAPTION",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 844,
+    "viewport": 844,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/premium-stories-about-us",
+          "order": 0,
+          "label": "\"Премиум · Premium Plain\"",
+          "title": "\"Stories About Us\""
+        },
+        {
+          "path": "/produkciya/premium-simple-stories",
+          "order": 1,
+          "label": "\"Премиум · Premium Plain\"",
+          "title": "\"Simple Stories\""
+        },
+        {
+          "path": "/produkciya/premium-love-in",
+          "order": 2,
+          "label": "\"Премиум · Premium Plain\"",
+          "title": "\"Love in...\""
+        },
+        {
+          "path": "/produkciya/premium-happy-days",
+          "order": 3,
+          "label": "\"Премиум · Premium Plain\"",
+          "title": "\"Happy Days\""
+        },
+        {
+          "path": "/produkciya/premium-our-wedding-biege",
+          "order": 4,
+          "label": "\"Премиум · Premium Pearl\"",
+          "title": "\"Our Wedding Beige\""
+        },
+        {
+          "path": "/produkciya/premium-our-wedding-white",
+          "order": 5,
+          "label": "\"Премиум · Premium Pearl\"",
+          "title": "\"Our Wedding White\""
+        },
+        {
+          "path": "/produkciya/premium-our-wedding-silver",
+          "order": 6,
+          "label": "\"Премиум · Premium Pearl\"",
+          "title": "\"Our Wedding Silver\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/premium-stories-about-us",
+      "/produkciya/premium-simple-stories",
+      "/produkciya/premium-love-in",
+      "/produkciya/premium-happy-days",
+      "/produkciya/premium-our-wedding-biege",
+      "/produkciya/premium-our-wedding-white",
+      "/produkciya/premium-our-wedding-silver"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "classic",
+    "mode": "cms",
+    "width": 390,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGCAPTION",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 844,
+    "viewport": 844,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/cbk-classic-emb6s",
+          "order": 0,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки любви\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb7s",
+          "order": 1,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки детства\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb8s",
+          "order": 2,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки истории\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb9s",
+          "order": 3,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки путешествий\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb10s",
+          "order": 4,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки семьи\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb11s",
+          "order": 5,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки грез\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-tree",
+          "order": 6,
+          "label": "\"Классика · Classic Family\"",
+          "title": "\"Древо\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-365",
+          "order": 7,
+          "label": "\"Классика · Classic Family\"",
+          "title": "\"365\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb1",
+          "order": 8,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Свадебная\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb2",
+          "order": 9,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Про двоих\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb3",
+          "order": 10,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Love\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb4",
+          "order": 11,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Линии жизни\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb5",
+          "order": 12,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Детская\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/cbk-classic-emb6s",
+      "/produkciya/cbk-classic-emb7s",
+      "/produkciya/cbk-classic-emb8s",
+      "/produkciya/cbk-classic-emb9s",
+      "/produkciya/cbk-classic-emb10s",
+      "/produkciya/cbk-classic-emb11s",
+      "/produkciya/cbk-classic-tree",
+      "/produkciya/cbk-classic-365",
+      "/produkciya/cbk-classic-emb1",
+      "/produkciya/cbk-classic-emb2",
+      "/produkciya/cbk-classic-emb3",
+      "/produkciya/cbk-classic-emb4",
+      "/produkciya/cbk-classic-emb5"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "classic",
+    "mode": "local",
+    "width": 320,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Праздники",
+        99.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 568,
+    "viewport": 568,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/cbk-classic-emb6s",
+          "order": 0,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки любви\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb7s",
+          "order": 1,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки детства\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb8s",
+          "order": 2,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки истории\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb9s",
+          "order": 3,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки путешествий\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb10s",
+          "order": 4,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки семьи\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb11s",
+          "order": 5,
+          "label": "\"Классика · Classic Shades\"",
+          "title": "\"Оттенки грез\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-tree",
+          "order": 6,
+          "label": "\"Классика · Classic Family\"",
+          "title": "\"Древо\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-365",
+          "order": 7,
+          "label": "\"Классика · Classic Family\"",
+          "title": "\"365\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb1",
+          "order": 8,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Свадебная\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb2",
+          "order": 9,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Про двоих\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb3",
+          "order": 10,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Love\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb4",
+          "order": 11,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Линии жизни\""
+        },
+        {
+          "path": "/produkciya/cbk-classic-emb5",
+          "order": 12,
+          "label": "\"Классика · Classic Textile\"",
+          "title": "\"Детская\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/cbk-classic-emb6s",
+      "/produkciya/cbk-classic-emb7s",
+      "/produkciya/cbk-classic-emb8s",
+      "/produkciya/cbk-classic-emb9s",
+      "/produkciya/cbk-classic-emb10s",
+      "/produkciya/cbk-classic-emb11s",
+      "/produkciya/cbk-classic-tree",
+      "/produkciya/cbk-classic-365",
+      "/produkciya/cbk-classic-emb1",
+      "/produkciya/cbk-classic-emb2",
+      "/produkciya/cbk-classic-emb3",
+      "/produkciya/cbk-classic-emb4",
+      "/produkciya/cbk-classic-emb5"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "heritage",
+    "mode": "cms",
+    "width": 390,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGCAPTION",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 844,
+    "viewport": 844,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/heritage-1",
+          "order": 0,
+          "label": "\"Наследие · Heritage Foto\"",
+          "title": "\"Burgundi\""
+        },
+        {
+          "path": "/produkciya/heritage-3",
+          "order": 1,
+          "label": "\"Наследие · Heritage Foto\"",
+          "title": "\"Graphite\""
+        },
+        {
+          "path": "/produkciya/heritage-2",
+          "order": 2,
+          "label": "\"Наследие · Heritage Foto\"",
+          "title": "\"Mocha Mousse\""
+        },
+        {
+          "path": "/produkciya/heritage-5",
+          "order": 3,
+          "label": "\"Наследие · Heritage Nature\"",
+          "title": "\"Grey\""
+        },
+        {
+          "path": "/produkciya/heritage-4",
+          "order": 4,
+          "label": "\"Наследие · Heritage Nature\"",
+          "title": "\"Warm\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/heritage-1",
+      "/produkciya/heritage-3",
+      "/produkciya/heritage-2",
+      "/produkciya/heritage-5",
+      "/produkciya/heritage-4"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "heritage",
+    "mode": "local",
+    "width": 320,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Праздники",
+        99.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 568,
+    "viewport": 568,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/heritage-1",
+          "order": 0,
+          "label": "\"Наследие · Heritage Foto\"",
+          "title": "\"Burgundi\""
+        },
+        {
+          "path": "/produkciya/heritage-3",
+          "order": 1,
+          "label": "\"Наследие · Heritage Foto\"",
+          "title": "\"Graphite\""
+        },
+        {
+          "path": "/produkciya/heritage-2",
+          "order": 2,
+          "label": "\"Наследие · Heritage Foto\"",
+          "title": "\"Mocha Mousse\""
+        },
+        {
+          "path": "/produkciya/heritage-5",
+          "order": 3,
+          "label": "\"Наследие · Heritage Nature\"",
+          "title": "\"Grey\""
+        },
+        {
+          "path": "/produkciya/heritage-4",
+          "order": 4,
+          "label": "\"Наследие · Heritage Nature\"",
+          "title": "\"Warm\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/heritage-1",
+      "/produkciya/heritage-3",
+      "/produkciya/heritage-2",
+      "/produkciya/heritage-5",
+      "/produkciya/heritage-4"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": false,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "minimalism",
+    "mode": "cms",
+    "width": 390,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGCAPTION",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 844,
+    "viewport": 844,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/cbk-mini-1",
+          "order": 0,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Точка притяжения\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-2",
+          "order": 1,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Без границ\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-3",
+          "order": 2,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Меньше – лучше\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-4",
+          "order": 3,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Акценты\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-5",
+          "order": 4,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Фактура и форма\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-7",
+          "order": 5,
+          "label": "\"Минимализм · Minimalism Foto & Foil\"",
+          "title": "\"Простое и настоящее\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-8",
+          "order": 6,
+          "label": "\"Минимализм · Minimalism Foto & Foil\"",
+          "title": "\"Ничего лишнего\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-9",
+          "order": 7,
+          "label": "\"Минимализм · Minimalism Foto & Foil\"",
+          "title": "\"Внутри света\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-6",
+          "order": 8,
+          "label": "\"Минимализм · Minimalism Foto Frame\"",
+          "title": "\"Здесь‑и‑сейчас\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/cbk-mini-1",
+      "/produkciya/cbk-mini-2",
+      "/produkciya/cbk-mini-3",
+      "/produkciya/cbk-mini-4",
+      "/produkciya/cbk-mini-5",
+      "/produkciya/cbk-mini-7",
+      "/produkciya/cbk-mini-8",
+      "/produkciya/cbk-mini-9",
+      "/produkciya/cbk-mini-6"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "minimalism",
+    "mode": "local",
+    "width": 320,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Праздники",
+        99.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 568,
+    "viewport": 568,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/cbk-mini-1",
+          "order": 0,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Точка притяжения\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-2",
+          "order": 1,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Без границ\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-3",
+          "order": 2,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Меньше – лучше\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-4",
+          "order": 3,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Акценты\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-5",
+          "order": 4,
+          "label": "\"Минимализм · Minimalism Foto\"",
+          "title": "\"Фактура и форма\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-7",
+          "order": 5,
+          "label": "\"Минимализм · Minimalism Foto & Foil\"",
+          "title": "\"Простое и настоящее\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-8",
+          "order": 6,
+          "label": "\"Минимализм · Minimalism Foto & Foil\"",
+          "title": "\"Ничего лишнего\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-9",
+          "order": 7,
+          "label": "\"Минимализм · Minimalism Foto & Foil\"",
+          "title": "\"Внутри света\""
+        },
+        {
+          "path": "/produkciya/cbk-mini-6",
+          "order": 8,
+          "label": "\"Минимализм · Minimalism Foto Frame\"",
+          "title": "\"Здесь‑и‑сейчас\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/cbk-mini-1",
+      "/produkciya/cbk-mini-2",
+      "/produkciya/cbk-mini-3",
+      "/produkciya/cbk-mini-4",
+      "/produkciya/cbk-mini-5",
+      "/produkciya/cbk-mini-7",
+      "/produkciya/cbk-mini-8",
+      "/produkciya/cbk-mini-9",
+      "/produkciya/cbk-mini-6"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "light",
+    "mode": "cms",
+    "width": 390,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGCAPTION",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 844,
+    "viewport": 844,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/kshs-lifestyle-bg",
+          "order": 0,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"Burgundy\""
+        },
+        {
+          "path": "/produkciya/kshs-lifestyle-red",
+          "order": 1,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"RED\""
+        },
+        {
+          "path": "/produkciya/kshs-lifestyle-dg",
+          "order": 2,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"Graphite\""
+        },
+        {
+          "path": "/produkciya/kshs-lifestyle-tp",
+          "order": 3,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"Taupe\""
+        },
+        {
+          "path": "/produkciya/kshs-lifestyle-sky",
+          "order": 4,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"Azuro\""
+        },
+        {
+          "path": "/produkciya/kshs-honeymoon",
+          "order": 5,
+          "label": "\"Легкая · Light Gloss\"",
+          "title": "\"Honeymoon\""
+        },
+        {
+          "path": "/produkciya/kshs-woman",
+          "order": 6,
+          "label": "\"Легкая · Light Gloss\"",
+          "title": "\"Woman\""
+        },
+        {
+          "path": "/produkciya/kshs-wedding",
+          "order": 7,
+          "label": "\"Легкая · Light Gloss\"",
+          "title": "\"Wedding\""
+        },
+        {
+          "path": "/produkciya/kshs-lf",
+          "order": 8,
+          "label": "\"Легкая · Light Zinbook\"",
+          "title": "\"Life in Focus\""
+        },
+        {
+          "path": "/produkciya/kshs-mf",
+          "order": 9,
+          "label": "\"Легкая · Light Zinbook\"",
+          "title": "\"Moments in Focus\""
+        },
+        {
+          "path": "/produkciya/kshs-tf",
+          "order": 10,
+          "label": "\"Легкая · Light Zinbook\"",
+          "title": "\"Travel in Focus\""
+        },
+        {
+          "path": "/produkciya/kshs-hf",
+          "order": 11,
+          "label": "\"Легкая · Light Zinbook\"",
+          "title": "\"Happy Focus\""
+        },
+        {
+          "path": "/produkciya/kshs-travel",
+          "order": 12,
+          "label": "\"Легкая · Light Magazine\"",
+          "title": "\"Travel\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/kshs-lifestyle-bg",
+      "/produkciya/kshs-lifestyle-red",
+      "/produkciya/kshs-lifestyle-dg",
+      "/produkciya/kshs-lifestyle-tp",
+      "/produkciya/kshs-lifestyle-sky",
+      "/produkciya/kshs-honeymoon",
+      "/produkciya/kshs-woman",
+      "/produkciya/kshs-wedding",
+      "/produkciya/kshs-lf",
+      "/produkciya/kshs-mf",
+      "/produkciya/kshs-tf",
+      "/produkciya/kshs-hf",
+      "/produkciya/kshs-travel"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "photocards",
+    "mode": "local",
+    "width": 320,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGURE",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 568,
+    "viewport": 568,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/fotokartochki-s-paspartu-cbk",
+          "order": 0,
+          "label": "\"Комплект фотокарточек · Set of Photocards\"",
+          "title": "\"Фотокарточки с паспарту\""
+        },
+        {
+          "path": "/produkciya/fotokartochki-cbk",
+          "order": 1,
+          "label": "\"Комплект фотокарточек · Set of Photocards\"",
+          "title": "\"Фотокарточки без паспарту\""
+        },
+        {
+          "path": "/produkciya/fotokartochka-s-paspartu-cbk",
+          "order": 2,
+          "label": "\"Фотокарточка · Photocard\"",
+          "title": "\"Фотокарточка с паспарту\""
+        },
+        {
+          "path": "/produkciya/fotokartochka-cbk",
+          "order": 3,
+          "label": "\"Фотокарточка · Photocard\"",
+          "title": "\"Фотокарточка без паспарту\""
+        }
+      ],
+      [
+        {
+          "path": "/produkciya/cbk-otkritki-2",
+          "order": 4,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Берегиня\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-1",
+          "order": 5,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Алконост\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-4",
+          "order": 6,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Фараонка\""
+        },
+        {
+          "path": "/produkciya/art-cards",
+          "order": 7,
+          "label": "\"Комплект открыток · Set of Art‑cards\"",
+          "title": "\"Арт‑открытки\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-6",
+          "order": 8,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Девочка Снежинка\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-5",
+          "order": 9,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Эгле\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-7",
+          "order": 10,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Щелкунчик\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-3",
+          "order": 11,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Елка\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/fotokartochki-s-paspartu-cbk",
+      "/produkciya/fotokartochki-cbk",
+      "/produkciya/fotokartochka-s-paspartu-cbk",
+      "/produkciya/fotokartochka-cbk",
+      "/produkciya/cbk-otkritki-2",
+      "/produkciya/cbk-otkritki-1",
+      "/produkciya/cbk-otkritki-4",
+      "/produkciya/art-cards",
+      "/produkciya/cbk-otkritki-6",
+      "/produkciya/cbk-otkritki-5",
+      "/produkciya/cbk-otkritki-7",
+      "/produkciya/cbk-otkritki-3"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "photocards",
+    "mode": "cms",
+    "width": 390,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGURE",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Долговечные моменты: больше чем цифровой файл — это настоящий арт‑объект для вашего семейного наслед",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 844,
+    "viewport": 844,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/fotokartochki-s-paspartu-cbk",
+          "order": 0,
+          "label": "\"Комплект фотокарточек · Set of Photocards\"",
+          "title": "\"Фотокарточки с паспарту\""
+        },
+        {
+          "path": "/produkciya/fotokartochki-cbk",
+          "order": 1,
+          "label": "\"Комплект фотокарточек · Set of Photocards\"",
+          "title": "\"Фотокарточки без паспарту\""
+        },
+        {
+          "path": "/produkciya/fotokartochka-s-paspartu-cbk",
+          "order": 2,
+          "label": "\"Фотокарточка · Photocard\"",
+          "title": "\"Фотокарточка с паспарту\""
+        },
+        {
+          "path": "/produkciya/fotokartochka-cbk",
+          "order": 3,
+          "label": "\"Фотокарточка · Photocard\"",
+          "title": "\"Фотокарточка без паспарту\""
+        }
+      ],
+      [
+        {
+          "path": "/produkciya/cbk-otkritki-2",
+          "order": 4,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Берегиня\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-1",
+          "order": 5,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Алконост\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-4",
+          "order": 6,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Фараонка\""
+        },
+        {
+          "path": "/produkciya/art-cards",
+          "order": 7,
+          "label": "\"Комплект открыток · Set of Art‑cards\"",
+          "title": "\"Арт‑открытки\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-6",
+          "order": 8,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Девочка Снежинка\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-5",
+          "order": 9,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Эгле\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-7",
+          "order": 10,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Щелкунчик\""
+        },
+        {
+          "path": "/produkciya/cbk-otkritki-3",
+          "order": 11,
+          "label": "\"Открытка · Postcard\"",
+          "title": "\"Елка\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/fotokartochki-s-paspartu-cbk",
+      "/produkciya/fotokartochki-cbk",
+      "/produkciya/fotokartochka-s-paspartu-cbk",
+      "/produkciya/fotokartochka-cbk",
+      "/produkciya/cbk-otkritki-2",
+      "/produkciya/cbk-otkritki-1",
+      "/produkciya/cbk-otkritki-4",
+      "/produkciya/art-cards",
+      "/produkciya/cbk-otkritki-6",
+      "/produkciya/cbk-otkritki-5",
+      "/produkciya/cbk-otkritki-7",
+      "/produkciya/cbk-otkritki-3"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  },
+  {
+    "key": "light",
+    "mode": "local",
+    "width": 320,
+    "overflow": false,
+    "wide": [
+      [
+        "FIGURE",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Осязаемые прикосновения: живые письма в будущее, чтобы передать самое ценное детям и внукам",
+        250
+      ],
+      [
+        "FIGURE",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "IMG",
+        "",
+        "",
+        250
+      ],
+      [
+        "FIGCAPTION",
+        "",
+        "Эстетические впечатления: в особых деталях раскрывается настоящая красота",
+        250
+      ],
+      [
+        "BUTTON",
+        "",
+        "Праздники",
+        99.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Путешествия",
+        121.109375
+      ],
+      [
+        "BUTTON",
+        "",
+        "Предложение руки и сердца",
+        221.828125
+      ],
+      [
+        "BUTTON",
+        "",
+        "Медовый месяц",
+        141.578125
+      ]
+    ],
+    "visibleH1": 1,
+    "heroBottom": 568,
+    "viewport": 568,
+    "copyScroll": false,
+    "widgets": [
+      [
+        {
+          "path": "/produkciya/kshs-lifestyle-bg",
+          "order": 0,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"Burgundy\""
+        },
+        {
+          "path": "/produkciya/kshs-lifestyle-red",
+          "order": 1,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"RED\""
+        },
+        {
+          "path": "/produkciya/kshs-lifestyle-dg",
+          "order": 2,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"Graphite\""
+        },
+        {
+          "path": "/produkciya/kshs-lifestyle-tp",
+          "order": 3,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"Taupe\""
+        },
+        {
+          "path": "/produkciya/kshs-lifestyle-sky",
+          "order": 4,
+          "label": "\"Легкая · Light Lifestyle\"",
+          "title": "\"Azuro\""
+        },
+        {
+          "path": "/produkciya/kshs-honeymoon",
+          "order": 5,
+          "label": "\"Легкая · Light Gloss\"",
+          "title": "\"Honeymoon\""
+        },
+        {
+          "path": "/produkciya/kshs-woman",
+          "order": 6,
+          "label": "\"Легкая · Light Gloss\"",
+          "title": "\"Woman\""
+        },
+        {
+          "path": "/produkciya/kshs-wedding",
+          "order": 7,
+          "label": "\"Легкая · Light Gloss\"",
+          "title": "\"Wedding\""
+        },
+        {
+          "path": "/produkciya/kshs-lf",
+          "order": 8,
+          "label": "\"Легкая · Light Zinbook\"",
+          "title": "\"Life in Focus\""
+        },
+        {
+          "path": "/produkciya/kshs-mf",
+          "order": 9,
+          "label": "\"Легкая · Light Zinbook\"",
+          "title": "\"Moments in Focus\""
+        },
+        {
+          "path": "/produkciya/kshs-tf",
+          "order": 10,
+          "label": "\"Легкая · Light Zinbook\"",
+          "title": "\"Travel in Focus\""
+        },
+        {
+          "path": "/produkciya/kshs-hf",
+          "order": 11,
+          "label": "\"Легкая · Light Zinbook\"",
+          "title": "\"Happy Focus\""
+        },
+        {
+          "path": "/produkciya/kshs-travel",
+          "order": 12,
+          "label": "\"Легкая · Light Magazine\"",
+          "title": "\"Travel\""
+        }
+      ]
+    ],
+    "expected": [
+      "/produkciya/kshs-lifestyle-bg",
+      "/produkciya/kshs-lifestyle-red",
+      "/produkciya/kshs-lifestyle-dg",
+      "/produkciya/kshs-lifestyle-tp",
+      "/produkciya/kshs-lifestyle-sky",
+      "/produkciya/kshs-honeymoon",
+      "/produkciya/kshs-woman",
+      "/produkciya/kshs-wedding",
+      "/produkciya/kshs-lf",
+      "/produkciya/kshs-mf",
+      "/produkciya/kshs-tf",
+      "/produkciya/kshs-hf",
+      "/produkciya/kshs-travel"
+    ],
+    "broken": [],
+    "form": true,
+    "formRendered": true,
+    "missingAnchors": [],
+    "errors": []
+  }
+]

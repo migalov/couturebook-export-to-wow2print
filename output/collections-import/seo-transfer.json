@@ -1,0 +1,94 @@
+{
+  "premium": {
+    "sourceUrl": "https://couturebook.ru/premium-collection",
+    "route": "premium-collection",
+    "headings": [
+      "Коллекция фотокниг Premium",
+      "Уникальные черты коллекции фотокниг Premium",
+      "Тематики фотокниг коллекции Premium",
+      "Технические характеристики",
+      "Как оформить заказ",
+      "Преимущества COUTURE BOOK"
+    ],
+    "paragraphs": 22,
+    "listItems": 0,
+    "characters": 6515,
+    "repairedMalformedParagraph": false
+  },
+  "classic": {
+    "sourceUrl": "https://couturebook.ru/kollekciya-klassika",
+    "route": "kollekciya-klassika",
+    "headings": [
+      "Коллекция Классика | Classic",
+      "Особенность коллекции",
+      "Издания коллекции Классика | Classic",
+      "Для каких историй создана коллекция Классика | Classic",
+      "Как оформить заказ",
+      "Фотокниги из коллекции Классика | Classic от COUTURE BOOK"
+    ],
+    "paragraphs": 23,
+    "listItems": 0,
+    "characters": 9002,
+    "repairedMalformedParagraph": false
+  },
+  "heritage": {
+    "sourceUrl": "https://couturebook.ru/heritage-collection",
+    "route": "heritage-collection",
+    "headings": [
+      "Коллекция Heritage",
+      "Особенность коллекции Heritage",
+      "Технические характеристики",
+      "Издания коллекции Heritage как эксклюзивный подарок",
+      "Как оформить заказ",
+      "Преимущества COUTURE BOOK"
+    ],
+    "paragraphs": 24,
+    "listItems": 2,
+    "characters": 6341,
+    "repairedMalformedParagraph": false
+  },
+  "minimalism": {
+    "sourceUrl": "https://couturebook.ru/kollekciya-minimalizm",
+    "route": "kollekciya-minimalizm",
+    "headings": [
+      "Коллекция Minimalism",
+      "Когда дизайн проявляет фотографии ярче",
+      "Дизайн, вдохновленный искусством",
+      "Варианты оформления",
+      "Материалы и качество изготовления"
+    ],
+    "paragraphs": 12,
+    "listItems": 5,
+    "characters": 5508,
+    "repairedMalformedParagraph": false
+  },
+  "light": {
+    "sourceUrl": "https://couturebook.ru/kollekciya-light",
+    "route": "kollekciya-light",
+    "headings": [
+      "Журнал",
+      "Журналы коллекции",
+      "Журналы Lifestyle",
+      "Модный Gloss",
+      "Zinbook",
+      "Преимущества коллекции"
+    ],
+    "paragraphs": 13,
+    "listItems": 5,
+    "characters": 4376,
+    "repairedMalformedParagraph": false
+  },
+  "photocards": {
+    "sourceUrl": "https://couturebook.ru/photocards",
+    "route": "photocards",
+    "headings": [
+      "Печать фото с паспарту: достоинства и недостатки",
+      "Фотокарточки с паспарту",
+      "Почему проект COUTURE BOOK?"
+    ],
+    "paragraphs": 10,
+    "listItems": 8,
+    "characters": 6063,
+    "repairedMalformedParagraph": true
+  }
+}

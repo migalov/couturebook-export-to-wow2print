@@ -40,33 +40,39 @@
 	"products": {
 		"/produkciya/status-tisnenie-7": {
 			"collection": "status-status",
-			"shortTitle": "Status «Юбилей»",
-			"description": "Фотокнига в твердой обложке с тиснением"
+			"shortTitle": "Юбилей",
+			"description": "Фотокнига в твердой обложке с тиснением",
+			"collectionLabel": "Статус · Status Leather"
 		},
 		"/produkciya/status-tisnenie-6": {
 			"collection": "status-status",
-			"shortTitle": "Status «Счастье»",
-			"description": "Фотокнига в твердой обложке с тиснением"
+			"shortTitle": "Счастье",
+			"description": "Фотокнига в твердой обложке с тиснением",
+			"collectionLabel": "Статус · Status Leather"
 		},
 		"/produkciya/status-tisnenie-5": {
 			"collection": "status-status",
-			"shortTitle": "Status «Семья»",
-			"description": "Фотокнига в твердой обложке с тиснением"
+			"shortTitle": "Семья",
+			"description": "Фотокнига в твердой обложке с тиснением",
+			"collectionLabel": "Статус · Status Leather"
 		},
 		"/produkciya/status-tisnenie-4": {
 			"collection": "status-status",
-			"shortTitle": "Status «Свадьба»",
-			"description": "Фотокнига в твердой обложке с тиснением"
+			"shortTitle": "Свадьба",
+			"description": "Фотокнига в твердой обложке с тиснением",
+			"collectionLabel": "Статус · Status Leather"
 		},
 		"/produkciya/status-tisnenie-3": {
 			"collection": "status-status",
-			"shortTitle": "Status «Летопись»",
-			"description": "Фотокнига в твердой обложке с тиснением"
+			"shortTitle": "Летопись",
+			"description": "Фотокнига в твердой обложке с тиснением",
+			"collectionLabel": "Статус · Status Leather"
 		},
 		"/produkciya/status-tisnenie-1": {
 			"collection": "status-status",
-			"shortTitle": "Status Wedding",
-			"description": "Фотокнига в твердой обложке с тиснением"
+			"shortTitle": "Wedding",
+			"description": "Фотокнига в твердой обложке с тиснением",
+			"collectionLabel": "Статус · Status Leather"
 		},
 		"/produkciya/cbk-mini-4": {
 			"collection": "minimalizm-minimalism",
@@ -310,33 +316,45 @@
 		},
 		"/produkciya/status-combi-01": {
 			"collection": "status-status",
-			"shortTitle": "Status Orange / «Апельсин»",
-			"description": "Фотокнига в твердой составной обложке с большим фото"
+			"shortTitle": "Orange",
+			"description": "Фотокнига в твердой составной обложке с большим фото",
+			"collectionLabel": "Статус · Status Color"
 		},
 		"/produkciya/status-combi-05": {
 			"collection": "status-status",
-			"shortTitle": "Saffron / «Шафран»",
-			"description": "Фотокнига в твердой составной обложке с большим фото"
+			"shortTitle": "Saffron",
+			"description": "Фотокнига в твердой составной обложке с большим фото",
+			"collectionLabel": "Статус · Status Color"
 		},
 		"/produkciya/status-combi-06": {
 			"collection": "status-status",
-			"shortTitle": "Status Noir / «Глубокий черный»",
-			"description": "Фотокнига в твердой составной обложке с большим фото"
+			"shortTitle": "Noir",
+			"description": "Фотокнига в твердой составной обложке с большим фото",
+			"collectionLabel": "Статус · Status Color"
 		},
 		"/produkciya/status-combi-04": {
 			"collection": "status-status",
-			"shortTitle": "Status Tomato / «Томато»",
-			"description": "Фотокнига в твердой составной обложке с большим фото"
+			"shortTitle": "Tomato",
+			"description": "Фотокнига в твердой составной обложке с большим фото",
+			"collectionLabel": "Статус · Status Color"
 		},
 		"/produkciya/status-combi-03": {
 			"collection": "status-status",
-			"shortTitle": "Almond / «Миндаль»",
-			"description": "Фотокнига в твердой составной обложке с большим фото"
+			"shortTitle": "Almond",
+			"description": "Фотокнига в твердой составной обложке с большим фото",
+			"collectionLabel": "Статус · Status Color"
 		},
 		"/produkciya/status-combi-02": {
 			"collection": "status-status",
-			"shortTitle": "Status Azure / «Лазурный",
-			"description": "Фотокнига в твердой составной обложке с большим фото"
+			"shortTitle": "Azure",
+			"description": "Фотокнига в твердой составной обложке с большим фото",
+			"collectionLabel": "Статус · Status Color"
+		},
+		"/produkciya/status-tisnenie-2": {
+			"collection": "status-status",
+			"shortTitle": "Вместе",
+			"description": "Фотокнига в твердой обложке с тиснением",
+			"collectionLabel": "Статус · Status Leather"
 		}
 	}
 }

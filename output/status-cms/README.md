@@ -1,11 +1,14 @@
 # Коллекция «Статус»
 
-Локальная страница: `status.html`. Исходник: `pages/collections/status.html`, стили: внутри `content-html-source` исходника, подписка: `collection.js`.
+Локальная страница: `status.html`. Исходник: `pages/collections/status.html`. Critical CSS hero остается inline в исходнике, при сборке минифицируется. Остальные стили: `collection.css` и `collection-request.css`; поведение: `collection.js` и `collection-request.js`. Сборщик создает `collection.min.css` и `collection.min.js` (defer).
 Пересборка: `node build.mjs status.html`. Упаковка CMS: `python output/package-status.py`.
+
+Перед первой сборкой на новом компьютере установить зависимости: `npm ci`. При обычной сборке и автосборке файлы минифицируются автоматически; исходники остаются читаемыми. Упаковщик также пересобирает страницу и копирует оба минифицированных файла в эту папку.
 
 ## Установка
 
 1. Открыть страницу `/status` в редакторе CMS. Все актуальные изображения уже используют публичные CDN-адреса; загрузка папки `status-assets` не требуется.
+   Загрузить `collection.min.css` и `collection.min.js` из этой папки в корень сайта. Если CMS выдает другие адреса, заменить URL в соответствующих `link` и `script` фрагментов HEAD/FOOT.
 2. Полностью заменить старое содержимое между `<!-- BEGIN HEAD SECTION -->` и `<!-- END HEAD SECTION -->` содержимым `head-status.html`.
 3. Полностью заменить старое содержимое между `<!-- BEGIN FOOT SECTION -->` и `<!-- END FOOT SECTION -->` содержимым `foot-status.html`. Не добавлять код к старому FOOT: в текущей удаленной версии у старого кода незакрытая обертка `.cb-ideas-grid`; наши новые фрагменты сбалансированы сами по себе.
 4. Сами маркеры и обертки CMS вокруг них оставить. Весь участок между END HEAD SECTION и BEGIN FOOT SECTION не редактировать: там штатный каталог, фильтры, карточки и скрипты сервера.

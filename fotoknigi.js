@@ -35,7 +35,7 @@
 			.replace(/(^|[\s(«])(и|а|но|или|не|ни|в|во|на|с|со|к|ко|у|о|об|от|до|за|из|по|для|под|над|без|при|про|через|между|перед|после)[ \t]+(?=\S)/giu, '$1$2\u00a0')
 			.replace(/\s+—/g, '\u00a0—').replace(/(?<=\p{L})-(?=\p{L})/gu, '\u2011');
 		const labelFor = input => humanText(input.closest('label').textContent.trim());
-		const productName = text => humanText(text.replace(/[«»„“”"]/g, '').replace(/[\t \u00a0]+\/[\t \u00a0]+/g, ' | '));
+		const productName = text => humanText(text.split(/\s*[|/]\s*/u)[0].replace(/[«»„“”"]/g, '').trim());
 		// The CMS renders desktop groups as tag-blocks and mobile groups inside accordions.
 		const groups = [...nativeFilters.querySelectorAll('.tag-block, .accordion')].map(group => ({
 			name: (group.querySelector('.block-title, [data-toggle="collapse"]')?.textContent || '').replace(/\s+/g, ' ').trim(),
@@ -333,7 +333,7 @@
 					card.dataset.catalogEnhanced = 'true';
 					title.setAttribute('aria-label', productName(title.textContent.trim()));
 					title.textContent = productName(meta?.shortTitle || title.textContent.trim());
-					if (collection) title.before(node('span', 'cb-book-collection', collection.name + ' · ' + collection.english));
+					if (collection) title.before(node('span', 'cb-book-collection', meta.collectionLabel || collection.name + ' · ' + collection.english));
 					if (meta?.description) title.after(node('p', 'cb-book-description', meta.description));
 					card.querySelectorAll('img').forEach(image => {
 						['alt', 'title'].forEach(attribute => {

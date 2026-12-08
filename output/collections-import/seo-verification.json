@@ -1,0 +1,98 @@
+[
+  {
+    "key": "premium",
+    "width": 1440,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 1327,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "premium",
+    "width": 390,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 2086,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "classic",
+    "width": 1440,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 1515,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "classic",
+    "width": 390,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 2664,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "heritage",
+    "width": 1440,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 1400,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "heritage",
+    "width": 390,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 2171,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "minimalism",
+    "width": 1440,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 984,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "minimalism",
+    "width": 390,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 1525,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "light",
+    "width": 1440,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 945,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "light",
+    "width": 390,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 1555,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "photocards",
+    "width": 1440,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 944,
+    "noClipping": true,
+    "noOverflow": true
+  },
+  {
+    "key": "photocards",
+    "width": 390,
+    "originalTextAndStructurePreserved": true,
+    "expandedHeight": 1745,
+    "noClipping": true,
+    "noOverflow": true
+  }
+]

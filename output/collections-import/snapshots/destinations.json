@@ -1,0 +1,169 @@
+{
+  "premium": {
+    "route": "premium-collection",
+    "headMarkers": 0,
+    "footMarkers": 0,
+    "widgets": [
+      {
+        "class": [
+          "widget-products",
+          "widget-products-1d52bee873172cd2d357994c1a528938",
+          "py-4"
+        ],
+        "products": [
+          "/produkciya/premium-our-wedding-biege",
+          "/produkciya/premium-stories-about-us",
+          "/produkciya/premium-simple-stories",
+          "/produkciya/premium-love-in",
+          "/produkciya/premium-happy-days",
+          "/produkciya/premium-our-wedding-white",
+          "/produkciya/premium-our-wedding-silver"
+        ]
+      }
+    ]
+  },
+  "classic": {
+    "route": "kollekciya-klassika",
+    "headMarkers": 0,
+    "footMarkers": 0,
+    "widgets": [
+      {
+        "class": [
+          "widget-products",
+          "widget-products-4818d9d7a16789f506f13e3592a17da1",
+          "py-4"
+        ],
+        "products": [
+          "/produkciya/cbk-classic-emb5",
+          "/produkciya/cbk-classic-emb3",
+          "/produkciya/cbk-classic-tree",
+          "/produkciya/cbk-classic-365",
+          "/produkciya/cbk-classic-emb4",
+          "/produkciya/cbk-classic-emb1",
+          "/produkciya/cbk-classic-emb2",
+          "/produkciya/cbk-classic-emb6s",
+          "/produkciya/cbk-classic-emb7s",
+          "/produkciya/cbk-classic-emb8s",
+          "/produkciya/cbk-classic-emb9s",
+          "/produkciya/cbk-classic-emb10s",
+          "/produkciya/cbk-classic-emb11s"
+        ]
+      }
+    ]
+  },
+  "heritage": {
+    "route": "heritage-collection",
+    "headMarkers": 0,
+    "footMarkers": 0,
+    "widgets": [
+      {
+        "class": [
+          "widget-products",
+          "widget-products-2eacea28d55a24640dca7e311a545e86",
+          "py-4"
+        ],
+        "products": [
+          "/produkciya/heritage-1",
+          "/produkciya/heritage-5",
+          "/produkciya/heritage-4",
+          "/produkciya/heritage-3",
+          "/produkciya/heritage-2"
+        ]
+      }
+    ]
+  },
+  "minimalism": {
+    "route": "kollekciya-minimalizm",
+    "headMarkers": 0,
+    "footMarkers": 0,
+    "widgets": [
+      {
+        "class": [
+          "widget-products",
+          "widget-products-8818d6f7a6bf73bb6263612c4d4df3c2",
+          "py-4"
+        ],
+        "products": [
+          "/produkciya/cbk-mini-2",
+          "/produkciya/cbk-mini-8",
+          "/produkciya/cbk-mini-4",
+          "/produkciya/cbk-mini-5",
+          "/produkciya/cbk-mini-6",
+          "/produkciya/cbk-mini-9",
+          "/produkciya/cbk-mini-7",
+          "/produkciya/cbk-mini-1",
+          "/produkciya/cbk-mini-3"
+        ]
+      }
+    ]
+  },
+  "light": {
+    "route": "kollekciya-light",
+    "headMarkers": 0,
+    "footMarkers": 0,
+    "widgets": [
+      {
+        "class": [
+          "widget-products",
+          "widget-products-beedc30708b3829cb23957b1e41067de",
+          "py-4"
+        ],
+        "products": [
+          "/produkciya/kshs-lifestyle-bg",
+          "/produkciya/kshs-honeymoon",
+          "/produkciya/kshs-travel",
+          "/produkciya/kshs-woman",
+          "/produkciya/kshs-lf",
+          "/produkciya/kshs-mf",
+          "/produkciya/kshs-lifestyle-red",
+          "/produkciya/kshs-tf",
+          "/produkciya/kshs-lifestyle-dg",
+          "/produkciya/kshs-lifestyle-tp",
+          "/produkciya/kshs-lifestyle-sky",
+          "/produkciya/kshs-wedding",
+          "/produkciya/kshs-hf"
+        ]
+      }
+    ]
+  },
+  "photocards": {
+    "route": "photocards",
+    "headMarkers": 0,
+    "footMarkers": 0,
+    "widgets": [
+      {
+        "class": [
+          "widget-products",
+          "widget-products-408"
+        ],
+        "products": [
+          "/produkciya/fotokartochka-s-paspartu-cbk",
+          "/produkciya/fotokartochka-cbk",
+          "/produkciya/fotokartochki-cbk",
+          "/produkciya/fotokartochki-s-paspartu-cbk"
+        ]
+      },
+      {
+        "class": [
+          "widget-products",
+          "widget-products-d8928988a60a55b9e1c1d59ad224b7e3",
+          "py-4"
+        ],
+        "products": [
+          "/produkciya/cbk-otkritki-2",
+          "/produkciya/cbk-otkritki-6",
+          "/produkciya/cbk-otkritki-1",
+          "/produkciya/cbk-otkritki-4",
+          "/produkciya/cbk-otkritki-5",
+          "/produkciya/cbk-otkritki-7",
+          "/produkciya/cbk-otkritki-3",
+          "/produkciya/art-cards",
+          "/produkciya/fotokartochki-s-paspartu-cbk",
+          "/produkciya/fotokartochki-cbk",
+          "/produkciya/fotokartochka-s-paspartu-cbk",
+          "/produkciya/fotokartochka-cbk"
+        ]
+      }
+    ]
+  }
+}

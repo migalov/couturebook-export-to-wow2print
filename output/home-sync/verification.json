@@ -1,0 +1,38 @@
+[
+  {
+    "width": 1440,
+    "overflow": false,
+    "h1": [
+      "Самые приятные \n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\tмгновения\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\tв новогодней книге"
+    ],
+    "slides": 10,
+    "heroReady": true,
+    "header": true,
+    "footer": true,
+    "cart": true,
+    "city": false,
+    "lightFontIssues": [],
+    "brokenImages": [],
+    "sliderWorks": true,
+    "tabsWork": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "h1": [
+      "Самые приятные \n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\tмгновения\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\tв новогодней книге"
+    ],
+    "slides": 10,
+    "heroReady": true,
+    "header": true,
+    "footer": true,
+    "cart": true,
+    "city": false,
+    "lightFontIssues": [],
+    "brokenImages": [],
+    "sliderWorks": true,
+    "tabsWork": true,
+    "errors": []
+  }
+]

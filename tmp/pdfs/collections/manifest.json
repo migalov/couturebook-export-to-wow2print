@@ -1,0 +1,114 @@
+{
+  "premium": {
+    "source": "КОЛЛЕКЦИЯ PREMIUM.pdf",
+    "products": 7,
+    "postcards": 0,
+    "service": [
+      [
+        "Премиум | Premium Plain",
+        "80",
+        "от 11 980 ₽"
+      ],
+      [
+        "Премиум | Premium Pearl",
+        "80",
+        "от 12 980 ₽"
+      ]
+    ]
+  },
+  "classic": {
+    "source": "КОЛЛЕКЦИЯ CLASSIC.pdf",
+    "products": 13,
+    "postcards": 0,
+    "service": [
+      [
+        "Классика | Classic Textile",
+        "40–80",
+        "от 10 980 ₽"
+      ],
+      [
+        "Классика | Classic Shades",
+        "40–80",
+        "от 12 480 ₽"
+      ],
+      [
+        "Классика | Classic Family",
+        "120",
+        "от 16 980 ₽"
+      ]
+    ]
+  },
+  "heritage": {
+    "source": "КОЛЛЕКЦИЯ HERITAGE.pdf",
+    "products": 5,
+    "postcards": 0,
+    "service": [
+      [
+        "Наследие | Heritage Foto",
+        "22",
+        "от 29 980 ₽"
+      ],
+      [
+        "Наследие | Heritage Nature",
+        "22",
+        "от 34 980 ₽"
+      ]
+    ]
+  },
+  "minimalism": {
+    "source": "КОЛЛЕКЦИЯ MINIMALISM.pdf",
+    "products": 9,
+    "postcards": 0,
+    "service": [
+      [
+        "Минимализм | Minimalism Foto",
+        "40–80",
+        "от 8 980 ₽"
+      ],
+      [
+        "Минимализм | Minimalism Foto & Foil",
+        "40–80",
+        "от 10 980 ₽"
+      ]
+    ]
+  },
+  "light": {
+    "source": "КОЛЛЕКЦИЯ LIGHT.pdf",
+    "products": 13,
+    "postcards": 0,
+    "service": [
+      [
+        "Легкая | Light Zinbook",
+        "28",
+        "от 3 180 ₽"
+      ],
+      [
+        "Легкая | Light Gloss",
+        "48",
+        "от 5 680 ₽"
+      ],
+      [
+        "Легкая | Light Lifestyle",
+        "64",
+        "от 6 980 ₽"
+      ]
+    ]
+  },
+  "photocards": {
+    "source": "CB_ФОТОКАРТОЧКИ_RED.pdf",
+    "products": 4,
+    "postcards": 8,
+    "service": [
+      [
+        "Фотокарточки с паспарту",
+        "10",
+        "от 9 390 ₽"
+      ],
+      [
+        "Фотокарточки без паспарту",
+        "12",
+        "от 8 640 ₽"
+      ]
+    ]
+  }
+}
